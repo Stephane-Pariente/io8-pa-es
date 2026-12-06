@@ -1,0 +1,98 @@
+@es_santanyi|38.8|-3.9|es|Santanyí
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Iberostar Waves Club Cala Barca|h|4|695|Sa Barca Trancada|07691||49p|1irq|o
+Ikos Porto Petro|h|5|360|Camí DES FAR, 12. 07691 Portopetro, SANTANYÍ, Mallorca|07691||4av|1iun||5
+Palia Hotel Dolce Farniente|h|3|302|CALA EGOS, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Hotel Calimera Fido Gardens|h|4|296|Carrer SA COVA BLANCA- CALA EGOS, 4. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Aluasoul Mallorca Resort I|h|4|211|URB.CALA EGOS,POLIG.26, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Rocamarina|h|4|207|Avinguda ES FORTI, 14. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4d4|1izl||5
+Tucan|h|4|177|Avinguda BULEVARD, 4. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Inturotel Cala Esmeralda|h|4|172|Carrer DE CALA ESMERALDA, 4. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fr|1j2d||5
+Aluasoul Mallorca Resort Ii|h|4|160|URB. CALA EGOS S/N, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Costa Del Sur|h|3|107|Avinguda ELS RAVELLS, 2. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Rocador|h|3|106|MARQUES DE COMILLAS, 3, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fa|1j0y||5
+Rocador Playa|h|3|105|Carrer MARQUES DE COMILLAS, 1. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Pinos Playa|h|3|104|COSTA DE´N NOFRE, 15. 07659 SANTANYÍ, Mallorca|07659||42y|1idb||5
+Cala D´or|h|4|99|Avinguda BELGICA, 49. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4eq|1j0e||5
+Cala Gran|h|3|81|CALA GRAN, 2. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fq|1j0y||5
+Eques Petit Resort|h|4|59|Avinguda DE CALONGE, 9. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Condemar|h|1|56|SANTANY-CALA MONDRAGO, S/N. 07691 Cala Mondragó, SANTANYÍ, Mallorca|07691||49u|1iph||5
+D´or|h|3|50|Carrer PICAROL,S/N CANTONADA CALONGE, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Baluma Portopetro|h|2|45|PATRONS MARTINA, 1. 07691 Portopetro, SANTANYÍ, Mallorca|07691|||||5
+El Chico|h|3|45|Carrer ARIEL, 1. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Villa Sirena|h|2|45|Carrer VERGE DEL CARME, 37. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659|||||5
+Hotel Santanyí Port|h|4|42|Carrer PINTOR BENNAREGGI, 17. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||436|1ijb||5
+Rocamar|h|2|42|JUAN SEBASTIAN ELCANO,34, S/N. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||101u|tw||5
+Antares|h|1|40|Carrer BOULEVARD D´OR, 23. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fk|1j0k||5
+Rupit|h|3|35|Carrer BIENVENIDOS 12-14, 12. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Can Ferrereta|h|5|32|Carrer CAN FERRERETA, 12. 07650 SANTANYÍ, Mallorca|07650||4af|1i89||5
+Leo D´or|h|2|26|Avinguda PORTO PETRO, 8. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4f5|1j04||5
+Cala Santanyi|h|4|24|Carrer SA COSTA DELS ETICS, S/N. 07659 Cala Santanyí, SANTANYÍ, Mallorca|07659|||||5
+Ses Puntetes|h|3|24|Avinguda BENVINGUTS, 20. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Yuca|h|3|23|SANTA EULALIA S/N, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Iroco Hostal|h|1|22|BOULEVARD, 29. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Oasis D´or|h|2|22|ELS RAVELLS, 30. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fn|1j1a||5
+Residencia Santiago Mallorca|h|2|22|BERNAREGGI, 37 planta BJS. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659|||||5
+Palmaria|h|1|21|Carrer SA COVA DES DRAC, 10. 07659 Cala Santanyí, SANTANYÍ, Mallorca|07659||437|1ido||5
+San Francisco|h|1|21|TAGOMAGO, 18. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+De La Caravel.la Ii|h|1|16|BOULEVARD, 31. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Hostal Cala Llombards|h|1|16|Avinguda CALA LLOMBARDS, 51. 07690 SANTANYÍ, Mallorca|07690|||||5
+INNER Hostal Es Molí|h|2|16|Carrer ANDREU ROIG S/N, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fc|1j0e||5
+Talamanca|h|2|16|Carrer FERNANDO TARRAGO, 15. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||vs|15al||5
+Roca Blanca|h|1|14|CRISTOFOL COLON, 21. 07691 Portopetro, SANTANYÍ, Mallorca|07691||t52|12hm||5
+Ceiba Maria Ii|h|1|13|Carrer CALONGE, 4. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+La Cala|h|1|13|VIRGEN DEL CARMEN,50, S/N. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||1fq|15ye||5
+La Ceiba|h|2|13|Avinguda CALONGE, 2. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Boutique Hostal Mistral|h|2|12|Carrer BOULEVARD, 13. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Home D´or Hostal T´baida|h|1|12|Carrer BONET DE SAN PEDRO S/N, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+La Ceiba Maria|h|2|10|DEL CLUB, 4. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Hostal Playa Cala Santanyí|h|1|9|SA COVA DES DRAC, S/N, S/N. 07659 Cala Santanyí, SANTANYÍ, Mallorca|07659|||||5
+Fowlers Hotel|h|2|8|DEN RITO, 12, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660|||||5
+Can Jordi|h|1|6|VERGE DEL CARME, 58. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659|||||5
+Ariel Chico|h||||||4fy|1j0o|o
+Baluma|h||||||4c1|1iuz|o
+Can Salas|h||||||42l|1ik5|o
+Casa Talaia|ah||||||43i|1if4|o
+Casa de la Vida|h|||avinguda de Cala Llombards 51|07690||40x|1i9f|o
+Esmeralda Garden|h||||||4gb|1j1h|o
+Esmeralda Park|h||||||4g9|1j2k|o
+Figuera Park|h||||||432|1iim|o
+Finca Es Velar|h|||camí d'es Velar Parcela 197|07650||4ad|1i69|o
+Gugulutx|mh||||||439|1if2|o
+Hostal Cala|mh||||||43e|1ik1|o
+Na Martina|h||||||4b0|1iq8|o
+Sa Marina|h||||||4g3|1izx|o
+Salas|ah||||||42m|1ik7|o
+Cala D´or Playa|ap|3|116|Avinguda PUNTA GROSSA S/N, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4fh|1j21|mo
+Villa Lorenzo|x||22|MAGALLANES, 9. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||||m|5
+Mar Blau|x||16|Carrer ESGLESIA, 24. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||||m|5
+La Marina|x||10|Carrer VERGE DEL CARME, 64. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||||m|5
+Alba|ap|4||Platja D´or, C/ Conillera S/n, S/n|||||m|5
+Alua Suites Las Rocas|ap|4||Avinguda ES FORTI, 107. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4c5|1j0u|m|5
+Ariel|ap|3||Carrer ARIEL, 1. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Blue Sea Club Martha´s|ap|4||Carrer PARC DE LA MAR, 6-8. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Chalet (nom non renseigné)|ch|||Carrer des Torrent des Mestre 24|07690||44u|1iaw|mo
+Club Es Talaial|ap|3||Avinguda ES FORTÍ, 20. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Don Felipe Apartments|ap|||Carrer Partions 7|||4gn|1j1p|mo
+Drac|ap||||||43b|1idn|mo
+El Cambio|ch||||||40o|1ic1|mo
+Es Maressos|ch||||||428|1ici|mo
+Garlanda 1|ch||||||40k|1ib1|mo
+Iberostar Club Cala Barca|ap|4||Carrer SA BARCA TRANCADA, S/N. 07691 Portopetro, SANTANYÍ, Mallorca|07691||||m|5
+Inturotel Cala Azul|ap|3||Carrer Caló des Corral, 1. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4gx|1j2d|m|5
+Inturotel Esmeralda Garden|ap|3||Avinguda PUNTA GROSSA, s/n. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Inturotel Esmeralda Park|ap|4||Carrer Caló des Corral, 23. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Inturotel Sa Marina|ap|4||Avinguda DE CALONGE, 38. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+La Mirada|ap|3||Carrer ES FORTI, CALA LLONGA, 23. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Melia Cala D´or|ap|5||Carrer PORTINATX, 16-18. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4gc|1j16|m|5
+Neuendorf House|ch||||||4df|1iiw|mo
+Nou Can Guillem|ap|2||Carrer CREUER BALEARS, 4. 07659 Cala Figuera, SANTANYÍ, Mallorca|07659||||m|5
+Ona Village Cala D´or|ap|4||VOLTOR S/N URB.SEMENTER, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4d4|1iz0|m|5
+Playa Mondrago|ap|3||CALA MONDRAGO, S/N. 07691 Cala Mondragó, SANTANYÍ, Mallorca|07691||49m|1ipb|m|5
+Port Cari|ap|3||CALA LLONGA, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Porto Cari I|ap|3||Avinguda CALA LLONGA S/N, S/N. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||||m|5
+Puerto Del Sol|ap|3||Urbanització PORT CARI - CALA LLONGA, -. 07660 Cala D´Or, SANTANYÍ, Mallorca|07660||4ec|1iyc|m|5
+Punta del Sol|ch||||||40n|1ibz|mo
+Ses Gavinas|ch||||||40t|1ibm|mo
+The Three Carobs|ch||||||4fx|1iam|mo
+s'Algueret|ch||||||4d6|1iv4|mo

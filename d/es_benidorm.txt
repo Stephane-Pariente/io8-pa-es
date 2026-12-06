@@ -1,0 +1,246 @@
+@es_benidorm|28.7|-14.0|es|Benidorm
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Gran Hotel Bali|h|4|777|Calle Luis Prendes, 4|03502||23uz|2yrh||4
+Servigroup Pueblo Benidorm|h|3|541|Calle Ibiza, 17|03503|||||4
+Melia Benidorm|h|4|524|Avenida Dr. Severo Ochoa Esq. C/zamora.|03503||23xh|2z7o||4
+Sol Pelicanos|h|3|476|Calle Gerona, 45|03503|||||4
+Rosamar|h|4|463|Avenida Derramador, 6|03503|||||4
+Magic Cristal Park|h|3|453|Calle Ruzafa, 14|03501||23x6|2z0s||4
+Rio Park|h|4|408|Calle Murcia, 16|03503|||||4
+Port Fiesta Park|h|3|374|Calle Foietes, 4|03502|||||4
+Venus|h|3|366|Avenida Filipinas, 13|03503|||||4
+Flamingo Oasis|h|4|361|Avenida Dr. Severo Ochoa, 3|03503||23xp|2z7q||4
+Melia Villaitana|h|4|356|Avenida Eduardo Zaplana Hernández Soro, 7|03502||242e|2yvx||4
+Presidente|h|4|319|Avenida Avda.filipinas, 10|03503|||||4
+Sol Ocas|h|3|318|Calle Gerona, S.n|03503|||||4
+Villa España|h|4|315|Calle Mercat, 9|03501|||||4
+Marina Resort Benidorm|h|4|313|Calle Cuenca, 6|03503|||||4
+Poseidón Playa|h|3|312|Calle Rachavel, 1|03502||23wr|2yvz||4
+Asia Gardens Hotel & Thai Spa|h|5|311|Rotonda Del Fuego|03509|||||4
+BENIDORM EAST by PIERRE&VACANCES|h|4|300|Calle Viena, 2|03503|||||4
+Calypso|h|3|296|Avenida Derramador, 4|03503|||||4
+Helios Benidorm|h|4|282|Avenida Filipinas, 12|03503|||||4
+Port Benidorm|h|4|270|Calle Estocolmo, 4|03503||23vn|2z7e||4
+Barcelo Benidorm Beach|h|4|264|Calle Virgen Del Sufragio, 3|03501|||||4
+Orange|h|3|264|Calle Mallorca, 11|03503|||||4
+Don Pancho|h|4|256|Avenida Mediterráneo, 39|03503||23wf|2z5d||4
+Magic Aqua Rock Gardens|h|4|253|Calle Bonn, 6|03503|||||4
+Diplomatic|h|4|249|Calle Gerona, 9 - 11|03503|||||4
+Madeira Centro|h|4|249|Calle Esperanto, 1|03503||23wq|2z1x||4
+Cabana|h|3|247|Calle Peru, 33|03502|||||4
+Poseidon|h|3|246|Calle Esperanto, 9|03503||1omb|20fg||4
+Torre Dorada|h|3|243|Calle Aviles, 2|03502|||||4
+Caballo De Oro|h|3|242|Avenida Cuenca, Nº 22, Esquina C/kennedy, S/n, 22|03503||23xv|2z4l||4
+Ambassador Playa I|h|4|235|Calle Gerona, 39|03503|||||4
+Benidorm Plaza|h|4|229|Vía Emilio Ortuño, 18|03501|||||4
+Rh Princesa|h|4|229|Calle Mirador, 3|03501||23xf|2z1o||4
+Poseidón Palace|h|3|221|Emilio Ortuño, 26|03501||23xa|2z28||4
+Four Points By Sheraton Costa Blanca|h|4|216|Carretera Benidorm-finestrat, Partida Del Moralet, S/n|03502|||||4
+Hotel Grand Luxor|h|4|216|Avenida Alcalde Eduardo Zaplana Hernández-Soto|03502||242a|2yss|o
+Sol Y Sombra|h|3|213|Calle Florida, 7|03502||23y1|2yzf||4
+Bristol|h|4|209|Plaza Dr. Fleming, 2|03501||23wq|2z15||4
+Dynastic|h|4|206|Avenida Ametlla De Mar, 15|03503|||||4
+Ambassador Playa Ii|h|4|205|Calle Gerona, 41|03503|||||4
+Carlos I|h|4|205|Avenida Foietes, 6|03502|||||4
+Primavera Park|h|4|203|Calle Verano, 15|03501||23x9|2z1h||4
+Nereo|h|4|200|Avenida Ametlla De Mar, 12|03503|||||4
+Sandos Monaco Hotel & Spa|h|4|199|Calle Periodista Y Escritor Emilio Romero, 11|03503||23x9|2z32||4
+Deloix|h|4|194|Avenida Dr. Severo Ochoa, Esquina C/rumanía, S/n|03503|||||4
+Flash Hotel|h|4|191|Avenida Derramador, 2|03503|||||4
+Innside By Meliá Costablanca|h|4|191|Avenida Alcoi, 14|03503|||||4
+Mercure Benidorm|h|4|186|Avenida Panamá, 5|03502|||||4
+Bcl Levante Club & Spa|h|4|185|Avenida Dr. Severo Ochoa (rincón De Loix), 3b|03503|||||4
+Melina|h|3|185|Plaza Plaza De España, 1|03501||23x0|2yzn||4
+Regente|h|4|182|Calle Monaco, 5|03503|||||4
+H10 Porto Poniente|h|4|174|Calle San Pedro, 24|03501|||||4
+Mediterraneo Benidorm|h|4|170|Avenida Dr. Severo Ochoa, 16|03503|||||4
+Cimbel|h|4|168|Avenida Europa, 1|03503||23w9|2z3c||4
+Prince Park|h|3|165|Calle Primavera, 3|03501||23y6|2z0q||4
+Riudor|h|4|165|Avenida Mediterraneo, 45|03503|||||4
+Avenida|h|4|160|Calle Gambo, 2|03503|||||4
+Olympus|h|4|148|Calle Acacias, 11|03502||23ye|2yzh||4
+Mont Park|h|3|147|Calle Manila, 5|03503|||||4
+Agua Azul|h|4|145|Via Emilio Ortuño, 7|03501||23wx|2z1f||4
+Benikaktus|h|3|142|Calle Alcalde Manuel Catalán Chana, 12|03503|||||4
+Voramar|h|4|137|Avenida De Los Almendros, 6|03501|||||4
+Gala Placidia|h|3|135|Calle Roma, 4|03503||23wj|2z7u||4
+Joya|h|3|133|Avenida Andalucia, 2|03502|||||4
+Rialto|h|3|133|Calle Estocolmo, 14|03503||2pus|3gtg||4
+Rh Victoria|h|4|132|Vía Emilio Ortuño, 20|03501||23x1|2z1w||4
+Los Alamos|h|4|131|Calle Gerona, 7|03503|||||4
+Acapulco|h|3|130|Avenida Ricardo Bayona, 7|03502|||||4
+Castilla|h|4|130|Calle Jaen, 3|03503|||||4
+Rh Corona Del Mar|h|4|129|Avenida Jaume I, S/n|03501||23wq|2yyn||4
+The Level At Melia Villaitana|h|5|126|Avenida Del Alcalde Eduardo Zaplana Hernández- Soro, 7|03502|||||4
+Camposol|h|2|123|Calle Apolo Xi, 19|03501|||||4
+Magic Villa Benidorm|h|3|120|Calle Gerona, 44|03503||23wd|2z6a||4
+Calas Marina|h|3|118|Calle Asturias, 1|03502|||||4
+Montemar|h|3|115|Calle San Pedro, 18|03501|||||4
+Cuco|h|3|114|Calle Montera, 10|03502|||||4
+Las Vegas|h|2|113|Calle Tomas Ortuño, 13|03501||23wo|2z0g||4
+Oasis Plaza|h|3|113|Plaza De España, 7|03501||23x0|2yzs||4
+Perla|h|3|112|Calle Lepanto, 18|03503|||||4
+Villa Del Mar|h|4|105|Avenida Arrmada Española, 1|03500|||||4
+Jaime I|h|3|104|Avenida Jaime I, 11|03502|||||4
+Marconi|h|3|103|Calle San Pedro, 28|03501||23wm|2yyw||4
+Fleming|h|3|102|Calle Maravall, 11|03501||23wx|2yzb||4
+Benidorm Centre|h|4|99|Calle Gerona, 4|03503|||||4
+Riviera Beachotel|h|4|98|Avenida Derramador, 8|03503|||||4
+Gold Arcos|h|4|96|Calle Lepanto, 24|03503|||||4
+Rh Royal|h|4|94|Calle Emilio Ortuño, 11|03501||23x2|2z1p||4
+Les Dunes Comodoro|h|4|92|Avenida Madrid, S/n|03503|||||4
+Brasil|h|3|90|Calle Apolo Xi, 27|03501||23x7|2yzl||4
+Port Vista Oro|h|3|90|Calle Ruzafa, 39|03501||23x1|2z0o||4
+Montesol|h|3|88|Avenida Los Almendros, 19|03501|||||4
+Grand Luxor All Suites Hotel|h|5|83|Carretera Benidorm-finestrat - Partida Moralet, S/n|03502|||||4
+Tanit|h|3|83|Avenida Almendros, 1|03501||23wg|2z01||4
+The Agir Springs Hotel|h|4|78|Avenida Mediterraneo, 11|03503|||||4
+Alameda|h|3|77|Calle Alameda Alcalde Pedro Zaragoza, 34|03501||23w4|2z0p||4
+La Estación|h|4|72|Paseo Dels Tolls, S/n|03502|||||4
+Teremar|h|2|72|Calle Garita, 18|03501||23x1|2yzz||4
+Mayna|h|2|70|Calle Ruzafa, 25|03501|||||4
+Brisa|h|4|69|Avenida Madrid, 31|03503|||||4
+La Orozca|pe||67|Calle Ruzafa, 37|03501||23wx|2z0s||4
+Mareny Benidorm|h|3|66|Calle La Garita, 17|03501||23x0|2yzw||4
+Casual Pop Art|h|3|65|Calle San Pedro, 14|03501|||||4
+Lido|h|3|64|Calle Alcalde Manuel Catalán Chana, 16|03503|||||4
+El Palmeral|h|3|63|Calle Altea, 2|03502|||||4
+Lope De Vega|h|2|63|Avenida Dr. Severo Ochoa., 9|03503|||||4
+Benidorm City Olympia|h|2|62|Carretera Del Alt, 2|03501|||||4
+Limehome Benidorm Calle Mayor|h|3|54|Calle Mayor, 16|03501|||||4
+Golden|h|3|50|Carretera Jaime I, 10|03501||23wt|2yyy||4
+Flats Friends Mar Blau|h|2|48|Calle Sant Pere, 20|03501|||||4
+Hotel Andalucia|h|2|46|Calle Florida, 2|03502|||||4
+Celymar|h|1|44|Calle Apolo Xi, 19|03501||23x6|2yzr||4
+Rh Sol|h|3|42|Calle Pintor Lozano, 5|03501||23w2|2z0y||4
+Primavera|h|2|41|Calle Gardenias, 12|03501|||||4
+Gastrohotel Rh Canfali|h|4|40|Plaza San Jaime, 5|03501||23vr|2z0m||4
+Internacional|h|2|40|Paseo De La Carretera, 40|03501||23wc|2z0c||4
+Bilbaino|h|3|38|Calle Virgen Del Sufragio, 1|03501||23w1|2z12||4
+Hotel Boutique Centro Bbb|h|2|38|Calle Tulipanes, 6|03501|||||4
+Colon Centre Beach|h|3|37|Pasaje Paseo Colon, 3|03501|||||4
+Nadal|h|3|36|Avenida Madrid, 45|03503|||||4
+Queen's|h|2|36|Plaza Constitucion, 5|03501|||||4
+Rosabel|h|1|34|Calle Tulipanes, 3|03501||23x3|2yzp||4
+Santa Faz|h|2|33|Calle Santa Faz, 18|03501||23w5|2z0e||4
+N.r. Mirador Del Castillo|h|3|32|Calle Quatre Cantons, 20|03501|||||4
+Condestable|h|1|29|Calle Condestable Zaragoza, 40|03501|||||4
+Angeles, Los|h|2|27|Calle Los Angeles, 3|03501|||||4
+Rocamar|h|2|26|Calle Cuatro Esquinas, 18|03501||23w0|2z0a||4
+Jardin|pe||24|Calle Tomas Ortuño, 8|03501|||||4
+Mar Benidorm|pe||23|Calle Pintor Lozano, 5|03501|||||4
+Nomad Hotel Benidorm|h|3|22|Calle Ermita, 3|03502|||||4
+Villa Venecia Boutique|h|5|22|Plaza San Jaime, 1|03501|||||4
+Fleming Center|h|1|20|Calle Apolo Xi, 34|03501|||||4
+Hostal Boutique Bbb|h||20|Calle Antonio Ramos Carratalá, 1|03501|||||4
+Pardo|pe||20|Calle Limones, 14|03501||23xc|2z04||4
+Moli Beach|h||18|Calle Moli, 5|03502|||||4
+Fetiche|h|2|17|Calle Panaderos, 4|03501||23wc|2z0s||4
+Castillo|h|1|16|Calle Marqués De Comillas, 11|03501|||||4
+Rosa|pe||16|Calle Venus, Ed. Algar, Esc 2 1º-f, 1|03501|||||4
+Tabarca|pe||13|Calle Ruzafa, 9|03501||23wl|2z0y||4
+Iris|h|1|12|Calle La Palma, 47|03501|||||4
+Anna|h||11|Calle Escoles, 1|03503||23x9|2z0h||4
+Irati|h|1|8|Calle Condestable Zaragoza, 5|03501||23w7|2z07||4
+Casa Don Juan|pe||7|Calle Santa Faz, 28|03501||23w2|2z0g||4
+Casa Rural Figueretes|mh||7||||2450|2ydn|o
+Levante Suites|pe||3|Calle Martínez Alejos - Edif Levante 5ª Plta., 4|03501|||||4
+Apartamentos Terralta|h||||||23yj|2yxm|o
+Aparthotel Levante Beach|h||||||23w0|2z7k|o
+Aparthotel Levante Lux|h||||||23wk|2z81|o
+Aparthotel Lux Mar|h||||||23x6|2z7e|o
+Aparthotel Maria Victoria|ap||||||23xh|2z33|o
+Aparthotel Posidonia|ap|||Carrer de Tomás Ortuño 30|||23wr|2z0h|o
+Aquarium II Apartments|h||||||23wo|2z6t|o
+Carabelas Apartamentos|h||||||23xn|2z0g|o
+Center|h|||Calle Apolo XI 34|||23x8|2yzp|o
+Compass West|ah|||Partida Assegador 8|||245c|2yb7|o
+Edif. Evamar|h||||||23xi|2z65|o
+El Jardín|h||||||23wi|2z0m|o
+Gran Hotel Delfín|h||||||23v3|2ysg|o
+Grand Luxor Village|h||||||241x|2yqt|o
+HL Rio Playa Blanca Hotel|h||||||194|187|o
+Halley Hotel & Apartments Affiliated by Meliá|h|2|||||23wh|2z7l|o
+Hostal Bed& Breakfast Benidorm|mh||||||23wz|2z0b|o
+Hotel & Thai Spa Asia Gardens|h||||||240u|2ypl|o
+Hotel Atenea|h||||||23y5|2yzg|o
+Hotel Benidorm Center|h||||||23wr|2z2p|o
+Hotel Benidorm East|h||||||23vy|2z8x|o
+Hotel Benilux Park|h||||||23x9|2yyt|o
+Hotel Casual Pop Art Benidorm|h||||||23wi|2yzo|o
+Hotel Centro Mar|h|||Carrer Major 16|03501||23vw|2z0l|o
+Hotel Deloix Aqua Center|h||||||23z5|2z9h|o
+Hotel Fiesta Park|h||||||23xu|2yzd|o
+Hotel Helios|h||||||23x5|2z5f|o
+Hotel Levante Club|h||||||23xu|2z7y|o
+Hotel Los Angeles|h|||Carrer dels Àngels|||23w9|2z0w|o
+Hotel Mar Blau|h||||||23wj|2yzj|o
+Hotel Marina|h||||||23wr|2z4f|o
+Hotel Mediterráneo|h|4|||||23yi|2z8r|o
+Hotel Olympia|h|||Carrer de l'Alt 2|03501||23wc|2z0y|o
+Hotel Palmeral|h||||||23vj|2yt5|o
+Hotel Porto Poniente|h||||||23wn|2yz9|o
+Hotel Queens|h|2||Plaça de la Constitució - Plaza de la Constitución|||23w1|2z0j|o
+Hotel Rambla Benidorm|h||||||23xq|2yze|o
+Hotel Restaurante La Plantación|h||||||244r|2yia|o
+Hotel Servigroup Nereo|h||||||23w8|2z7b|o
+Hotel Servigroup Rialto|h||||||23vz|2z7r|o
+Hotel Servigroup Venus|h||||||23x0|2z55|o
+Hotel Venetia|h||||||23vo|2z0m|o
+Lanzasur Club|h|3|||||18x|17b|o
+Las Bermudas|h||||||23we|2z7r|o
+Magic Natura|h||||||2465|2yx6|o
+Mirador Del Castillo|h|||Carrer dels Quatre Cantons|||23w1|2z09|o
+Pierre et Vacances Levante|h||||||23yc|2z3n|o
+Playa Limones|h||||||18f|188|o
+Résidence Benidorm Poniente|h||||||23yp|2yus|o
+Sonrisa Apartments|h|3||Avinguda de Mont-Benidorm 5|03502||23v9|2yrx|o
+Sonrisa Apartments - Building 2|h|||Avinguda de la Vila Joiosa 15|03502||23vd|2yrw|o
+Spanglish Hostel|ah|||Carrer Maravall 11|||23x0|2yza|o
+Timanfaya Palace|h|4||Calle Gran Canaria 1|35580||18g|177|o
+Welcome Hostel Benidorm|ah||||||23w7|2z0n|o
+inmside By Melia Costablanca|h||||||23wc|2z2v|o
+Climia Belroy|ap|4|184|Avenida Mediterráneo, 13|03503||||m|4
+Flamingo Beach Resort|ap|4|168|Calle Esperanto, 32|03503||18c|17x|m|4
+Four Points By Sheraton Costa Blanca Villas|ap|4|102|Partida Moralet, S/n|03502||||m|4
+Palm Court|ap|1|45|Calle Mallorca, 16|03503||23xh|2z4v|m|4
+Mirador I|ap|1|33|Calle Oviedo, 14|03502||||m|4
+Milord`s Suites|ap|3|28|Paseo De La Carretera, 52|03501||23wf|2z05|m|4
+Emily Suites|ap|2|10|Calle Alacant, 28|03501||||m|4
+Gbh Caballito De Mar|ap|1|9|Calle Sacerdote Don Tomás Garcia, 9|03501||||m|4
+Estrella De Mar|ap|1|8|Calle Molí, 6|03501||||m|4
+Posidonia|ap|1|7|Calle Tomàs Ortuño, 30|03500||||m|4
+2Sleep Apartments|ap|||Calle Martínez Alejos 2|||23wf|2z11|mo
+Apart. Maria Cristina Beach|ap||||||23v9|2ysu|mo
+Apartamentos La Palma|ap|||Carrer de la Palma 28|||23wl|2z0s|mo
+Apartamentos Senabre Palais|ap|||Plaça del Torrejó 5|03501||23w1|2z0z|mo
+Apartamentos Sol|ap||||||23wl|2z18|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Gibraltar 1|||1oml|20fx|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida de Los Boliches 108|||1om9|20fl|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||243i|2ydq|mo
+Benidorm City|ap|||Carrer de la Palma 31|03501||23wp|2z0q|mo
+Chorrol|ap|||Calle Costera del Campo 4|||23wh|2yzx|mo
+Don Luis|ap|||Avenida Nuestro Padre Jesús Cautivo 42|||1om1|20f8|mo
+Edf. Mediterraneo|ap|||Paseo Marítimo Rey de España 90|||1om1|20fu|mo
+Edf. Rondina|ap|||Calle Gibraltar 2|||1olz|20fi|mo
+Estudios Benidorm|ap|||Avinguda de Martínez Alejos|||23wd|2z13|mo
+Hôtel (nom non renseigné)|h||||||23x0|2z0a|mo
+Hôtel (nom non renseigné)|h||||||23vc|2z7p|mo
+MC Alojamientos|ap|||Carrer de la Santa Faç 25|03501||23w1|2z0h|mo
+MC Apartamentos|ap|||Carrer de la Santa Faç|||23vx|2z0i|mo
+MC One Apartments|ap||||||23wp|2z54|mo
+MC San Diego Apartments|ap|||Calle Gerona 29|||23wl|2z4w|mo
+Mundobooking|ap||||||23wd|2z12|mo
+Olivia|ap|||Carrer Antonio Ramos Carratalà 2|||23wz|2z09|mo
+Picasso Apartments|ap||||||23vw|2z7u|mo
+Porlamar 1B|ap|||Paseo Marítimo Rey de España 94|||1omo|20gb|mo
+Porlamar 2A|ap|||Paseo Marítimo Rey de España 94|||1omp|20g4|mo
+Porlamar 2C|ap|||Paseo Marítimo Rey de España 94|||1omk|20g7|mo
+Porlamar 3B|ap|||Paseo Marítimo Rey de España 94|||1omq|20g9|mo
+Porlamar 5B|ap|||Paseo Marítimo Rey de España 94|||1omr|20g6|mo
+Ribera Apartments|ap|||Carrer Roldán 5|||23wt|2yzy|mo
+Ronda 1|ap|||Paseo Marítimo Rey de España 91|||1om8|20g1|mo
+Ronda 2|ap|||Paseo Marítimo Rey de España 91|||1oma|20g2|mo
+Terraza Suites|ap|||Calle de la Gaviota 2|||23x0|2z0d|mo
+los gemelos 20|ap||||||23xb|2z3p|mo
+Ático Carrasco|ap||||||23xb|2z0f|mo

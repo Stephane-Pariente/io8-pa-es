@@ -1,0 +1,7 @@
+@es_vilallongadeter|42.2|2.1|es|Vilallonga de Ter
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Rigà|h||18||||13x|1g9|o
+Riga|h||16|Carrer Afores s/n|17869|||||3
+Pastoret|h||12|Plaça Constitució 9|17869||10f|1mw||3
+El Serrat|h|2|9|Carrer Tregurà de Dalt s/n|17869|||||3
+Cal Mestre Vilallonga Sl|h||6|Carrer del Pou 3|17869|||||3

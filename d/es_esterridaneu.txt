@@ -1,0 +1,12 @@
+@es_esterridaneu|42.4|1.0|es|Esterri d'Àneu
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Trainera|h||25|Carrer Major 54|25580|||||3
+Vall d'Àneu|h|2|24|Carrer Major 69|25580|||||3
+La Creu|h||21|Carrer Major 3|25580||1rm|y8||3
+Vall d'Àneu|h||21|Carrer Major 46|25580|||||3
+Posada d'Àneu|h||18|Carrer València 5|25580||1ro|y4||3
+Agustí|h||17|Plaça Església 6|25580|||||3
+Bruna|h|1|12|Carrer Major 71|25580|||||3
+Els Puis|h|1|5|Avinguda Doctor Joaquim Morelló 13|25580|||||3
+Hostal Orteu|ah||||||1i0|10j|o
+Apartrainera|ap|3|27|Carrer Major 54|25580||||m|3

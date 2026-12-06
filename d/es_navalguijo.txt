@@ -1,0 +1,8 @@
+@es_navalguijo|40.1|-5.7|es|Navalguijo
+Albergue Marista|ah||||||193|1ew|o
+Casa rural Baelo Claudia|ch||||||17z|1df|mo
+Casa rural El Castaño|ch|||Calle de Navalguijo 26|05697||183|1dg|mo
+Casa rural El Nogal|ch|||Calle de Navalguijo 26|05697||186|1dj|mo
+Casa rural La Cerrá|ch|||Calle de Navalguijo 11|05697||183|1do|mo
+Casa rural La Plazuela|ch|||Calle de Navalguijo 166|05697||17r|1d8|mo
+Casa rural Las Chorreras|ch|||Calle de Navalguijo 29|05697||184|1dq|mo

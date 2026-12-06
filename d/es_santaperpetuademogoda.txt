@@ -1,0 +1,4 @@
+@es_santaperpetuademogoda|41.4|2.0|es|Santa Perpètua de Mogoda
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cim Vallès|h|3|78|Polígon CIM Vallès, sector A - Calderí 1|08130||12g|1gb||3
+Hostal - Rest. "El Poste"|h|1|||||15a|18h|o

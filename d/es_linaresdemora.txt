@@ -1,0 +1,11 @@
+@es_linaresdemora|40.2|-0.8|es|Linares De Mora
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Antiguo Hospital|h||9|Plaza Del Hospital, 4-6|44412||y2|1ql||7
+El Portalico|h||9|C/ El Portalico, 15|44412|||||7
+Tres Hermanos|h||9|C/ Regajo, 14|44412|||||7
+La Venta|h||6|C/ Regajo, 13|44412|||||7
+Apartamentos Gúdar Confort|mh||||||1h2|1ig|o
+Apartamentos Inés|mh||||||1h9|1i1|o
+Apartamentos Sol Valdelinares|mh||||||1h5|1i0|o
+Hostal la Teja|ah||||||1h9|1i3|o
+Palacio|ah||||||xw|1ql|o

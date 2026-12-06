@@ -1,0 +1,15 @@
+@es_frias|42.6|-3.5|es|Frías
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Poza de la Torca|mh||4||||15r|1i5|o
+Casa Pili|mh||||||18v|1ki|o
+Casa Rural Angulo|mh||||||18x|1ly|o
+Casa Rural El Convento|mh||||||18h|1m5|o
+Casa Rural El Horno|mh||||||1fa|1dz|o
+Casa Rural El Mirador de Merindades|mh||||||19p|1rd|o
+Casa Rural La Era de Avelino|mh||||||1fm|1e5|o
+Casa Rural La Solana|mh||||||190|1kv|o
+Casa Rural Posada Colas|mh||||||19r|1tv|o
+Casa Rural la Era de Vadillo|mh||||||18f|1m4|o
+El Descanso del Hacedor|ah||||||st|1q9|o
+El Molinar|h||||||zl|1jp|o
+Hotel Rural Frías|h|3||Calle MERCADO 5|09211||192|1l2||8

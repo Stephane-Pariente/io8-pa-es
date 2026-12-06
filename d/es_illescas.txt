@@ -1,0 +1,8 @@
+@es_illescas|39.9|-4.0|es|Illescas
+Albergue La Chopera|ah||||||1vz|wz|o
+Complejo París|h|||Carretera de Ugena 8|45200||1s0|16w|o
+Hotel Carlos I|h||||||1ij|10m|o
+Hotel ELE Route 42|h|||Calle Sierra de Albarracin 8|45200||215|1e7|o
+Hotel Real|h|||Calle Real 68|45200||1qe|15u|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1w2|wv|mo
+Chalet (nom non renseigné)|ch||||||1x1|1kb|mo

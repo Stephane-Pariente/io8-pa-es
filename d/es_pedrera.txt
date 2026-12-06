@@ -1,0 +1,5 @@
+@es_pedrera|36.4|-6.3|es|Pedrera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Rio Seco|h|1|13|C/ F Poligono Industrial Centro Sur|41566|||||1
+Las Canteras|h|1|12|Cr Gilena-pedrera, Km. 6'84 0|41566||11f|xb||1
+El Pinar|h||||||vc|15k|o

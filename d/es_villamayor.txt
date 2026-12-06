@@ -1,0 +1,5 @@
+@es_villamayor|40.8|-5.9|es|Villamayor
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Doña Brígida|h|4|||||1ey|1gf|o
+Hotel Villamayor|h|2||Calle Camino Alto a Villares 57|37185||1jh|1o0||8
+Salamanca Forum Resort - Hotel Doña Brigida|h|4||Urbanización URBANIZACION VEGA DE SALAMANCA, S/N|37185|||||8

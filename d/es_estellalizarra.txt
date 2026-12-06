@@ -1,0 +1,30 @@
+@es_estellalizarra|42.5|-2.2|es|Estella-Lizarra
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ureder|h|4|29|Zaldu 15|31200||1dm|195|o
+Albergue Juvenil Municipal Oncineda|ah||22||||19r|1a1|o
+Albergue Capuchinos Rocamador|ah||18|Calle Rocamador 6|31200||1a0|1aq|o
+Hospedería Chapitel|h|4|14|Chapitel 1|31200||1bg|1bk|o
+Albergue Municipal de Peregrinos de Estella|ah||5|Rua kalea 50|31200||1b5|1bw|o
+Albergue parroquial San Miguel|ah||2|Calle Plaza Mercado Viejo 18|31200||1bs|1bq|o
+Ágora Hostel|ah||2|Callizo de Pelaires 3|31200||1bg|1bu|o
+Albergue de ANFAS|ah||1|Calle Cordeleros 7|31200||1bn|1cf|o
+Albergue - Hostería de Curtidores|ah|||Calle Curtidores 43|||1av|1d1|o
+Alda Estella Hostel|h|||Plaza Santiago 41|31200||1by|1aa|o
+Area 99|h|||Merkatondoa 32 A|31200|||||10
+Bed & Breakfast Zaldu|pe|2||Pío Baroja 1|31200|||||10
+Buen Camino|pe|1||San Nicolás 27 1º|31200|||||10
+Casa Carmen|pe|||La Rua 33|31200|||||10
+Cristina|h|||Baja Navarra 1 1º|31200|||||10
+El Volante|h|||Merkatondoa 2 1º|31200||19d|1ao||10
+Estella|h|||Calle San Nicolás 3|31200||1az|1bc|o
+Ibai Ega|pe|1||Donantes de Sangre 3 3º izda|31200|||||10
+Iraipe Estella Rooms|h|||San Nicolás 3|31200|||||10
+Iraipe Estella la Rua|h|||La Rua 34|31200|||||10
+Izarra|pe|1||Calderería 20|31200|||||10
+La Rúa|h|||La Rua 21|31200|||||10
+Los Llanos|pe|1||Doctor Huarte de San Juan 8 2º|31200|||||10
+Posada Reino de Navarra|pe|1||San Nicolás 29|31200|||||10
+Yerri|h|2||Yerri 35|31200|||||10
+Apartamento Turístico|ap|||Calle San Nicolás 36|||1aq|1b1|mo
+Apartamentos Terraza Ega|ap|||Calle Julio Ruiz de Alda 24|31200||1bd|1br|mo
+Hôtel (nom non renseigné)|h||||||1dp|194|mo

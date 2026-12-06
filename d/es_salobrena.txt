@@ -1,0 +1,35 @@
+@es_salobrena|36.6|-3.8|es|Salobreña
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Best Western Hotel Salobreña|h|3|189|CR CARRETERA NACIONAL 340 KM. 326 Km -|18680|||||1
+Avenida|h|3|30|Avda. El Mediterraneo|18680|||||1
+Mari Tere|h|1|14|Cl Camino De La Playa 7|18680|||||1
+Palomares|h|2|14|Cl Fabrica Nueva 44|18680||13p|1nl||1
+Hostal Jayma|h|2|13|Calle Cristo Nº 24|18680||149|1na||1
+Salambina|h|1|13|Cr Carretera N. 340 Km. 328|18680||14x|1kp||1
+San Juan|h|2|12|Cl Jardines 1|18680|||||1
+Mari Carmen|pe||8|Cl Nueva 32|18680|||||1
+Miba|h|2|8|CARRETERA N-340 Km 325 Compl.Dom. ENTRE LAS LOCALIDADES DE SALOBREÑA Y LA CALETA|18680|||||1
+Miramar|pe||8|Cl Arrabal 113|18680|||||1
+San Jose|pe||8|Cl Cristo, 68|18680|||||1
+Hotel Boutique Alcazaba|h|2|6|Calle Cristo 84|||14g|1mi|o
+Hotel Boutique Alcazaba Salobreña|h|2|6|CALLE Cristo Nº 84|18680|||||1
+Alojamiento Aguas del Sol|ch|||Calle Albarrada Segunda 15|||14g|1ip|mo
+Apartamentos Mirador del Castillo|ch|||Calle Cristo 60|||14c|1mu|mo
+Cabaña de los Pescadores|ch|||Calle Boliche 26|||147|1it|mo
+Casa Caleta|ch|||Calle Real 8|||14h|1j1|mo
+Casa Cuesta Blanca|ch||||||1d4|1th|mo
+Casa La Dulce Vida|ch|||Calle Boliche 10|||149|1is|mo
+Casa La Plazoleta|ch|||Calle Ramblilla C 3|||14m|1j4|mo
+Casa Mágica|ch|||Calle Santa Cruz 59|||14b|1nn|mo
+Casa de Alicia|ch|||Calle Muralla 8|||141|1mv|mo
+Cortijo Nirvana|ch||||||18q|1kr|mo
+Cortijo Pontivi|ch|||Carretera del Mediterráneo 10|||15c|1j8|mo
+La Casa Oculta de la Luna|ch||||||15x|1j5|mo
+La Casa de los Ratones|ch|||Calle Cochera 33|||14a|1mt|mo
+La Casa del Viento|ch|||Calle Chozas 33|||14a|1ms|mo
+Villa Adriana|ch|||Calle Luna de Oriente 7|||14z|1ix|mo
+Villa Luxury Paradise|ch|||Calle de los Almendros 1006|||14l|1i6|mo
+Villa Nena|ch|||Calle Clavel 1072|||14t|1id|mo
+Villa Panorama|ch|||Calle Real 31|||14c|1im|mo
+Villa Pedro|ch|||Calle Arrabal Villa A 44|||13j|1ne|mo
+Villa Serena|ch|||Calle Clavel 1007|||14q|1i6|mo

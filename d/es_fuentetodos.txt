@@ -1,0 +1,3 @@
+@es_fuentetodos|41.2|-1.1|es|Fuentetodos
+Albergue Fuendetodos|h|||Paseo Vista Alegre 2|50142||13z|13h|o
+Casa Rural Abuela Pilar|ch||||||145|137|mo

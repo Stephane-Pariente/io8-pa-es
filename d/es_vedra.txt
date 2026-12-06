@@ -1,0 +1,8 @@
+@es_vedra|42.6|-8.7|es|Vedra
+Albergue de Peregrinos de San Pedro de Vilanova|ah||2||||1h7|21v|o
+Albergue Reina Lupa|ah||1||||1oo|1oc|o
+Casa Beatnik|h||||||1fb|21h|o
+Casa Rural As Seis Chemineas|h||||||1nw|1jc|o
+Casa de Casal|h|||Pedro Ballesteros 17|15881||1kv|1tn|o
+Motel El Bosque|mo|||Ctra. Santiago-Ourense, km. 13|15885||1fq|1uw|o
+Tía María|h|||12|||1fv|1fw|o

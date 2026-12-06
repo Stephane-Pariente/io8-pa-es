@@ -1,0 +1,10 @@
+@es_quatretondeta|38.5|-0.5|es|Quatretondeta
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Podiumberg B&h|h|2|14|Avenida País Valencià, 20|03811|||||4
+Casa Rural Valor|mh||||||1dr|133|o
+Hotel Rural Mas Don Simón|h||||||1f1|wa|o
+La Caseta de la Llum|ah||||||1fw|1bz|o
+Ca Iaia Rosario|ch||||||1q3|1ev|mo
+Casa Rural Bienvenida|ch|||Plaça Constitució 13|03811||1q5|1ez|mo
+Casa Rural Pla de la Casa|ch|||Plaça Constitució 13|03811||1q5|1f0|mo
+Casa Rural Tía Consuelo|ch|||Carrer de Sant Antoni 4|03811||1q6|1eu|mo

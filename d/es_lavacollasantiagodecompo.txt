@@ -1,0 +1,3 @@
+@es_lavacollasantiagodecompo|42.7|-8.6|es|Lavacolla, Santiago de Compostela
+Hotel Restaurante Garcas|h||60|Calle Naval 2|15820||1ji|19c|o
+Hotel Restaurante Ruta Jacobea|h|||Lavacolla 41|15705||1jj|188|o

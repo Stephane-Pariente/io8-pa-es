@@ -1,0 +1,5 @@
+@es_riner|0|0|es|Riner
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Forn de Su|h||9|Plaça Forn s/n|25287|||||3
+Hoteleria Freixenet, S.c.p.|h|3|9|Carrer Casa Villaró del Bosc s/n|25290|||||3
+El Forn|ap|3|4|Plaça del Forn s/n|25290||||m|3

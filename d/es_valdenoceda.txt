@@ -1,0 +1,7 @@
+@es_valdenoceda|42.6|-3.8|es|Valdenoceda
+Arte y Natura Valdivielso|mh|||Calle Icedo 42|09559||1vf|1kc|o
+Casa Rural Tejada|mh||||||1vj|1nq|o
+Casa Rural Torres|mh|||Calle Iglesia 1|||1xd|1ie|o
+Real de los Casares|mh||||||1b2|1ek|o
+Casa Rural La Nogala|ch||8|Calle Real 16|||1lu|1aa|mo
+Torre de San Martín|ap||||||1uh|1ka|mo

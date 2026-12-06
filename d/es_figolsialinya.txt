@@ -1,0 +1,4 @@
+@es_figolsialinya|42.0|1.3|es|Fígols i Alinyà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Celso|h||4|Carrer Sol 9|25794||1e7|yh||3
+Ca la Lluïsa del Peretó|h||||||1ee|zj|o

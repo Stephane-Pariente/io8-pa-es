@@ -1,0 +1,15 @@
+@es_palamos|41.7|3.0|es|Palamós
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Trias|h|4|83|Passeig Mar 4|17230||156|z4||3
+Marina|h|2|65|Avinguda Onze de Setembre 48|17230||151|zj||3
+Àncora|h|3|46|Carrer Josep Pla 43|17230||17e|12p||3
+Vostra Llar|h|3|45|Carrer President Macià 12|17230||15c|zh||3
+La Fosca|h||24|Passeig de la Fosca 24|17230|||||3
+Catalina|h||22|Carrer Foment 16|17230|||||3
+Sant Joan|h|3|22|Avinguda Llibertat 79|17230||172|zw||3
+La Malcontenta|h|5|14|Disseminat Torre Mirona-Platja Castell 12|17230|||||3
+Nauta|h|2|14|Avinguda Onze de Setembre 44|17230||153|zk||3
+Casa Vincke|h|4|9|Carrer Lopez i Puigcerver 38|17230||15e|ys||3
+Mas Ribas Eco-Hotel|h|1|8|Carrer Rutlla Alta 21|17230|||||3
+Casa de Colònies La Fosca|ah||||||199|116|o
+Ona Palamós|ap|4|143|Carrer de la Provença 5|17230||15r|xr|m|3

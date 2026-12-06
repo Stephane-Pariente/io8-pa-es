@@ -1,0 +1,5 @@
+@es_ballota|43.4|-6.5|es|Ballota
+Hotel Casa Fernando III|h|3|8||||168|1ao|o
+Casa Fernando|h|3|||||169|19t|o
+Pension Prada|mh||||||175|1gz|o
+Prada (Reception)|mh||||||17e|1h4|o

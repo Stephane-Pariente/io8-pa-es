@@ -1,0 +1,11 @@
+@es_trabadelo|42.5|-7.0|es|Trabadelo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Os Arroxos|mh||7|Calle Camino Santiago|24523||153|yi|o
+Albergue Municipal de Trabadelo|ah||6|Calle Camino Santiago|24523||15h|wq|o
+Albergue Parroquial de Trabadelo|ah||4|Calle La Iglesia|24523||15k|x7|o
+Albergue Casa Susi|ah||1|Calle Camino Santiago 25|24523||15b|xg|o
+Albergue Camino y Leyenda|ah|||Calle Camino Santiago|24523||15j|wu|o
+Albergue Crispeta|ah|||Calle Camino Santiago 1|24523||154|yh|o
+El Puente Del Peregrino|pe|||C/ Camino Santiago, Nº 153|24523|||||8
+Nova Ruta|h|2||Carretera CTRA. MADRID-CORUÑA, KM. 420|24523|||||8
+Nova Ruta|h|3||Calle CRTA. NACIONAL VI KM. 414|24523|||||8

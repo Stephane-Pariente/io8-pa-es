@@ -1,0 +1,6 @@
+@es_lugarartosa|43.3|-6.8|es|Lugar Artosa
+Albergue de Oneta|ah||||||19q|10v|o
+Casa Consuelo|h||||||1un|1l3|o
+Hotel Rural Yeguada de Albeitar|h||||||1b9|10a|o
+El Vallín de Alba|ap||3|12|33792||1p2|1f6|mo
+Apartamentos El Molino|ap||2|13|33792||1pd|1eb|mo

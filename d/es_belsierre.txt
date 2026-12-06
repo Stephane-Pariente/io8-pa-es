@@ -1,0 +1,3 @@
+@es_belsierre|42.4|0.0|es|Belsierre
+Casas Ordesa|ap|||Carretera de Escuaín|22363||v3|10t|mo
+Guesthouse House of dreams|ap|||Calle Mayor|22363||tt|z1|mo

@@ -1,0 +1,10 @@
+@es_apobradetrives|42.2|-7.4|es|A Pobra de Trives
+Hostal La Viuda|h||34|Rúa Rosalía de Castro 17|32780||12g|14j|o
+Casa Grande de Trives|mh||9|Rúa Marqués de Trives 17|32780||12p|14s|o
+A Lastriña|h||||||193|119|o
+As Maceiras|h||||||10q|xy|o
+Hostal España|mh||||||131|158|o
+Pazo A Freiría|h||||||17b|14k|o
+Pensión Baloira|mh||||||12p|14m|o
+Pensión O Paiño|mh||||||12r|14l|o
+Maison d'hôtes (nom non renseigné)|mh||||||12n|14v|mo

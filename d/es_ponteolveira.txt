@@ -1,0 +1,4 @@
+@es_ponteolveira|42.8|-9.2|es|Ponte Olveira
+Albergue O Refuxio da Ponte|ah||1||15151||19r|1e6|o
+Albergue Ponte Olveira|ah||||||18u|1ex|o
+Auberge de jeunesse (nom non renseigné)|ah||||||18y|1iq|mo

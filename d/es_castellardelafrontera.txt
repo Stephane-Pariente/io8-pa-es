@@ -1,0 +1,5 @@
+@es_castellardelafrontera|0|0|es|Castellar De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Resco Castellar|h|4|74|Cr.castellar-almoraima, S/n|11350|||||1
+Almoraima (la)|h|4|23|Finca La Almoraima Nº S/n|11350|||||1
+Complejo Turistico Rural Castillo De Castellar|ap|3||C/ Rosario, 3|11350||||m|1

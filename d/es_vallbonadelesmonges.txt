@@ -1,0 +1,4 @@
+@es_vallbonadelesmonges|41.4|1.0|es|Vallbona de les Monges
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Balneari Rocallaura|h|4|82|Lloc ROCAGROSSA S/N|25269|||||3
+Antic Balneari de Rocallaura|h||9|Carrer Afores s/n|25269||u3|122||3

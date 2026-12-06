@@ -1,0 +1,8 @@
+@es_montagutioix|42.1|2.3|es|Montagut i Oix
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+L'Hostal de la Rovira|h|1|20|Carrer Major 1|17856|||||3
+Mont-Rok|h||8|Carretera Olot-Girona s/n|17855|||||3
+La Soleia d'Oix|h||5|Disseminat Can Vilà d'Oix s/n|17855||1bk|1q7||3
+Cal Terra|mh|||Camí de Vallmajor|||14a|279|o
+Can Pei|mh||||||1cu|1uz|o
+Llongaríu Finca & Hotel|h||||||17v|15t|o

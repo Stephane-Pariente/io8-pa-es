@@ -1,0 +1,38 @@
+@es_santfeliudeguixols|38.8|1.4|es|Sant Feliu de Guíxols
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Edén Roc|h|4|155|Grup Salvi s/n|17220||mxl|ckx||3
+Montjoi|h|3|115|Avinguda Sant Elm s/n|17220|||||3
+Ilunion Caleta Park|h|4|100|Lloc Sant Pol s/n|17220||n22|cot||3
+S'Agaró Mar Hotel|h|4|98|Camí Caleta s/n|17220||n1v|cog||3
+Curhotel Hipocrates|h|4|90|Carrer SANT FELIU A SANT POL s/n|17220|||||3
+Elke Spa Hotel****s|h|4|66|Rambla PORTALET 8-12|17220|||||3
+Jecsalis|h|2|64|Carretera Girona 15|17220||n0k|cjw||3
+Del Sol|h|3|41|Carretera Palamós 194|17220|||||3
+Barcarola|h|3|40|Carrer Pau Picasso 1-19|17220||n2s|cpe||3
+Gesòria|h|1|34|Carrer Hospital 1|17220|||||3
+Hotel Gesoria Porta Ferrada|h||34|Carrer de l'Hospital 1|||n03|cjx|o
+Alàbriga HotelHome Suites|ap||30|Carretera Sant Feliu-Sant Pol 633|17220|||||3
+Hostal Es Portalet|h|3|24|Carrer Girona 10|17220|||||3
+Sant Pol|h|3|24|Lloc Sant Pol s/n|17220|||||3
+Zurich|h||22|Avinguda Juli Garreta 43-45|17220|||||3
+Coral|h|1|21|Carrer Girona 26-28|17220|||||3
+Aquamar|h|2|17|Carrer Joan Maragall 28|17220|||||3
+Can Segura|h|2|16|Carrer Sant Pere 11|17220|||||3
+Hostal del Mar|h|1|16|Carrer Sant Ramon 43-45|17220|||||3
+Noray|h||16|Carrer Estret 14|17220|||||3
+Plaça|h|3|16|Plaça Mercat 22|17220|||||3
+La Cala|h||15|Carrer Sant Llorenç 12|17220||1fq|126||3
+Hostal Buxó|h||13|Carrer Major 18|17220|||||3
+Hostal La Rambla|h||13|Carrer Rambla Generalitat 11 cantonada Carrer Bartrina 72|17220|||||3
+Rigau|h||11|Carrer Especiers 35|17220|||||3
+Hotel Pink Elephant|h|3|9|Passeig SANT POL - MARITIM 97|17220|||||3
+Sj7 Apartahotel|ap|2|6|Placeta de Sant Joan 7|17220|||||3
+Chic|h||5|Rambla el Portalet 5|17220|||||3
+Alàbriga Hotel & Home Suites|h|5|||||n18|cp1|o
+Duquesa|h||||||1fg|11y|o
+Elke Spa Hotel|h|||Rambla del Portalet 8|17220||n0c|clb|o
+Hotel Hipocrates|h|4|||||mzu|cni|o
+Hotel Montjoi by Brava Hotels|h||||||myy|ck9|o
+Wellamar|h||||||n0k|cla|o
+Ca l'Isern|ap|2|3|Carrer Especiers 27|17220||||m|3
+Hôtel (nom non renseigné)|h||||||n16|cp0|mo

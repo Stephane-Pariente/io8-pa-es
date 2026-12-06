@@ -1,0 +1,9 @@
+@es_montefrio|37.1|-4.2|es|Montefrío
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+"la Enrea"|h|2|19|Cl Camino De La Enrea S/ 0|18270|||||1
+Cortijo La Fe - Spa|h||||||1ed|1hm|o
+Las Navillas m&m|mh||||||1oy|1ta|o
+Monteftur|h|||Plaza Pilillas 1|||1pb|1gw|o
+Apartamentos Coronichi|ap||||||1ps|1j0|mo
+Casa del Agua|ap|||Arroyo de los Molinos|18270||1kq|1r3|mo
+Cortijo Las Pilas de la Dehesa|ch||||||1o5|1m6|mo

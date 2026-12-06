@@ -1,0 +1,7 @@
+@es_adradadepiron|40.9|-4.2|es|Adrada de Pirón
+Casa Rural El Recuenco|h|||Calle Iglesia 23|40192||16e|15o|o
+Casa Rural El Rincón de los Bohemios|h||||||11l|14z|o
+Casa Rural La Solana De Brieva|h||||||115|14d|o
+Casa rural Al Alba|h|||Calle Real|40192||166|15f|o
+Las Casas de La Fuente|h||||||117|14t|o
+Vivienda de uso turístico para desconectar|ap||||||z8|1c5|mo

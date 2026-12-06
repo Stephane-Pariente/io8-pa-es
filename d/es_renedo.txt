@@ -1,0 +1,4 @@
+@es_renedo|43.0|-4.5|es|Renedo
+Hotel Reserva del Saja|h|||Barrio El Mentidero|39511||1jt|1i1|o
+Mirador Peña Colsa|ah||||||17t|1os|o
+Posada Rural El Roblón de Cabuerniga|h|||Bario El Mentidero|39511||1k2|1i7|o

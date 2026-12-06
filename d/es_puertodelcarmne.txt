@@ -1,0 +1,5 @@
+@es_puertodelcarmne|28.8|-13.8|es|Puerto del Carmne
+Cinco Plazas|h|||Calle Anzuelo 48|35510||xu|14m|o
+Columbus Aptos|h||||||xe|14k|o
+Peñas del Dice|h||||||y1|14f|o
+Plaza Azul|h||||||y5|14d|o

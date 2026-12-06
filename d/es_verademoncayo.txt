@@ -1,0 +1,7 @@
+@es_verademoncayo|41.5|-1.9|es|Vera de Moncayo
+Castillo de Añón|mh||12||||25e|1dj|o
+Albergue de Calcena|ah||4|Carretera de Purujosa|||16t|1dz|o
+Albergue de Alcalá de Moncayo|ah|||Calle Puerta Lugar|50591||27f|1kw|o
+Casa Rural Villa de Vera|ah|||Calle Moncayo 5|50580||2hz|1mu|o
+La Alcoba de Becquer|ah||||||2hz|1mp|o
+Hôtel (nom non renseigné)|h||||||2hs|1ms|mo

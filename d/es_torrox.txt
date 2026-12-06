@@ -1,0 +1,12 @@
+@es_torrox|36.6|-4.1|es|Torrox
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Iberostar Malaga Playa|h|4|319|Ps.maritimo De Ferrara, S/n|29793|||||1
+Urban Beach Torrox Costa|h|4|77|Carretera El Morche, Nº 186|29793||12z|sq||1
+Costamar|h|2|43|CALLE AXARQUIA Calif.Nº 111|29793||12m|tm||1
+Santa Rosa|h|3|40|Cr Cn 340 K 285,959 El Morche 0|29793||12s|sw||1
+Laguna Beach|h|1|23|Urb.laguna Beach.b-7.planta Baja|29770|||||1
+Centro De Ocio Y Tiempo Libre|pe||22|AVENIDA EL FARO Nº 15 Compl.Dom. TORROX COSTA|29973|||||1
+Al Andalus|h|2|9|Baja 34|29770||18d|15a||1
+La Casa|h|1|9|Calle Baja, Plazuela Barajas 3|29770|||||1
+Villa Miradri|ch||||||19d|10q|mo
+Vive tu sueno|ap||||||13h|18y|mo

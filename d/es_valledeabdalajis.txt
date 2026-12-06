@@ -1,0 +1,6 @@
+@es_valledeabdalajis|36.8|-4.8|es|Valle De Abdalajis
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Avenida|pe||10|Cl Dr.conejo Mir,s/n. 0|29240|||||1
+Vista A La Sierra|pe||9|Cl Vientos/n. 0|29240||11o|wl||1
+El Refugio De Alamut|h|2|8|Cr Valle Abdalajis-antequera 0|29240|||||1
+Moya|pe||6|Ctra.valle De Abdalajis-antequera|29240|||||1

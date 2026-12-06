@@ -1,0 +1,6 @@
+@es_buenavistadelnorte|28.2|-17.1|es|Buenavista Del Norte
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Melia Hacienda Del Conde|h|5|117|C/. La Finca, S/N.,|38000||1b6|1uv||2
+B&B Buenavista del Norte|mh||||||1bp|1x1|o
+Hotel Rural|h||||||13u|1f4|o
+Tabaiba Guesthouse|ah||||||1cb|1wx|o

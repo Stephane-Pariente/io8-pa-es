@@ -1,0 +1,5 @@
+@es_sansalvadordecantamuda|42.8|-4.6|es|San Salvador de Cantamuda
+Albergue de Tremaya|ah||||||1e3|12b|o
+Casa Rural La Llosa|mh||||34847||1a4|sw|o
+Fuentes Carrionas|ch||||||1ns|v6|mo
+Posada de la Pernía|ch||||||1nn|va|mo

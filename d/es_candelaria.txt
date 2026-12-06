@@ -1,0 +1,11 @@
+@es_candelaria|28.2|-16.6|es|Candelaria
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Catalonia Punta Del Rey|h|4|424|Maritima Avda., 165, 165|38520||1d9|1tz||2
+Tenerife Tour|h|3|95|Maritima, Avda., 170, 170|38520|||||2
+Centro Eridano|mh|||Calle Vence 35|38530||15q|1mi|o
+Finca la Paz|h||||||17q|1i0|o
+casita de estrella|ah||||||1fi|1td|o
+Chalet (nom non renseigné)|ch||||||15q|1ps|mo
+Hôtel (nom non renseigné)|h||||||1k3|24q|mo
+La Terraza del Mar|ap||||||1ls|28b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avenida Marítima 163|38530||1d1|1u2|mo

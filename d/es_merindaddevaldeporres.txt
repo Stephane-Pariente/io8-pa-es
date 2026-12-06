@@ -1,0 +1,8 @@
+@es_merindaddevaldeporres|42.9|-3.9|es|Merindad de Valdeporres
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Casona de Sotoscueva|mh||||||12x|1sq|o
+El Rincón De Las Merindades|h|3||Carretera BILBAO 15|09574|||||8
+La Engaña|h|4||Carretera la Estación 5|09574||ui|18d||8
+La Serna|mh||||||u8|17l|o
+Casa Rural Nines|ch||||||vk|146|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uf|17p|mo

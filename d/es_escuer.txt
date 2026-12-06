@@ -1,0 +1,6 @@
+@es_escuer|42.4|-0.5|es|Escuer
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Puértolas|h|1|10|C/ Única, S/n|22636|||||7
+Borda Os'Pericos|mh||3|Calle Única 41|22636||1hy|1b9|o
+Apart Hotel Casa Puértolas|mh|1||Calle Única|22636||1hs|1bz|o
+Rural Hostel D'os Lucas|mh|||Carretera de Orós Alto 25|22636||1gv|1g7|o

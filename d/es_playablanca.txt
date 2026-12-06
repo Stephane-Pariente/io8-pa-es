@@ -1,0 +1,23 @@
+@es_playablanca|28.7|-14.0|es|Playa Blanca
+SBH Royal Mónica|h|3|220|Calle Irlanda 1|35570||18t|12e|o
+Alyssa Suite Hotel|h|||calle España, 1 1|35580||1a6|16i|o
+Atlantic Gardens MarConfort|h||||||195|16j|o
+Elba Premium Suites|h|||Avenida Faro de Pechiguera 1|35580||19u|196|o
+Gran Castillo Tagoro|h|5||Hoya de Afre 2|35570||18d|1jp|o
+HL Club Playa Blanca Hotel|h||||||1an|19y|o
+Hotel Casa del Embajador|h|||La Tegala 58|35580||192|1c2|o
+Hotel Mirador Papagayo|h|4|||||180|1ii|o
+Ona Las Brisas|h|||Calle Gomera 1|35580||19m|1ah|o
+Ona Las Casitas|h|||Calle Fuerteventura 1|35580||192|1a6|o
+Palmeras Garden|h|||Calle Lanzarote 18|35580||19e|152|o
+Paradise Island|h|4||Calle Francia 2|||1ap|17g|o
+Villa Amura|mh||||||1b0|10l|o
+Villa Papagayo|mh||||||19z|1a5|o
+Villas Kamezí|h||||||18j|11f|o
+Casa Hubara|ap||||||1d8|17j|mo
+Casas del Sol|ap||||||18q|19j|mo
+Hôtel (nom non renseigné)|h||||||17s|1h3|mo
+Los Erizos|ap||||||18y|1au|mo
+Solanza|ap||||||19f|19g|mo
+Villa Oasis|ch||||||19k|16y|mo
+Villa Sol & Villa Volcán|ch||||||195|11k|mo

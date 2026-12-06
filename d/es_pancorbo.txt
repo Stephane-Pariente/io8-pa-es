@@ -1,0 +1,7 @@
+@es_pancorbo|42.5|-3.3|es|Pancorbo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Desfiladero|h|2||Carretera CTRA. MADRID-IRUN, KM.305|09280|||||8
+El Molino|h|2||Carretera MADRID IRUN 306|09280|||||8
+Pancorbo|h|2||Carretera CTRA. MADRID-IRUN, KM. 302|09280||10s|1go||8
+Poli|h|2||Carretera MADRID-IRUN, KM. 302|09280|||||8
+Casa Rural La Maestra|ch||5||||1qr|1nq|mo

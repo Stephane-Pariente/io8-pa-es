@@ -1,0 +1,14 @@
+@es_alaraz|41.8|-7.9|es|Alaraz
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+A Morada Do Cigarrón|h|||Rúa Viriato 1|32600||13m|3k9|o
+Albergue de Peregrinos|ah||||||1nn|2cg|o
+Albergue de Peregrinos de Laza|ah||||||218|3do|o
+Albergue de Verín|ah||||||133|3iy|o
+Balneario de Cabreiroá|h||||||z4|3oq|o
+Casa A Rousía|h||||||15b|1ff|o
+Dos Hermanas|h|1||Campanario, 3|37312||12s|3nw||8
+Hostal Parrilada A Lousa|mh||||||12h|3jq|o
+Mesón Hostal Ribeiro|ah||||||13k|3n0|o
+Parador Castelo de Monterrei|h||||||14r|3h3|o
+Parador de Verín|h||||||13w|3hw|o
+Pension Blanco Conde|h||||||20b|3ew|o

@@ -1,0 +1,36 @@
+@es_riopar|38.3|-2.7|es|Riópar
+Hotel Riopar SPA|h|3|30|Avenida la Chopera 2|02450||1jx|26t|o
+Hotel Rural Chorros del Río Mundo|h||12|Calle de Valencia 55|02450||1ik|272|o
+Albergue Los Chorros|h|||Calle Haza de San Luis 9|02450||1hs|27w|o
+Cabañas Pico del Oso|ah||||||1kr|2f2|o
+Cabañas Rurales "Rincón del Pernales"|ah||||||15q|1mq|o
+Cabañas en Riópar|ah||||||1kn|2f5|o
+Casas El Calar|ah||||||1fj|28h|o
+Casas Rurales "Las Salegas del Maguillo"|ah||||||13h|1nq|o
+Casas Rurales - Cabañas La Toma Del Agua|ah||||||1nh|2f0|o
+Casas Rurales La Loma|ah||||||1k5|27y|o
+Casas Rurales Majana|ah||||||1ig|1vs|o
+Casas Rurales Río Mundo|ah||||||1fi|27z|o
+Chorros del Mundo|ah||||||1g4|28m|o
+Cibanto de las Maravillas|mh|||Avenida de Murcia 5|02450||1ib|27c|o
+El Lagunazo|ah||||||1fv|22h|o
+Hostal Rural Río Mundo|h|2|||||1jf|26h|o
+Hotel "Las Salegas del Maguillo"|h||||||13c|1ni|o
+Hotel Cortijo de Puente Faco (Royoguarde)|h|3||Puente Faco|02450||1g2|29s|o
+Hotel de Montaña "Cueva Ahumada"|h||||||144|1n7|o
+La Pumarica|ah||||||1if|1w1|o
+Pensión Guadalimar|h||||||17d|1er|o
+Rio Mundo Alojamiento Rural|ah||||||1nu|27o|o
+Venta El Laminador|h||||||1gp|2ax|o
+Casa Aaiun|ap||||||1ko|1ya|mo
+Casa Rural El Arranca|ap||||||1kl|1yb|mo
+Casa Rural El Enebro|ap||||||175|1ed|mo
+Casa Rural La Encina|ap||||||175|1ee|mo
+Casa Rural Torre Blanca|ap||||||1kq|1y8|mo
+Casa del Águila|ap||||||1kp|1ya|mo
+Casa rural Los Nietos Río Mundo|ap||||||170|1f3|mo
+Casas Rurales El Arranca|ap||||||1kn|1y9|mo
+Casas Rurales El Mirador|ap||||||1kk|1y8|mo
+La Cabaña del Lago Riopar|ap|||GR-66.2 Sendero Calar del Mundo 17|02459||1g7|22b|mo
+Suites La Teja|ap||||||1kk|1yf|mo
+Zafiro lagunazo|ap|||GR-66.2 Sendero Calar del Mundo 17|02459||1g2|22d|mo

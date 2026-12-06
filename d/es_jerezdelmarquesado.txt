@@ -1,0 +1,5 @@
+@es_jerezdelmarquesado|37.0|-3.3|es|Jérez del Marquesado
+Alojamiento Rural Sierra Nevada|mh|||Calle Cerrillo 47|18518||1dz|12d|o
+Hernandez Rivas|mh|||Calle Cerrillo 17|18518||1e6|12n|o
+Hotel Picón de Sierra Nevada|h|||Calle García Lorca|18518||1g3|13r|o
+Molino Santa Agüeda|mh|||Calle Sierra Andalucía 27|18518||1cz|111|o

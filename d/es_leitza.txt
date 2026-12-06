@@ -1,0 +1,9 @@
+@es_leitza|42.9|-2.1|es|Leitza
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Iruso|h|||Erreka 14|31880|||||10
+Iruso Ostatua|h||||||1jq|19e|o
+Jai Alai|h|||II-Landa 18 L1|31880|||||10
+Lopenea Landa Ostatua|h|||Elbarren 47 Casa Lopenea|31880|||||10
+Lopenea Ostatua|h|||Elbarren kalea 47|31880||1e5|1fb|o
+Musunzar|h|||Elbarren 14|31880||1dq|1fe||10
+Lizartzanea landetxea|ch||||||1fm|1fh|mo

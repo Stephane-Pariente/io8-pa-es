@@ -1,0 +1,6 @@
+@es_gillue|42.2|-0.4|es|Gillue
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Ortas Albas|mh||8||||xd|14v|o
+Hotel La Bardana|h|2|5|C/. Unica, 16|22623||1ot|1qd||7
+Albergue La Mallata|ah||||||xr|14u|o
+Casa Rural Gillué|mh||||||1or|1qe|o

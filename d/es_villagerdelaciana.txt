@@ -1,0 +1,2 @@
+@es_villagerdelaciana|42.8|-6.5|es|Villager de Laciana
+CTR La Campanona|ah||6||||14k|15r|o

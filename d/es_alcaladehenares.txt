@@ -1,0 +1,50 @@
+@es_alcaladehenares|40.3|-3.6|es|Alcalá de Henares
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Alcala Plaza|h|3|200|CALLE Hita 4|28805||1jk|21h|o
+Pcm Forum Alcalá|h|4|132|CALLE Bulgaria 2|28802||1ee|1q3|o
+El Encin Golf|h|4|39|CTRA Nacional II (margen derecho) 35,600|28805||1ps|27z|o
+Miguel De Cervantes|h|2|13|CALLE La Imagen 12|28801||1eq|1sm|o
+AC Alcalá|h||||||1ke|1t0|o
+Ac Alcala De Henares|h|4||CALLE Octavio Paz 25|28806|||||9
+Albergue La Esgaravita|ah||||||1ik|21c|o
+Alcala Boutique|h|4||CALLE Cardenal Cisneros 22|28802|||||9
+Apartahotel Golden Alcala|h|2||Paseo Paseo De Los Pinos 2|28806|||||9
+Azuqueca|h||||||24a|2md|o
+Campanile|h|3||CALLE Fausto Elhuyar 3|28806|||||9
+Casa Y Fonda 1888|pe|||Plaza De Cervantes 8|28801||1eq|1tm||9
+Ciudad De Alcala|h|2||CALLE Cánovas del Castillo 4|28807||1g8|1t8||9
+Complutense|h|||CALLE Encomienda 9|28805|||||9
+Cuatro Caños|h|2||CALLE Divino Figueroa 10|28801||1f3|1un||9
+Don Juan I|h|||CALLE Don Juan I 9|28807|||||9
+Don Juan I|h|2||CALLE Don Juan I 11|28807|||||9
+El Bedel|h|3||PLAZA San Diego 8|28801||1eu|1to||9
+El Val|h|||CALLE Zaragoza 2|28804||1f9|1ya||9
+Fp Hotels|pe|||CALLE Mayor 25|28801|||||9
+Hostal Bari|mh|3||Vía Complutense 112|28805||1h0|1ww|o
+Hostal El Torero|h|||AVDA de Madrid 18|28802|||||9
+Hostel Complutum|h|||Plaza San Diego 2|28801||1ex|1tp|o
+Hotel Cisneros|h|3|||||1bm|1su|o
+Hotel Evenia|h||||||1e8|1rn|o
+Hotel-apartamentos Atrium Centro Historico|h|2||CALLE Portilla 9|28801|||||9
+Ibis Budget Alcalá de Henares|h|2||Calle Hita 2|28805||1jm|213|o
+Ibis Budget Madrid Alcala De Henares|h|2||CTRA Nacional II (margen derecho) 33|28805|||||9
+Ibis Madrid Alcala La Garena|h|3||CALLE Antonio Suárez 8|28802|||||9
+Isla De La Garena|h|4||CALLE Galileo Galilei 18|28806||1fp|1j5||9
+Jacinto|h|||PASEO de la Estación 2|28807|||||9
+La Posada del Diablo|ah||||||1e7|1r2|o
+Metropol Rooms Alcalá|h||||||1fc|1kg|o
+Miralcampo|h||||||1z0|2hg|o
+Motel Venus|h||||||1s8|2cr|o
+Parador De Turismo De Alcalá De Henares|h|4||CALLE Colegios 8|28801|||||9
+Parador de Alcalá de Henares|h|4||Calle Colegios|28802||1e9|1ua|o
+Partner Cisneros|h|3||PASEO de Pastrana 32|28803|||||9
+Travelodge Alcalá de Henares|h|||Calle de Fausto Elhuyar 3|28806||1eh|1l3|o
+Vecino de Cerbantes|mh||||||1ek|1sp|o
+Zouk|h|2||CALLE Isaac Newton 2|28806|||||9
+Auberge de jeunesse (nom non renseigné)|ah||||||1ii|21l|mo
+El Sueño De Quijote|x|||PASEO de Pastrana 33|28803||1co|1sw|m|9
+Emilia|x|||AVDA Guadalajara 4|28805||8c2|18ec|m|9
+La Posada De La Magistral|x|||CALLE Tercia 8|28801||||m|9
+Levante|x|||CALLE Juan Guerra 5|28803||||m|9
+Linares|x|||PLAZA Cervantes 28|28801||||m|9
+Vecino De Cervantes|x|||CALLE Mayor 59|28801||||m|9

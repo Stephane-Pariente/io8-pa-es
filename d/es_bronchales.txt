@@ -1,0 +1,5 @@
+@es_bronchales|0|0|es|Bronchales
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Suiza|h|1|20|C/ Los Fueros, 8|44367|||||7
+Suiza|h||18|C/ Rafael Bea, 12|44367|||||7
+Isabel|h||12|C/ Doctor Palmeiro, 14|44367|||||7

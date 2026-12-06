@@ -1,0 +1,34 @@
+@es_villaviciosa|43.3|-5.7|es|Villaviciosa
+Hotel Casa España|h||12||33300||1ee|21g|o
+La Nozal de la Peña|h|5|6|19|33317||1d0|2ad|o
+El Apartamento de La Nozal|h||2|19|33317||1d1|2ad|o
+AB Murias Blancas|h|||Calle Víctor García de la Concha 12|33300||1f0|222|o
+Albergue El Congreso|h|||Plaza del Ayuntamiento / Plaza del Güevu 25|33300||1eb|228|o
+Albergue La Casa de Montse|ah||||||1h9|24o|o
+Albergue La Llamarga|ah||||||1jv|26y|o
+Albergue La Rectoral de Priesca|ah||||||1ff|2mx|o
+Albergue Peón|ah||||||18j|13h|o
+Albergue de Peregrinos La Ferreria|ah||||||19z|1yt|o
+Albergue de Peregrinos Monasterio de Valdedios|ah||||||11y|1hi|o
+Albergue de Peregrinos de Sebrayu|ah||||||1jj|2gy|o
+Albergue de Villaviciosa|ah|||Calle del Marqués de Villaviciosa 5|33300||1ef|21p|o
+Albergue de peregrinos La Oveja Negra|ah||||||1k6|2jf|o
+Casa Capion|ah||||||18q|12r|o
+Casas de Aldea El Llugarón|h||||||1d0|2a8|o
+El Mirador de Cazanes|mh||||||1ca|1v0|o
+Hostal Café del Sol|ah||||||1eb|21k|o
+Hotel Alavera|h|2||3|33315||1oe|293|o
+Hotel Carlos I|h|||Plaza Carlos I 4|33300||1ef|21j|o
+Hotel Imperial|h||||||1w2|2bc|o
+Hotel Las Terrazas|h||||||1w4|2at|o
+Hotel Manquin|h||||||1dx|21i|o
+Hotel Neptuno|h||||||1en|218|o
+La Alameda|h|3||Calle Carlos Ciaño Canto 25|33300||1fj|238|o
+La Casona de Amandi|h|3|||||1a9|1yl|o
+Mirador de Moriyón|h|||2|33317||1gj|2e7|o
+Playa del Puntal Villaviciosa I Asturias Apartamento Primera Linea Playa|h||||||1rg|2eg|o
+Apartamentos Rurales Les Mestes|ch||||||1v8|29e|mo
+Casa Rural Aldea Misiego|ch||||||1pi|2gj|mo
+La Casina del Fresnu|ch||||||1jl|2cx|mo
+Residencia "Colegio de San Francisco"|ap||||||1ef|21b|mo
+Villa Siena|ch||||||1p6|24w|mo

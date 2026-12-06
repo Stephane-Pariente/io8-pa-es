@@ -1,0 +1,42 @@
+@es_algeciras|36.0|-5.6|es|Algeciras
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Globales Reina Cristina|h|4|168|Paseo De La Conferencia, S/n|11207||y8|177||1
+Ac Algeciras|h|4|108|Crtra.del Rinconcillo, C/hermanos Portilla|11204||13p|165||1
+Alboran|h|4|78|Colonia San Miguel, Cl Alamo, S/n|11205|||||1
+Mir-octavio|h|4|77|Calle San Bernardo Nº 1|11205|||||1
+Hotel Suittes|h|3|73|C/. Malta, Nº 1|11204|||||1
+Blumen Plas|h|1|72|Crtra. Nacional 340, Km. 108|11205|||||1
+Marina Victoria|h|2|62|Av De La Marina 7|11201||zh|178||1
+Sercotel Aura Algeciras|h|3|60|Avda. Virgen Del Carmen|11201|||||1
+Levante|pe||39|Cl Duque De Almodovar 21|11202|||||1
+Mirador Del Estrecho|h|3|29|Ctra. Del Rinconcillo, S/n|11201||16r|16m||1
+Algeciras|pe||26|Cl Gral. Martin Barroso 4|11202||zk|16w||1
+Palma (la)|h|1|26|Plaza De La Palma Nº 12|11203|||||1
+Versalles|pe||25|Cl Montero Rios, 12|11201||i3q|13i9||1
+Bahia|pe||24|C/. Cabo Creus, S/n|11205|||||1
+Hospedaje Lisboa|h||20|Juan Morrison 46|11201||zs|165|o
+Chefchaouen|pe||19|Cl Jose Santacana 7|11201|||||1
+Rua|pe||19|Cl Cristo 6|11201|||||1
+Pastores (los)|pe||18|Crtra. Nacional 340 Km. 103|11206|||||1
+Hospederia Oporto|pe||16|Cl Teniente Maroto 3|11201|||||1
+Don Manuel|h|2|15|Cl Segismundo Moret 4|11201|||||1
+Gomez|pe||15|Cl Teniente Garcia Morato 9|11202|||||1
+La Plata|pe||15|Calle Cayetano Del Toro Nº 29|11201|||||1
+Maria Luisa|h|1|15|Av De Francia 2|11205|||||1
+Tetuan|pe||15|Cl Duque De Almodovar, 9|11201|||||1
+Marrakech|pe||13|Cl Juan De La Cierva 1 Y 5 0|11207|||||1
+Dora-atlas|pe||12|Cl Jose Santacana 6|11207|||||1
+Lisboa|pe||11|Cl Juan Morrison, 46|11201|||||1
+Ntra.sra.del Carmen|pe||10|Cl Jose De Santacana,14-a 0|11201|||||1
+Restaurante-alojamiento Punta Carnero|h|1|8|Calle Ostras Nº 74-75|11207|||||1
+Don Quijote|pe||4|Calle Becquer Nº 2|11204|||||1
+Fes|pe||2|Rio, 7|11201|||||1
+Antiguo Hotel Sevilla|h||||||zb|16w|o
+B&B La Milagrosa|h|1||Carrer de la Vila Vella 8|||i3p|13ia|o
+Hostal Blumen|mo||||||17u|13h|o
+Hostal Fez|ah||||||zh|16w|o
+Hotel Al mar|h|3|||||zl|177|o
+Hotel Mercure|h||||||13r|161|o
+Octavio|h||||||z2|169|o
+Hostel Puerto Algeciras|x||2|CALLE TENIENTE MAROTO Nº 3 Plta/Piso 1 Pta/Letra 5|11201||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||i6s|13k3|mo

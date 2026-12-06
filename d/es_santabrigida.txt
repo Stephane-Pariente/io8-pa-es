@@ -1,0 +1,18 @@
+@es_santabrigida|27.9|-15.7|es|Santa Brigida
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Escuela Santa Brigida|h|4|40|Real De Coello, 2|35310||14e|1pz||2
+Bandama Golf Hotel|h|3|25|Campo De Golf, 14|35319|||||2
+Villa Bandama Golf|h|4|5|Montañeta Cha María Miranda|35300|||||2
+Apartamento Rural Sta. Margarita|h||||||127|23f|o
+Casa Rural Finca Mirador Bandama|h||||||12l|1x7|o
+Hotel Bandama|h||||||108|1us|o
+56|ap||||||123|26d|mo
+Caserio de San Jose de las Veags|ch||||||11w|1mo|mo
+Chalet (nom non renseigné)|ch||||||11r|1md|mo
+Finca El Capricho|ch||||||17t|1hc|mo
+Guacamayos|ap||||||126|26b|mo
+Perinquen|ap||||||127|26b|mo
+Raspas|ap||||||121|26c|mo
+Strelitzias|ap||||||124|26b|mo
+Suite Olivos|ap||||||12b|1m0|mo
+Tundra|ap||||||127|26b|mo

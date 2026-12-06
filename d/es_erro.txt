@@ -1,0 +1,5 @@
+@es_erro|0|0|es|Erro
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Basque Irati|h|3||San Bartolomé 80|31694|||||10
+Patxikuzuria|pe|1||Iturrizar 2|31694|||||10
+Posada el Camino|pe|1||San Saturnino 46|31696|||||10

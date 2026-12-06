@@ -1,0 +1,13 @@
+@es_galaroza|37.8|-6.9|es|Galaroza
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Galaroza Sierra|h|2|27|C/abajo, Nº 1|21291||yw|1fb||1
+Casa de las Palmeras|ah||12||||10y|18i|o
+Casa Verde|ah||10||||10z|18b|o
+Toribio|h|2|8|C/iglesia, Nº 1|21291||z3|1g3||1
+Casa Amarilla|ah||6||||zo|18j|o
+Cortijo Rural Huerta Santa María|h||||||wc|1n1|o
+Villa Onuba|h||||||vg|1u3|o
+Cortijo El Bachiller|ch||3||||yo|13s|mo
+12 Caños|ap|2||C/de La Cultura, Nº. 29|21291||||m|1
+Casa Rufino|ch||||21291||10g|1s5|mo
+Casa Rural "Pozuelo II"|ch||||||ua|1cv|mo

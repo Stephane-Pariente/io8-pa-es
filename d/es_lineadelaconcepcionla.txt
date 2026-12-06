@@ -1,0 +1,17 @@
+@es_lineadelaconcepcionla|28.4|-18.1|es|Linea De La Concepcion, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Oku Andalusia|h|5|258|Urbanizacion Alcaidesa Calle De La Nobleza Nº 13|11315|||||1
+Ohtels Campo De Gibraltar|h|4|228|Avda. Principe De Asturias Nº S/n|11300||1nv4|2qcz||1
+Ac Hotel La Linea|h|3|84|Cl Los Caireles, 2|11300|||||1
+Mediterraneo|h|2|42|Urb. El Conchal. Paseo Maritimo|11300|||||1
+Esteponera (la)|pe||30|Cl Carteya, 10|11300||1nwh|2qdf||1
+Miramar|h|1|29|Av España, 26|11300|||||1
+Paris|pe||28|Cl Sol 58|11300|||||1
+Carlos Ii|h|1|24|Lopez De Ayala Esqu. Mendez Nuñez, 12|11300|||||1
+Margarita|h|2|22|Avda. España Nº 38|11300|||||1
+Campana (la)|h|1|17|Cl Carboneros 3|11300|||||1
+Carlos|h|1|17|Cl Carboneros 6|11300||1c4|1iu||1
+Alcaides Boutique Hotel|h|4|9|CALLE DE LA VILLA REAL Nº S/N Compl.Dom. URBANIZACION LA ALCAIDESA|11316|||||1
+Luque|h|1|8|Avda. America, S/n|11300|||||1
+Golf & Beach Vista Real|ap|3||Parcela Ri-4, Urb.la Alcaidesa|11300||||m|1
+Villa Marta|ch||||||1c4|1ip|mo

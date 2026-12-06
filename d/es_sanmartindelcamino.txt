@@ -1,0 +1,5 @@
+@es_sanmartindelcamino|42.3|-6.0|es|San Martín del Camino
+Albergue la Casa Verde|ah||1|Travesía de La Estación 8|||1hn|1gu|o
+Albergue Santa Ana|ah|||Carretera de León - Astorga|24393||1ij|1ht|o
+Albergue Vieira|ah|||Avenida Peregrinos|24393||1j0|1io|o
+Albergue de San Martín del Camino|ah|||Carretera de León - Astorga|24393||1i8|1h5|o

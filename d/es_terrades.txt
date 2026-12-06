@@ -1,0 +1,4 @@
+@es_terrades|0|0|es|Terrades
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostatgeria del Santuari de la Salut de Terrades|h||12|Carrer Mare de Deu de la Salut s/n|17731|||||3
+La Fornal dels Ferrers|h|4|4|Carrer Major 31|17731|||||3

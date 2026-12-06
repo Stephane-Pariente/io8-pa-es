@@ -1,0 +1,11 @@
+@es_montilla|37.3|-4.8|es|Montilla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Don Ramiro|h|3|39|Calle Rio De La Hoz Nº 4|14550|||||1
+Alfar|h|2|38|Cr Madrid-malalga, Km. 442|0|||||1
+Don Gonzalo|h|3|34|Ctra. Madrid-malaga, Km. 47, Nac. 331|14550|||||1
+Bellido|h|2|28|Enfermeria, Nº 55-57|14550||27m|18v||1
+Hacienda La Vereda|h|2|12|Vereda Del Cerro Macho, Sn|14550|||||1
+Los Felipes|h|1|9|San Francisco Solano, Nº 27|14550|||||1
+Aparthotel El Cañuelo|h||||||1cw|1mh|o
+Hostal "Monte Horquera"|h||||||289|2mc|o
+Casa Rural Cuesta Blanca|ch|||Camino de Salmonera 17|14550||23m|1vb|mo

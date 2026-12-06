@@ -1,0 +1,10 @@
+@es_salt|39.4|-3.1|es|Salt
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+BB Hotel Girona 2|h|2|98|Carrer Miquel Martí i Pol 11|17190|||||3
+BB Girona|h|3|93|Camí dels Carlins 10|17190|||||3
+El Quijote|h||11|Carrer Esteve Vila 30|17190||vm|to||3
+Torremirona|h|1|11|Carretera Montfulla 24|17190||jtz|19bh||3
+Can Bo de Pau|h|3|9|Plaça de Juli Garreta 1|17190|||||3
+Hostal Major de Salt|h||4|Carrer Major 239|17190|||||3
+Hotel Mesón De Don Quijote|h|3|||||sr|1rq|o
+Hôtel (nom non renseigné)|h|3|||||st|1rr|mo

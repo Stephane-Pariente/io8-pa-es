@@ -1,0 +1,7 @@
+@es_villalondecampos|41.9|-5.2|es|Villalón de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos|ah||||||17z|145|o
+Albergue de Peregrinos|ah|||Calle de San Juan 19|||1jr|1b5|o
+Casa Becares|pe|||Calle ANGEL LLAMAS,33, 1º 2ª|47600||u4|54m||8
+Casa Peña|h|1||Rua 6|47600|||||8
+Venta Del Alón|h|2||Calle SAN JUAN 6|47600||1jw|1bh||8

@@ -1,0 +1,7 @@
+@es_somo|43.3|-3.9|es|Somo
+Hotel Alemar|h||||||167|18m|o
+Hotel Pinar The Surf Cabins|h|||Calle de la Isla de Mouro|||16u|17l|o
+La Posada de Somo|h|||Calle Llosa Sierra 118|39140||161|18z|o
+Meve|h||||||16n|17z|o
+Posada Mies de Villa|h|||Calle Muelle del Rey 47|39140||15f|18z|o
+Posada El Cuadrante|ch||||||15v|18t|mo

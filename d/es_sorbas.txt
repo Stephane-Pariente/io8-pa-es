@@ -1,0 +1,8 @@
+@es_sorbas|36.9|-2.3|es|Sorbas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Sorbas|h|1|31|CALLE Terraplén Nº 24|04270||1j3|1bw||1
+Cortijo Alto De Cariatiz|h|1|11|Los Alias-cariatiz|04270|||||1
+Monteles|h|1|11|C/ Calvo Sotelo, Nº 4|04270|||||1
+El Arrecife|h|1|8|Barrio Cariatriz, S/n|04270|||||1
+Urrá|x||12|PARAJE Urrá Nº s/n|04270||||m|1
+Casa Rural del Afa|ap||3|Calle José Galera 13|04270||1iw|1cq|mo

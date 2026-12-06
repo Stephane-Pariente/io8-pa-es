@@ -1,0 +1,6 @@
+@es_laujardeandarax|36.8|-3.0|es|Laujar De Andarax
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Almirez|h|2|19|Ctra. Berja|04470|||||1
+Hotel rural La Marmita de Ahlam|h|3|||||1gz|12t|o
+Villa Turística de Láujar de Andarax|h|||Paraje Cortijo de la Villas|04470||1hw|ws|o
+Villa Turistica De Laujar|ap|3||Cortijo De La Villa, S/n|04470||||m|1

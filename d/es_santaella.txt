@@ -1,0 +1,9 @@
+@es_santaella|37.4|-5.1|es|Santaella
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Doña Aldonza|h|3|19|Paraje El Cañuelo, S/n.|14546||1e8|1xu||1
+El Tejar|h|1|8|C/ Agustín Palma Soto, S/n|14546|||||1
+Al-andalus|h|1|7|Avda. De Andalucia, Nº 47|14547|||||1
+Fernanda|pe||6|Ctra. Ecija-lucena, S/nº|14546|||||1
+Hostal Restaurante Al-Andalus|mh|2|||14547||1w7|1rz|o
+Hotel El Pilar|h||||||27i|1g0|o
+La Casa del Corregidor|h||||||19q|1yu|o

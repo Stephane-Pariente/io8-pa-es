@@ -1,0 +1,5 @@
+@es_puentedelcongosto|40.3|-5.7|es|Puente del Congosto
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural "Gala"|h||||||1np|26n|o
+Casa Rural del Tormes|mh|||Calle Carretera|37748||1gv|1ca|o
+Lazarillo De Tormes|h|1||Calle PROSPERIDAD 24|37748|||||8

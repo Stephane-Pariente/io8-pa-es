@@ -1,0 +1,8 @@
+@es_cretas|40.8|0.1|es|Cretas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Villa De Cretas|h|1|12|Pza. De España, 7|44623||zi|uv||7
+Albergue de Cretas|ah||||||wn|w5|o
+Estación de Cretas|ah||||||wp|w8|o
+Nuestra Posada|mh||||||138|10g|o
+ruralracons|ah||||||10q|x8|o
+Hort de l'Aubert|ap||4||||zj|sq|mo

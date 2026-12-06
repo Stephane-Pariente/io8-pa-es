@@ -1,0 +1,3 @@
+@es_salteras|0|0|es|Salteras
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+HN Salteras Boutique|h|2|12|CALLE Daoiz Nº 7|41909|||||1

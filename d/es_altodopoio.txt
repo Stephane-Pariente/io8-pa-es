@@ -1,0 +1,8 @@
+@es_altodopoio|42.5|-7.3|es|Alto do Poio
+Albergue A Reboleira|ah||12||||1s8|13p|o
+Albergue Bar Puerto|ah||1|Lu-633|27671||1n4|1cd|o
+Aldea do Mazo|h||||||15m|132|o
+Casa Caselo|h||||||187|uz|o
+Casa Lucas|mh||||||1sg|13b|o
+Casa dos Pedrouzos|mh||||||260|1kx|o
+Hostal Santa María de Poio|h||||27671||1mx|1c9|o

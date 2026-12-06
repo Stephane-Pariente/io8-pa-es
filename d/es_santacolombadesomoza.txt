@@ -1,0 +1,16 @@
+@es_santacolombadesomoza|40.7|-6.5|es|Santa Colomba de Somoza
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hosteria El Refugio|mh|1|16|Calle REAL S/N|24722||dr4|1nq|o
+La Posada De Gaspar|mh|2|11|Calle REAL, 27|24722||dr4|1nk|o
+Casa Indie|h|3|5|Calle DEL MEDIO 4|24722||dqs|1nw|o
+The Pilgrim Stone|pe||4|Calle REAL 7|24722||dr1|1oa|o
+El Trasgu De Foncebadon|mh|1|2|Calle C/ REAL, S/N|24722||dtk|17n|o
+Casa Pepa|h|4||Calle MAYOR 2|24722|||||8
+Casona De Rabanaloca|pe|||Plaza JERONIMO MORAN 15 A|24722|||||8
+Convento De Foncebadon|pe|||Calle C/REAL, S/N.|24722|||||8
+El Descanso De Gaia|pe|||Calle CALVARIO 31|24722||dqv|1np||8
+El Molinero De Santa Colomba De Somoza|h|2||Calle LA IGLESIA 4|24722|||||8
+El Tesin|pe|||Calle REAL S/N|24722|||||8
+La Candela|h|1||Calle DE ABAJO S/n|24722||10a|1fkj||8
+La Posada Del Druida|h|1||Calle REAL S/N|24722|||||8
+Las Carballedas|pe|||Carretera RABANAL DEL CAMINO 1|24722|||||8

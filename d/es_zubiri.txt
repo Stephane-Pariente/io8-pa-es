@@ -1,0 +1,10 @@
+@es_zubiri|42.8|-1.7|es|Zubiri
+Albergue Suseia|ah||20|Calle Murelu 12|31630||11g|1if|o
+Goikoa|mh||4|Orreagako etorbidea 12, 4º D|31630||105|1ib|o
+Benta Berri|mh||3|Orreagako etorbidea 10, 4º izda|31630||103|1ia|o
+Zubiriko erromesen aterpetxea|ah||2|Av.da Zubiri|31630||10l|1ib|o
+El Palo de Avellano|ah|||Avda. Roncesvalles 16|31630||10a|1ib|o
+Goikoetxea|mh||||||15e|187|o
+Pension Usoa|mh|||Puente de la rabia 1 2a derecha|31630||104|1ig|o
+Rio Arga Ibaia|ah|||Calle Puente de la Rabia|31630||102|1ik|o
+Segunda Etapa / Bigarren Etapa|ah|||Av. de Roncesvalles Orreagako Etorbidea 22|31630||10h|1ie|o

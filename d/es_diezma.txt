@@ -1,0 +1,3 @@
+@es_diezma|0|0|es|Diezma
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cerrillo San Marcos|h|2|18|A-p2, Pk. 276|18180|||||1

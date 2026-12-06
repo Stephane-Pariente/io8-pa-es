@@ -1,0 +1,4 @@
+@es_zeberio|43.0|-3.0|es|Zeberio
+Albergue Mandoia|ah||||||18q|1if|o
+Hotel Balneario Areatza|h||||||yc|1r2|o
+Apartamentos Rurales|ap|||Ermitabarri auzoa 10|48499||14g|1ah|mo

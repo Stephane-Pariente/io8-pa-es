@@ -1,0 +1,5 @@
+@es_santamariadolo|41.7|1.9|es|Santa Maria d'Oló
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Santa Maria|h||11|Avinguda de Manuel López 6|08273|||||3
+L'Espintalt|h|3|4|Carrer Masia Aíllada s/n|08273|||||3
+els Clapers|mh|||Quadra del Solà|08273||xc|10i|o

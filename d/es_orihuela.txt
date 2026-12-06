@@ -1,0 +1,23 @@
+@es_orihuela|37.7|-1.1|es|Orihuela
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+La Zenia|h|4|220|Paseo Del Mar -urbanización La Zenia, Playas Orihuela, 4|03189|||||4
+Aparthotel Palmera Beach|h|3|100||||1hg|2od|o
+Golf Campoamor|h|4|93|Urbanización Lomas De Campoamor, Ctra. Cartagena-alicante, 48|03189||1rk|2gy||4
+Montepiedra|h|4|67|Calle Saavedra Fajardo, 1|03189||1jz|2or||4
+Meliá Palacio De Tudemir|h|4|50|Calle Alfonso Xiii, 1|03300|||||4
+Rey Teodomiro|h|2|23|Avenida Teodomiro, 10|03300||2y4|16w||4
+Las Calitas|pe||18|Calle Isla Cabrera -la Regia-, 16|03189|||||4
+Hostal Arneva|h||15|Calle Canales - Arneva, 9|03312|||||4
+Casa Corro|pe||11|Avenida Dr. García Rogel, 23|03300|||||4
+Hostal El Palmeral|mh||||||33i|1af|o
+Hostal Restaurante La Rotonda|mh||||||30u|1bn|o
+Hostal Rey Teodomiro|pe|||Avenida Teodomiro, 10|03300||2y4|16w||14
+Hotel Palacio de Tudemir|h|||C/ Alfonso XIII, 1|03300||2z8|174||12
+Motel / Pension / Hotel La Oficina|mo||||||29x|22n|o
+Pensión Restaurante Casa Corro|mh||||||338|1a3|o
+Cambiardeaires Rural Piedra|ch||||||1qa|1mm|mo
+Casa 55|ap|||Avenida de las Brisas 13 no. 4|03189||1vb|2my|mo
+Hôtel (nom non renseigné)|h||||||1hf|2oi|mo
+Vilamartin Plaza|ap||||||1ve|2mm|mo

@@ -1,0 +1,18 @@
+@es_pontedeume|43.2|-8.3|es|Pontedeume
+A Falúa|mh||||||1la|100|o
+Albergue Casa de Acogida San José|ah||||||1oe|12u|o
+Albergue Río Eume|mh||||||1ku|117|o
+Albergue de Peregrinos de Pontedeume|ah||||||1lt|zg|o
+Alda Cabanas Playa|h|||Paseo da Madalena 32|15621||1p3|zq|o
+Bar Luis|h||||||1ld|104|o
+Hostal Allegue|mh|||Rúa do Chafarís 1|15600||1ld|106|o
+Hostal Columbia|h||||||1lc|zi|o
+Hostal Norte|mh||||||1l9|101|o
+Hostal O Cruceiro|mh||||||1h1|10m|o
+Hostal San Cristóbal|mh||||||1kc|11x|o
+Hotel Camino do Eume|mh||||||1lb|zm|o
+Hotel Eumesa|h||||||1lj|10b|o
+Hotel Montebreamo|mh||||||1jq|109|o
+Hotel Sarga|h||||||1nk|10p|o
+Pensión Casa Apilladeira|mh|||Rúa da Pescadería 19|15600||1lg|zq|o
+Pensión Luis|mh|||Rúa de Santo Agostiño 12|15600||1ld|103|o

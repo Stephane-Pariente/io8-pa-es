@@ -1,0 +1,6 @@
+@es_navarcles|41.5|1.8|es|Navarcles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Muntané|h||23|Carrer Fortià Sola 3|08270||1xu|sv||3
+Nou de Baviera|h||14|Plaça Doctor Fleming s/n|08270|||||3
+Hostal Baviera|h||||||1ya|s7|o
+el Puig de la Balma|mh||||||1hu|194|o

@@ -1,0 +1,12 @@
+@es_laseudurgell|42.1|1.2|es|la Seu d’Urgell
+L'Ap-Art|mh||2|Bisbe Guitart 27|||1yu|205|o
+Alberg La Valira|ah|||Carrer de Joaquim Viola Lafuerza 57|25700||1zq|1y4|o
+Casa Rural Cal Bep|h||||||1hw|13c|o
+Casa Rural Cal Sodhi|h||||||1ra|vh|o
+Casa rural les Flors|mh||||||1ok|11s|o
+Duc d'Urgell|h|2|||||1z1|1yx|o
+Hotel La Seu|h|3||N-260|25700||1yy|1v0|o
+Mas d'en Roqueta|h||||||22i|1kp|o
+la Vall del Cadí|mh||||||1ya|226|o
+Apartaments Era de cal Tomas|ap||||||1s4|1ns|mo
+Motel (nom non renseigné)|mo||||||1x0|1sk|mo

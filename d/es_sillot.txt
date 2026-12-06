@@ -1,0 +1,5 @@
+@es_sillot|39.4|3.2|es|S'Illot
+Universal Hotel Perla|h|4|174|carrer de la Murta|07687||19y|1bt|o
+Hotel MIx Colombo|h|3|139|carrer del Lluç|07687||19j|1c8|o
+Arcos Playa|h||||||19s|1bi|o
+Cala Morlanda Estudios|ap|||carrer del Pagell 26|07687||19b|1c5|mo

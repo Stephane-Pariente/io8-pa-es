@@ -1,0 +1,13 @@
+@es_sanmartindelavega|40.0|-3.7|es|San Martín de la Vega
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Apartamentos BASI|h|||Calle Fray Bartolomé de las Casas 9|28330||1mf|xd|o
+Avenidas|h|||CALLE Alcalde Enrique Gálvez 10|28330||1m8|xk||9
+Casa Rural Victoria|mh|||Calle Cigueña 21|28330||1rq|1b2|o
+El Parque|h|||CALLE de José Azorín 18|28330|||||9
+Gema I|pe|||AVDA del Doctor Manuel Jarabo 47|28330|||||9
+Hostal Los Lones|h||||||1n3|10g|o
+Los Leones|h|1||CALLE del Doctor Fleming 1|28330||1gw|nj2||9
+San Marcos|h|||CALLE de José Azorín 1|28330||1mm|yb||9
+San Marcos|h|||CALLE de José Azorín 1|28330||1mm|yb||9
+San Martin|h|||CALLE de Antonio Machado 14|28330||j7p|sh0||9
+Ferron Suittes|x|||CALLE del Sol 25|28330||1nb|wv|m|9

@@ -1,0 +1,5 @@
+@es_relleu|0|0|es|Relleu
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Foies De Baix|h||6|Partida Foies De Baix, 6|03578|||||4
+Casa Pura Vida|pe||5|Partida Figueret, 10|03578|||||4
+Casa Perla|pe||3|Calle Comunidad Valenciana, 5|03578|||||4

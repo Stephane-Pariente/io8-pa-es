@@ -1,0 +1,4 @@
+@es_gallur|41.7|-1.5|es|Gallur
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Colono|h|2|7|Constitucion, 13|50650||1av|1er||7
+Albergue municipal de Gallur|ah||||||1ab|1dw|o

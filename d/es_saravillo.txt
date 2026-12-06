@@ -1,0 +1,4 @@
+@es_saravillo|42.4|0.1|es|Saravillo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Pallaruelo|pe||9|C/ La Basar, 3|22366||16y|17q||7
+Borda Miguela|ah||||||16z|17s|o

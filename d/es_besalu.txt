@@ -1,0 +1,15 @@
+@es_besalu|42.0|2.5|es|Besalú
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Comte Tallaferro|h|3|16|Carrer Ganganell 2|17850||1j6|1j9||3
+Siqués|h|1|13|Avinguda Lluís Companys 6-8|17850|||||3
+3 Arcs|h|1|12|Carrer Ganganell 15|17850|||||3
+Hotel Casa Marcial|h|3|12|Carrer Comte Tallaferro 15|17850||1ji|1jm||3
+Jardins de la Martana|h|3|11||17850||1j7|1k7|o
+Els Jardins de la Martana|h|3|10|Carrer Pont 2|17850|||||3
+Can Cinet|h||||||1j6|1je|o
+Can Jou|ah||||||1eg|zr|o
+hotel 3arcs|h||||||1j9|1j2|o
+la Miana|ah||||||1dz|10l|o
+Apartament Can Mingu|ap||||||1j4|1jb|mo
+Hôtel (nom non renseigné)|h||||||1ez|1l0|mo
+Mas Campolier|ap||||||1d3|11i|mo

@@ -1,0 +1,11 @@
+@es_huertadelmarquesado|39.9|-2.0|es|Huerta del Marquesado
+Apartamentos Rurales La Muralla II|mo||||||142|2pa|o
+Bar papi|mh||||||29p|2xp|o
+Hostal La Toba|h||||||13b|2q6|o
+Hosteria de Cañete|h||||||129|2po|o
+Mutiservicio Rural|ah||||||2kw|3ce|o
+La hija de Juan|ap||4||||27n|1bg|mo
+Casa rural "El Bujedal"|ch||3|Bujedal 4|16316||1wk|2es|mo
+Apartamentos El Espliego|ap||||||27k|1br|mo
+Cabañas Rurales Villa de Cañete|ch||||||12w|2ra|mo
+Casa Molino del Marqués|ch||||||11i|2r8|mo

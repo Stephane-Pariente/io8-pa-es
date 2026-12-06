@@ -1,0 +1,7 @@
+@es_fonfria|41.4|-6.3|es|Fonfria
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Municipal de Peregrinos|ah|||Calle Guardia Civil|||1u3|17o|o
+Bar Albergue Agustina|ah||||||23g|11o|o
+Casa Rural El Quinto Pino|h|||Calle Carretera 4|||1e2|1f0|o
+El Tejar De Miro|h|4||Calle La Iglesia s/n|49152|||||8
+Lajafriz|h|3||Calle La Feria 1|49513|||||8

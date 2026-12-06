@@ -1,0 +1,18 @@
+@es_baztan|42.9|-1.8|es|Baztan
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Venta San Blas|mo||7|PNA-Francia, km.37, (Bº Mendio 0|31796||1ar|1g5|o
+Baztan|h|3||Pamplona-Francia km.52 0|31730||1t6|21i||10
+Elizondo|h|||María Azpilikueta 10|31700|||||10
+Eskisaroi|pe|2||Jaime Urrutia 40|31700|||||10
+Itzalargikoborda|h|||de Berro 0 S/N|31700|||||10
+Kuko|h|2||Larrapil 6|31720|||||10
+Palacio Jaureguía|h|||Mayor 19|31730|||||10
+Posada Elbete|h|||Mayor, s/n (plaza) 0|31700|||||10
+Posada Palacio Beola|h|||Mayor 13|31796|||||10
+Señorío de Ursua|h|3||Casa Ikazatea 0|31713|||||10
+Trinkete|h|3||Abartan 0 s/n|31700|||||10
+Trinquete Antxitonea|h|||Braulio Iriarte 16|31700|||||10
+Urgain|h|||Mugairi de Oronoz 2|31720||1tx|1gh||10
+Urgain II|h|2||Mugairi de Oronoz 4|31720||1tu|1gh||10
+Valle de Baztan|ah||||||1uh|21u|o
+Iparraldea|ch||||||1wh|20k|mo

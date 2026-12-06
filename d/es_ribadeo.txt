@@ -1,0 +1,30 @@
+@es_ribadeo|43.3|-7.3|es|Ribadeo
+Mediante|h||20|Praza de España 14|27700||1tn|200|o
+Albergue A Ponte|ah||2|Rúa G P Justo Barreiro 7|||1ul|203|o
+A Cortiña de Cantalarrana|mh||||||1tm|1wh|o
+Albergue A Pena|ah||||||1lh|1k0|o
+Albergue El Olivo|ah|||Av. Rosalía de Castro 5|||1vo|1zs|o
+Albergue Viruxe|ah||||||1sv|1x8|o
+Albergue de Peregrinos de Ribadeo|ah|||Estrada do Faro 12|||1vr|20y|o
+Casa Domingo|mh|||2|27714||1jf|1eq|o
+Casa Doñano|mh|||58|27714||1ms|1iu|o
+Fogar do Mariñeiro|h|||Puerto Deportivo de Porcillán|27700||1ug|20z|o
+Hostel Namor|ah|||Rúa Amando Pérez 16|27700||1ty|20e|o
+Hotel A G|h|||Praza de Guimarán 5|27700||1uc|20o|o
+Hotel Boutique Loriente|h|||Praza de España 13|27700||1tn|1zy|o
+Hotel Bouza|h|2|||||1ti|1z6|o
+Hotel Casona de|h|||Rúa Julio Lazúrtegui 26|27700||1ub|1yz|o
+Hotel Eo|h||||||1sx|209|o
+Hotel Hospedaxe Carragal|h|||Avenida de Galicia 35|27700||1ts|1xz|o
+Hotel Palacete Peñalba|h||||||1uj|252|o
+Hotel Santa Cruz|h|||Rúa da Deputación 22|27700||1t9|1z8|o
+Hotel Voar|h|3||Avenida Ría de Ribadeo 2|27700||1un|1vw|o
+O Cabazo|h|3||Rúa do Río do Amalló 1|||1sk|1ze|o
+O Teu Sitio Hostel|ah|||Avenida Ría de Ribadeo 13, 15|27700||1ui|1ua|o
+Parador Nacional de Ribadeo|h|||Rúa Amador Fernández 7|||1st|20a|o
+Rolle|h|||Rúa Enxeñeiro Schultz 6|27700||1tz|207|o
+Ros-Mary|h|||Rúa de San Francisco 3|||1th|1zv|o
+Río Eo|ah|||Rúa Buenos Aires 1|||1tj|20i|o
+Faro Isla Pancha|ch||2|Illa Pancha|27700||1z5|1zs|mo
+Apartamentos Turísticos Escuder|ap|||Rúa Amando Pérez 4|||1tt|209|mo
+Ibáñez 3 - Turismo|ap|||Rúa da Trinidade 3|27700||1tr|20i|mo

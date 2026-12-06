@@ -1,0 +1,4 @@
+@es_sancibrian|43.3|-4.0|es|Sancibrián
+Hotel Chateau La Roca|h|3||Avenida de José María de Pereda 6|39110||19j|yq|o
+Residencial Santamaria|mh|||El Palacio 9|39110||18a|v6|o
+Casa Rural Villa Asunción|ap|||Avenida de José María de Pereda 64|39110||17x|u5|mo

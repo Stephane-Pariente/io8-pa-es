@@ -1,0 +1,4 @@
+@es_galindoyperahuy|0|0|es|Galindo y Perahuy
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Complejo Turistico La Rad|h|2||Ctra. N-620, Km. 251-urb. La Rad|37449|||||8
+El Corralon De Perahuy|h|3||Plaza PERAHUY 11-17|37449|||||8

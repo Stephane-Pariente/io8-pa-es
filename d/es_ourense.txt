@@ -1,0 +1,23 @@
+@es_ourense|42.1|-8.0|es|Ourense
+Hotel Miño|h|1|50|Xoan XXIII 2|32003||1um|115|o
+Hotel Zarampallo|h|1|15|19|||1u0|11p|o
+Albergue de Peregrinos Eligio Rivas Quintas|ah||||||1t9|11p|o
+Alda Estación Ourense|h||||||1xf|yw|o
+Bahía de Rivela|h||||||26m|19r|o
+Cid|mh||||||1gn|18h|o
+Exe Auriense|h|||Rúa da Rabeda 12|32970||1ib|197|o
+Grelo Hostel|ah|||Rúa Peña Trevinca 40|32005||1sc|12c|o
+Hostal Cándido|h|||Rúa Hermanos Villar 15|32005||1tx|11o|o
+Hostal Sequeiros|ah||||||1kn|1ie|o
+Hotel Altiana|h|||Rua Ervedelo 14|32002||1um|10o|o
+Hotel Cardenal Quevedo|h|4|||||1vf|12k|o
+Hotel Francisco II|h|4||Rúa Juán Manuel Bedoya 17|32004||1ul|12o|o
+Hotel Mabú|h|1|||||1yx|wc|o
+Hotel Ponte Romana|h||||||1r1|13d|o
+Pazo de Monterrei|h||||||1ml|1j7|o
+Princess|h|4||Avenida da Habana 45|||1ve|11z|o
+San Rosendo|h||||||1o9|10l|o
+booking|h|||Rúa Curros Enríquez|||1vi|121|o
+casa do fonte|h||||||1u3|121|o
+Hôtel (nom non renseigné)|h|4|41|Rúa Celso Emilio Ferreiro 24|32004||1ve|12s|mo
+Hôtel (nom non renseigné)|h|2|||||1gn|1eu|mo

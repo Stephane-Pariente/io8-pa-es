@@ -1,0 +1,5 @@
+@es_carrocera|42.6|-5.9|es|Carrocera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Santa Lucia|pe|||Carretera CTRA CABOALLES KM 31|24123||1fa|wc||8
+Santa Lucia|h|2||Carretera De Caboalles, Km. 31|24123||1fa|wc||8
+Piedrasecha|ap|2||Av. Desfiladero, 1|24123||||m|8

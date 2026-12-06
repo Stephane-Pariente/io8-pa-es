@@ -1,0 +1,15 @@
+@es_santboidellobregat|41.2|1.8|es|Sant Boi de Llobregat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Alexandre FrontAir Congress|h|4|240|Carrer de les Alberedes 16|08830||106|1xc|o
+Frontair Congress|h|4|239|Carrer Albaredes 16|08830|||||3
+Sercotel Sant Boi|h|3|124|Carrer de la Mare de Déu de Núria 20|08830||yg|1sm||3
+Hotel El Castell|h|3|44|Carrer EL CASTELL 1|08830|||||3
+Hostal Rambla|h||11|Rambla Rafael Casanova 9|08830|||||3
+Hostal Porta de Ferro|h||4|Carrer Miquel 10|08830||14h|1sb||3
+Casa de Colònies Can Mas|ah||||||18c|19m|o
+Countryside Bcn B&B|h|||Avinguda de Dolça de Provença 17|||190|1fs|o
+Hotel Ibis|h||||||xs|1rm|o
+Baldiri|ap|2|11|Carrer Baldiri Deu i Priu 31-35|08830||||m|3
+Allotjament Logístic Militar|ap||||||12k|1ut|mo
+Apartamentos Can Güell|ap||||||177|19p|mo
+Hôtel (nom non renseigné)|h|||Carrer de Mossèn Jacint Verdaguer|08830||12f|1vq|mo

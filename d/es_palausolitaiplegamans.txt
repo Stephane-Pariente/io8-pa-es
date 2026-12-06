@@ -1,0 +1,4 @@
+@es_palausolitaiplegamans|0|0|es|Palau-solità i Plegamans
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Casa Susanna|h||4|Carrer Can Cortés 11|08184|||||3
+Pensió Cami Reial|h||4|Carrer del Camí Reial 53A|08184|||||3

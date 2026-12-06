@@ -1,0 +1,6 @@
+@es_puebladedonfadrique|37.8|-2.8|es|Puebla De Don Fadrique
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Real De La Sagra|h|3|20|Cr Collados De La Sagra 1|18820|||||1
+" Puerta De Andalucia "|h|2|16|Cr Variante 1|18820||185|2ts||1
+Don Fadrique|pe||7|Cr Granada 4|18820|||||1
+Casa Forestal Don Domingo|ah||||||1rr|14t|o

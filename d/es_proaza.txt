@@ -1,0 +1,5 @@
+@es_proaza|43.1|-6.2|es|Proaza
+Hotel El Sabil|h||16||||1ae|1in|o
+Hotel Plaza La Abadia|h||||||15u|1eq|o
+Hotel Torrepalacio|h||||||15t|1eu|o
+Hôtel (nom non renseigné)|h||||||162|1ev|mo

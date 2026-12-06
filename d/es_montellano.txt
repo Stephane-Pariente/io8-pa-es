@@ -1,0 +1,5 @@
+@es_montellano|0|0|es|Montellano
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Andalou (antiguamente "la Posada")|h|3|18|C/ Sevilla, 96|41770|||||1
+Boby|pe||14|Lopera, 81-83|41770|||||1
+Casa Viñita|pe||11|Cl Sevilla, 10|41770|||||1

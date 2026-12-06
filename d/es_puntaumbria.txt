@@ -1,0 +1,19 @@
+@es_puntaumbria|37.0|-7.1|es|Punta Umbria
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Barceló Punta Umbría Beach Resort|h|4|1193|Avenida Del Decano|21100||1gh|we||1
+Hotel Barceló Punta Umbria Mar|h|4|300|AVENIDA DEL OCEANO Calif.Nº 123|21100||1fi|x0||1
+Pato Amarillo|h|4|136|Avenida Del Oceano - Urb. Everluz Nº S/n|21100||1el|z8||1
+Pato Rojo|h|3|64|Avdª.del Oceano, Urb. Everluz, S/n|21100||1ev|y8||1
+El Ayamontino|h|2|45|Avdª. Andalucia, Nº 35|21100|||||1
+Emilio|h|1|43|C/ Ancha, Nº 23|21100|||||1
+Hostal Playa|h|2|27|Avdª.del Oceano, Nº 95 - 97|21100||1ek|yk||1
+Patio Andaluz|h|1|17|C/falucho, Nº. 4|21100|||||1
+Manuela|h|2|16|C/ Carmen, Nº 8|21100|||||1
+Hostal Royal Bliss|h|1|13|Avdª.del Oceano, Nº 29|21100|||||1
+Doña Antonia|h|1|10|C/santa Isabel, Nº. 4|21100|||||1
+Albergue Juvenil Punta Umbría|ah||||||1d4|11z|o
+Apartamentos Leo Deluxe|h|||Av de J.Clayton|21100||1gz|v8|o
+Apartamentos Leo II|h||||||1gq|wd|o
+Apartamentos Leo III sólo adultos|h||||||1gv|w0|o
+Apartamentos Leo IV|h||||||1h1|vr|o
+Seven Rooms|ap|1||Calle Ancha Nº 38|21100||||m|1

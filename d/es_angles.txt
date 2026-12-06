@@ -1,0 +1,6 @@
+@es_angles|41.8|2.4|es|Anglès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Tarres|h||12|Plaça Catalunya 5|17160||17k|1tu|o
+Tarrés|h||12|Carrer Catalunya 5|17160|||||3
+Hostal Massot|h||11|Carrer Indústria 62|17160||17t|1tf||3
+la Piconera|ch||||||16c|1gu|mo

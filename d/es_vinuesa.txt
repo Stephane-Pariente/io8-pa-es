@@ -1,0 +1,19 @@
+@es_vinuesa|41.7|-2.9|es|Vinuesa
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Palacio Reina De Tardajos|h|4||Plaza JUAN CARLOS I 9|42150|||||8
+Casa Rural La Muedra|mh||||||1mf|11u|o
+Club Nautico|ah||||||1d9|1h5|o
+Hostal Restaurante Urbión|h|2|||||1m4|11w|o
+Hostal Restaurante Visontium|h|2|||||1mu|131|o
+Hotel Rural Santa Ines|h|3||Paraje LA RAMBLA 0|42150|||||8
+Hotel Rural Villa de Vinuesa|h|||Avenida Constitución 20|42150||1mc|12k|o
+La Cabaña De Sara|h|2||Carretera MUSEO DEL BOSQUE KM.4|42150||1ui|yk||8
+La Corte Los Pinares|h|3||Calle LAVADERO 10|42150|||||8
+Revinuesa|h|2||Castillo De Vinuesa, 12|42150||1mk|13a||8
+Tito|pe|||Reina Sofia, 30|42150|||||8
+Urbion|h|2||Avenida CONSTITUCION 20|42150|||||8
+Villa De Vinuesa|h|4||Calle CARRETERA 20|42150|||||8
+Vinuesa|h|2||Calle LAGUNA NEGRA, 10|42150|||||8
+Virginia|h|2||Castillo De Vinuesa, 21|42150|||||8
+Visontium|h|2||Ctra. Laguna Negra, S/n|42150|||||8
+La Fragua Apartamentos|ap||||||1n1|11c|mo

@@ -1,0 +1,6 @@
+@es_biar|0|0|es|Biar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Villa De Biar|h|4|39|Calle San Jose, 2|03410|||||4
+Castillo De Biar|h|1|14|Partida Fanecaes|03410|||||4
+La Façana|h|2|9|Calle Cura Reig, 2|03410|||||4
+Mas Fontanelles|h|1|9|Carretera Biar-bañeres, Km. 4|03410|||||4

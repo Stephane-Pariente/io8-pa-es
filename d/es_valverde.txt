@@ -1,0 +1,11 @@
+@es_valverde|27.7|-18.1|es|Valverde
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Parador De Turismo De El Hierro|h|4|45|Gral. Las Playas, 15|38910|||||2
+Boomerang|h|2|17|Doctor Gost, 1|38900||u5|1fi||2
+Residencia Casañas|pe|2|15|San Francisco, 9|38900||ti|1fh||2
+Villa El Mocanal|h|2|15|Barlovento, 18|38916||xl|17u||2
+Apartamento Los Cactus|ap||||||11e|1dx|mo
+Apartamentos Boomerang|ap||||||yr|1kn|mo
+Apartamentos Boomerang|ap||||||yo|1l7|mo
+Apartamentos Verocán|ap||||||yp|1ky|mo
+Casa Rural Los Arcos|ch||||||yd|191|mo

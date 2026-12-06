@@ -1,0 +1,6 @@
+@es_villanuevamesia|37.0|-4.2|es|Villanueva Mesia
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Alojamiento Rural La Mocatea|mh||||||1gk|1j4|o
+Casa Rural "Casería El Pozo"|mh||||||1gc|1iz|o
+Cortijo La Molina|mh||||||1nx|1eg|o
+Albergue Rural Cortijo Del Guarda|x||6|Cortijo Del Guarda, S/n|18369||1mb|1mq|m|1

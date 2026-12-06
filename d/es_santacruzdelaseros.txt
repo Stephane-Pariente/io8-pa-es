@@ -1,0 +1,14 @@
+@es_santacruzdelaseros|42.3|-8.7|es|Santa Cruz de la Serós
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Aragón|h|2|22|Ctra. N-240, Km.295|22792|||||7
+Hotelería Santa Cruz|mh||8|Calle Ordana 2|22792||1pu|1pxl|o
+Santa Cruz|h||8|C/ Ordana, S/n|22792||4gq|175||7
+Hotel El Mirador de los Pirineos|mh||7|Calle Ordana 8|22792||1pt|1pxo|o
+Casa Aitana|mh||6|Calle La Fuente 7|22792||1pm|1px6|o
+25 de Julio|h||||||4gp|16u|o
+Albergue Juvenil Casa del Herrero|ah|||Calle Mayor 3|||1hj|1q3g|o
+Albergue guest house|mh|||Rúa da Raíña 38 - 36|||4gr|172|o
+Hospedería de San Juan de la Peña|h|4|||||1ls|1pzb|o
+O Códice|ah||||||4gs|171|o
+Casa Rural Espantabrujas|ch||||||1qi|1pxv|mo
+Casa Senera|ch||||||1q6|1px8|mo

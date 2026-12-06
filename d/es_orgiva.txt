@@ -1,0 +1,14 @@
+@es_orgiva|36.7|-3.6|es|Orgiva
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Puerta Nazari|h|2|22|Ctra. Tablate Albuñol, Empalme Orgiva|18400||1jx|1bi||1
+Mirasol I|h|2|15|Av Gonzalez Robles 5|18400|||||1
+Cortijo Romero|pe||14|Cortijo Romero, S/n|18400|||||1
+Alma Alpujarreña|pe||13|Cl Gonzalo Robles 49|18400|||||1
+Taray Botanico|h|3|13|CR A-348 CTRA.TABLATE-ALBUÑOL, KM. 18 Km 18|18400||1gn|1en||1
+Semaforo|h|1|11|Avda. González Robles, 14|18400|||||1
+Venta Cañadas|h|2|10|Cruce Ctra. Alcázar "venta Las Tontas", S/n|18400|||||1
+Amoraleza|mh||||||1pt|17l|o
+Casa Jazmín|mh|||Calle Laderas de la Ermita|18400||1kp|1d1|o
+Cortijo Primavera|mh|||Carretera Tijola de Rio Seco Buzón 1C|18400||1it|1fd|o
+Cortijo la cañada|ap||||||1ie|1gd|mo
+La Cañada|ap||||||1ig|1gd|mo

@@ -1,0 +1,7 @@
+@es_bulnes|43.1|-5.0|es|Bulnes
+Albergue Peña Maín|ah||||||11m|1e2|o
+Albergue Villa de Bulnes|ah||||||11l|1e1|o
+El Caleyón|ah||||||11z|1cc|o
+La Aldea de Bulnes|mh||||||11k|1e3|o
+La Casa del Chiflón|mh||||33554||11i|1e5|o
+El Caprichu de Bulnes|ap||||||11m|1dy|mo

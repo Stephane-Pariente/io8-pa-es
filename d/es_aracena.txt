@@ -1,0 +1,22 @@
+@es_aracena|37.7|-6.7|es|Aracena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia Reina De Los Angeles|h|1|90|Avenida Reina De Los Angeles Nº 8|21200|||||1
+Hotel Barceló Aracena|h|4|83|CARRETERA CARRETERA CN-433 SEVILLA-LISBOA, Km 88|21200||1j1|12m||1
+Convento Aracena|h|4|57|C/ Jesus Maria, Nº. 19|21200||1gz|131||1
+Hotel Sierra De Aracena|h|2|43|Calle Gran Via Nº 21|21200||1hr|11v||1
+Los Castaños|h|2|31|Avenida De Huelva Nº 5|21200||1hg|11s||1
+Posada De Valdezufre|h|3|18|C/santa Marina, Nº. 1|21220||19x|1kw||1
+La Era/ Hotel Aracena|h|3|16|Camino Prado Cruzado, S/n|21200||1f2|17z||1
+Essentia|h|2|14|Calle Jose Nogales Nº 17|21200||1hs|134||1
+Molino Del Bombo - Hostal 1*|h|1|11|C/ancha, Nº. 4|21200|||||1
+Alojamiento Rural Los Cinco Balcones|h|||Calle Silos|||1il|129|o
+Casa Rural Finca El Tornero|h||||||1iw|11x|o
+Casa Rural Finca el Tirnero|h|||Carrerera Sevilla-Lisboa 88|21200||1ey|zv|o
+Casa Torrubia|h||||||1hd|13f|o
+Hospedería Reina de los Ángeles (cerrada temporalmente)|h|||Avenida Reina de los Ángeles|||1gy|104|o
+Hostal Rural Molino del Bombo|h|||Calle Ancha|||1ik|11z|o
+Pensión Casa Manolo|mh||||||1hr|12l|o
+Villa Rosillo|h|||Avenida Reina de los Ángeles 3|21200||1gz|10n|o
+Finca Valbono|ap|3||CARRETERA CARBONERAS Km 1|21200||1kw|13v|m|1
+Isems|ap||||||1hp|12j|mo
+La Galvana|ch||||||1ff|1cg|mo

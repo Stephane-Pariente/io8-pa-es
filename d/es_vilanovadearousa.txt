@@ -1,0 +1,16 @@
+@es_vilanovadearousa|42.4|-9.0|es|Vilanova de Arousa
+Hotel Dinajan|h|2|52||||15k|1ap|o
+Luz de Luna|mh||6|O Terrón 13|36620||166|1a9|o
+Albergue A Salazón|ah||4|Callejon do Boliche 7|36620||198|1bc|o
+Albergue de Peregrinos|ah||2||||18i|1cd|o
+Albergue Xuvenil|ah||||||1d5|1ch|o
+Hostal Casa Loaira|h||||||15d|116|o
+Hotel Arco Iris|h|||Playa del Terrón 12|36620||169|1ae|o
+Hotel Bradomín|h|||Avenida Juan Carlos I 29|36620||19i|1cr|o
+Hotel Leal|h||||||1co|1c9|o
+Hotel Playa Las sinas|h||||||1d8|1do|o
+Hotel Torres|h||||||16s|19u|o
+Pension Mar de Rosa|mh||||||19h|1bk|o
+Auberge de jeunesse (nom non renseigné)|ah||||||12j|1da|mo
+Chalet (nom non renseigné)|ch||||||1cy|1cd|mo
+Chalet (nom non renseigné)|ch||||||1dc|1ci|mo

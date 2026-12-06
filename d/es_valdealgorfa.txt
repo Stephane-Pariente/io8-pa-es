@@ -1,0 +1,4 @@
+@es_valdealgorfa|41.5|-1.1|es|Valdealgorfa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Palacio Baron De Andilla|h|3|10|C/ Estudio, Nº 1|44594|||||7
+Las Ventas|h||7|Ctra. Zaragoza-castellon, Km.|44580||1ie|ur||7

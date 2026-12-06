@@ -1,0 +1,3 @@
+@es_castromaior|42.7|-7.9|es|Castromaior
+Casa Maruja|ah||4||27188||10m|1h3|o
+Albergue Ortiz|ah|||Castromaior 2|27188||109|1ic|o

@@ -1,0 +1,5 @@
+@es_fresnodecantespino|41.2|-3.7|es|Fresno de Cantespino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue La Tormenta|ah|||Calle Real 13|40516||1au|1jn|o
+Casa Rural la Cochera de Don Paco|h|||Travesía los Huertos 12|40516||1av|1jf|o
+Prado Pinilla|h|2||Urbanizacion Prado Pinilla, S/n|40516||14b|1cj||8

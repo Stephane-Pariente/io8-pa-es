@@ -1,0 +1,10 @@
+@es_berdun|42.4|-1.2|es|Berdun
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Berdún|pe||7|C/ Medio, 3|22770|||||7
+Rincón De Emilio|h||6|Plaza Martincho,1|22770||1kk|2mu||7
+Casa Blasco|mh||5|Calle Mayor 11|50683||1fs|1o0|o
+Albergue de Peregrinos de Artieda|ah||4|Calle Luis Buñuel 10|50683||1fw|1oa|o
+Casa Rural Pedro|mh||4||||1fz|1o1|o
+Casa Sarasa|pe||3|Las Viñas, S/n|22770||1jx|2mz||7
+Casa Borro (Pisos de alguiler)|mh||||||22e|1ic|o
+Pardina de Solano|ch||||||1b5|2nx|mo

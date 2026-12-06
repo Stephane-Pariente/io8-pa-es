@@ -1,0 +1,7 @@
+@es_buitragodellozoya|40.8|-3.8|es|Buitrago del Lozoya
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Buitrago Del Lozoya|h|||CALLE de la Soledad 4|28730|||||9
+Casa Gandullas - El Colladito|ah||||||1lt|1ka|o
+Hotel La Beltraneja|h|||CALLE del Arco 10|28730|||||9
+Los Canchos|h|2||CALLE de la Villa 14|28730||1if|19v||9
+Madrid Paris|h|||AVDA de Madrid 23|28730||1gz|190||9

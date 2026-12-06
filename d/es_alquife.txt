@@ -1,0 +1,5 @@
+@es_alquife|37.0|-3.3|es|Alquife
+Albergue Lacho|ah|||Barrio de Fuente Santa 14|18518||1cm|1e8|o
+La Posada del Mozárabe|ah||||||1e5|1f7|o
+Lanteira Hotel Floros|h||||||1ah|18d|o
+Casa Rural Alquife|ap||8|Calle Doctor Segura 4|18518||1dw|1f9|mo

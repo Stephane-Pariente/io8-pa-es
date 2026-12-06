@@ -1,0 +1,5 @@
+@es_madremanya|0|0|es|Madremanya
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Restaurant La Plaça de Madremanya|h|3|11|Carrer Sant Esteve 15-17|17462|||||3
+El Racó de Madremanya|h|4|10|Carrer Processó 1|17462|||||3
+Can Bassa|h|1|3|Avinguda Gabarres 10|17462|||||3

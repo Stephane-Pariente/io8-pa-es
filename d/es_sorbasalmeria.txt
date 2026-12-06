@@ -1,0 +1,6 @@
+@es_sorbasalmeria|36.9|-2.2|es|Sorbas (Almería)
+Cortijo Urrá Field Centre|ah||12|Paraje Urrá|04270||1ie|sr|o
+Cortijo Urra Manor House|h||6|Paraje Urra|04270||1ik|sa|o
+El mirador|mh||||||1ge|z3|o
+Fuente Arriba|mh||||||2gd|10f|o
+Casa Linda|ch|||Paraje Urra|04270||1ig|s4|mo

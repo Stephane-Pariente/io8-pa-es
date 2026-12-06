@@ -1,0 +1,10 @@
+@es_allepuz|40.3|-0.9|es|Allepuz
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hospederia Palacio De Allepuz|h|4|21|C/ Casa Grande, 11|44145|||||7
+Paquita|h||8|C/ Mayor, 31|44145|||||7
+Venta Liara|h||5|Ctra. Cantavieja, S/n|44145||1hg|18y||7
+Apartamentos Buenavista|ah||||||13h|1dw|o
+Apartamentos Mirador del Pinar|ah||||||13f|1d6|o
+Apartments Rural El Olmo|ah||||||13g|1dv|o
+El mirador|ah||||||13e|1db|o
+Sierra de Gúdar|ap||||||13c|1dj|mo

@@ -1,0 +1,9 @@
+@es_lapineda|40.9|1.0|es|La Pineda
+Estival Park I|h||||||1ba|1ci|o
+Estival Park II|h|||Carrer del Camí del Racó 15|||1b0|1ck|o
+Estival Park III|h|||Carrer del Camí del Racó 17|||1as|1cn|o
+Ona Aquamarina|h|||Carrer d'Emili Vendrell 17|43481||1dx|1ea|o
+Pineda Beach Apartament|ap||2|Passeig de Pau Casals|43481||1d7|1es|mo
+Hôtel (nom non renseigné)|h|||Carrer del Camí del Racó 15|||1b0|1cm|mo
+Hôtel (nom non renseigné)|h||||||1bk|1cj|mo
+Hôtel (nom non renseigné)|h||||||1b7|1db|mo

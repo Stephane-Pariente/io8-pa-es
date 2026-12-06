@@ -1,0 +1,33 @@
+@es_esmercadal|36.4|-5.1|es|Es Mercadal
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Aguamarina Ii|h||298|Passeig Des Passarells, S/n||||||6
+Sol Parc|h||272|Urb. Son Parc, Parc. H-1||||||6
+Palladium Hotel Menorca|h||264|C. Via Jardin||||||6
+Aguamarina I|h||251|Passeig Des Passarells, S/n||||||6
+Bluesea Marina Parc|h||240|C. De Sa Marina S/n (parc. 44-59/64-79/108-111/133/135)||||||6
+Beach Club|h||196|Av. De La Playa, Parc. H2|||sy|1en||6
+Fergus Club Carema Splash Ii|h||193|Carrer De Baix - D-1 I H-1||||||6
+Tramontana Park|h||86|Parc. H-4||||||6
+Seth Isla Paraiso|h||74|C. Estrella, S/n (parc. A-2)||||||6
+Jeni|h||56|Mirada Del Toro, 79-81||||||6
+La Palma|h||23|C. S´algaret, 3||||||6
+Port Fornells|h||23|C. Des Port De Fornells, 5 (parc.30)||||||6
+S´algaret|h||23|Plaça S´algaret, 7||||||6
+S´estancia Suites|h||19|Doctor Llanso 102||||||6
+S'Antiga|h||10|Carrer General Alberti 28|07740||row|1yxv|o
+Platja Parc|h||8|C/ Caragol, 27||||||6
+minorcavacanza|mh||1||||s6i|1z2g|o
+Aparthotel Sol Parc|h|||Carrer Major Parcela H1|||s02|1zh6|o
+Club Hotel Aguamarina|h||||||ry0|1znk|o
+Comitas Tramontana Park|h|||Carrer de Dalt|||s62|1z28|o
+Hotel Marina Parc|h|4|||||rwn|1zoh|o
+Sa Torre Blanca|mh|||Camí de sa Torre Blanca 37|07701||rim|202w|o
+White Sands Beach Club|h||||||rye|1zll|o
+Alcotx Country Club|ap||3|Cami de Binifabini, Me-9, S/N|07740||rmi|1zh4|mo
+Apartamentos Playa Parc|ch||||||s0i|1zht|mo
+Can Digus|ap|||Carrer de Vivers 5|07748||s7q|1z8k|mo
+Costa Arenal|ap||||||ry2|1zl7|mo
+Hôtel (nom non renseigné)|h||||||rb6|1ze5|mo
+Isla Paraiso|ap||||||ryb|1zle|mo
+Sa Mirada|ap||||||ry3|1zl0|mo
+Sol Isla|ap||||||ry2|1zlg|mo

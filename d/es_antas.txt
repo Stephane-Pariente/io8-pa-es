@@ -1,0 +1,3 @@
+@es_antas|0|0|es|Antas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mi Casa|h|2|26|CTRA. NAL. 340, Km 511|04628|||||1

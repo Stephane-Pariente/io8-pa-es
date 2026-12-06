@@ -1,0 +1,25 @@
+@es_palencia|41.8|-4.7|es|Palencia
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Castilla Vieja|h|3|69|Avenida Casado del Alisal 26|34001||1me|1bd|o
+Ac Hotel Palencia|h|4|65|Avenida AVDA. DE CUBA, 25|34004||1nf|1dr|o
+Eurostars Diana Palace|h|4|65|Avenida de Santander 12|34003||1o1|1an|o
+Serpol|ah|2|41|Calle VIZCAYA 1|34004||1ke|1f7|o
+Monclus|h|2|39|Calle MENENDEZ PELAYO, 3|34001||1mb|1a3|o
+Alda Centro Palencia|h|1|29|Calle EDUARDO DATO, 2|34005||1nb|19x|o
+Hotel Don Rodrigo|h|3|24|Calle LOS GATOS 1|34005||1m7|194|o
+Hostal Algodon|ah|2|11|Calle DON PELAYO 4|34003||1oj|1av|o
+"serafin"|pe|||C/ Federico Mayo, 22-2º-c|34005|||||8
+Albergue Juvenil Palencia|ah||||||1hq|1f8|o
+Albergue y Residencia Diego Martínez|ah|||Calle Camino de la Miranda 32|34003||1qz|198|o
+Apartahotel Don Rodrigo|ap|1||Plaza Mayor 15|34001|||||8
+Boutique Palencia|pe|||Calle LA PUEBLA 14 1 EN P2|34002|||||8
+Diana Palace|h|4||Avenida SANTANDER Nº 12|34003|||||8
+Hostal Alda Palencia Plaza|h|1||Calle MUJER PALENTINA 5|34002||1ly|1b7||8
+Hostal Alda Ruta Castilla|h|2||Calle BÉLGICA 9|34004|||||8
+Hostal Bécares|h|1||Calle C/ CARDENAL ALMARAZ Nº 17|34005||1lw|19q||8
+Hotel Castilla Vieja Slu|h|4||Avenida CASADO DEL ALISAL 26|34001|||||8
+Hotel Rey Sancho|h|4||Avenida PONCE DE LEON 1|34005|||||8
+Palacio Congresos|h|3||Calle CLARA CAMPOAMOR|34003||1pf|1aw||8
+Tres De Noviembre|h|1||Calle MANCORNADOR, 18|34001||1la|1ap||8
+Auberge de jeunesse (nom non renseigné)|ah||||||1et|23q|mo
+Colon 27|ap|2||Calle COLON 27|34001||||m|8

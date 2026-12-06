@@ -1,0 +1,4 @@
+@es_tuejar|43.2|-6.0|es|Tuéjar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Alvarez|h|2|20|Avenida Ramon Villanueva, 69|46177||19u|14f||4
+Pensión Berdasco|mh||||||19u|14a|o

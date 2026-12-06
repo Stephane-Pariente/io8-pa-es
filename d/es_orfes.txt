@@ -1,0 +1,2 @@
+@es_orfes|42.0|2.7|es|Orfes
+Hostal de la Cuca d'Orfes|h||3|Plaça Major 28|17468||1c1|1ac|o

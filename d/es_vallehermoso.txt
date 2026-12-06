@@ -1,0 +1,26 @@
+@es_vallehermoso|27.9|-17.5|es|Vallehermoso
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Sonia Chipude|h||19||38840||1mb|1o5|o
+La Fonda De Vallehermoso|h|2|18|Avenida Guillermo Ascanio, 17|38840|||||2
+Tamahuche|h||10|La Hoya, S/N|38840|||||2
+Triana|h||10|Triana, S/N|38840|||||2
+Sonia|pe|1|7|Chipude,|38600|||||2
+Argayall|pe|1|4|Playa De Argaga,|38600|||||2
+Casa Amaya|pe|1|3|Mayor, 2|38600|||||2
+Vallehermoso|pe|1|3|Triana, 13|38600|||||2
+Amaya|pe|1|2|El Paso,|38600|||||2
+Hyggeland|mh||2||||26v|1hs|o
+Aparthotel Triana II|h|||Avenida Guillermo Ascanio Moreno 17|||25w|1t6|o
+Casa Amaya Rooms & Organic Garden|mh|||Plaza de la Constitución 2|38840||25k|1sv|o
+Casa Berta|mh||||||21w|1j5|o
+Hotel Añaterve|h||||||257|1sv|o
+Hotel Rural Triana|h|||Calle Triana 30|38810||256|1t2|o
+Hotel de telegrafo|h||||||265|1t1|o
+Apartamentos Mesa Playa de Alojera|ap||||||21g|19y|mo
+Appartement touristique (nom non renseigné)|ap||||||1kz|1qb|mo
+Casa Fortaleza|ap||||||1k4|1qw|mo
+Casa Rural Arguayoda|ch|||Calle Arguayoda 15|||18s|1nx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26y|1g6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||276|1gt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26q|1hh|mo
+~ Villa Mariska ~ Alojera la Gomera|ch|||Caserio la Albardilla 33|38852||217|1c4|mo

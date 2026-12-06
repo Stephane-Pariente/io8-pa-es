@@ -1,0 +1,13 @@
+@es_espinarel|0|0|es|Espinar (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alda El Espinar|h|3||Carretera NACIONAL VI, Km. 66,6 (Ctra. El Espinar)|40400|||||8
+La Cigüeña Self Check-in|h|1||Calle ANTONIO MACHADO 3|40400|||||8
+La Viña|h|4||Carretera CARRETERA DE SEGOVIA 10|40410|||||8
+Las Farolas|h|3||Paseo Apeadero 1|40410|||||8
+Los Rosales|h|2||Calle ROSA 1|40400|||||8
+Lucia|h|1||Travesía ALTO DEL LEÓN 5|40410|||||8
+Marino|h|2||Calle MARQUES DE PERALES, 11|40400|||||8
+Plaza|h|2||Avenida ALTO DEL LEON 6|40410|||||8
+Segovia Sierra De Guadarrama|h|4||Calle RIO TAJO, S/N.- URB. L. ANGELES S. RAFAEL|40424|||||8
+Siete Picos|h|2||Paseo PASEO DE MARTI ESTEVEZ, 10|40400|||||8
+La Serrata|ap|1||Calle SEGOVIA 6|40410||||m|8

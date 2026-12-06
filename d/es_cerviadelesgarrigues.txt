@@ -1,0 +1,3 @@
+@es_cerviadelesgarrigues|41.3|0.7|es|Cervià de les Garrigues
+Ca l'Esquerré|mh|||Carrer de l'Albi 40|25460||ym|18p|o
+La Roca del Castell|mh|||Carrer Major 10|25460||ym|181|o

@@ -1,0 +1,6 @@
+@es_torrijos|39.8|-4.5|es|Torrijos
+El Mesón|h||43|Calle Puente 19|45500||1ed|1py|o
+Albergue de los Frailes|ah||||||1ew|1n9|o
+Casa Rural Al-Qabú|mh||||||1kj|10e|o
+Casa Rural El Baluarte|h||||||1wp|1qv|o
+Hostal Euro-Quismondo|mo|2|||||2dd|1c9|o

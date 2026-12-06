@@ -1,0 +1,5 @@
+@es_panillo|42.0|0.2|es|Panillo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Bodegas De Arnés|h|2|4|C/. Cruce De Panillo, S/n|22430||1lt|144||7
+Hotel Palacio del Obispo|h|4||Plaza Coreche 2|22430||1gd|11w|o
+Hotel Restaurante Lleida|h|||Glorieta de Joaquín Costa|||1he|12n|o

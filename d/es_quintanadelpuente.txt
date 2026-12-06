@@ -1,0 +1,7 @@
+@es_quintanadelpuente|41.9|-4.4|es|Quintana del Puente
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Vasca|ah|2|17|Carretera CTRA. BURGOS-PORTUGAL, KM. 53|34250||1fb|1h1|o
+Hotel Area Suco|h|3||Carretera Ctra. NACIONAL,120.PK nº 54|34250||1dc|1gw||8
+San Cristobal|h|1||Carretera CTRA. BURGOS-PORTUGAL, KM. 55,5|34250|||||8
+Borda campestre|ch||1||||1pg|1vo|mo
+Casa de la Ribera|ch|||Calle Alegría|34250||1fe|1h8|mo

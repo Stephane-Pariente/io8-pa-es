@@ -1,0 +1,21 @@
+@es_sanlucardebarrameda|36.6|-6.5|es|Sanlucar De Barrameda
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Maciá Doñana|h|4|100|C/. Orfeon Santa Cecilia Nº S/n|11540||1fz|14u||1
+Guadalquivir|h|4|80|Cl Calzada Del Ejercito, 10|11540||1eb|14a||1
+Helechos (los)|h|3|56|Pl Madre De Dios, 9|11540|||||1
+Los Helechos|h|3|56|Plaza Madre de Dios 9|11540||1d9|143|o
+Hotel Palacio Marqués De Arizón|h|4|42|Plaza Quinto Centeneraio Nº S/n|11540||1d2|135||1
+Barrameda|h|2|40|Ancha, 10|11540||1dm|14n||1
+Posada De Palacio|h|3|34|Cl Caballeros, 11|11540|||||1
+Albariza|h|4|15|Calle Bolsa Nº 65|11540|||||1
+Hostal Gadir|h|1|14|Caballeros, 19|11540|||||1
+La Alcoba Del Agua Hotel Boutique|h|2|13|Calle C/. Alcoba Nº 26|11540|||||1
+Bohemia Sanlucar|pe||12|Calle Don Claudio Nº 5|11540|||||1
+Casa Sanlucar (la)|h|2|10|Calle Ancha Nº 84|11540||1dv|155||1
+Casa De Las Especias|h|1|9|Calle Regina Nº 46|11540|||||1
+Hospederia Palacio De Los Guzmanes|pe||9|Plaza Plaza Condes De Niebla Nº 1|11540|||||1
+Campo Nuevo|h|2|7|C/. Barrameda, Nº 42|11540||1eu|16i||1
+Casa 1832 (la)|h|2|7|Calle Luis De Eguilaz Nº 19|11540|||||1
+Estacion (la)|h|1|4|Plaza Andres Segovia Nº 5|11540|||||1
+Casa Limon|h|1|3|C/bolsa, 137|11540|||||1
+Tartaneros|h||||||1dz|14b|o

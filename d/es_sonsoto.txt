@@ -1,0 +1,9 @@
+@es_sonsoto|40.8|-4.2|es|Sonsoto
+Alojamiento Turístico La Abuela Paula|h|||Calle Martín|40194||17l|18d|o
+Apartamento Turístico La Casita del Abuelo Antonio|h|||Calle Peñas Lisas|40194||17q|18u|o
+Apartamento turístico El Pajarón|h|||Calle Andrés Contero|40194||17c|186|o
+Casa Rural El Pajar de Neme|h|||Calle Las Calzadas|40194||16y|17z|o
+Hotel Rural Casa del Tío Telesforo|h|||Calle Rancho Largo|40194||17d|18u|o
+El Mirador de La Atalaya|ap|||Calle Real de Sonsoto 45|40194||16q|187|mo
+La Casa de la Abuela Mari|ap||||||16w|18d|mo
+La Casita de Lucía|ap||||||16v|18c|mo

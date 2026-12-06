@@ -1,0 +1,13 @@
+@es_negreira|42.7|-8.9|es|Negreira
+Albergue Anjana|ah||3|Chancela 39|15830||1m2|1bi|o
+Albergue Alecrín|ah||2|Avenida de Santiago 52 b|15830||1m8|1al|o
+Albergue Cotón|ah||1|Avenida de Santiago 22|15830||1m6|19y|o
+A Casa de Foratoxo|mh||||||1r8|1ax|o
+Albergue Bergando|ah||||||1nt|1dq|o
+Albergue Turístico San José|ah|||Rua de Castelao 20|15830||1mx|1ah|o
+Albergue de Peregrinos de Negreira|ah|||Rúa do Patrocinio 22|15830||1kg|182|o
+Casa de la Pradera|mh||||||1rk|1bm|o
+Hotel Camiño de Santiago|h||||||2io|1vn|o
+La Parada del Camino|mh||||||1m8|19s|o
+Mouritz Rooms|ah||||||1m9|19t|o
+Casa de Lela|ch|||4|||1ih|vh|mo

@@ -1,0 +1,4 @@
+@es_olaibar|42.7|-1.8|es|Oláibar
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ibaiondo|h|3||Irún, Km. 11 0|31799||1fb|1ib||10
+Lorentxo|h|||Pamplona-Irún Km 11 0|31799||1gk|1i8||10

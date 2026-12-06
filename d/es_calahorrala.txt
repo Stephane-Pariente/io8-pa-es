@@ -1,0 +1,5 @@
+@es_calahorrala|37.0|-3.2|es|Calahorra, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospedería Del Zenete|h|4|20|Ctra. De La Ragua, 1|18512||1fa|133||1
+" Castillo, El "|pe||13|Cr Ctra. La Ragua 1|18512|||||1
+Labella|h|1|12|Cl Alamo, 3|18512||1ds|12a||1

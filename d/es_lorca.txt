@@ -1,0 +1,14 @@
+@es_lorca|37.5|-1.9|es|Lorca
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Alameda|h|||Musso Valiente|30800|||||12
+Casa Juan|pe|||Guerra|30800|||||14
+Del Carmen|pe|||Rincón de los Valientes|30800|||||14
+Félix|h|||Fuerzas Armadas|30800|||||12
+Hacienda Real Los Olivos|h|||de Altobordo|30813||ru|1u5||12
+Hn La Hoya|pe|||Rey Juan Carlos I|30816|||||14
+Hotel Amaltea|h||||||173|1gf|o
+Jardines De Amaltea|h|||Granada|30817|||||12
+Jardines De Lorca|h|||Alameda Rafael Méndez|30800||1ba|1ld||12
+Parador Castillo de Lorca|h|||Castillo de Lorca|30800||1de|1ia||12
+Chalet (nom non renseigné)|ch|||boquera de bejar 398|30817||vb|1ah|mo

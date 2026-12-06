@@ -1,0 +1,17 @@
+@es_sahagun|40.8|-5.2|es|Sahagún
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hospedería Monástica Santa Cruz|mh|1|24|Calle Antonio Nicolás 40|24320||c4a|1ae|o
+Hostal Alfonso Vi|h|2|14|Calle ANTONIO NICOLAS 4|24320||c4b|1bq|o
+Albergue Municipal (Invierno)|ah|||Calle Antonio Nicolás 55|24320||c48|1am|o
+Albergue Viatoris|ah|||Travesía del Arco 25|24320||c4o|1ck|o
+Albergue de Peregrinos Municipal Cluny|ah|||Calle el Arco 87|24320||c4f|1c3|o
+Bar restaurant El Arco|ah|||Calle Antonio Nicolás 42|24320||c48|1a4|o
+Domus Viatoris|h|2||Carretera ARRIONDAS 1|24320|||||8
+Dormero Sahagun|h|2||Calle ARCO 74|24320|||||8
+El Jardin De La Huerta|h|3||Calle CAMINO DEL MOLINO, s/n|24329||blv|zm||8
+El Ruedo II|h||||||c4n|1b0|o
+Escarcha|h|2||Regina Franco, 12|24320|||||8
+Hospederia Monastica|h|1||Calle MAYOR, 12|24329||17b|8a6||8
+Hostal Sahagún|h|1||Calle EL ARCO 66|24320|||||8
+Pacho|h|1||Avenida CONSTITUCION 86|24320|||||8
+Puerta De Sahagun|h|4||Carretera BURGOS 13|24320|||||8

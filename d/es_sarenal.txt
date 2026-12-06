@@ -1,0 +1,10 @@
+@es_sarenal|39.3|2.6|es|s'Arenal
+BLUESEA Mediodía|h|3|181|Carrer Sant Cristòfol 13|07600||1ke|16d|o
+BLUESEA Arenal Tower Adults Only|h|3|152|carrer Balears 2|07600||1k0|16v|o
+Welikehotel Fénix|h|4|64|Carrer Marquès de la Romana 1|07600||1j0|172|o
+Don Pepe|h||||||1ka|16v|o
+Juan Palma|h||||||1j0|177|o
+Maria Isabel|h|3||Carrer de Vilagarcía de Arousa 19|07610||1q6|13f|o
+Palma Cactus|h||||||1qa|13c|o
+Solimar|h||||||1k7|16a|o
+Whala Beach|h||||||1ka|168|o

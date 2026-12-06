@@ -1,0 +1,10 @@
+@es_ampudia|41.8|-5.0|es|Ampudia
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Posada de la casa del Abad de Ampudia|h|5|24|Plaza Francisco Martín Gromaz 2|34191||vl|1p4|o
+La Posada de Las Casitas|h||5|Calle Nueva 17|34191||vh|1pi|o
+Atienza|h|3||Calle DUQUE DE ALBA 3|34191|||||8
+Hospederia de Matallana|h||||||s1|11g|o
+Hotel Rural Casa Atienza|h|||Calle Duque de Alba|34191||w4|1pn|o
+Hotel Rural Maison Conde De La Cebada|h|4||Plaza FRANCISCO MARTÍN GORMAZ 2|34191|||||8
+Hotel Rural Villa y Corte|h||||||wh|1or|o
+Valencia|pe|||Ontiveros, 17|34191|||||8

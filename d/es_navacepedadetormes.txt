@@ -1,0 +1,4 @@
+@es_navacepedadetormes|40.2|-5.5|es|Navacepeda de Tormes
+Albergue de Navacepeda|mh||3||05633||16x|1zh|o
+Albergue Juvenil Gabriel y Galán|ah||||||20w|1c9|o
+Auberge de jeunesse (nom non renseigné)|ah||||||20v|1c9|mo

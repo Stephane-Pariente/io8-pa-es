@@ -1,0 +1,4 @@
+@es_corberadellobregat|41.3|1.8|es|Corbera de Llobregat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Fisa|h|2|16|Carrer Bellavista 1|08757||wc|x0||3
+Hotel Can Rafel|h||||||u2|11c|o

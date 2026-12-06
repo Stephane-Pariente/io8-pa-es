@@ -1,0 +1,13 @@
+@es_salas|43.3|-6.5|es|Salas
+Castillo de Valdés-Salas|h|2|12|Plaza de la Campa|33860||ua|1u7|o
+Hotel Quintana del Caleyo|h|3|10|El Caleyo, Carretera Camuño - Linares|||116|23w|o
+Hotel Soto|h|1|10|Calle Arzobispo Valdés 9|33860||u4|1uk|o
+Albergue de Peregrinos de Salas|ah||2|Plaza La Veiga 8|33860||ug|1vl|o
+Albergue Bodenaya|ah|||Lugar Bodenaya 27|33891||rt|1d6|o
+Albergue Casa Sueño|ah||||||uq|1t3|o
+Albergue El Rey Casto|ah|||Plaza del Ayuntamiento 18|33860||ua|1ub|o
+Albergue Valle Nonaya|ah|||Calle Arzobispo Valdés 5|33860||u6|1uk|o
+El rey casto|ah|||18|||ua|1ub|o
+Hotel Casa Sueño|h|3|||||uq|1t7|o
+Hotel Palacio Conde de Toreno|h||||||1cj|235|o
+La Campa|ah|||Plaza de la Campa 7|33860||uc|1u1|o

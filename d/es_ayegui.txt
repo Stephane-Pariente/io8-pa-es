@@ -1,0 +1,3 @@
+@es_ayegui|42.5|-2.2|es|Ayegui
+Albergue San Cipriano de Ayegui|ah||3|Calle Polideportivo 3|31240||187|19e|o
+San Cipriano Aterpetxea|ah||3||||188|19h|o

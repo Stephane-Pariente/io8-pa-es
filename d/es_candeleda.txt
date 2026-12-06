@@ -1,0 +1,27 @@
+@es_candeleda|40.0|-5.5|es|Candeleda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural el Camino|h|3|9|Carretera Forestal Monte de la Garganta|05492||1c1|2dm|o
+Candelaria Experience|mh||6||||1a2|1pw|o
+El Escondite de Pedro Malillo|mh||6||||1b6|1qg|o
+Alardos De San Juan|h|2||Paraje Las Higuerolas|05489||17r|12y||8
+Candeleda|h|2||Avenida RAMON Y CAJAL 3|05480|||||8
+El Camino|h|3||Carretera AV-924 (CF MONTE DE LA GARGANTA) KM. 15,1|05480|||||8
+El Mirlo Blanco|h|3||Calle CTRA. CANDELEDA A MADRIGAL DE LA VERA (Cerro Crespo, parcela 13 poligono 16) KM.2.1|05480|||||8
+Fonda|pe|||Avenida RAMON Y CAJAL 75|05480|||||8
+La Casa De Los Tomillares|h|5||Paraje LOS TOMILLARES, KM. 5 CARRETERA AV 910|05480|||||8
+La Guarida Del Oso|h|2||Calle ACEBO 1|05480|||||8
+La Pastora|h|1||Calle CAMINO DE LA LUZ, S/N|05480|||||8
+La casa de los Robles|h|3||Calle Crta de Candeleda a Ramacastañas CL501 km78 78|05480|||||8
+Las Casas de Agapito|mh||||||1cw|2mn|o
+Los Castañuelos|h|2||Castañuelos, Nº 1|05480|||||8
+Luna|h|2||Calle D. DOMINGO LABAJOS, Nº 19 Y LAS NIEVES, Nº 2|05480|||||8
+Lunaposada|h|2||C/ Domingo Labajos, 34|05480|||||8
+Nabia|h|4||Carretera SANTUARIO DE CHILLA S/N|05480|||||8
+Posada Albarea|mh||||||16i|1zt|o
+Puente De Los Riveros|h|1||Paraje PARAJE PUENTE DE LOS RIVEROS|05480|||||8
+Quinta de Candeleda|mh||||||19d|1nu|o
+Ropino|h|3||Paraje LAS SAYUELAS S/N|05489|||||8
+Yessy|h|2||Calle C/ UMBRIA, 12/18|05480|||||8
+Casa rural La Joya|ch|||Camino de la Joya 130|05480||17t|1x4|mo
+El Alamillo de Candeleda|ch||||||xo|1xw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cx|2mp|mo

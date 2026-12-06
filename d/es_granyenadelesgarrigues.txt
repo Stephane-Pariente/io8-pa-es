@@ -1,0 +1,5 @@
+@es_granyenadelesgarrigues|41.2|0.5|es|Granyena de les Garrigues
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Nova Garbinada|h|2|11|Passeig Garrigues s/n|25160|||||3
+La Garbinada|h|3|6|Carrer Major 9|25160||1ss|15w||3
+Caracol|h||||||16p|1am|o

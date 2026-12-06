@@ -1,0 +1,4 @@
+@es_canjayar|36.9|-2.9|es|Canjayar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Municipal|pe||10|Cl General Gonzalez, 86|04450|||||1
+Posada De Eustaquio|h|1|7|Plaza Constitución, Nº 9|04450||uj|18d||1

@@ -1,0 +1,8 @@
+@es_fuentesdeebro|41.4|-0.8|es|Fuentes De Ebro
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Texas|h||24|Mayor, 13-15, 1º Y 2º|50740|||||7
+Patio|h||16|Los Sitios, S/n|50740|||||7
+Elena|h||15|Av. Santiago Lapuente, 9-11|50740|||||7
+Texas Ii|h|2|9|Pº Del Justicia, 82|50740||uz|1c3||7
+Hostal Restaurante El Patio|h|||Calle Los Sitios 37|50740||ug|1ap|o
+Hostal Restaurante San Miguel|ah|||Calle del Trinquete|||v8|1at|o

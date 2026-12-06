@@ -1,0 +1,5 @@
+@es_sotodelbarco|43.4|-6.2|es|Soto del Barco
+Albergue Las mimosas del Nalón|ah||||||17c|10n|o
+Hotel Palacio de La Magdalena|h|4|||||11g|z5|o
+Hotel Rural Foncubierta|h|3|||33126||129|117|o
+Apartamentos Rurales Ruta del Agua|ch||||||tm|110|mo

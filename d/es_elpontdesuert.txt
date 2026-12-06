@@ -1,0 +1,4 @@
+@es_elpontdesuert|42.2|0.6|es|el Pont de Suert
+Fonda Isard|h|||Carrer de Sant Aventí 33|25520||1m1|141|o
+Hostal Ribera|h||||||1m7|13j|o
+l'Abadia de Sentís|mh||||||1il|1xf|o

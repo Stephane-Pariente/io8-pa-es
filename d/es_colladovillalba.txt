@@ -1,0 +1,15 @@
+@es_colladovillalba|40.4|-9.0|es|Collado Villalba
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Bruselas|h|||CALLE Pardo de Santallana 44|28400||bl1|10c||9
+Crismar Hospedaje|pe|||CALLE Goya 25|28400|||||9
+El Molino|h|||CALLE Escofina 14|28400|||||9
+Galaico|h|3||AVDA Juan Carlos I 45|28400||1t4|12i3||9
+Hostal Lady Ana María|h|2||Calle Nicolasa Fernández 1|28400||1r6|12h4|o
+Hostal Restaurante Luna|ah||||||18m|12fl|o
+Hotel Fc Villalba|h|4||CTRA de Navacerrada 1,375|28400|||||9
+Ipanema|h|||AVDA Juan Carlos I 17|28400|||||9
+Maria Asuncion Silva Guerra|h|||CALLE Nicolasa Fernández 1|28400|||||9
+Pensión La Perla|mo|||Calle Goya 25|28400||1ri|12gy|o
+Residencia Santa María de los Negrales|ah||||||1tm|12d1|o
+Santa Barbara|h|||CALLE Goya 1|28400|||||9
+Auberge de jeunesse (nom non renseigné)|ah||||||1tx|12cv|mo

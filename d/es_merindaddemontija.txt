@@ -1,0 +1,6 @@
+@es_merindaddemontija|0|0|es|Merindad de Montija
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Balcón De Montija|h|2||Calle El Crucero de Montija 2|09569|||||8
+Preciado|pe|||Carretera, S/n|09569|||||8
+Valtarranz|h|3||Calle El Rebollar 10|09569|||||8
+Zalama|h|3||Calle La Fuente 13|09569|||||8

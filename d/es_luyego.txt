@@ -1,0 +1,6 @@
+@es_luyego|42.2|-6.4|es|Luyego
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hosteria Camino|h|4|9|Calle NTRA. SRA. DE LOS REMEDIOS, S/N.|24717||1cl|18n|o
+Casa Kika|h|3||Calle LA ERMITA 4|24717|||||8
+El Molino Del Arriero|h|1||Avenida VILLALIBRE, 5 5|24717|||||8
+La Casa Del Filandon|h|4||Calle DEL SOL 7|24717|||||8

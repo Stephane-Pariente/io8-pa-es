@@ -1,0 +1,17 @@
+@es_priegodecordoba|37.3|-4.4|es|Priego De Cordoba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Villa Turistica De Priego|h|3|111|Aldea Zagrilla|14816||1fy|1a8||1
+Rio Piscina|h|2|45|Ctra. Monturque-alcala, Km. 44|14800||125|1o4||1
+Huerta De Las Palomas|h|4|34|Carretera Priego-zagrilla Km. 3|14800||181|17b||1
+Rafi|pe|2|26|Isabel La Catolica, Nº 4|14800||12e|1le||1
+Granja Escuela La Subbética|pe||24|Llano De Las Sardinas, 114|14800|||||1
+Hotel Las Rosas|h|2|19|Nta. Sra. De Los Remedios, 6|14800||12n|1j1||1
+Hotel Museo Patria Chica|h|4|15|Calle Carrera De Las Monjas Nº 47|14800|||||1
+Hospederia San Francisco|h|2|13|Plaza Compas De San Francisco,15|14800||120|1ls||1
+Zahori|h|2|6|Real, 2|14800||12q|1lt||1
+La Reja Casa Rural 20|mh||2|20|||1ha|1z1|o
+CR Fuente Zagrilla|mh||||||1fy|17x|o
+Casa Baños de la Villa|h|4||Calle Real 63|14800||12w|1m3|o
+Casa Rural San Antonio|h||||||12p|1m2|o
+Patria Chica|h|4||Carrera de las Monjas 47|14800||129|1ke|o
+Albergue "la Tiñosa"|x||12|Calle Fernando Martin Nº 2y6|14800||||m|1

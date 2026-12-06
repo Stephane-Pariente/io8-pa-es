@@ -1,0 +1,28 @@
+@es_lalineadelaconcepcion|36.0|-5.5|es|La Línea de la Concepción
+AC Hotel Marriot|h|3|82|Calle de los Caireles 2|11300||1a2|12m|o
+Apartamentos Mirian|mh|||Calle Quevedo|11300||19m|14c|o
+Garuso|mh|||Calle Duque de Tetuán|11300||195|14j|o
+Hostal Carlos 2|h|||Calle Méndez Núñez 12|11300||18z|14z|o
+Hostal Carlos I|mh|||Calle Carboneros|11300||18n|15x|o
+Hostal Rocío|mh|||Calle San Pedro de Alcántara|11300||1ad|14n|o
+La Terraza de La Línea|ah|||Calle Buenos Aires|11300||19q|14p|o
+Moreno de Mora|mh|||Calle Moreno de Mora|11300||19l|14s|o
+Pensión La Castellana|mh|||Calle Oviedo 14|11300||19w|15k|o
+Red Anglo Hispana|mh||||||197|14j|o
+Appartement touristique (nom non renseigné)|ap||||||17k|160|mo
+Boat House 1|ch||||11300||17i|14g|mo
+Boat House 10|ch||||11300||17l|14o|mo
+Boat House 2|ch||||11300||17i|14h|mo
+Boat House 3|ch||||11300||17j|14i|mo
+Boat House 4|ch||||11300||17j|14j|mo
+Boat House 5|ch||||11300||17j|14k|mo
+Boat House 6|ch||||11300||17k|14l|mo
+Boat House 7|ch||||11300||17k|14l|mo
+Boat House 8|ch||||11300||17k|14m|mo
+Boat House 9|ch||||11300||17l|14n|mo
+Casa La Línea|ap|||Calle García Gutiérrez|11300||1b3|17o|mo
+Duque de Tetuán|ap|||Calle Duque de Tetuán 3|11300||190|153|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avenida de España 38|11300||18t|14y|mo
+Monkey Room|ap|||Polígono de San Felipe|11300||17k|15v|mo
+Moreno de Mora II|ap|||Calle Moreno de Mora 29|11300||19e|14o|mo
+Visit Gibraltar Stay in La Linea for Less|ap|||Polígono San Felipe Bloque 3|11300||17h|160|mo

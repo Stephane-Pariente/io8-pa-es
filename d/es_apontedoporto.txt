@@ -1,0 +1,4 @@
+@es_apontedoporto|43.0|-9.3|es|A Ponte do Porto
+Lembranza Guest House|h||9||||122|1fg|o
+Hostal O Pincho|ah|||Rúa Alto do Penedo, 22|15121||12s|1fk|o
+Villa Rucheira|ch|||Allo|15121||12p|1cj|mo

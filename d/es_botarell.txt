@@ -1,0 +1,4 @@
+@es_botarell|0|0|es|Botarell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Barber|h|4|10|Plaça Esglesia 2|43772|||||3
+Sant Roc|ap|1|7|Avinguda Pedrafita 17|43772||||m|3

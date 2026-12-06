@@ -1,0 +1,17 @@
+@es_elpaso|28.5|-18.1|es|El Paso
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Monterrey|pe|2|19|Carretera General Km1, S.N.|38750|||||2
+Nambroque|pe|2|10|General, 98|38750|||||2
+La Tienda|pe|2|8|Cruz Grande, Calle La Rosa, 1|38750||16p|1r7||2
+Olio|h||3|Acerjó, 3|38750|||||2
+Apartamentos Catalino y Laderitas|mh|||Calle Las Laderitas 7|38750||174|1pz|o
+Bungalows El Casta|h|||Calle Celta Zona C 9|38750||154|1k5|o
+Bungalows El Castaño|h|||Calle Celta Zona C 9|38750||154|1k5|o
+Casa Jurado|ah||||||164|1pd|o
+La casa encantada|ah||||||163|1pd|o
+casa rurales sombrero de pico|mh||||||17f|1m8|o
+Casitas Rosheli|ap||4|Camino los Lomos 8|38750||19o|1jg|mo
+Palmhaus|ap||4|Calle Cuesta de la Juliana 3|38758||12q|1qb|mo
+Casa El Salto|ap||||||181|1lw|mo
+Casa Martin|ch|||Calle El Torreón 5|||13p|1ls|mo
+Jardín de Aridane|ch|||Calle Tamarahoya 19|38750||12x|1lw|mo

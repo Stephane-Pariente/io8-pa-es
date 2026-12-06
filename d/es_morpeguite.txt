@@ -1,0 +1,4 @@
+@es_morpeguite|42.9|-9.3|es|Morpeguite
+Albergue O Cabanel|ah||2||||15g|14s|o
+Doña Rita|mh||||||154|xo|o
+The Little Fox House|ah|||71|15125||16o|x5|o

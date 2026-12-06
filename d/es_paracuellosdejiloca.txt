@@ -1,0 +1,4 @@
+@es_paracuellosdejiloca|41.1|-1.8|es|Paracuellos De Jiloca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Balneario Paracuellos De Jiloca|h|3|64|Ctra. Sagunto Burgos, 17|50342||1o8|17u||7
+La Zarandilla|ah||||||16i|s2|o

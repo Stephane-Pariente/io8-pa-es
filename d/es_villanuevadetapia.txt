@@ -1,0 +1,3 @@
+@es_villanuevadetapia|0|0|es|Villanueva De Tapia
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Paloma|h|1|8|Carretera A333|29315|||||1

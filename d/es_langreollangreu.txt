@@ -1,0 +1,6 @@
+@es_langreollangreu|43.2|-5.8|es|Langreo / Llangréu
+AZZ Asturias LangreHotel & SPA|h|4|53|Calle Manuel Suárez García 6|33930||te|ug|o
+Hotel Vaqueros|h|1|32|Calle Dolores Ibárruri "La Pasionaria" 7|33930||sl|uj|o
+Hotel Palacio de Las Nieves|h|4|||||tj|vl|o
+Hotel San Pedro|h|3||Calle Melquiades Álvarez 81|33930||ur|tk|o
+La Solariega|ch||||||119|179|mo

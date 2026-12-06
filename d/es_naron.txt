@@ -1,0 +1,16 @@
+@es_naron|43.3|-8.4|es|Narón
+Hotel Valcarce|h|4|80||||1sp|1kk|o
+Albergue de Peregrinos de Neda|ah||24||||1nb|1wt|o
+Hotel Narón|h||16|Avenida de Gonzalo Navarro 25|15578||1sm|1lu|o
+A Roldana|h||||||1sb|1ku|o
+Casa Alonso|h||||||1r6|1nq|o
+Casa Juanito|h|2||Rúa Concepción Arenal 163|15407||1h0|1hx|o
+Casa Veiga|h|2|||||1xr|1qu|o
+Hotel Chips|h|1|||||1gj|1jf|o
+Hotel Kensington|h||||||1o4|1u4|o
+Hotel Pazo Libunca|h||||||1u0|1q0|o
+Hotel Sercotel Odeón|h|4||Avenida de Cataluña 20|15570||1gl|1j1|o
+Marcial|h|||Rúa Río Pereiro 6-8|||1oa|1su|o
+Motel Palmera|mo||||||1sy|1oo|o
+PR Maragoto|h|2|||||1np|1x8|o
+Tijuana|mh||||||1sm|1jn|o

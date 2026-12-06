@@ -1,0 +1,9 @@
+@es_usurbil|43.1|-2.2|es|Usurbil
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Aginaga|h|2||Aginaga Auzoa 31|20170||1c6|zi||11
+Atxega Jauregia|h|1||Aitzezarra 1|20170|||||11
+Barazar Ostatua|h|||Berridi bidea 10|20160||1bk|1av|o
+Olivi 1948|h|||Kalezar auzoa 83|20170||1ef|189|o
+Troya|mh|||Kalezar auzoa 34|20170||1cq|193|o
+Lasarte Rooms|ap|||Golf plaza 1|||1c5|1dr|mo
+Usasku Berri Nekazal Turismoa|ap|||Kalezar auzoa 56|20170||1dp|180|mo

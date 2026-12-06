@@ -1,0 +1,8 @@
+@es_cardenuelariopico|42.2|-3.7|es|Cardeñuela Riopico
+Albergue Vía Minera|ah||7|Calle de la Iglesia 1|09192||18g|12z|o
+Albergue Santa Fe|ah||3|Calle los Huertos 2|09192||185|132|o
+Casa Rural La Cardeñuela|ah||3|Vía Minera|09192||186|128|o
+Albergue Municipal de Cardeñuela Riopico|ah||1|Carretera Villalval|09192||185|12m|o
+Albergue Municipal El Peregrino|mh||||||18i|w1|o
+Sercotel Ciudad de Burgos|h|3|||||1ed|wa|o
+Csa Rural 'La Caraba'|ch||||||10m|19u|mo

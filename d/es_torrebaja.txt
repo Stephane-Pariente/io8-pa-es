@@ -1,0 +1,6 @@
+@es_torrebaja|39.9|-1.4|es|Torrebaja
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Casa Emilio|h|2|19|Carretera Teruel, 23|46143||1ip|139||4
+Casa Rural Garrido|mh||||||18j|vn|o
+Casa Rural La Carrasca, Pino Albar y La Sabina|ch|||Calle del Sol 15|||146|1z0|mo
+La Criba|ch|||Calle Empedrado 25|||18m|vm|mo

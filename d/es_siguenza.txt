@@ -1,0 +1,42 @@
+@es_siguenza|40.9|-3.0|es|Sigüenza
+Hotel Sigüenza|h||50|Calle de Alfonso VI 7|19250||1b1|2qq|o
+Hotel Relais & Châteaux Molino de Alcuneza|h||17||||1l7|31y|o
+Albergue Ciudad del Doncel|ah|||Calle de Martín de Valdona 5|19250||19u|2p9|o
+Dúo Somnia|h||||||18e|38s|o
+El Albergue de Sigüenza|ah|||Calle Mayor 45|19250||19x|2rr|o
+El Mesón|h|||Calle del Seminario 14|19250||1au|2r7|o
+El Molino|ah||||||186|1jb|o
+Hospedería Porta Coeli|ah|||Calle Mayor 50|||1a6|2rt|o
+Hostal Castilla|ah|||Calle Santa Barbara 2|19250||1aa|2q1|o
+Hostal Doña Blanca|h|||Calle Castillejos 3|19250||19o|2rf|o
+Hostal Puerta Medina|h|||Calle Medina 11|19250||1b1|2rd|o
+Hotel Cardamomo Sigüenza|h|||Calle Cirueches 2|||1gx|262|o
+Hotel Rural La Cabaña|h||||||1gj|2ic|o
+Laberinto|h|||Paseo de la Alameda 1|19250||1ay|2qx|o
+Parador Nacional Castillo de Sigüenza|h|||Plaza del Castillo|19250||19n|2ro|o
+Posta Real|h|||Calle de San Vicente 1|19250||1ab|2rk|o
+Apartamentos La Sinagoga|ap||4|Calle de la Sinagoga 5|19250||19t|2r8|mo
+El Molino de la Sal|ap||4|Calle Valencia 60|19250||19p|2r4|mo
+La Vieja Imprenta|ap||4|Calle Mayor 32|19250||1aa|2rt|mo
+Alameda|ap|||Paseo de la Alameda 12|19250||1b5|2r5|mo
+Alojamientos Victoria|ap|||Calle Mayor 8|19250||1aj|2rw|mo
+Apartamentos Top Medieval|ap|||Calle Travesaña Alta 5|19250||1a3|2rq|mo
+Casa Rural Abadcasa|ch||||||1bd|2sr|mo
+Casa Rural Alcarreña|ch||||||1bm|2tg|mo
+Casa Rural Casa de los Judíos|ch|||Calle Puerta Nueva 9|19250||19s|2rd|mo
+Casa Rural Casa del Castillo|ch|||Calle Vigiles 9|19250||19t|2rh|mo
+Casa Rural El Cachejo|ch|||Calle del Padre Sigüenza 8|19250||1ag|2qv|mo
+Casa Rural El Tinte|ch|||Calle Valencia 44|19250||19x|2qz|mo
+Casa Rural La Pinocha|ch|||Calle Travesaña Alta 18|19250||1a2|2ri|mo
+Casa Rural La Travesaña|ch|||Calle de la Torrecilla|19250||1a3|2rc|mo
+Casa Rural Rosa-Nonna|ch||||||1cf|2rt|mo
+Casa Sigüenza|ch|||Calle de la Sinagoga 4|19250||19t|2r6|mo
+Casa Tío Maxi|ch|||Calle de Comedias 7|19250||1ai|2rg|mo
+El Arrabal de Sigüenza|ch|||Calle de la Cruz Dorada 29|19250||19k|2ql|mo
+El Corralón|ch|||Calle del Hospital 5|19250||1ak|2rf|mo
+El Mirador de Alcuneza|ap||||||1ko|31f|mo
+La Casona de Lucía|ch|||Calle Bajada de San Jeronimo 12|19250||19z|2qu|mo
+Las Tainas de Carabias|ch|||Calle Extramuros 9|19266||1gm|268|mo
+Los Balcones|ch|||Calle de Comedias 1|19250||1ak|2re|mo
+Los Cuatro Caños|ch|||Calle Valencia 16|19250||1a7|2qu|mo
+Murallas de Sigënza|ch|||Calle del Peso 16,18|19250||1ac|2r4|mo

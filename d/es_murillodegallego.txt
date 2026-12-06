@@ -1,0 +1,6 @@
+@es_murillodegallego|42.2|-0.9|es|Murillo De Gallego
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Spa Aguas De Los Mallos|h|4|27|Ctra. Jaca, Km. 37|22808||10d|14s||7
+Real Posada De Liena|h|3|7|La Virgen, 10|22808||120|15b||7
+La Casona de la Reina Berta|h|||Calle Varella 9|22808||120|15g|o
+Villa Garibaldi|mh||||||17o|sn|o

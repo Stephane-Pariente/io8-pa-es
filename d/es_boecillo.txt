@@ -1,0 +1,3 @@
+@es_boecillo|0|0|es|Boecillo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Apartahotel Comforsuite|ap|2||Paseo DE LA ZARCILLA, 6|47151|||||8

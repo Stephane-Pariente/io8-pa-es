@@ -1,0 +1,4 @@
+@es_torrevaldesanpedro|40.9|-4.0|es|Torre Val de San Pedro
+Casa Pinines|h|||Calle Juego Calva 4|40171||1bz|zu|o
+Casa Rural La Salceda|h||||||17b|t0|o
+Casa Rural La Solanilla|h||||||1c3|yj|o

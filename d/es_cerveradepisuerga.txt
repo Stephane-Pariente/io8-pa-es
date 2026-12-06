@@ -1,0 +1,20 @@
+@es_cerveradepisuerga|42.7|-4.7|es|Cervera de Pisuerga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Juvenil Arbejal|ah||||||1e9|1h3|o
+Almirez|h|2||Calle ALMIREZ, Nº 14|34840||195|1k9||8
+Casa Mediavilla|h|2||Calle EL CORTIJO S/N|34839|||||8
+El Resbalon|h|1||Plaza PLAZA MODESTO LAFUENTE, 2|34840||190|1ju||8
+El Retiro Del Oso|h|4||Calle CARLOS RUIZ 36 bajo|34846|||||8
+El Roble|h|2||Avda. General Mola, 7|34840||1a2|1k1||8
+Hotel Rural Casa Simon|h|3||Calle San Antonio 12|34846|||||8
+Hotel Rural Peñalabra|h|||Calle Labradores 72|34840||1ar|1k1|o
+La Aceña|h|2||Calle REAL s/n|34839|||||8
+La Camarga|h|3||Calle EL MONTE, S/N|34844|||||8
+La Hornera De Bernardo|h|3||Calle LA PEÑA S/N|34844|||||8
+Océano Verde|h|3||Calle UNICA S/N|34846||1rf|1qi||8
+Pacho|h|2||Calle LICENCIADO FRAILE DE LA HOZ, 2|34840||19l|1k1||8
+Parador De Cervera De Pisuerga|h|4||Carretera CTRA. DE RESOBA, KM.2,5|34840||1bp|1dl||8
+Peñalabra|h|4||Calle LABRADORES 72|34840|||||8
+Pineda|h|2||Paseo PASEO VALDESGARES 1|34840||18y|1jw||8
+Casa Goyetes|ch|||Calle el Valle 4|34840||1a9|1jn|mo
+Chalet (nom non renseigné)|ch||||||1id|1qc|mo

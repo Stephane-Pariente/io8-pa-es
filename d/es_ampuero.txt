@@ -1,0 +1,4 @@
+@es_ampuero|43.2|-3.6|es|Ampuero
+Hotel La Pinta|h||||||13d|1eg|o
+Hotel Rocío|h|||Avenida de Eauze 2|39840||13o|1g6|o
+Rural Resort Cantabria|mh|||Calle el Orcón 6|39840||134|1f0|o

@@ -1,0 +1,4 @@
+@es_santfruitosdebages|41.6|1.7|es|Sant Fruitós de Bages
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Món|h|4|87|Camí de Sant Benet 1|08272|||||3
+Hotel La Sagrera|h|2|8|Avinguda de Bertrand i Serra 2|08272||160|1bx||3

@@ -1,0 +1,5 @@
+@es_calvarrasadeabajo|0|0|es|Calvarrasa de Abajo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alayka|h|1||C/ Salas Pombo, 76|37181|||||8
+Cies|mo|3||CTRA. NAL. 501, PARCELAS A-1 y A-2 del AREA E|37181|||||8
+Lemus|h|2||Ctra. Madrid, Km. 11|37181|||||8

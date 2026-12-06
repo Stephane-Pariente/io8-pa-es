@@ -1,0 +1,12 @@
+@es_pratdellobregatel|41.2|2.0|es|Prat de Llobregat, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Barcelona Airport|h|4|259|Polígon Mas Blau I- Pl.Volateria 3|08820|||||3
+Barcelona Aeropuerto Affiliated by Melia|h|4|205|Plaça Pla de l'Estany-Parc de Negocis Mas Blau II 1|08820|||||3
+Ciutat del Prat|h|4|130|Avinguda Remolar 46|08820|||||3
+Sercotel Barcelona El Prat|h|4|97|Carrer de Lo Gaiter del Llobregat 100-110|08820||104|rs||3
+Blauet|h|1|29|Avinguda Onze de Setembre 156|08820||xk|s2||3
+Siles|h||29|Carretera Aviació 34|08820|||||3
+Aerohotel|h|1|28|Carrer Vila de Begur 2|08820|||||3
+Carlos Iii|h||18|Carrer Enric Borràs 50|08820|||||3
+Rosita|h||12|Carrer Gaiter del Llobregat 34|08820|||||3
+Sun & Moon ApartHotel|h|1|9|Carrer Coronel Sanfeliu 22|08820|||||3

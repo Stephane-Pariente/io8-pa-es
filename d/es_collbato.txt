@@ -1,0 +1,4 @@
+@es_collbato|0|0|es|Collbató
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Montserrat Hotel Training Center|h|3|113|Carrer Querol s/n|08293|||||3
+Hostal Can Missé|h|2|10|Carrer Amadeu Vives 9|08293|||||3

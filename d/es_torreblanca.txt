@@ -1,0 +1,9 @@
+@es_torreblanca|40.0|0.0|es|Torreblanca
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Miramar|h|1|44|Avenida Valencia, 6|12596||1od|1gh||4
+Prados, Los|h|1|22|Avenida Juan Carlos I, 2|12596|||||4
+Te Mana Hotel|h|2|20|Avenida Valencia, 7|12596||1nv|1fz||4
+Torre, La|h|1|16|Avenida Barcelona, 7|12596|||||4
+236|ah||||||1o6|1gd|o
+Hostal Juani|h||||||1op|1gp|o
+Hotel Marina Blanca|h||||||1i1|1cv|o

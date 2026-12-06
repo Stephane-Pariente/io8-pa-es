@@ -1,0 +1,6 @@
+@es_montbriodelcamp|41.0|0.9|es|Montbrió del Camp
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Termes Montbrió|h|4|216|Carrer Nou 38|43340||wx|t4||3
+Hotel Sant Jordi|h|4|23|Avinguda Sant Jordi 24|43340|||||3
+Casa Rural Mas Rotavella|ch|||T-310, Km 8|43340||114|x6|mo
+Mas Montbrió Belvedere|ch||||||sh|sy|mo

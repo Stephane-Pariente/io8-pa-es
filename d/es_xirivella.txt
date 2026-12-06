@@ -1,0 +1,7 @@
+@es_xirivella|39.3|-0.6|es|Xirivella
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Garcia|pe||4|Calle Ramon Y Cajal, 11|46950|||||4
+Baixos turístics|ap||9|Carrer de Sant Josep|46950||19h|1aq|mo
+Baixos turístics|ap||7|Carrer de la Parreta|46950||1as|1bz|mo
+Baixos turístics|ap||6|Carrer de la Parreta|46950||1a0|1bg|mo
+Baixos turístics|ap||3|Carrer de la Parreta|46950||1ah|1cq|mo

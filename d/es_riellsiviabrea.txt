@@ -1,0 +1,7 @@
+@es_riellsiviabrea|39.3|3.0|es|Riells i Viabrea
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Bell-lloc|h||12|Carrer Hostal Bell-lloc s/n|17404||125|1ee||3
+Hostal Marlet|h||11|Cases Can Marlet s/n|17404|||||3
+Sant Salvador|h||||||175|1fo|o
+Terra Mar i Vent|h|||Sexta Volta 43|||ui|1hn|o
+Ses Àguiles|ch||||||ws|1kn|mo

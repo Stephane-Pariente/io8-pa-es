@@ -1,0 +1,2 @@
+@es_zariquiegui|42.6|-1.9|es|Zariquiegui
+Albergue San Andrés|ah||3|Calle Camino de Santiago 4|31190||155|1d7|o

@@ -1,0 +1,5 @@
+@es_torrelobaton|41.5|-5.2|es|Torrelobatón
+Albergue Municipal|ah||||||1mi|1oc|o
+Casa rural san Pelayo|h||||||1dx|1a6|o
+Casa Rural Urueña|ch|||Calleja Cantarranas 12|47134||14u|1cq|mo
+Torrelobatos|ch|||Calle Eusebio Giraldo 1|47134||15f|1c1|mo

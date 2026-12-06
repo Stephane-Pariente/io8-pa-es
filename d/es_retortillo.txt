@@ -1,0 +1,7 @@
+@es_retortillo|40.6|-6.6|es|Retortillo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Balneario De Retortillo|h|3||Ctra. Vitigudino, Km. 30|37495||1io|1fp||8
+Casa Rural "La Casa de los Maestros"|mh||||||1k6|1uw|o
+Casa Rural "La Casa del Secretario"|mh||||||1jz|1uo|o
+Hostal La Ponderosa|ah||||||11t|1tx|o
+Auberge de jeunesse (nom non renseigné)|ah||||||tc|1it|mo

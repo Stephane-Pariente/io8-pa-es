@@ -1,0 +1,4 @@
+@es_monterroso|42.6|-8.0|es|Monterroso
+Hotel Río Ulla|h|||Avenida de Lugo 142|27560||1i1|1ce|o
+Hotel Val|h||||||1fs|x9|o
+Reverence Villas Caldelas|mh||||||1c5|zn|o

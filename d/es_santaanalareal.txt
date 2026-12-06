@@ -1,0 +1,4 @@
+@es_santaanalareal|37.7|-6.9|es|Santa Ana La Real
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Cruce|pe||8|CTRª.SAN JUAN DEL PUERTO - CACERES, Km. 137|21359||1bp|194||1
+Los Veneros|ap|1||Finca Los Veneros, Ctra. Nac. 435, Km. 144,5|21359||||m|1

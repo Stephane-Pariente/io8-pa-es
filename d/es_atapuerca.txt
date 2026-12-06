@@ -1,0 +1,12 @@
+@es_atapuerca|42.2|-3.7|es|Atapuerca
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue El Peregrino|ah||6|Calle Carretera 105|09199||1d0|1hp|o
+Centro Turístico "El Peregrino"|h||6|Calle Carretera 105|09199||1cy|1hp|o
+Centro de Turismo Rural Papasol|h||6|Calle Papasol 36|09199||1dd|1hm|o
+Albergue La Hutte|ah||1|Calle de Enmedio 38|09199||1dd|1hn|o
+Casa rural El Pesebre|mh||||||1dd|1hd|o
+Casa rural la Turrumbera|mh||||||1ci|1hs|o
+El Palomar De Atapuerca|pe|||Calle Revilla, 6|09199|||||8
+Hostal la Plazuela Verde|ah||||||1d9|1hl|o
+Papasol|h|3||Calle EN MEDIO 36|09199|||||8
+Casa rural El rincón de Atapuerca|ch||||||1dg|1hp|mo

@@ -1,0 +1,5 @@
+@es_abadino|0|0|es|Abadiño
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+San Blas|h|2||Laubideta 11|48220|||||11
+Taberna Zarra|pe|||Juan Antonio Untzueta 2|48220|||||11
+Lagunetxea|ap|2||Urkiola Auzoa 9|48211||||m|11

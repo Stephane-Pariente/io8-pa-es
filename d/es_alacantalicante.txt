@@ -1,0 +1,248 @@
+@es_alacantalicante|27.6|-16.9|es|Alacant/alicante
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Melia Alicante|h|4|545|Plaza Del Puerto, 3|03002||2aw2|3ipg||4
+Port Alicante City & Beach|h|4|207|Avenida Cataluña - Playa De San Juan, 20|03540|||||4
+Sercotel Maya Alicante|h|3|194|Calle Canónigo Manuel Penalva, 2|03002|||||4
+Ac Hotel Alicante|h|4|187|Avenida De Elche, 3|03008||2auy|3ikz||4
+Spa Porta Maris & Suites Del Mar|h|4|178|Plaza Puerta Del Mar, 3|03002|||||4
+Eurostars Lucentum|h|4|169|Avenida Alfonso X El Sabio, 11|03004||2axe|3inf||4
+Alicante Golf|h|4|156|Avenida De Las Naciones (playa De San Juan), S/n.|03540|||||4
+Castilla Alicante|h|3|155|Avenida Paises Escandinavos (playa De San Juan), 7|03540|||||4
+Eurostars Centrum Alicante|h|4|148|Calle Pintor Lorenzo Casanova, 33-35|03003||2avl|3ilt||4
+Daniya Alicante|h|3|134|Avenida De Denia, 133|03015|||||4
+Hotel Daniya|h|3|129|Avinguda de Dénia 133|||2b3w|3ivc|o
+Alicante Gran Sol Affiliated By Melia|h|4|123|Avenida Rambla Méndez Núñez, 3|03002|||||4
+Hotel B&b Alicante|h|3|120|Avenida De Elche, 112|03008|||||4
+Leuka|h|3|106|Calle Segura, 23|03004|||||4
+Nh Alicante|h|4|100|Calle México, 18|03008|||||4
+B&b Alicante Centro|h|3|99|Avenida Salamanca, 38 - 40|03005||2ax7|3il7||4
+B&b Alicante Aeropuerto|h|3|95|Plaza Area De Transporte, 55j|03114|||||4
+Bypillow Paseo|h|3|95|Calle Maestro Bretón, 19|03004||2axv|3ilu||4
+Albahia Alicante|h|3|93|Calle Sol Naciente, 06|03016|||||4
+Campanile|h|3|84|Avenida De Elche, Esquina Federico Mayo, 21|03008|||||4
+Travelodge Alicante Puerto|h|3|84||||2aui|3ij5|o
+Hospes Amérigo|h|5|80|Calle Rafael Altamira, 7|03002||2awl|3ioe||4
+Occidental Alicante|h|4|80|Calle Tomás López Torregrosa, 11|03002|||||4
+Ibis Budget Alicante|pe||79|Avenida Elche, 114|03008|||||4
+Ibis Hotel Alicante|h|1|79|Avenida De Elche, 114|03008|||||4
+Almirante|h|4|67|Avenida Niza (playa De San Juan), 38|03540|||||4
+Ddc Dormirdcine Alicante|h|4|57|Calle Gravina, 5|03002|||||4
+Eurostars Portico Alicante|h|5|50|Calle Rafael Altamira, 19|03002|||||4
+Eurostars Mediterránea Plaza|h|4|49|Plaza Ayuntamiento, 6|03002||2awn|3ior||4
+Lonja, La|h|2|49|Calle Capitan Segarra, 10|03004|||||4
+Casa Alberola Alicante, Curio Collection By Hilton|h|4|45|Calle Canalejas, 1|03001||2avy|3ina||4
+Boutique Calas De Alicante|h|4|43|Avenida Costa Blanca (cabo De Las Huertas), 22-a|03540|||||4
+Estudiotel Alicante|h|2|41|Calle Poeta Vila Y Blanco, 4|03003|||||4
+El Alamo|h|2|37|Calle San Fernando, 56|03001|||||4
+Mendez Nuñez Alicante|h|2|37|Avenida Rambla Mendez Nuñez, 9|03002|||||4
+L'átic Rooms|pe||36|Calle Capitan Segarra, 25|03004|||||4
+Alicante Smart|h||32|Calle General Serrano, 5|03012|||||4
+Mont Royal|h|1|31|Calle Tridente (cabo De Las Huertas), 27|03540||2b0x|3j4i||4
+Cervantes|h|2|30|Calle Médico Pascual Perez, 19|03001|||||4
+La City Mercado|h|3|30|Calle Alfonso El Sabio, 26|03004|||||4
+Lc Hotel Urbano|h|1|30|Calle Castaños, 30|03001|||||4
+Maritimo|h|1|29|Calle Valdes, 13|03001|||||4
+Bh San Francisco|h|3|28|Calle San Francisco, 12|03001|||||4
+You & Company Les Monges Palace Boutique|h|3|28|Calle San Agustín, 4|03002|||||4
+San Remo|h|1|27|Calle De Las Navas, 30|03001|||||4
+Explanada Hotel|h|3|26|Calle San Fernando, 18|03002||2awh|3ioh||4
+La City|h|3|26|Avenida Salamanca, 16|03005|||||4
+Arena Alicante|pe||25|Calle San Vicente, 49|03004|||||4
+Sidney|pe||22|Calle Dr. Ayela, 16|03013|||||4
+Serawa Alicante|h|4|21|Calle San Fernando, 16|03002||2awi|3ioj||4
+Casa Miguel|pe||20|Calle Poeta Quintana, 4|03004|||||4
+Rambla|h|2|20|Avenida Rambla De Mendez Nuñez, 9|03002|||||4
+Comfort|pe||19|Calle Doctor Berguez, 17|03012|||||4
+Noy|h|1|18|Calle Pda. Bacarot, S.n|03114|||||4
+Portugal|pe||18|Calle Portugal, 26-1º Izquierda, 26|03003|||||4
+San Fernando|h|1|18|Calle San Fernando, 34|03001|||||4
+Wayteko San Anton|h|2|18|Calle Nueva Alta, 46|03004|||||4
+Boutique Alicante S.xvii|h|4|17|Calle Miguel Soler, 22|03002|||||4
+El Paraiso|h||17|Avenida Albufereta, 85-87|03016|||||4
+Amor De Helene|h||16|Calle Elisa Tomás Yusti, 4|03540|||||4
+Barrio Boutik|h||16|Calle Carmen, 9|03002|||||4
+Boutique Palacio|pe||16|Avenida Bruselas, 17-20|03540|||||4
+Doctor Buades 59|pe||16|Calle Doctor Buades, 59|03012|||||4
+Babel|pe||15|Calle Marte, 4|03006|||||4
+Benalua Alicante|h||15|Calle Perez Medina, 31|03007|||||4
+Boutique Isla De Tabarca|h|3|15|Calle Arzola, S/n|03138||29j0|3ioq||4
+El Patio|h||15|Calle Indalecio Prieto, 1-1ºa|03013|||||4
+El Patio B|h||15|Calle Indalecio Prieto, 1-1ºb|03013|||||4
+Gran Via Urban Suites|h|2|15|Calle Granja Rocamora, 4|03015|||||4
+Alifornia Suites|pe||14|Calle Doctor Sapena, 83|03013|||||4
+Art House|pe||14|Calle General Gutiérrez Mellado , L. 3, 4 Y 5., 6|03005|||||4
+Rosa De Pasión|h||14|Calle Mar Muerto, 2|03699|||||4
+El Mirador Alicante|h|1|13|Calle Jovellanos, 1|03002|||||4
+Mayor|h|1|13|Calle Mayor, 5|03002|||||4
+Royal Suite Alicante|h||13|Calle Vicente Alexandre, 1|03010|||||4
+Suites Gran Via By Guillman|h||13|Avenida Gran Via, 11|03010|||||4
+Alicante-san Nicolás|pe||12|Calle San Nicolás, 14|03002|||||4
+Isla Plana|h|3|12|Calle Arzola, 10|03138||29iz|3iou||4
+Limani Ii|pe||12|Calle Bernardo Lopez Garcia, 16|03013|||||4
+Nwt Paradise|pe||12|Calle Primitivo Perez, 4|03010|||||4
+Plaza America|pe||12|Calle Pau Casal, 5, Pta H|03010|||||4
+Sempere|pe||12|Calle Profesor Manuel Sala, 8|03003|||||4
+Ventura|h|1|12|Calle San Fernando, 10-6º|03002|||||4
+Ayuntamiento|pe||11|Plaza Ayuntamiento, 3|03002|||||4
+Koala Rooms Estación|pe||11|Calle Doctor Santaolalla, 7|03005|||||4
+Limani|pe||11|Calle Agost, 17|03013|||||4
+Nature|h||11|Calle Virgen De Los Desamparados, 4|03001|||||4
+Ro's Lil|pe||11|Avenida Condomina, 51|03540|||||4
+Smile & Co|h||11|Calle Rafael Terol, 22|03001||2aw6|3in9||4
+Gemelos|pe||10|Calle San Francisco, 12-1º|03001|||||4
+Geoka|pe||10|Calle Dato Iradier, 15|03013|||||4
+La Marina|pe||10|Calle Rafael Altamira, Entlo. Dcha., 24|03002|||||4
+Los Granadinos|pe||10|Paseo Mayor, Ptda. Rebolledo, 32|03113|||||4
+Mexico|pe||10|Calle General Primo De Rivera, 10 - 1º|03002||2quq|2tw9||4
+Mosquito Loefling|pe||10|Calle Plus Ultra, 54|03013|||||4
+Santacreu|h|2|10|Calle Virgen Del Carmen - Isla Tabarca, 3|03138|||||4
+Versalles|pe||10|Calle Villavieja, 3|03002||2ax2|3ip5||4
+Wayteko|h|2|10|Calle Catedrático Soler, 28|03007|||||4
+Abacoa|h||9|Avenida Maisonnnave, 33-39 P36|03003|||||4
+Collection Alicante|pe||9|Calle Portugal, 13 Bajo|03003|||||4
+Guesthouse Central|pe||9|Calle Pintor Aparicio, 27|03003|||||4
+Habitaciones Amelia|pe||9|Calle Miguel Soler, 10-3º|03002|||||4
+Jireh|h||9|Calle Maestro Alonso, 71|03015|||||4
+Old Town La Estación Ii|pe||9|Avenida Eusebio Sempere, 3-e.1y2-en|03003|||||4
+Paseito|h|2|9|Plaza Paseíto Ramiro, 3|03002|||||4
+Alemania|pe||8|Calle Alemania, 15-entlo.|03003||3qh|1dp||4
+Alicante Playa|pe||8|Calle Ab El Hamet, 1 Esc 1 En|03003|||||4
+Casa Teniente Durán|pe||8|Calle Teniente Durán, 28|03004|||||4
+Centrum 4|pe||8|Calle Teniente Llorca, 18|03009|||||4
+Guest House|pe||8|Calle Segura, 20|03004|||||4
+La Casa De La Luz|pe||8|Avenida De Jijona, 66|03012|||||4
+RAMBLA 24 by HOLIHOME|h||8|Avenida Rambla Méndez Núñez, 24|03002|||||4
+Rooms & Go|pe||8|Calle Padre Mariana, 5, Enlo Iz|03004|||||4
+Sweet San Francisco|pe||8|Calle San Francisco, 42|03001|||||4
+Bahia Suites|pe||7|Avenida Juan Bautista Lafora, 8, En Izd|03002|||||4
+Bergez|pe||7|Calle Doctor Bergez, 28|03012|||||4
+Centrum|pe||7|Calle Alcala Galiano, 8|03012||6ah|2ot||4
+Koalarooms Alicante|pe||7|Calle Calderón De La Barca, 34 - Entlo|03004|||||4
+La Lambra Azul|pe||7|Calle Rafael Asin, 14 B|03010|||||4
+Los Angeles|pe||7|Calle Cerda, 100|03009|||||4
+Masin|h|1|7|Calle D'en Mig .- Isla De Tabarca, 22|03138|||||4
+Nuevo Masin|pe||7|Calle Virgen Del Carmen (isla De Tabarca), 19|03138|||||4
+Old Center Inn|pe||7|Plaza Ayuntamiento, 3-1º|03002|||||4
+Old Town Alicante|pe||7|Calle Pintor Cabrera, 15 - 1ºizq|03003|||||4
+Urban Rooms Alicante|pe||7|Calle Manuel Anton, 6|03004|||||4
+Barco|pe||6|Calle General Gutierrez Mellado, 6, Loc 1|03005|||||4
+Churruca 11|pe||6|Calle Churruca, 11-entlo.a|03003|||||4
+Gran Notch|h||6|Calle Doctor Bergez, 21|03012|||||4
+Heaven Sea By Inga|pe||6|Calle Ab El Hamet, 7 - 1º C|03003|||||4
+Hostal Vil5|h||6|Calle Villavieja, 5|03002|||||4
+Islatalisman|pe||6|Calle Pascual Ros Aguilar, 14, Isla De Tabarca|03138|||||4
+Loliqui Ada 59|pe||6|Calle Alférez Díaz Sanchis, 59|03009|||||4
+Nueva Tabarca|h|1|6|Calle D'en Mig (isla De Tabarca), 8|03138||29j3|3ion||4
+Old Town La Estacion|pe||6|Avenida La Estación Entresuelo Izquierda, 25|03003|||||4
+Popeye|pe||6|Calle Reyes Católicos, 16|03003|||||4
+Utopia|pe||6|Calle Trafalgar, 33|03004|||||4
+Yes! Rooms|pe||6|Calle San Fernando, 48, 3º|03002|||||4
+Alc Homes|pe||5|Camino De Ronda, 1-bj-dcha.|03005|||||4
+Alcoy 30|pe||5|Avenida Alcoy, 30|03010|||||4
+Baelia Experience Hotel Boutique|ap|1|5|Calle Trafalgar, 48-50-52|03004|||||4
+Boutique Centro|h||5|Calle Arquitecto Morell, 10-e1-1ºc|03003|||||4
+Casa M&j|pe||5|Calle Pintor Velázquez, 18, 3º D|03004|||||4
+Casa Mila Sv 19-2|pe||5|Calle San Vicente, 19-2ºizq.|03004|||||4
+Casa Samara|pe||5|Calle Jazmín, 4|03012|||||4
+Centric Rooms Mercado|pe||5|Calle Pintor Velazquez, 11-es1,2dr|03004|||||4
+Dorinda Rooms|pe||5|Calle Miguel Soler, 10 Piso 2º|03002|||||4
+Gagik|pe||5|Avenida Maisonave, 13|03003|||||4
+Hola Pension Alicante|pe||5|Calle General Primo De Rivera, 10-2ºa|03002|||||4
+Hospital|h||5|Calle Aaiun, 19 Esc A|03010|||||4
+Koala Rooms Mercado|pe||5|Calle Manuel Antón, 10|03004|||||4
+La Parada|pe||5|Calle Orense, 5, Entrs 1|03003|||||4
+La Rogeta|pe||5|Plaza Gran 21 De Isla De Tabarca, 21|03601|||||4
+Marevita|ah||5||||2azx|3inj|o
+Nebula Rooms Ag|pe||5|Calle Alcalá Galiano, 102-bajo A|03012|||||4
+Olozaga|h||5|Calle Olozaga, 8|03012|||||4
+Sandra Rooms|pe||5|Avenida Albufereta, 96 (78-a)|03016||16l|a8u||4
+B&b Plaza De Toros|pe||4|Calle Olozaga, 2|03012||1yjd|2ij9||4
+Ca De Mar Rambla Rooms|pe||4|Calle San Vicente, 19 - 8ºd|03004|||||4
+Casa Mila Sv 19|pe||4|Calle San Vicente, 19-6ºd|03004|||||4
+Central Market Accommodation|pe||4|Calle Manuel Antón, 17, 2a|03004|||||4
+Cerda 112|pe||4|Calle Cerdá, 112|03009|||||4
+Collection B&b|pe||4|Calle Calderón De La Barca, 35, 1|03004|||||4
+Costablanca Rooms|pe||4|Avenida Salamanca, 4|03003|||||4
+Deshoras Rooms|pe||4|Avenida Conde Lumiares, 34|03010|||||4
+Donatella Guesthouse|pe||4|Calle San Vicente, 19-4ºd|03004|||||4
+El Cuatro|pe||4|Calle Berenguer De Marquina, Entresuelo Izquierda, 22|03004|||||4
+Emmi Guesthouse|pe||4|Calle Manuel Anton, 17, 1b|03004|||||4
+Gardela Rooms|pe||4|Plaza Musico Oscar Tordera Iñesta, 2, 2º Dcha|03004|||||4
+Hani|pe||4|Calle Padre Mariana, 5,entlo.dc|03004|||||4
+La Trancada|h|1|4|Calle Motxo (tabarca) - Apartado De Correos 3277 (elche), 12|03138|||||4
+Museo|pe||4|Calle Alcalá, 25|03005|||||4
+Rambla Alicante|pe||4|Avenida Rambla Méndez Núñez, 48-1ºb|03002|||||4
+Rooms Alicante|pe||4|Calle Pablo Iglesias, 42 Ent|03004|||||4
+San Blas|pe||4|Avenida Avda.soto Ameno, 48|03005|||||4
+Susita|pe||4|Calle Alcala Galiano, 39|03012|||||4
+Ventura Luxury|pe||4|Calle San Fernando, 10-2ºdcha.|03002|||||4
+White Coast Suites|pe||4|Plaza Ajuntament, 2, 4º 2|03002|||||4
+Bmediterranean Santa Barbara Castle|pe||3|Calle Nueva Alta, 14|03004|||||4
+Brava|pe||3|Calle Nueva Baja, 38, 1º|03004|||||4
+Casa Mila|pe||3|Calle Juan De Herrera, 10|03004|||||4
+El Dorado|pe||3|Calle Calderón De La Barca, 24-entlo.|03004|||||4
+La Cueva Encantada|pe||3|Calle San Carlos, 108 Bajo|03013|||||4
+Nebula Rooms|pe||3|Calle García Gutiérrez, 33 Bj Cent|03013|||||4
+No-ma|pe||3|Calle Javier Carratala, 11|03010|||||4
+Salamanca 34|pe||3|Avenida Salamanca, 34 Entr Iz|03005|||||4
+Start Home|pe||3|Calle Gral. Primo De Rivera, 10-esc.1, Entlo.izq.|03002|||||4
+Alberola Romero|pe||2|Calle Alberola Romero, 4-2ºd|03002|||||4
+Alifornia|pe||2|Calle Capitán Rueda, 13|03009|||||4
+B&b Calderon 41|pe||2|Calle Calderon De La Barca, 41-1ºc|03004|||||4
+Canales|pe||2|Calle Ingeniero Canales, 29, Ba-dc|03013|||||4
+Casa Liam|pe||2|Calle Tucuman, 6|03005|||||4
+Albergue Juvenil de la Florida|ah||||||2awk|3ig6|o
+Albergue de transeuntes "Nazaret"|ah||||||2b0j|3ijq|o
+Apartamentos Concorde|h||||||2b3x|3j7j|o
+Calas de Alicante|h|3|||||2b09|3j2s|o
+Chameleon|h|||Carrer del Pintor Gisbert 46|||2axk|3ikd|o
+Colina Blanca|h||||||3pv|1dc|o
+Costa Adeje Garden|h|1|||||3pp|1cz|o
+El Palmeral de Madaria|h||||||2b46|3iud|o
+Holiday Inn Alicante|h||||||2b26|3j6m|o
+Hostal Les Monges Palace|ah|||Carrer de Sant Agustí 4|03002||2awz|3iop|o
+Hostal Numero Trece - Alicante|ah|||Carrer del Mestre Caballero 13|03004||2ayq|3imz|o
+Hostal Residencia Campoy|ah||||||2axw|3in7|o
+Hostal Santa Ana|mh||||||2avq|3imz|o
+Hostel Dos Estaciones|ah|||Avinguda d'Eusebio Sempere 2|||2av2|3im6|o
+Hotel Alicante Gran Sol|h|4|||||2awf|3io8|o
+Hotel Castilla|h|3|||||2b4h|3j7t|o
+Hotel Goya|h|||Carrer del Mestre Bretón 19|||2axv|3ilv|o
+Hotel HUSA Golf|h|5|||||2b51|3j5d|o
+Hotel Port Alicante|h|||Avinguda de Catalunya 20|||2b2a|3j6i|o
+Kn Panoramica Aparthotel|h||||||3r2|1dx|o
+NH Cristal|h|3|||||2axc|3inp|o
+Nh|h|4|||||2aud|3ihl|o
+Paradise Court Aparthotel - Regency Resorts|ap||||||3q3|1d4|o
+Pensión Milán|mh||||||2awk|3iop|o
+The Market Hostel Alicante|ah||||||2axs|3inw|o
+Vad Hostel|ah|||Carrer del General Pintos 1|03010||2azt|3in3|o
+Ventura Premium|mh||||||2awj|3ion|o
+desconocido|h||||||2awy|3il5|o
+La Milagrosa|ap|2|34|Calle Villavieja, 8|03002||||m|4
+L¿alcor|ap|1|22|Calle Marco Oliver, 11|03009||||m|4
+Limehome Alicante Avenida Jijona|ap|1|20|Avenida Jijona, 12|03012||||m|4
+Odyssey Rooms Alicante|ap|4|15|Calle Gravina, 9|03002||||m|4
+Dozzze Julieta|ap|1|14|Calle Astrónomo Comas Sola, 2 Local1|03007||||m|4
+Suites Bogota|ap|1|12|Calle General Pintos, 18, Pb P01|03010||||m|4
+Dozzze Romeo|ap|1|10|Calle Almoradí, 18-lc.2|03010||||m|4
+Jome Stays|ap|2|9|Calle Maestro Gaztambide, 5|03004||||m|4
+Tq 10 Alicante|ap|1|9|Calle Torres Quevedo, 10|03013||||m|4
+Apartamentos Navas|ap|2|5|Calle Navas, 42|03001||||m|4
+Happy Life|ap|1|5|Calle Trafalgar, 57|03004||||m|4
+Golondrinas De Alicante|ap|2|4|Calle Carmen Tato, 15|03005||||m|4
+Appartement touristique (nom non renseigné)|ap||||||3sd|1e5|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Carrer del General Primo de Rivera 10|||2axf|3inv|mo
+CH Apartamentos|ap||||||29j3|3ioq|mo
+Chalet (nom non renseigné)|ch||||||2b18|3ipn|mo
+Haciendas|ap|||Avenida Europa 31|||3pp|1cl|mo
+Hôtel (nom non renseigné)|h||||||2awa|3iio|mo
+Hôtel (nom non renseigné)|h|3|||||2aup|3ij7|mo
+Hôtel (nom non renseigné)|h||||||2b46|3iud|mo
+Loft Alicante Barrio 1|ap|||Carrer d'Álvarez 12|03002||2axa|3io7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avinguda de l'Albufereta 73|||2b2d|3ixr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2b4n|3in3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2awa|3iio|mo
+Riviera Resort|ap||||||3py|1d1|mo
+Umihouse|ap|||Carrer del Pintor Murillo 22|||2ayn|3imu|mo
+oasis de san eugenio|ap|||Avenida Europa|||3pv|1ce|mo

@@ -1,0 +1,3 @@
+@es_reillo|39.8|-2.0|es|Reíllo
+Hostal Cabañas|h|2|10||||st|1hp|o
+Appartement touristique (nom non renseigné)|ap|||Calle Cooperativa 21|16390||sz|10i|mo

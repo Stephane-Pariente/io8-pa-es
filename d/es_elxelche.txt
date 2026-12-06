@@ -1,0 +1,31 @@
+@es_elxelche|38.1|-0.8|es|Elx/elche
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ibis Elche|h|3|96|Calle Barchell, 5|03203|||||4
+Port Elche|h|4|87|Calle Miguel Servet, 25|03203||1i3|1dt||4
+Huerto Del Cura|h|4|83|Calle Porta De La Morera, 14|03203||19g|tx||4
+Yit Ciudad De Elche|h|3|77|Calle Petrer, 37|03206|||||4
+Hampton By Hilton Alicante Airport|h|3|72|Avenida Cartagena, 59|03195||1cs|20h||4
+Areca|h|4|71|Calle Del Limón, 2|03320|||||4
+Port Jardín Milenio|h|4|70|Calle Curtidores, 17|03203|||||4
+Elche Centro Affiliated By Melia|h|3|69|Avenida Juan Carlos I, 5-7|03203|||||4
+B&b Hotel Elche|h|3|63|Calle Almansa, 62|03206|||||4
+Ag Hotel Express Elche|h|2|48|Autovía A-70, Km. 25|03320||1ma|1ht||4
+Meseguer|h|2|46|Avenida Cartagena, 4|03195|||||4
+Madruga|h|2|28|Plaza Jardin De Aspe, 5|03205|||||4
+El Altet|h|2|27|Avenida Dama De Elche, 8|03195||1bu|20k||4
+Bennington|h|1|26|Avenida De La Alegria, 188|03194|||||4
+Maruja|h|1|21|La Marina Polígono 0, (playa Del Pinet), 105|03194|||||4
+Pensimar|h|2|21|Calle Juan Gosálbez López, 7|03195||1br|20m||4
+Doña Isabel|h|1|20|Avenida Illice, 95|03320|||||4
+La Marina De Elche|h|2|20|Avenida De La Alegría, 30|03194|||||4
+La Posada|h|2|19|Avenida Illice, 42|03320|||||4
+Dura|h|1|17|Avenida Illice, 22|03320|||||4
+Hostal Maria|h||14|Calle Ramón Vicente Serrano, 2|03206|||||4
+Hort De Nal|h|4|9|Avenida Candalix, 27|03202|||||4
+Velarde|pe||8|Calle Velarde, 4|03203|||||4
+Finca Santa Bárbara|h||||||1hj|17w|o
+Granja escuela Lo Boligni|mh||||||236|1fb|o
+Novadesta Rentals|mh|||Avinguda de Noruega 162-1|03130||12i|22z|o
+Snoozy and fly|h|||Carrer Condestable Zaragoza 30|||1c4|211|o
+hotel Jardín Milenio|h||||||184|tt|o
+Hôtel (nom non renseigné)|h||||||1cj|1uj|mo

@@ -1,0 +1,10 @@
+@es_ariany|39.5|3.0|es|Ariany
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Ynaira|h|4|25|Carrer Major, 36. 07529 ARIANY, Mallorca|07529||15j|uy||5
+Es Convent d'Ariany|h|||Carrer Major 2|07529||156|uj|o
+Son Reixac Nou|h||||||128|z2|o
+s'Hort des Convent|h||||||17w|11j|o
+Finca Can Sal|ch||||||13m|10o|mo
+Finca Sa Marila|ap||||||14o|w3|mo
+Sa Rota|ch||||||16l|yf|mo
+Sa Rota|ch||||||1fd|xh|mo

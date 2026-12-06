@@ -1,0 +1,4 @@
+@es_gironella|0|0|es|Gironella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel l'Oreneta|h|2|12|Carretera dels Bassacs 60|08680|||||3
+1888|h||4|Avinguda Catalunya 14|08680|||||3

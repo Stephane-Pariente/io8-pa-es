@@ -1,0 +1,11 @@
+@es_cuevasdelalmanzora|37.1|-2.0|es|Cuevas Del Almanzora
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Playa Azul|h|2|22|C/ Baria, Nº 87|04618||15l|1rs||1
+La Parra|h|1|19|Cl. Atrales|04610|||||1
+El Lucero|h|1|18|Paraje Aljarilla Nº 22|04610|||||1
+Hostal Boutique Pozo del Esparto|h|2|16|Camino Pozo Del Esparto Nº S/n|04648|||||1
+Hostal Nuria|h|1|16|Calle Baria Nº 65|04616|||||1
+Cuatro Vientos|pe||15|Av Atrales, 21|04610|||||1
+El Perejil|h|1|14|Ctra. Nacional 332|04619||1g9|18n||1
+El Lucero I|pe||11|Paraje Aljarilla Nº 22|04610|||||1
+Cortijo Las Gachas|h||7|Carretera Las Gachas|04619||1wi|1lm|o

@@ -1,0 +1,5 @@
+@es_mediona|41.3|1.4|es|Mediona
+Natural Pool House - Can Verdaguer|mh||1|Carretera de Can Verdaguer 0|08773||1c1|1uh|o
+Cal Teixidor|mh||||||1do|1ml|o
+Casa Gran 1771|h||||||13n|1lu|o
+Villa Amalia|mh||||||1ba|zg|o

@@ -1,0 +1,7 @@
+@es_graus|0|0|es|Graus
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Lleida|h|1|27|Glorieta Joaquín Costa S/n|22430|||||7
+Palacio Del Obispo Graus|h|3|19|Plaza Coreche, 2|22430|||||7
+Peperillo|pe||12|C/ Joaquín Costa, 5|22430|||||7
+Casa Roque|h|1|10|Las Ventas De Santa Lucía|22430|||||7
+López|h||9|C/. Salamero, 2, 1º|22430|||||7

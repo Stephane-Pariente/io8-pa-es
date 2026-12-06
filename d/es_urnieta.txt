@@ -1,0 +1,11 @@
+@es_urnieta|0|0|es|Urnieta
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Babes|pe|||Idiazabal 6|20130|||||11
+Guria|pe|||Idiazabal 48|20130|||||11
+Hotel Mlc San Sebastián|h|1||Pol. Ind. Erratzu, 450|20130|||||11
+K10|h|4||Industrial Erratzu, 410|20130|||||11
+Ler Argi|h|2||Oztaran Auzoa 15|20130|||||11
+Oianume|pe|||Ergoyen Auzoa 18|20130|||||11
+Pake-leku|pe|||Ergoien, 6|20130|||||11
+Txoko Maitea|pe|||M. Yurramendi 22|20130|||||11
+Villa De Urnieta|pe|||Dendaldegi 4|20130|||||11

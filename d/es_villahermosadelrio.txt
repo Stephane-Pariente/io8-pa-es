@@ -1,0 +1,6 @@
+@es_villahermosadelrio|40.1|-0.6|es|Villahermosa Del Río
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Palomar, El|h|1|12|Calle Palomar, S/n|12124|||||4
+Ruta De Aragon|h|2|12|Partida Hospital Parcela 45, S/n|12124||s9|1e9||4
+Mas de Borrás|mh||||||uv|1jw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||15y|1w8|mo

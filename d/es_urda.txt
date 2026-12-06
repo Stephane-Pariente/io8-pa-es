@@ -1,0 +1,8 @@
+@es_urda|39.3|-3.9|es|Urda
+Pensión Esteban|mo||6||||vw|1e2|o
+Casa Rural Los Laureles I|ap|5|10|Camino de Tembleque|45480||wi|1ga|mo
+Casa Rural Los Laureles II|ap|4|8|Calle Angosta 13|45480||vm|1f6|mo
+La Casa del Médico Hostería Rural|ap||8|Calle Soledad 1|45480||v3|1fc|mo
+Casa Rural El Patas|ap|||Calle Las Navas de Tolosa|45480||sy|1d8|mo
+Casa Rural La Almazara|ap|||Calle Las Navas de Tolosa|45480||sv|1d7|mo
+Casa Rural La Calderina|ap|||Calle Barrionuevo 34|45480||vj|1fs|mo

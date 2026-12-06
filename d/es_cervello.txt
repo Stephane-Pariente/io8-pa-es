@@ -1,0 +1,3 @@
+@es_cervello|0|0|es|Cervelló
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Golf Can Rafel|h|4|25|Carretera de Can Rafael s/n|08758|||||3

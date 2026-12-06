@@ -1,0 +1,6 @@
+@es_cullar|0|0|es|Cullar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Venta Del Peral|h|1|20|Aldea Venta Del Peral Nº 51|18850|||||1
+Montecarlo|h|1|11|Avenida Andalucia Nº 15|18850|||||1
+Luna Mar|h|1|8|Nueva Apertura, S/n, Perpendicular Juan Perez Arcas|18850|||||1
+Venta Quemada|pe||5|A-92 Norte, Km. 369|18850|||||1

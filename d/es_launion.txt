@@ -1,0 +1,9 @@
+@es_launion|36.8|-3.5|es|La Unión
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Casa Ana|mh|||Calle la Artesa 5|||zz|1g2|o
+Casa Violeta|mh||||||11d|1gq|o
+Encarna Vargas|pe|||Calle Tetuán, 31 Esquina C/ Bailén|30360|||||14
+Portmán|h|||Calle VICTOR BELTRÍ ROQUETAS|30364|||||12
+Sierra Mar|h|||Real|30360||106|1fy||12
+Casa Rural Los Olivillos|ch||||||10d|1f6|mo

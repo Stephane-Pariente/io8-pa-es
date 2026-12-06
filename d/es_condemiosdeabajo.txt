@@ -1,0 +1,3 @@
+@es_condemiosdeabajo|41.1|-3.3|es|Condemios de Abajo
+El Mensario - Bar, Restaurante y Hotel|h|||Calle Fuente|||1ax|16v|o
+Casa de los Gatos|ap||2|Calle de la Fuente 11|19275||x3|1ho|mo

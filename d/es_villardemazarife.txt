@@ -1,0 +1,4 @@
+@es_villardemazarife|42.3|-5.9|es|Villar de Mazarife
+Albergue Casa de Jesus|ah||12|Calle Corujo 11|24392||1f2|1cc|o
+Albergue San Antonio de Padua|ah|||Calle León 33|24392||1fb|1cd|o
+Albergue Tío Pepe|ah|||Calle el Teso de la Iglesia 2|24392||1ev|1c6|o

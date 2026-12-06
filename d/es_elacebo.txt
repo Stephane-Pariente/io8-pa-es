@@ -1,0 +1,6 @@
+@es_elacebo|42.3|-6.6|es|El Acebo
+Albergue La Taberna de Jose|ah||2|Camino Real 19|24413||1j7|13n|o
+Albergue La Casa del Peregrino|ah|||Cam. Real 67-69|||1ju|12v|o
+Albergue Mesón El Acebo|ah|||Camino Real 16|24413||1ja|13o|o
+Albergue Parroquial Apóstol Santiago|ah|||Plaza de la Iglesia|24413||1jb|13f|o
+Albergue de la Junta Vecinal de El Acebo|ah|||Calle Real|24413||1ja|13n|o

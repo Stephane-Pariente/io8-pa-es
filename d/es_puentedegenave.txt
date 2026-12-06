@@ -1,0 +1,6 @@
+@es_puentedegenave|38.2|-3.1|es|Puente De Genave
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sierra De Segura|h|2|30|Avda. Andalucia, 146|23350||17p|2bx||1
+Apartamentos "Azahar"|mh||||||17q|2bp|o
+El Arroyo|h||||||wk|1j3|o
+Casa Rural Molino Anica|ch||||||16x|2bc|mo

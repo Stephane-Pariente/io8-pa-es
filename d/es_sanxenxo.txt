@@ -1,0 +1,50 @@
+@es_sanxenxo|42.2|-9.1|es|Sanxenxo
+Hotel Carlos I Salgar|h|4|130|Rúa de Vigo|36960||1k6|27j|o
+Hotel Inffinit Sanxenxo|h||25|Paseo de Silgar 15|36960||1jg|262|o
+Pazo Revel Hotel & Resort|h|2|20|Revel 15|36990||1ua|207|o
+Apartamento Mardevela|h||2|52|||1jf|2cd|o
+A Lanzada|h||||||1sw|1rt|o
+A Maquía|h||||||1nx|2sz|o
+Ancora|h|||Estrada Pontevedra-Sanxenxo (PO-308)|36966||1j5|2la|o
+Aparthotel Almar|h||||||1mm|1u0|o
+Bluesea Costa Norte|h|||Calle La Lanzada|36990||1ts|1sg|o
+Cabo Festiñanza|h|||Playa de Areas 1|36960||1ik|2i0|o
+Casa Checho|h||||||1d4|1ap|o
+Florida Mar|h|||Emilia Pardo Bazán 3|||1k6|2ax|o
+Gran Talaso Hotel Sanxenxo|h|4||Paseo de Silgar 3|||1jf|26p|o
+Hotel A Terraza|h|||Rúa do Progreso 65|36960||1ka|28u|o
+Hotel Arboleda|h||||||1p4|1rf|o
+Hotel Brisa do Mar|h|||Rua Diputación Provincial, Camiño de Baltar 2|36979||1jk|25c|o
+Hotel Con D’Arbón|h|2|||||1tt|1sc|o
+Hotel Faro Salazón|h|||Rúa do Sol 6|||1jk|29l|o
+Hotel Galaico|h||||||1n8|27d|o
+Hotel Gran Proa|h||||||1kf|2nm|o
+Hotel JR|h||||||1vx|23d|o
+Hotel Nuevo Vichona|h|3|||||1ql|24z|o
+Hotel Pinar|h||||||1sm|24k|o
+Hotel Pipo|h||||||1pb|1rc|o
+Hotel Piñeiro|h|||Lugar A Lanzada 104|36990||1sk|1s6|o
+Hotel Punta Vicaño|h|2|||||1jg|26k|o
+Hotel Ría Mar|h||||||1wd|256|o
+Julia|ah||||||1kl|2on|o
+Justo|h|3|||||1jo|298|o
+Mardevela Hotel|h|||Avenida de León 50|||1jg|2ca|o
+Marycielo|h||||||1jw|28r|o
+Minso|h||||||1je|29d|o
+Mirasol|h|1|||||1pg|1qx|o
+Nuevo Lanzada|h||||||1st|1rx|o
+O Son do Mar|h|||Rúa de Madrid 32|||1jt|2ab|o
+Pensión San Antón|mh||||||1pt|1se|o
+RD Hotel Apartamento|h|||Avenida da Toxa 95|36992||1mt|2r1|o
+Rotilio|h||||||1jc|29e|o
+Rías Baixas|h|||Rúa do Progreso 82|36960||1k9|290|o
+Stop|mh||||||1vp|22l|o
+hotel Turimar|h|||Vía do Salnés|||1qu|254|o
+Villa Ortigueira|ap||8|100|36990||1sa|1sl|mo
+Apartamentos Turísticos Casa Sandra|ap|||Soutullo 86|36990||1pw|1sb|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1d2|1ao|mo
+Hôtel (nom non renseigné)|h||||||1j4|2en|mo
+Hôtel (nom non renseigné)|h||||||1th|1s4|mo
+Hôtel (nom non renseigné)|h||||||1qv|258|mo
+Hôtel (nom non renseigné)|h||||||1cu|1a8|mo
+RozasVellas|ap||||||1n9|1tn|mo

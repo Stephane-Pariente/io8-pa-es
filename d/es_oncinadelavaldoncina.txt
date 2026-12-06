@@ -1,0 +1,4 @@
+@es_oncinadelavaldoncina|42.4|-5.8|es|Oncina de la Valdoncina
+Albergue La Casa del Camino|ah||1||||1bh|xv|o
+Albergue El Pajar de Oncina|ah|||Calle Arriba 4|||165|12e|o
+Domus Oncinae|h|||Calle Real|||163|12f|o

@@ -1,0 +1,3 @@
+@es_vallcebre|0|0|es|Vallcebre
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ca L'Agustinet-El Racó dels Àngels|h|3|9|Carretera B-400 KM 7,300|08699|||||3

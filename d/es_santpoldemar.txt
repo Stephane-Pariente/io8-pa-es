@@ -1,0 +1,7 @@
+@es_santpoldemar|41.4|2.4|es|Sant Pol de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gran Sol|h|3|44|Carretera Madrid-França KM 670|08395||1k5|1r4||3
+Pancheta|h||11|Carrer Abat Deàs 37|08395||1jn|1pc||3
+BB Sant Pol|h||6|Carrer de Santa Clara 5|08395|||||3
+B&B Sant Pol|h|||Carrer de Santa Clara 5|||1k4|1po|o
+Hotel Vella Nit|h||||||1g1|1ec|o

@@ -1,0 +1,7 @@
+@es_trabau|42.7|-6.8|es|Trabau
+Casa Rural "Quei Vitorino"|h||4||33812||203|16y|o
+Apartamentos Casa Martín|h||||||20q|1dj|o
+Casa Rural El Regueiro|mh||||||1je|uj|o
+Hotel La Pista|h||||||2ob|1f9|o
+Hotel Rural Tixileiro|h||||||1ze|120|o
+Apartamentos Casa Buela|ap||||||1y4|1fy|mo

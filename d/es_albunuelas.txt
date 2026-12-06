@@ -1,0 +1,3 @@
+@es_albunuelas|0|0|es|Albuñuelas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Granja-escuela Huerto Alegre|pe||12|Ctra. Almuñecar, Km. 27|18659|||||1

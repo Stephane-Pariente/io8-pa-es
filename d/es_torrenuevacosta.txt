@@ -1,0 +1,6 @@
+@es_torrenuevacosta|36.5|-3.6|es|Torrenueva Costa
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sacratif|h|2|45|Cr Carretera Nacional 340 Km 337|18720||1kc|va||1
+Puertas|pe||15|Cl Acera Del Mar 48|18720||1k8|v3||1
+Finca Cabrera|ch||||||1t1|107|mo
+La Casa del Faro|ch||||||1io|13p|mo

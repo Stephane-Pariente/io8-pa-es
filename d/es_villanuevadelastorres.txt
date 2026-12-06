@@ -1,0 +1,5 @@
+@es_villanuevadelastorres|37.3|-3.3|es|Villanueva De Las Torres
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Reina Isabel|h|2|47|Ctra. Gr-6101, Km. 16|18539||1m1|1hk||1
+Bike Cueva|ah|||Calle La Mina 90|||1cu|206|o
+Cuevas El Torriblanco|ch||||||1ev|20e|mo

@@ -1,0 +1,5 @@
+@es_fuensantademartos|37.4|-4.2|es|Fuensanta De Martos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Cafeteria "banderas"|h|1|7|Camino Encinar Esquina C/ Almeria, Bajo|23610||1wl|26v||1
+Albergue de peregrinos|ah||||||1fq|xd|o
+Pension Restaurante Hidalgo|h|||Calle Alcalde Fernando Tejero|||1g6|wl|o

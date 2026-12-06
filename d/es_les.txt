@@ -1,0 +1,9 @@
+@es_les|42.7|0.6|es|Les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Joan Canejan S.l.|h||13|Carrer SANT JAUME 27|25540|||||3
+Es Neres|h||12|Passatge Tuta 7|25540||u9|uw||3
+Ostau dera Nheu|h||10|Carrer Laurens 5|25540|||||3
+Aubèrja Matacabòs|ah||||||vb|ui|o
+Boya|h|||Carrer Banys 37|25540|||||3
+Europa|h|||Carrer Aran 8|25540||uo|ur||3
+Talabart|h|1||Carrer Banys 1|25540||ul|uw||3

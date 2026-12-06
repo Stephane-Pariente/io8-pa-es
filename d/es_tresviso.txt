@@ -1,0 +1,4 @@
+@es_tresviso|43.1|-4.8|es|Tresviso
+Albergue La Aldea|ah||||||13a|16l|o
+Taberna de Treviso|mh||||||17l|10q|o
+Apartamentos Rurales El Tío Pablo|ch||||||17t|10u|mo

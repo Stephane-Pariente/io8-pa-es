@@ -1,0 +1,4 @@
+@es_leliana|39.4|-0.7|es|L'eliana
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Iris|h|3|11|Calle Sanchis Bergon, 16|46183||175|1fn||4
+Casa de Amadeo|mh||||||wm|1ei|o

@@ -1,0 +1,5 @@
+@es_aes|43.1|-4.1|es|Aes
+Albergue del Pas|ah|||Barrio Quintana|39670||1fn|12x|o
+El Reposo de Aés - Guest House|h||||||1f6|12w|o
+Posada La Anjana|ah||||||1hp|13l|o
+Villa Arce Hotel|h|3|||||1eu|13g|o

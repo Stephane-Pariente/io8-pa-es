@@ -1,0 +1,3 @@
+@es_almendroel|0|0|es|Almendro, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Molinos Del Almendro|h|1|11|Ctra El Almendro-puebla De Guzman|21593|||||1

@@ -1,0 +1,4 @@
+@es_opadron|43.0|-7.2|es|O Padrón
+Albergue do Padrón|ah||6||27100||w8|xu|o
+Casa da Lembranza|mh||||||wk|xp|o
+Complejo Rural O Piñeiral|ah||||||ty|tc|o

@@ -1,0 +1,10 @@
+@es_ergoiena|42.7|-2.2|es|Ergoiena
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Edronekoa|h|||Beriainbidea 2|31829||1fm|1ei||10
+Etxeondo|mh||||||1db|1g9|o
+Iturrizar|mh||||||1ps|1ce|o
+Izar Ondo hotela|h||||||1ob|19f|o
+Martxoenea|mh||||||1pq|1jn|o
+Olatzea hotela|h||||||1mw|194|o
+Txikenekoa landetxea|mh||||||1cm|19q|o
+Etxeberri nekazal apartamentuak|ap||||||1px|1eb|mo

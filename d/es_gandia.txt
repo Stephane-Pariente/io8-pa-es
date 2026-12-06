@@ -1,0 +1,51 @@
+@es_gandia|38.8|-0.4|es|Gandia
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Gandia Palace|h|4|268|Calle Rioja, 41-43|46730||1l7|1sa||4
+Los Robles|h|3|240|Calle Formentera, 33|46730||1nc|1re||4
+Rh Bayren Hotel & Spa|h|4|225|Pasaje De Neptuno, 62|46730||1ks|1tq||4
+Senator Gandia Spa Hotel|h|4|200|Calle Atlantic, 79|46730|||||4
+Hotel Principal afiliado a Hoteles RH|h|4|180|Carrer del Clot de la Mota 38|46730||1jt|1tp|o
+Rh Arena|h|4|179|Calle Clot De La Mota, 38|46730|||||4
+Villa Luz|h|4|174|Calle Castilla La Mancha, 24|46730|||||4
+Safari|h|3|162|Calle Legazpi, 3|46730||1k6|1to||4
+Rh Bayren Parc|h|4|147|Calle Mallorca, 19|46730||1ko|1tl||4
+Porto|h|3|135|Calle Foies (grao), 5|46730|||||4
+Gandia Playa|h|3|126|Calle Devesa, 17|46730|||||4
+Rh Gijon|h|4|84|Calle Navegante, 5|46730||1ki|1tr||4
+Borgia|h|3|72|Calle Republica Argentina, 5|46700||19s|1n9||4
+Rh Riviera|h|3|72|Pasaje De Neptuno (playa), 28|46730||1ji|1ut||4
+San Luis|h|3|72|Pasaje Neptuno, 6|46730|||||4
+Biarritz|h|3|60|Calle Alcoi, 15|46730||1in|1ux||4
+Cibeles Playa|h|3|60|Calle Clot De La Mota, 9|46730||1io|1u9||4
+Don Pablo|h|3|60|Calle Devesa, 20|46730||1mf|1rr||4
+Mavi|h|2|60|Calle Legazpi (playa), 18|46730|||||4
+Tu&me Resort|h|3|52|Carretera Acequia Del Rei Km, 1|46730||1i7|1ql||4
+Albatros|h|3|45|Calle Clot De La Mota, 11|46730||1ir|1u7||4
+Indigo Gandia Beach|h|4|40|Paseo Neptuno, 79|46730|||||4
+Naranjos, Los|h|2|35|Avenida Del Grau, 67|46701|||||4
+Mengual|h|1|27|Plaza Mediterraneo, 4|46730|||||4
+Alberto|pe||18|Calle Doctor Fleming, 2|46700|||||4
+Duque Carlos|h|2|18|Calle Duque Carlos De Borja, 34-|46700|||||4
+Hugo Beach Hotel|h|2|17|Calle Cullera, 10|46730||1i1|1u3||4
+Clibomar|h|2|16|Calle Alcoy, 24|46730|||||4
+Ducal|h||11|Calle Goleta, 9|46730|||||4
+Fin De Semana|h|2|11|Calle Mare Nostrum, 45|46730|||||4
+Posada Del Mar Gandia|h|1|10|Calle Alcoy, 22|46730|||||4
+Ducal Ii|h|1|9|Calle Verge, 15|46730|||||4
+Golden Tower|pe||9|Calle Blauet, 23|46730|||||4
+Gandia Rooms|pe||5|Calle De L'ham, 3-a-6ª|46730||1m8|1ro||4
+La Gastrocasa|h|2|5|Calle La Fotja, 9|46730||1mz|1pd||4
+Hostal El Nido|ah|||Carrer d'Alcoi 22|||1iv|1v7|o
+Hotel Climbomar|h|2||Carrer d'Alcoi 24|||1iu|1v2|o
+Hotel Magic Villaluz|h|||Carrer de Castella La Manxa 24|||1mp|1rc|o
+Los Naranjos|h|||Avinguda del Grau 67|46700||1bt|1qg|o
+Tres Anclas|ap|3|437|Calle Valldigna, 11|46730||1oh|1q1|m|4
+Apartamentos Capricho I|ap|||Carrer d'Asturies|||1me|1ru|mo
+Apartamentos Espanur|ap|||Passeig Marítim de Neptú 66|||1l4|1ti|mo
+Apartamentos Marina|ap|||Carrer del Clot de la Mota 31|||1j0|1ua|mo
+Apartamentos Tokiomar|ap|||Carrer d'Asturies 6|||1mj|1rz|mo
+Apartamentos las Antillas|ap|||Carrer de Menorca 25|46730||1mj|1rq|mo
+Beach and port|ap||||||1i5|1ty|mo
+Chalet (nom non renseigné)|ch||||||153|1er|mo
+Gandia Home|ch||||||1nt|1pa|mo
+Hôtel (nom non renseigné)|h|4|||||1jq|1tq|mo

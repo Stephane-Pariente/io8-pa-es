@@ -1,0 +1,7 @@
+@es_villacarrillo|37.9|-3.3|es|Villacarrillo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Sierra Las Villas|h|3|38|Carretera Circunvalacion Nº 30|23300||1ot|1p6||1
+Casa rural Mirador de la Osera|h||||||16e|2cp|o
+Casa Rural Herrera|ch||||23315||1tb|x1|mo
+El Derramadero|ch||||||185|1tf|mo
+Esmeraldas vivienda rural|ch||||||11w|1lj|mo

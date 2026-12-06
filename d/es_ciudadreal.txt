@@ -1,0 +1,15 @@
+@es_ciudadreal|38.8|-4.2|es|Ciudad Real
+El Molino|h||||||1g4|27k|o
+Escudero|h||||||1ec|266|o
+Exe Doña Carlota|h|4||Ronda de Toledo 21|13005||1hz|24t|o
+Hotel Almanzor|h||||||1f6|21r|o
+Hotel Almanzor Ciudad Real|h||||||1f4|21r|o
+Hotel Casa Pepe Ciudad Real|h||||||1mz|2up|o
+Hotel Cumbria|h|4||Carretera de Toledo|13005||1j7|23r|o
+Hotel Santa Cecilia|h||||||1ej|23d|o
+Hotel Silken Alfonso X|h|4||Carlos Vazquez 8|||1fd|23o|o
+NH Ciudad Real|h||||||1eo|22i|o
+Pago del Vicario|h||||||1ve|1ds|o
+Finca Alarcos|ap||||||1au|19t|mo
+Hôtel (nom non renseigné)|h|2|||||1pt|3f3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ek|22a|mo

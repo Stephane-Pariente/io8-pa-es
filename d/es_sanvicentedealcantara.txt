@@ -1,0 +1,10 @@
+@es_sanvicentedealcantara|39.2|-7.4|es|San Vicente de Alcántara
+Albergue La Vega del Madroñal|ah||||||119|1v8|o
+Hotel Rural "Sierra de San Pedro"|h||||||214|3tj|o
+Hotel Rural Candelsa|h|||Avenida de Extremadura 21|06500||18k|214|o
+Hotel Rural Casa Cuartel|h|||Calle Colón 63|06500||18t|208|o
+Apartamentos Rurales la Macera|ap||||||15e|1dq|mo
+Casa Rural El Jiniebro|ch||||||vt|1cq|mo
+Casa rural Virgen de la Cabeza|ch||||||11c|1lx|mo
+Casas Rurales Marcelino|ap|||Camino Casas Nuevas 4|||xw|1bf|mo
+Chalet (nom non renseigné)|ch||||||25w|30v|mo

@@ -1,0 +1,49 @@
+@es_jaca|40.9|-3.8|es|Jaca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Gran Hotel|h|3|165|Paseo De La Constitución, 1|22700||cvq|p20||7
+Oroel|h|4|96|Avda. De Francia, 37|22700||cx8|p2y||7
+Hotel & Spa Real Jaca|h|4|76|C/ Membrilleras, 7|22700|||||7
+Reina Felicia - Spa|h|4|76|Paseo Camino De Santiago 16-20|22700|||||7
+Mur|h|2|66|C/ Santa Orosia, 1|22700||cw6|p2n||7
+Pradas|h|2|39|C/ Obispo, 12|22700||cvy|p2v||7
+Conde Aznar|h|3|34|Pº De La Constitución, 3|22700||cvt|p1u||7
+Plaza Mayor|h|2|34|C/ Mayor, 41|22700||cvo|p38||7
+Ciudad De Jaca|h|1|32|C/. Siete De Febrero,8-esq.san|22700|||||7
+A Boira|h|2|30|Valle De Ansó, 3|22700|||||7
+Hotel Las Nieves|h|1|28||||cwu|p2w|o
+Alda Jolio Jaca|h|2|27|C/ Carmen, 23|22700|||||7
+Skipass Hostal|h||26|C/ Mayor, 57|22700|||||7
+Jaqués|h|2|24|C/ Unión Jaquesa, 4|22700||cvq|p2m||7
+Paris|h||19|Plaza San Pedro, 5, 1º Dcha.|22700||cw6|p2r||7
+A Nieu|h|1|18|Avda. Zaragoza, 22|22700||cwt|p3p||7
+Boutique Las Nieves|pe||18|Avda. De Francia, 13|22700|||||7
+Hotel El Acebo|h|2|17|Calle de Echegaray 11|22700||cvx|p2y|o
+Hotel-restaurante El Acebo|h|2|17|C/ Echegaray, 11|22700||1fs|1d4||7
+Charlé|h|2|12|Ctra.nac. 330, Km. 346|22700||d3v|p4g||7
+Pura Vida Pirineos|h|1|11|C/. Pico Collarada, 59|||cxx|p2l||7
+Habital Suites|h||9|Avda. Regimiento De Galicia, 2|||cv1|p1r||7
+La Victoria|pe||9|Avda. Ntra.señora De La Victor|22700|||||7
+Pension Casa Campanilla Jaca|pe||9|C/ 7 De Febrero De 1883, 15|22700|||||7
+Villa Iacca|h||7|C/. Voto De San Indalecio, 40|22700|||||7
+Alba|pe||6|C/ Calzada De Las Monjas,3, P2|22700|||||7
+Hostal Rural La Casa de Arco|mh||5|Calle del Arco 3|22700||cw1|p3a|o
+La Maison De L'arc|h||4|C/ San Nicolás, 4|22700|||||7
+El Bulin|ah||2|Calle Blanco|||190|1z7|o
+Casa Rural Rajalhondo|ah||1|Calle Blanco 36|||190|1z8|o
+Alaska|ah||||||14n|1ey|o
+Albergue Juvenil Escuelas Pias|ah||||||cup|p1t|o
+Albergue Mamré|ah|||Calle del Arco 1|22700||cvy|p38|o
+Albergue de Peregrinos del Camino de Santiago|ah|||Calle del Conde Aznar 7|22700||cvo|p3i|o
+Apartahotel & Spa Jacetania|h|3||Dr Marañon, 5|22700||cz1|p71||7
+Casa del Baile|mh||||||14z|1oj|o
+Centro de Transeúntes Cáritas|ah|||Calle Ramiro I 4|22700||cvh|p2q|o
+El Bulín de Horcajuelo|ah|||36|||18y|1z7|o
+Eurostars Reina Felicia|h|4||Paseo Camino de Santiago 16-20|22700||cu9|oyw|o
+Hotel Alda Jolio|h|2||Calle del Carmen 23|22700||cve|p2l|o
+Hotel Cuidad de Jaca|h|1||Calle de Sancho Ramírez 13,15|22700||cvh|p35|o
+Inkigo|h|2|||||cvm|p3f|o
+Los Cerezos|h||||||1in|1l4|o
+Posada el Bulin|h||||||18x|1z2|o
+Turismo Rural Los Cerezos|mh||||||d3a|p4c|o
+Altur 5|ap||||||cvm|p27|mo
+Apartamentos Cambras|ap|||Calle de las Cambras 10|22700||cva|p31|mo

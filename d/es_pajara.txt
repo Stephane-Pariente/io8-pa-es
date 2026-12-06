@@ -1,0 +1,76 @@
+@es_pajara|27.9|-16.9|es|Pájara
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Tui Magic Life Fuerteventura|h|4|689|Avda. De Los Pueblos|35626||1ao|jzl||2
+Fuerteventura Princess|h|4|669|Gran Canaria, Nº 13|35626||1bb|k02||2
+Occidental Jandia Playa|h|4|649|Sancho Panza, S/N Barranco De Vinamar|35626||175|jv3||2
+Sbh Maxorata Resort|h|4|601|C/ Biocho, 4; Solana Matorral|35626||16e|jum||2
+Paradisus/Innside Fuerteventura By Melia|h|5|573|Lg. Playa La Barca , S/N|35626|||||2
+Jandía Princess|h|4|512|C/ Gran Canaria, 11|35626|||||2
+Occidental Jandía Mar|h|4|483|Barranco De Vinamar, C/ Sancho Panza, S/N|35626|||||2
+Iberostar Palace Fuerteventura|h|5|437|Urb. Las Gaviotas, C/ Pasaje Playas, 1|35626|||||2
+C.V. Robinson Club Esquinzo Playa|h|3|436|Urb. Esquinzo (Bco. El Esquinzo),|35626|||||2
+Paradisus by Meliá Fuerteventura|h|5|418|Playa Barca|35627||1tv|khh|o
+Sbh Costa Calma Palace|h|4|417|Avenida Jahn Reisen , S/N|35627||20e|kmg||2
+R2 Rio Calma Spa & Conference|h|4|416|Urbanizacion El Granillo, Parcela 6,|35627|||||2
+Sbh Monica Beach Resort|h|4|409|Jahn Reisen, S/N|35627||212|kn1||2
+Sbh Costa Calma Beach|h|4|392|Avenida De Las Palmeras, S/N|35627||227|kp2||2
+R2 Pajara Beach Spa & All Inclusive|h|4|387|C/ Punta Del Roquito, 9|35627|||||2
+Esquinzo Beach|h|4|385|C/ Gran Canaria, 8|35626||1ce|jzx||2
+Iberostar Playa Gaviotas|h|4|375|Urb. Las Gaviotas, C/ Pasaje Playas, 2|35626||17j|jwu||2
+Robinson Club Jandia Playa|h|4|373|Avda. Del Saladar, 6|35626|||||2
+Aldiana Fuerteventura|h|4|361|Melindraga, Nº 2|35626|||||2
+H10 Tindaya|h|4|354|C/ Punta Del Roquito, S/N|35627||1y6|kll||2
+Royal Palm Resort & Spa|h|4|334|De Los Pueblos, S/N|35626|||||2
+H10 Playa Esmeralda|h|4|333|C/ Punta Del Roquito, 2|35627||1x6|kk8||2
+Sbh Club Paraiso Playa|h|4|317|Parcela H-1, S/N|35626||1ec|k3p||2
+Sbh Fuerteventura Playa|h|4|304|Urb. Cañada Del Rio, Parc. S1-1, Pol. C1,|35627||225|koa||2
+Sol Fuerteventura Jandia|h|4|295|C/ Bentejui|_U|||||2
+Sbh Taro Beach|h|4|293|Urb. Cañada Del Río, Avda. Ltu, S/N|35627||21c|kno||2
+R2 Buganvila|h|4|254|C/ Las Afortunadas, 2|35626|||||2
+Club Barlovento|h|3|252|Barranco De Las Damas, Nº 2|35627|||||2
+Riu Palace Calypso|h|4|248|C/ Acantilado, S/N|35625|||||2
+Alua Village Fuerteventura|h|4|244|C/ Gran Canaria, 1|35626|||||2
+Ifa Altamarena|h|4|238|Avda. Del Saladar, 28|35625|||||2
+Livvo Jandia Golf|h|4|238|C/ La Mancha, P-8, S.U.P. Playa Del Jable|35626|||||2
+Drago Park|h|4|235|C/ Punta Pesebre, 5|35627||240|knm||2
+Faro Jandia Fuerteventura|h|4|214|Avda. Del Saladar, 17|35626|||||2
+Iberostar Waves Gaviotas Park|h|4|206|Urb. Las Gaviotas, C/ Pasaje Playas, 3|35626||17v|jwp||2
+Kn Matas Blancas|h|4|202|C/ Punta Pesebre, 6-8|35627||241|ko2||2
+Riu Palace Jandia|h|4|201|Urb. Solana Matorral, Parc. 9-A1, 9-A2 Y 10-15,|35625||15e|jpk||2
+Sbh Crystal Beach Hotel & Suites|h|4|170|Avda. Ltu, 3|35627||21c|kng||2
+Royal Suite|h|3|166|Valle De Los Escobones, 1|35627||23d|knh||2
+Sbh Nautilus Beach|h|4|160|Agustín Millares, Nº 2|35627|||||2
+Fergus Cactus Garden|h|4|150|Las Afortunadas, Nº 1|35626||15l|jrg||2
+Golden Beach|h|4|135|Avenida Jahn Reisen, S/N|35627|||||2
+Blue Sea Jandia Luz|h|3|114|Avda. El Saladar|_U|||||2
+Hotel Bakour Fuerteventura La Pared|h|3|103|Del Istmo, Nº 6|35627||2f5|koo||2
+Taimar|h|4|101|C/ Valle De Los Mosquitos|_U||23j|knv||2
+Esmeralda Maris|h|4|82|Punta Del Roquito, Nº 1|35627||1x8|kk3||2
+Marina Playa|h|3|63|C/ Valkiria-Urb. Marabu, P.P. Esquinzo, Pa -7,7,|35626|||||2
+Xq El Palacete|h|4|54|C/ El Acantilado, S/N|35625||15k|job||2
+Risco Del Gato|h|2|51|C/ Sicasumbre, 2|35627|||||2
+001 Higos Beach|h|3|46|C/ Baja De Los Erizos|35627|||||2
+Villamar|h|3|28|De Jandia, Nº 11|35625||1ci|1ac||2
+Solyventura|h|3|25|Escocia,|35627|||||2
+Calm Beach|h|3|23|C/ Punta De Los Molinillos|_U|||||2
+Altavista|h|1|12|Abubilla, Nº 8|35625|||||2
+Maxorata|pe|1|8|Maxorata, 31|35625|||||2
+La Colina|h|4|4|Mafasca, 18|35625|||||2
+Alameda de Jandia|h||||||15l|jqu|o
+Apartamentos Palm Garden|h||||||15h|jre|o
+Casa de Pablo|h||||||23e|kob|o
+Club Jandia Princess|h||||||1bw|k0q|o
+Hôtel rural Huerta Viejo|h||||||2wh|ljp|o
+Jandia Mar|h|4|||||17n|juu|o
+Nautilus Beach|h||||||229|kpc|o
+R2 Maryvent Beach Apartment|h||||||1zv|kmf|o
+R2 Pájara Beach|h||||||1xj|kku|o
+Solymarcalma|h||||||21j|km0|o
+Sotavento Beach Club|h|4||Avenida Jahn Reisen 3|||21p|knp|o
+Sunrise Beach Hotel|h||||||20t|kmd|o
+ZEL Fuerteventura|h|||Playa Barca|35627||1to|kh2|o
+Bungalos y Aptos Solymar Jasmin|ch||||||206|kln|mo
+Fuerte Village|ap||||||1xj|kkh|mo
+Green Oasis|ap||||||216|klh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ti|lgn|mo
+Rio Sol|ch||||||22o|kna|mo

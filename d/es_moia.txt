@@ -1,0 +1,5 @@
+@es_moia|41.7|1.9|es|Moià
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Montví de Baix|h||12|Carretera Estany KM 2|08180|||||3
+Casa de Colònies Mas Saiol|ch|||Carrer de Mossèn Passerissa|08180||tp|1ii|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12g|1if|mo

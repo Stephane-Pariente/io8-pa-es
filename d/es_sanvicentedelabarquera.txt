@@ -1,0 +1,10 @@
+@es_sanvicentedelabarquera|43.2|-4.6|es|San Vicente de la Barquera
+Sanvi surf hostel|ah||3||||1h5|1jv|o
+Boga-Boga|h|2|||||1fa|1jn|o
+Faro de San Vicente|h|3||Calle de Fuente Nueva 1|39540||1g4|1jn|o
+Hotel Azul de Galimar|h|||Camino Alto de Santiago 11|39540||1e5|1j7|o
+Luzón|h|2|||||1f1|1jp|o
+Pensión Arenal|mh|2||Calle Arenal 17|39540||1er|1jr|o
+Playa de Meròn|h||||||1ga|1nt|o
+El Somante|ch||||||1hw|1io|mo
+Hôtel (nom non renseigné)|h|1|||||1ep|1jx|mo

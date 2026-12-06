@@ -1,0 +1,110 @@
+@es_zaragoza|37.6|-2.1|es|Zaragoza
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Exe Boston|h|4|313|Cº De Las Torres, 28|50008|||||7
+Eurostars Zaragoza|h|4|256|Miquel Roca I Junyent, 5|50011||vbq|95q||7
+Palafox|h|5|179|C/ Casa Jimenez, S/n|50004||v96|9dd||7
+Reina Petronila|h|5|179|Alcalde R. Sainz De Varandam 2|50009||v5y|96y||7
+Diagonal Plaza|h|4|176|Avda. Diagonal Plaza, 30|50197||v6y|8jk||7
+Eurostars Rey Fernando|h|4|176|Bari, 27 Pla-za Parc. Ec-1|50197|||||7
+Hiberus|h|4|176|Pso. De Los Puentes, 2|50018||ve2|975||7
+Tryp Zaragoza|h|4|162|Avenida Francia, 4|50003|||||7
+Zenit Don Yo|h|4|146|C/ Bruil, 4-6|50001||v8l|9dv||7
+Nh Collection Gran Hotel|h|4|133|Joaquin Costa, 5|50003||v8q|9eh||7
+Nh Ciudad De Zaragoza|h|4|124|Avda.cesar Augusto, 125|50003||vb4|9ea||7
+Alfonso|h|4|120|Coso, 15-17-19|50003||v9x|9e9||7
+Reino De Aragon|h|4|117|C/ Coso, 80|50003||v9d|9f8||7
+Yit Ciudad De Zaragoza|h|3|116|Cº De Los Molinos, 42|50015||vgk|9i6||7
+Cogullada|h|2|109|Albert Einstein, 3|50014||veq|9jz||7
+Innside Zaragoza|h|4|102|Avda. Cesar Augusto, 13|5004|||||7
+B&b Zaragoza Plaza Mozart|h||95|Avda. De La Jota, 2|50014|||||7
+Vincci Zaragoza Zentro|h|4|93|Coso, 86|50001||v99|9fd||7
+Sercotel Plaza Feria|h|4|92|Avda Diagonal Plaza 11|50197|||||7
+Zaragoza Royal|h|3|92|C/ Arzobispo Domenech, 4|50006||v7t|9cp||7
+B&b Zaragoza Centro|h|2|90|C/ Sobrarbe, 2 Esq Avda Catalu|50015||vbe|9gi||7
+Ilunion Romareda|h|4|90|Asin Y Palacios, 11|50009||v5h|986||7
+Exe Zaragoza Wtc|h|3|88|Avda. Maria Zambrano, 31|50018||ve3|9cn||7
+Hesperia Zaragoza Centro|h|3|86|Conde De Aranda, 46|50003||vaf|9cs||7
+Goya|h|4|79|Cinco De Marzo, 5|50004||v9g|9e6||7
+B & B Hotel Zaragoza Los Enlaces Estacion|h|4|76|Pilar Miro, 1|50011|||||7
+Avenida|h|3|75|Avda. Cesar Augusto, 55|50004|||||7
+Paris Centro|h|2|72|San Pablo, 19|50003||vaj|9dj||7
+Oriente|h|3|70|Coso, 11-13|50003|||||7
+Plaza Delicias|h|3|70|C/. Los Fayos, Nº. 11|50017|||||7
+El Cisne|h|3|69|Ctra. Madrid-barcelona, Km.309|50012||wax|13l5||7
+Ramiro I Ibis Style Zaragoza|h|3|69|Coso, 123|50001|||||7
+Don Jaime 54|h|3|66|C/ Don Jaime I, 54-56|50001||vaf|9fs||7
+Tibur|h|3|66|Pza. De La Seo, 2-3|50001||vae|9fw||7
+Catalonia El Pilar|h|4|65|C/ Manifestacion, 16|50003||vao|9ej||7
+Nh Sport|h|3|64|Moncayo, 5|50010|||||7
+Laborra|pe||62|Duquesa Villahermosa, 4|50010|||||7
+Alda Zaragoza Independencia|h|2|53|Pza De España, 7|50001||v9h|9eq||7
+Az The Orus Factory Hotel|h|2|53|C/ Escoriaza Y Fabro, 45|50010|||||7
+Pilar Plaza|h|3|50|Pza. Ntra. Sra. Del Pilar, 11|50003||val|9fb||7
+Hispania|h|2|46|Av. Cesar Augusto, 99-103|50004|||||7
+Alda Centro Zaragoza|h|3|45|Santiago, 12|50003|||||7
+Gran Via|h|3|44|Pº Gran Via, 38|50005|||||7
+Villa De Zaragoza|h|2|42|Avda. Logroño, 40 Casetas|50620|||||7
+Delicias|h|2|40|Sangenis, 13|50010||v9o|986||7
+Rio Arga|h|2|38|Contamina, 20-24|50003||vac|9en||7
+Cesaraugusta|h|3|37|Av. Clave, 45|50004||v8s|9b6||7
+Villa Goma|h|3|35|Cardenal Goma, 1|50009|||||7
+San Jorge|h|1|33|Mayor, 4 Y 6|50001||va3|9fn||7
+Inca|h|3|32|Manifestación, 33|50003||vak|9ew||7
+Hostal Avila|h|2|31|C/ Avila, 1|50005|||||7
+San Valero|h|2|29|C/ Manifestacion, 27|50003||vao|9es||7
+Aisa-ochoa|h||21|Boggiero, 166, 2º A 2ºb Y 3º A|50003||vau|9bm||7
+Arenal|h||20|Concepcion Arenal, 5|50005|||||7
+Cumbre|h||20|Av. Cataluña, 24, 1º A-b-c|50014||vbk|9hb||7
+Sauce|h|2|20|Espoz Y Mina, 33|50003||va8|9fj||7
+El Mirador|h|1|19|C/ El Globo, 13, Bajo|50015|||||7
+Puente De Piedra|h||17|Avda. De Cataluña, 13|50014|||||7
+Hostal Plaza Boutique|h||15|Plaza de Nuestra Señora del Pilar 14|50003||vai|9fm|o
+Plaza|h||15|Plaza Del Pilar, 14, Entr Izqd|50003|||||7
+Fortea|pe||14|Madre Sacramento, 45, Pral. Ce|50004|||||7
+Milmarcos|h||14|C/ Madre Sacramento, 40, 1 D|50004|||||7
+Castilla|h||13|Lopez Allue 2, 2º Y 3º F|50005|||||7
+Estrella|pe||12|Av. Anselmo Clave, 27, 1º|50004|||||7
+Az The Zity Hostel|pe||11|Avda Conde Aranda 142 Entr Izq|50003|||||7
+Corona|pe||10|Corona De Aragon, 10|50009||v6z|9ao||7
+El Carmen|h||10|Pº Mº Agustin, 13 1º|50003|||||7
+Torrero|pe||10|Fray Julian Garcés, 18|50007|||||7
+Az The Old Town Hostel|pe||9|C/ Mendez Nuñez, 38, Pral|50003|||||7
+Central|h||9|Avda. César Augusto, 72|50003|||||7
+Estancias Del Ebro|pe||9|La Habana, 6|50014|||||7
+Miraflores|pe||7|Maria Lostal, 25, Pl 1ª P 1-2|50008|||||7
+Fuenterrabia|pe||6|Fuenterrabia,5,2ºa,esc.izqda.|50004|||||7
+Iglesias|pe||6|C/ La Veronica, 14, 2 Dch|50001||1hg|xc||7
+Irene|pe||6|Avda. Navarra, 36|50010|||||7
+Lacasta|pe||6|Fuenterrabia, 5,7ºa|50004||12h8|dnq||7
+La Ferroviaria|pe||5|Madre Sacramento,63|50004|||||7
+La Palma|pe||4|Boggiero, 166 - 3ºb|50003|||||7
+Zrooms & Suites Hostel Boutique|h||3|C/ Santiago, 5, Entlo, Izqda.|50003|||||7
+AC Hotel Los Enlaces by Marriot|h|4||Calle Pilar Miró 1|||v8r|93n|o
+Albergue de Zaragoza|ah||||||vb4|9d9|o
+B&B Hotel Plaza Mozart|h||||||vbw|9jo|o
+C. Cardenal Xavierre|mh|||Plaza de San Francisco 15|50006||v6q|9aj|o
+C. La Anunciata|mh|||Calle de Santa Inés 3|||vas|9bt|o
+Colegio Mayor Josefa Segovia|mh|||Calle de la Duquesa de Villahermosa|||v8n|98x|o
+Colegio Mayor La Anunciata|mh||||||v70|9d4|o
+Colegio Mayor Peñalba|mh||||||v71|9cy|o
+Estación Norte|ah||||||vbp|9hd|o
+Eurostar Rey Fernando II|h||||||v9i|8mh|o
+Exe Plaza Delicias|h||||||vau|956|o
+Hostal Aybar|mh|||Calle Conde de Aranda 142|50003||var|9b6|o
+Hostal Central Zaragoza|ah|||Avenida de César Augusto 72|||vae|9du|o
+Hotel Plaza Feria|h||||||v4t|8k2|o
+Hotel Zentral AVE|h|4||Avenida Francia|50003||vc6|97g|o
+INNSiDE by Meliá Zaragoza|h|||Avenida de César Augusto 13|50004||v9h|9da|o
+Los Girasoles|h|4|||||v9x|9dl|o
+Norte Hotel La Sarda|h|3|||||w3x|9ry|o
+Nuevo Hotel Orús|h|||Escoriaza y Fabro 45|50010||v90|9as|o
+Residencia Juvenil Hermanas Trinitarias|mh|||Calle del Porvenir 5|50006||v5r|9cm|o
+Royal Plaza|h||||||uzn|92a|o
+The Botanic Hostel|ah||||||vak|9cq|o
+U Hotel Villa Gomá|h|||Calle Padre Arrupe 1|||v4j|994|o
+VTC El principe|h|||Calle Santiago 12|||vai|9f7|o
+iSleep|mo||||||uwj|7vz|o
+iStay by NH Zaragoza Sport|h|||Calle Moncayo 5|||v8x|9ao|o
+Almada|ap||||||va3|9ek|mo
+Apartamentos Loira|ap||||||v34|9el|mo
+Apartamentos Sabinas|ap|||Calle de Francisco Bayeu|50003||vae|9fe|mo

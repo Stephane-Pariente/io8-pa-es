@@ -1,0 +1,10 @@
+@es_santotome|37.8|-3.1|es|Santo Tome
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Noguera De La Sierpe|h|4|55|Ctra. Del Tranco, Km. 44,5|23311||1i7|1kv||1
+Hotel La Hortizuela|h|2|||||1qt|1rt|o
+Hotel Mirasierra|h||||||1th|1sy|o
+Hotel Paraíso de Bujaraiza|h|3|||||27o|273|o
+Hotel Rural Convento Santa Maria de la Sierra|h||||||1cc|1j0|o
+Casa Rural Majada La Carrasca|ch||9||||225|1e6|mo
+Appartamentos Los Villares|ap||||||1wc|1xi|mo
+El Pinar|ap||||||1th|1su|mo

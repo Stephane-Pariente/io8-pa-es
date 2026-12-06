@@ -1,0 +1,13 @@
+@es_navalcarnero|37.7|-4.2|es|Navalcarnero
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Casa Julian|h|||CALLE del Pozo del Concejo 59|28600||14t|lfb||9
+Casarrubios|h||||||jjr|1cc|o
+Ciudad De Navalcarnero|h|2||CTRA Nacional-V (Madrid-Extremadura) 28,2|28600||k0m|1po||9
+Cruz Verde|h|||CALLE de la Cruz Verde 3|28600|||||9
+El Labrador Gran Hotel|h|3||CTRA Nacional-V (Madrid-Extremadura) 36,800|28600|||||9
+Hotel Labrador|h|3|||||jp7|150|o
+Hotel el Alamo|h||||||jja|1me|o
+La Mansion|h|||CALLE de Jacinto González 20|28600|||||9
+La Mansion De Navalcarnero|h|||CALLE de Jacinto González 20|28600|||||9
+Las Vegas|h|2||CTRA Nacional-V (Madrid-Extremadura) 25,600|28600|||||9
+Maison d'hôtes (nom non renseigné)|mh||||||jcg|tu|mo

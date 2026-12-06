@@ -1,0 +1,15 @@
+@es_magaluf|39.4|2.4|es|Magaluf
+FERGUS Club Mallorca Waterpark|h|4|656|avinguda les Palmeres 12|07181||uc|10g|o
+INNSiDE Calviá Beach|h|4|270|Avinguda de l'Olivera|07181||tk|10s|o
+HSM Atlantic Park|h|4|242|carrer de Calderón 2|07181||ss|zk|o
+Flamboyan Caribe|h|4|205|carrer Martin Ros Garcia 16|07181||uk|12y|o
+Bahia Principe Sunlight Coral Playa|h|4|184|carrer Torrenova 41|07181||uh|13c|o
+Hotel Tangerine|h|3|182|carrer de Calderón 4|07181||sp|zt|o
+tent Mojito Suites|h|3|121|avinguda les Palmeres 2|07181||te|101|o
+HSM Sándalo beach|h|3|78|carrer Torrenova 37|07181||ub|13h|o
+Guadalupe|h||||||tg|10d|o
+Martinique|h|||carrer de Tirso de Molina 1|||sq|103|o
+Sol House|h||||||tz|112|o
+Sol y Vera|h||||||tk|10h|o
+Wave House|h||||||tz|11g|o
+Night Life|ap||||||up|12t|mo

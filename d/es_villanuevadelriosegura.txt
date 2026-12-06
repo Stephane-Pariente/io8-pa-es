@@ -1,0 +1,8 @@
+@es_villanuevadelriosegura|38.0|-1.6|es|Villanueva del Río Segura
+B&B Hotel|h||||||1vs|1h5|o
+Hospedería "Conde la Vallesa"|h||||||1dy|1qy|o
+Hotel Levante|h||||||zg|2ag|o
+Hotel León|h||||||zo|2a7|o
+Hotel Mesón del Oro|h||||||1oo|1ty|o
+Caserío El Cobi|ch||||||yx|27h|mo
+Eagle Owl Apartment|ap|||Calle Jazmín 1|30613||yw|28e|mo

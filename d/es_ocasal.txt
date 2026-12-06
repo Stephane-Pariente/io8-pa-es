@@ -1,0 +1,4 @@
+@es_ocasal|42.3|-8.8|es|O Casal
+Hospedería Monasterio de Poio|h||||||14p|w8|o
+Rosalia de Castro|h|2||Avenida de San Xoán 40|||13b|xj|o
+A Finquiña|ch||||||135|x0|mo

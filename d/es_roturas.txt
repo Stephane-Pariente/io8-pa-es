@@ -1,0 +1,3 @@
+@es_roturas|41.5|-4.3|es|Roturas
+Casa Rural El Salegar|ch|||Plaza Mayor 3|47316||1ao|1ei|mo
+Casa Rural Vega del Duero|ch|||Calle del Mediodía 7|47316||1ap|1ep|mo

@@ -1,0 +1,11 @@
+@es_setcases|42.2|2.2|es|Setcases
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ter|h||26|Camí Ull de Ter 35|17869|||||3
+La Coma|h|3|22|Carrer Prat de la Coma s/n|17869|||||3
+La Cabanya|h||15|Carrer Rec s/n|17869||1ch|s7||3
+Can Falera|h||14|Carrer del rec 28|17869||1cy|sf||3
+Hostal Restaurant Can Tiranda|h||14|Camí Ull de Ter 1|17869|||||3
+La Farga|h|2|11|Carrer Vilallonga 2|17869|||||3
+El Molí|h||7|Carrer Rec s/n|17869|||||3
+Hostal d'Alta Muntanya Pastuira|h||7|Carretera Vallter s/n|17869|||||3
+La Coma Hotel Restaurant|h||||||1c9|ru|o

@@ -1,0 +1,7 @@
+@es_salinasdepisuerga|42.7|-4.5|es|Salinas de Pisuerga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+"casa De Las Campanas"|h|3||Avenida CONSTITUCIÓN 29|34830|||||8
+Casa Entrenidos|h|||Calle la Peña 2|||1cm|t7|o
+El Molino De Salinas|h|3||Camino DISEMINADOS 60|34830||14z|yd||8
+La Posada del Santuario|h|||Santuario del Carmen, Carretera de Barruelo a Salinas|34828||1ex|1fb|o
+Doña Palmira|ap|||Barrio Campillo 13|34830||15z|xq|mo

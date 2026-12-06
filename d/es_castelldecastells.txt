@@ -1,0 +1,5 @@
+@es_castelldecastells|38.6|-0.3|es|Castell De Castells
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Castell|pe||4|Calle San Vicente, 18|03793|||||4
+Hotel Rural Casa Pilar|mh|||Carrer de Figueretes 2|03793||yo|tf|o
+Serrella|ap|2|16|Avenida De Alcoy, 2|03739||yb|t3|m|4

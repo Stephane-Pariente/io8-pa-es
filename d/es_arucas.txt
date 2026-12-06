@@ -1,0 +1,8 @@
+@es_arucas|28.0|-15.7|es|Arucas
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hacienda Del Buen Suceso (La)|h||18|Carretera De Arucas A Bañaderos, Km. 1,|35413||z8|1af||2
+Arucas|h||5|Parroco Morales, 4|35400|||||2
+Atlantis Surfhostel|ah||||||14k|ub|o
+El Altillo House|ap||||||14h|10w|mo
+Finca La Esperanza|ch|||Camino del Guincho 14|35413||13b|1fi|mo
+Hôtel (nom non renseigné)|h||||||tp|1d7|mo

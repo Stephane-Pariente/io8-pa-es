@@ -1,0 +1,22 @@
+@es_silleda|42.5|-8.5|es|Silleda
+Albergue Santa Olaia|ah||18|Avenida do Parque 17|36540||1il|1yg|o
+Albergue Turístico Silleda|ah||11||||1jg|1yw|o
+Albergue Municipal da Bandeira|ah||2||||1sb|1ip|o
+Albergue Cafetería Casa Leiras|ah||1||||1yd|19a|o
+Albergue Trabazo|ah|||Rúa de Alfonso Trabazo|||1j1|1y4|o
+Balneario Baños da Brea|h||||||203|1x6|o
+Bar Toxa|ah|||Rua Trasdeza 88|36540||1it|1yh|o
+Casa Castro|h||||||29m|2jg|o
+Casa Goris|mh||||||21h|1w6|o
+Casa Rural luis|h||||36588||1x7|18q|o
+Casa Torres|mh||||||26e|2ks|o
+Casa da Fábrica de Rellas|mh||||||1lx|1l4|o
+Casa de Cacheiro|mh|||11|36579||1su|1d5|o
+Eco Hotel Nós|h||||||1m8|1r0|o
+El Gran Albergue del Peregrino|h||||||1jp|1ys|o
+Exe Vía Argentum|h|||Ronda de Outeiro 52|36540||1kl|203|o
+Hostal Conde Rey|ah||||||1rq|1il|o
+Hostal Toxa|mh||||||1it|1yi|o
+Hotel Monasterio de Aciveiro|h||||||wp|1j5|o
+Hotel da Botanica|h||||||1ya|11r|o
+O Refuxio|mh||||||22d|1se|o

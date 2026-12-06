@@ -1,0 +1,5 @@
+@es_pontils|41.3|1.2|es|Pontils
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Casa Guimerà|h|2|9|Carrer Major 5|43421||147|15k||3
+Món Serè|ah||||||1k7|137|o
+Niu Rural|ap||||||1kk|13h|mo

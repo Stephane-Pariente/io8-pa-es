@@ -1,0 +1,4 @@
+@es_vallferosa|41.7|1.2|es|Vallferosa
+Masia rural Puig de Vallferosa|mh||9||25750||1e8|1se|o
+Casa Auró Natura|ap||||||1e9|23h|mo
+la Torre|ch||||||1jg|182|mo

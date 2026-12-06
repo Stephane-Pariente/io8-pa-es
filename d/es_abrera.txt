@@ -1,0 +1,3 @@
+@es_abrera|0|0|es|Abrera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Martinet|ap|1|24|Carrer Florida 2|08630||||m|3

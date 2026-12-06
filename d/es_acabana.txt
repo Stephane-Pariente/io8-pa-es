@@ -1,0 +1,3 @@
+@es_acabana|42.9|-8.1|es|A Cabana
+Casa Roxica|ah||1||||1a6|1g9|o
+Albergue|ah|||9|27229||1a8|1dv|o

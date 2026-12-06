@@ -1,0 +1,4 @@
+@es_ademuz|0|0|es|Ademuz
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Casa Domingo|h|2|30|Avenida Valencia, 1|46140|||||4
+El Molino|pe||12|Avenida Valencia, 58|46140|||||4

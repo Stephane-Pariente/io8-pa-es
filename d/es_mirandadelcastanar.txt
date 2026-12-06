@@ -1,0 +1,18 @@
+@es_mirandadelcastanar|28.8|-13.7|es|Miranda del Castañar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Condado De Miranda|h|3|41|Paraje LA PERDIZA, 29|37660||2i61|1ngb|o
+Posada Miranda|mh||11|Calle Arrabal 11|37660||2i61|1neg|o
+Apartamentos Al-Vivaque|mh||||||2i5t|1ned|o
+Apartamentos La Muralla|mh||||||2i5o|1ney|o
+Casa Anabel|mh|||Calle La Obligación 9|37660||2i5w|1nem|o
+Casa Manoli|mh|||Calle Camino Fuente Grande 7|37660||2i5y|1nf1|o
+Casa Rural Claudia|mh|||Calle Derecha 3|37660||2i5p|1nex|o
+Casa Rural El Mirador de La Veleta|mh|||Calle Cerrada 12|37660||2i52|1ng1|o
+Casa Rural La Almazara|mh|||Calle El Rollo 22|37660||2i5q|1nfd|o
+Casa Rural La Dueña|mh||||||2i60|1nem|o
+Casa Rural La Villa|mh|||Calle Los Tigres 6|37660||2i5y|1nei|o
+Casa Rural Petra|mh|||Calle La Escuela 9|37660||2i5t|1neg|o
+Casa Rural Rita|mh|||Calle El Rollo 53|37660||2i5q|1nfg|o
+El Mirador de Miranda del Castañar|mh|||Calle Cerrada 10|37660||2i53|1ng1|o
+La Posada de San Ginés|mh|||Plaza San Ginés 11|37660||2i5q|1nf0|o
+San Gines|h|2||Pza. San Gines, 11|37660||198|15r||8

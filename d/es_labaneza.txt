@@ -1,0 +1,4 @@
+@es_labaneza|42.1|-6.0|es|La Bañeza
+Hospederia Via de la Plata|h|||Calle Juan de Mansilla 18|24750||1j7|st|o
+Hostal Vermar|h||||||1ey|yp|o
+Hôtel (nom non renseigné)|h||||||1et|yx|mo

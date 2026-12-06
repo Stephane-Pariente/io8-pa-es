@@ -1,0 +1,8 @@
+@es_santacolomadegramenet|41.3|2.1|es|Santa Coloma de Gramenet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ibis Barcelona Santa Coloma|h|2|146|Avinguda Pallaresa 75-77|08924||17d|ta||3
+Pensió Sant Just|h||44|Carrer Sant Just 13|08922|||||3
+Acci|h||17|Carrer Bruc 1-3|08922|||||3
+668 Hotel|h||10|Carrer MILA I FONTANALS 71|08922|||||3
+Abarco Apartments|h||||||16l|st|o
+Appartement touristique (nom non renseigné)|ap||||||15l|vf|mo

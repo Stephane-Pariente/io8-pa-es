@@ -1,0 +1,6 @@
+@es_porrua|43.3|-5.0|es|Porrua
+Hotel Arredondo|h||||||wn|1dd|o
+Hotel Porrúa|h||||||vk|1im|o
+Apartamentos Rurales "Los Picos"|ch||||||ud|1k9|mo
+Casa Rural Prau La Iglesia|ap||||||v5|1ip|mo
+La Pena de Arriba|ch||||33509||ur|1ir|mo

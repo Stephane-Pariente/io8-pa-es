@@ -1,0 +1,9 @@
+@es_algarrobo|36.6|-4.3|es|Algarrobo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Algarrobeña|pe||13|Avenida Karat 6|29750||1bl|206||1
+La Casa de las Titas|mh||||||1eq|1io|o
+Villa Clara|ch||3|El Gigante 4|29750||1g7|1wf|mo
+Casa Luna|ch||||||1ig|1zy|mo
+Casa Romy|ch||||||1im|1zm|mo
+Casa Tranquillo|ch||||||1io|1zq|mo
+Castillo Casarola|ch||||||1ij|1zt|mo

@@ -1,0 +1,18 @@
+@es_loja|37.0|-4.4|es|Loja
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Abades Loja|h|3|76|Autovía de Sevilla a Almería por Granada|||19o|1rv|o
+Los Abades|h|3|76|Autopista A-92 Km. 189|18300|||||1
+Manzanil Area|h|3|76|Cr Autovia- A 92 Km. 192|18300|||||1
+Finca La Bobadilla|h|5|73|Ctra. Iznajar-salinas, Finca La Bobadilla|18300|||||1
+El Mirador|h|4|60|AVENIDA ANDALUCÍA Compl.Dom. EDIFICIO EL MIRADOR|18300|||||1
+Del Manzanil|h|2|49|Av Andalucia Km. 335|18300||19l|22x||1
+" Cortijo, El "|pe||15|Cr Cuesta De La Palma S/ 0|18300|||||1
+Hotel Rural Llano Piña|h|3|12|Ctra A-238, Km. 24|18312|||||1
+Ruta Del Poniente|h|2|12|CALLE REAL Nº S/N Compl.Dom. CUESTA DE LA PALMA|18314|||||1
+" Almeria "|pe||10|Cr Nacional 342 Km. 189|18300|||||1
+Terrazas, Las|pe||10|Cr Ctra. N. 342 Km. 339|18300|||||1
+" Paco Rama "|pe||8|Pl San Isidro S/ 0|18313|||||1
+"hermanos Romero"|pe||6|Cl Cuesta De La Palma S/ 0|18300|||||1
+Cortijo Casa Nueva de los Durmientes|mh||||||1iv|1av|o
+Manzanil Area de Servicio Hotel|h|||Autovía de Andalucía|18300||1a2|1sg|o
+Casilla Del Guardamontes "néstor Torres"|x||1|CAMINO PINOS Plta/Piso BAJA|18300||||m|1

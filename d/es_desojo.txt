@@ -1,0 +1,3 @@
+@es_desojo|42.4|-2.5|es|Desojo
+Albergue Deshojando El Camino|ah|||Calle Mayor 2|31229||1fu|1r5|o
+Hospedería Nuestra señora de Codés|h||||||1q5|19l|o

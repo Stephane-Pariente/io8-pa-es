@@ -1,0 +1,4 @@
+@es_cornellana|43.3|-6.3|es|Cornellana
+Hotel Cornellana|h||10|Avenida Fernandez Pello 77|33850||v6|13g|o
+Albergue de peregrinos de Cornellana|ah||4|Monasterio de San Salvador de Cornellana|33850||u8|13n|o
+Casa Roca Madre|ah||||||us|15w|o

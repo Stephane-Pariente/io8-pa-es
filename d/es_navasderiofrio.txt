@@ -1,0 +1,9 @@
+@es_navasderiofrio|40.7|-4.3|es|Navas de Riofrío
+Casa Rural Finca La Encina|h||||||181|17x|o
+La Morada de la Luz|h|||Calle Los Perales|40420||1b5|18m|o
+Los Sauces|h||||||17u|17s|o
+Chalet (nom non renseigné)|ch||||||199|19g|mo
+Chalet (nom non renseigné)|ch||||||18u|19g|mo
+El Ciervo|ch||||||194|19a|mo
+La Bóveda|ch||||||190|19a|mo
+La Casita ★|ch|||Calle de la Asunción 2|40420||192|195|mo

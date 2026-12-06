@@ -1,0 +1,6 @@
+@es_sanpedromanrique|0|0|es|San Pedro Manrique
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Paso Del Fuego|h|2||Calle NUEVA 8|42174|||||8
+Pili|pe|||La Picota, 9|42174|||||8
+Pili Ii|pe|||La Cosa, 4|42174|||||8
+Valdelavilla|h|2||Barrio VALDELAVILLA SN|42174|||||8

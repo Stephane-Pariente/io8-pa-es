@@ -1,0 +1,7 @@
+@es_villarramiel|39.7|-7.0|es|Villarramiel
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural Fermina|ah||||||if4|gpk|o
+Hotel Complejo Valle Grande|h||||||19f|153|o
+La Encomienda|h|3||Calle SANTA CRUZ 27|34350||2u9|2m0||8
+Mapru|h|1||Carretera CTRA. PALENCIA-LEON, 42|34341||i3o|g7f||8
+Peñafiel|mh||||||1dn|136|o

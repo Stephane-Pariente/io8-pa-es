@@ -1,0 +1,14 @@
+@es_morrojable|27.9|-14.5|es|Morro Jable
+AltaVista Fuerteventura|h|||Calle Abubilla 8|35625||15n|14o|o
+Appartementos Alberto|h||||||16b|14n|o
+Appartementos Balper|h||||||16f|155|o
+Appartementos Casablanca|h||||||165|14m|o
+Appartementos Chada|h|||Calle San Miguel 3|35625||15q|158|o
+Atalaya de Jandía|h|4||Calle Los Guanches 46|35625||15g|14i|o
+Club Hemodiálisis Jandía|h||||||15q|197|o
+Igramar Morro Jable|h||||||15o|15c|o
+R2 Buganvilla Hotel & Spa|h|4||Calle las Afortunadas 2|35625||15j|193|o
+Sol Fuerteventura Jandia - All Suites|h|4||Calle Bentejuy 8|35625||15o|17e|o
+Villas Monte Solana|h|||Calle La Hubara 9|35625||15v|19i|o
+Apartamente Airbnb Morro Jable|ap||||||15h|14i|mo
+Ipa Gonca|ap||||||167|15k|mo

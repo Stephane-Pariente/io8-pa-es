@@ -1,0 +1,4 @@
+@es_alpujarradelasierra|0|0|es|Alpujarra De La Sierra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pension La Fuente|pe||12|Calle Real Nº 38|18460|||||1
+" Tinao, El "|pe||4|Cr Carretera S/ 0|18460|||||1

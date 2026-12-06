@@ -1,0 +1,5 @@
+@es_sarriadeter|41.9|2.7|es|Sarrià de Ter
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Jocana|h|2|38|Avinguda França 238|17840||x6|y5||3
+Girona Nord|h|2|35|Via Augusta 1|17840|||||3
+Nord gironi|h||||||vu|yk|o

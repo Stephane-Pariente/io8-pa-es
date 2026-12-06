@@ -1,0 +1,11 @@
+@es_berga|41.9|1.6|es|Berga
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+HCC Ciutat de Berga|h|3|62|Passeig de la Indústria 11|08600||1kt|1xt|o
+Berga Park|h|3|56|Carretera Solsona 1|08600||1ip|1ur||3
+Estel|h|2|37|Carretera Sant Fruitós 39|08600|||||3
+Insomnia Hotel|h|1|10|Carrer DRECERA DE QUERALT (cal nen) s/n|08600|||||3
+Hotel La Cabana|h|4|3|Carretera C1411Z PQ 79,5 s/n|08600|||||3
+Alberg de Berga|ah||||||1kf|1zm|o
+Insomnia Hotel & Restaurant|h||||||1ln|1v6|o
+Vilaforniu|ah||||||1nr|1vz|o
+La Torre d'Espinalbet|ch||||||1ny|1im|mo

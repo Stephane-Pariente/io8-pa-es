@@ -1,0 +1,5 @@
+@es_olea|40.4|-4.3|es|Olea
+Hostal San Millán|mo||||||160|kg3|o
+Hotel El Portón de la Sierra|h|||Avenida de las Candelas 63|19311||177|jw3|o
+Residencia IASS de Tiempo Libre "Orihuela del Tremedal"|ah||||||12s|kgn|o
+Los Eros|ch||||||jll|vo|mo

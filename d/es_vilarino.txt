@@ -1,0 +1,3 @@
+@es_vilarino|42.7|-8.1|es|Vilariño
+Hotel Balneario do Río Pambre|h||23||27203||18k|19p|o
+A Parada das Bestas|mo||||||100|1db|o

@@ -1,0 +1,27 @@
+@es_rota|36.5|-6.6|es|Rota
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Playaballena Spa|h|4|324|Avenida Juan Carlos I, S/n|11520||1gd|1f4||1
+Alojamientos Logísticos de Marinería de la Armada Carabela|h||264||||11j|23v|o
+Elba Costa Ballena|h|4|235|Avenida Carla De Orleans, Urb. Costa Ballena Nº S/n|11520|||||1
+Playa De La Luz|h|4|231|Av Diputacion S/n 0|11520||zm|1nw||1
+Barcelo Costa Ballena Golf & Spa|h|4|228|Parcela Rg-19. Costa Ballena|11520||1e0|1hy||1
+Alegria Costa Ballena Aquafun|h|4|200|Avenida Juan Carlos I Nº S/n|11520|||||1
+Hotel Punta Candor Suites|h||127||||12q|1m7|o
+Duque De Najera|h|4|91|Calle Gravina Nº 2|11520||w8|1v9||1
+Caribe|h|3|68|Avenida Av De La Marina Nº 60|11520|||||1
+Residencia Logística de Oficiales de la Armada Evaristo Díaz|h||39||||11r|225|o
+Macavi|h|2|20|Cl Ecija, 11|11520||xq|1t2||1
+Residencia Logística de Suboficiales de la Armada Dorna|h||20||||11z|216|o
+Sixto|h|1|19|Plaza Plaza Barroso, 6|11520|||||1
+Parrita (la)|h|3|14|Sagrado Corazon De Jesus, 61|11520|||||1
+Playacandor|h|1|14|Avenida Diputacion Nº 65|11520|||||1
+Hostal Boutique La Española|h|1|11|Calle Alcalde Garcia Sanchez Nº 9|11520|||||1
+Playa Hidalgo|h|1|11|Cl Cordoba 1|11520|||||1
+Giralda (la)|h|1|9|Av San Fernando 36|11520|||||1
+Moyareja, La|h|1|8|Av Diputacion 24|11520|||||1
+Torito (el)|h|1|6|Constitucion, Nº 1|11520|||||1
+Alegria Costa Ballena|h||||||1hk|1gi|o
+Elba Costa Ballena Beach & Thalasso Resort|h||||||1cl|1ha|o
+Navy Gateway Inn Rota|h||||||11n|1xu|o
+Apartamentos Dunas y Luz|ap||||||yf|1rx|mo
+Espadaña (la)|ap|3||Av De La Diputacion, S/n|11520||10q|1na|m|1

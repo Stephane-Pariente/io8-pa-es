@@ -1,0 +1,4 @@
+@es_valderrueda|0|0|es|Valderrueda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Mezquita|pe|2||Avenida AVDA. JUAN FERRERO, 74|24880|||||8
+Rio Cea|h|1||Calle MISTER UNIVERSO JUAN FERRERO 55|24880|||||8

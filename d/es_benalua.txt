@@ -1,0 +1,3 @@
+@es_benalua|0|0|es|Benalua
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel El Carmen|pe||10|Cl Carmen, 16|18510|||||1

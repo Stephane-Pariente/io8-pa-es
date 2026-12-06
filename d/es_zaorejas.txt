@@ -1,0 +1,4 @@
+@es_zaorejas|40.6|-2.6|es|Zaorejas
+Casa Rural Gerardo|h|||Calle Molino 96|||11l|2a7|o
+Hostal La Hoz|ah||||||1sr|1e3|o
+Hotel Peñarrubia|h|||Calle carretera Villanueva 34|19495||195|33f|o

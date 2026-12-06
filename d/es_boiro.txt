@@ -1,0 +1,10 @@
+@es_boiro|42.5|-9.1|es|Boiro
+Alda Boiro|h||||||158|1oz|o
+Casa da Posta de Valmaior|h||||||1dm|1sz|o
+Hostal Resturante Boiro Miramar|mh|||31|15930||10z|1qv|o
+Hotel Rural Neixón|ch||||||1ag|1z3|o
+O Portiño|ah|||Rúa de Abaixo 8|||167|262|o
+Pensión Hamburgo|mh|||Rúa Principal 129|||14i|1mk|o
+Pensión Vagalume|mh||||||14o|1n5|o
+Sampedro|h||||||11q|1i8|o
+Casa do Prado|ch||||||11g|1y1|mo

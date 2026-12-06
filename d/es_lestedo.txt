@@ -1,0 +1,4 @@
+@es_lestedo|42.7|-8.0|es|Lestedo
+Casa Rural Reitoral de Lestedo|mh||8||27216||1c3|1fb|o
+Albergue A Calzada|ah||1|Parroquia de Lestedo (Camino de Santiago Km71)|27216||1c6|1h0|o
+Casa Roán|mh||||||15a|1f7|o

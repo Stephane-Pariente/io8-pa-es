@@ -1,0 +1,4 @@
+@es_darro|27.6|-15.7|es|Darro
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Vista Nevada|h|1|12|Autovia A-92 Cruce De Darro|18181|||||1
+Ecuador|pe||10|Ctra. De Vilchez-almeria, S/n|18181||16m|ze||1

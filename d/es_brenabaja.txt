@@ -1,0 +1,26 @@
+@es_brenabaja|28.5|-17.9|es|Breña Baja
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+H10 Taburiente Playa|h|4|293|Travesia Los Cancajos|38712||15f|13j||2
+Las Olas|h|4|182|Travesía, 2|38712|||||2
+Parador De Turismo De La Palma|h|4|78|Carretera El Zumacal|38712|||||2
+Almabella Club|mh||||||12z|z6|o
+Apartamentos Centrocancajos|h||||||15v|12x|o
+Apartamentos La Cascadas|h||||||14m|13h|o
+Apartamentos Lago Azul|h||||||14k|13i|o
+Apartamentos Los Rosales|h||||||14m|137|o
+Apartamentos Oasis San Antonio|h||||||14i|12w|o
+Aparthotel Brena Gardens|h|3|||||11x|yo|o
+Apartments Hotel Los Molinos|h|||Finca Amado 82|||11l|ys|o
+El Cerrito|h|3|||||14v|12v|o
+Hacienda San Jorge|h|3|||||165|12l|o
+Parador Nacional de Turismo de La Palma|h||||||161|yr|o
+Villas Los Pajeros|h|||Camino El Socorro 91|38712||175|z6|o
+Apartamentos Mayoysa|ap||||||12w|111|mo
+Casa Fidel|ch||||||zk|xv|mo
+Casa Gron|ch|||Carretera General El Zumacal 85|38710||17q|yh|mo
+Casa Magic|ch||||||12g|ya|mo
+Casa Prisilla|ch||||||zh|xu|mo
+Chalet (nom non renseigné)|ch||||||zi|xv|mo
+Studio Mazo The Glamping|ch|||Camino La Alameda 12|38730||vb|xp|mo
+Villa Asunción|ch||||||13c|yx|mo
+Villa Escondida|ch|||Camino El Tonelero 12|38712||15w|10m|mo

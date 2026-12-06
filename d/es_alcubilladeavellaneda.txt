@@ -1,0 +1,7 @@
+@es_alcubilladeavellaneda|41.6|-3.5|es|Alcubilla de Avellaneda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Marquesa de Tavira|ch||8|Calle Real 47|||yn|1i2|o
+Marquesa De Tavira|h|3||Calle REAL 47|42351|||||8
+Casa Rural El Castillo|ch|||Plaza del Conde Gonzalo Fernández 1|||19m|tb|mo
+Casa Rural Las Cien Fuentes|ch|||Calle Real|42351||z0|1ij|mo
+Casa rural Doña Jimena|ch||||||wm|10v|mo

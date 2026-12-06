@@ -1,0 +1,9 @@
+@es_nueva|43.2|-5.1|es|Nueva
+Hotel Benzua|h|2|||||1gv|14g|o
+Hotel Boutique Las Indianas|h||||||1u2|198|o
+Hotel Casa de Indianos Don Tomas|h||||||1u9|18r|o
+Hotel San Jorge|h||||||1tr|19i|o
+Hotel rural La Llastra|h|2|||||1t1|17x|o
+La Montaña Mágica|h||||||1mc|1gb|o
+Appartement touristique (nom non renseigné)|ap||||||1u7|18q|mo
+Hôtel (nom non renseigné)|h||||||1u2|196|mo

@@ -1,0 +1,7 @@
+@es_valdovino|43.4|-8.3|es|Valdoviño
+Camino Surfcamp Galicia|h|||Carretera Playa|||1mz|15u|o
+Hotel A Roda|h|||133|15550||1jy|t8|o
+Hotel A Torre do Lago|h|||Lugar A Torre 28|15551||1hq|119|o
+Pazo da Riva|mh|||30|15552||1j7|1a5|o
+o soño|mh||||||1q2|17d|o
+Casa Pedriña Colorada|ch|||26|15553||1r0|1d6|mo

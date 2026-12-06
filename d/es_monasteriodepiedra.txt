@@ -1,0 +1,3 @@
+@es_monasteriodepiedra|41.0|-1.9|es|Monasterio De Piedra
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Monasterio De Piedra|h|3|62|Monasterio De Piedra, S/n|50210||1hp|wk||7

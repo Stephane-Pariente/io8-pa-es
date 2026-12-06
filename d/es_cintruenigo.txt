@@ -1,0 +1,5 @@
+@es_cintruenigo|41.9|-1.9|es|Cintruénigo
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Alhama|h|3||N.113 Pamplona-Madrid 0|31592||1dc|si||10
+La Casa de mi Abuela|h|||Primicia 35|31592|||||10
+Maher|h|3||Ribera 19|31592|||||10

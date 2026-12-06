@@ -1,0 +1,4 @@
+@es_pinodelrio|42.4|-5.0|es|Pino del Río
+Albergue El Valle|ah||||||137|21h|o
+Casa Rural "La Mirada"|mh||||||2f7|2tv|o
+Casa Rural Fontecha|mh|||Calle Caño 4|34110||1vp|1h7|o

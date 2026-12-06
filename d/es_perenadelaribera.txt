@@ -1,0 +1,5 @@
+@es_perenadelaribera|41.1|-6.7|es|Pereña de la Ribera
+Casa Rural El Zumaque|ch|||Calle la Almofea 11|37175||132|1d0|mo
+Casa Rural La Almofea|ch|||Calle la Almofea 2|37175||134|1cy|mo
+Casa Rural La Plazuela|ch|||Plazuela de Don Tomás Casanueva 11|37175||131|1d4|mo
+La Casa de Tía Matilde|ch|||Calle Santiago Vicente Salvador 14|37175||138|1d4|mo

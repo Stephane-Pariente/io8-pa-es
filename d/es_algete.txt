@@ -1,0 +1,7 @@
+@es_algete|40.4|-3.7|es|Algete
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue Rural Las Tinajas|ah||||||22i|2db|o
+Algete|h|1||CALLE San Roque 25|28110|||||9
+Hotel Algete Sotohostel|h||||||1hx|1di|o
+Hotel Asador Algete|h|||Calle San Roque 25|28110||1in|1kz|o
+Sotohostel Algete|h|||CALLE del Nogal 2|28119|||||9

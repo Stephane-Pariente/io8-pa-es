@@ -1,0 +1,6 @@
+@es_burjassot|0|0|es|Burjassot
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Loop Homes Tower Burjassot|h|3|105|Calle Canaleta, 1|46100|||||4
+Aila Ii Boutique Hotel By Singularstays|h|1|24|Calle Fermin Galan Y Garcia Hdez., 72|46100|||||4
+Selah|h||7|Calle Profesor Enrique Tierno Galvan, 34|46100|||||4
+Yugo Valencia Arc|ap|2|513|Calle Raco Dels Pins, 1|46100||||m|4

@@ -1,0 +1,5 @@
+@es_lago|43.1|-5.4|es|Lago
+Apartamentos Rurales La Xana Vieia|ch||||||1p1|1ge|mo
+Casa Rural La Quintana de Marta|ch||||||1w7|1kr|mo
+Complejo Rural de Fontecha|ch||||||1i2|1cv|mo
+El Conventu del Asturcón|ap|||Convento 19|33559||1tz|1oc|mo

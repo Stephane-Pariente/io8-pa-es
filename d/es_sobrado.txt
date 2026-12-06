@@ -1,0 +1,3 @@
+@es_sobrado|0|0|es|Sobrado
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Los Pescadores|h|3||Calle REAL S/N|24567|||||8

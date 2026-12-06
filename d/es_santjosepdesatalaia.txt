@@ -1,0 +1,36 @@
+@es_santjosepdesatalaia|38.7|1.1|es|Sant Josep de sa Talaia
+Destination by Hyatt|h|5|187||07829||1xy|xx|o
+Apartamentos Petunia|h||||||1j4|xe|o
+Apartamentos San Antonio Beach|h|||Carrer d'Es Caló 77|07829||235|1er|o
+Apartamentos Tur Palas|mh||||||1gs|2dl|o
+Axel Beach|h|||Carrer de Cala de Bou 46|07829||22f|1im|o
+Bon Sol Prestige|h||||||1hi|2d3|o
+Dorado Ibiza|h||||||1gu|2dv|o
+Grand Paradiso|h||||||23e|1et|o
+Hotel Garbi Ibiza|h|||Carrer de la Murtra 5|07817||1h3|2dr|o
+Hotel Los Felices|h|||Carrer de Madrid 25|07829||22o|1e9|o
+Hotel Mar Amantis I|h|||Carrer de Cala de Bou 38,40|07829||22e|1j2|o
+Hotel Nereida|h|||Carrer de Madrid 2-10|||23e|1dp|o
+Hotel Tagomago|h||||07829||22f|1ju|o
+INNSiDE by Meliá|h||||07829||22x|1he|o
+Las Terrazas de Cala Codolar|h||||||1xz|zo|o
+Los Almendros|h|||Sant Agustí des Vedrà|||1vw|1kj|o
+Los Escondidos Hotel|h|||Carretera de Playa d’en Bossa|07817||1g9|2d4|o
+Marina Playa Apartments|h||||||22s|1kk|o
+Migjorn|h|||Carrer de les Begonies 12,14,18|||1gv|2dh|o
+Paradiso|h||||||239|1f4|o
+Sal Rossa|h|||Carrer de les Begonies 4|07817||1gp|2dp|o
+THB Naeco|h||||||22k|1kb|o
+Tampico|h|||Carrer de Burgos 2|||22i|1iq|o
+Unio Ibiza|h|||Camí Cala Carbó|07830||1j6|y1|o
+Vibra Club Maritim Aparthotel|h|||Carrer de Madrid 16|07829||22x|1dt|o
+Vibra Isola|h||||||1he|2d0|o
+Vibra Mogambo|h|||Carrer de la Murtra 8|07817||1h4|2dc|o
+Vibra San Remo|h|||Carrer de Cala de Bou 32,34,36|07829||22c|1ja|o
+azuLine Hotel Bergantín|h|4||Carrer d'Albacete 5,7|07829||225|1k8|o
+ebano|h||||||1h8|2ct|o
+vibra s'estanyol|h|||Carrer de Cala de Bou 30|07829||22c|1ji|o
+Bora Bora Apartments|ap|||Carretera de Platja d'en Bossa 18|07817||1g7|2de|mo
+Can Augustin|ch||||||1wa|1nh|mo
+La Kiki|ap||||||22p|1ke|mo
+Vibra San Marino|ap||||||22d|1fe|mo

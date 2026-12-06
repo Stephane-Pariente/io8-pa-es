@@ -1,0 +1,4 @@
+@es_geadealbarracin|0|0|es|Gea De Albarracin
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Realda|h|3|9|C/ Mayor, 17|44110|||||7
+El Soguero|h||8|C/ Gonzalez Palencia, S/n|44110|||||7

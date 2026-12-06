@@ -1,0 +1,11 @@
+@es_azpeitia|43.0|-2.4|es|Azpeitia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Casa de Espiritualidad Jesús-María|ah|||Loiolako Inazio hiribidea 24|20730||1dk|yd|o
+Hotel Arrupe|h|||Loiola Auzoa Nucleo 8|20730||1cc|wy|o
+Larrañaga|h|1||Urrestilla Auzoa 392|20730|||||11
+Loiola|h|2||Loiolako Ignazio etorbidea, 47|20730|||||11
+Loiola hotela|h|||Loiolako Inazio hiribidea 51|20730||1dh|yp|o
+Auberge de jeunesse (nom non renseigné)|ah|||95|20730||1c1|vb|mo
+Berastegi borda|ch||||||1jr|u8|mo
+Chalet (nom non renseigné)|ch||||||1nj|wc|mo
+Hôtel (nom non renseigné)|h||||||19s|16c|mo

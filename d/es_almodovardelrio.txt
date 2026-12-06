@@ -1,0 +1,5 @@
+@es_almodovardelrio|0|0|es|Almodovar Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Villa Carbula|h|1|11|Plaza Cuatro Caminos Nº 7|14720|||||1
+San Luis|h|1|10|Carretera A431, Km. 21|14720|||||1
+Albergue Multiaventura Active Andalucia|x||10|CARRETERA Del Puente Km 0,400 Compl.Dom. Coordenadas UTM X: 323.392 Y: 4.186.946|14720||||m|1

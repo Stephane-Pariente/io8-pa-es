@@ -1,0 +1,5 @@
+@es_osdebalaguer|41.7|0.6|es|Os de Balaguer
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Monestir de les Avellanes Meeting Ecoresort|h|3|37|Carretera C-12 Balaguer-Àger KM 181|25610|||||3
+Molí de tartareu|mh||5||||1kc|ws|o
+Hotel Monestir de les Avellanes|h|3||C-12|25612||1ck|17s|o

@@ -1,0 +1,12 @@
+@es_hernani|43.0|-2.1|es|Hernani
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Anzizar|pe|||Nagusia 7|20120|||||11
+Arrobi Ostatua|pe|||Santa Barbara Bailara 87|20120|||||11
+Belazarte|ah|||10|20120||1ow|1d6|o
+Garaiko Soro|mh||||||1je|1lh|o
+Pardiola|pe|||Osinaga, 29|20120|||||11
+Txintxua|h|1||Zikuñaga Bailara 72|20120||205|115||11
+Zinkoenea|pe|||Nagusia 57|20120||22c|yy||11
+Zubimuxu|ah||||||1bh|1tf|o
+Aldagaia|ap|||9|20120||212|yy|mo
+Florida 30|ap||||||22x|zp|mo

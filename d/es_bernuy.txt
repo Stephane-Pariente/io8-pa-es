@@ -1,0 +1,4 @@
+@es_bernuy|39.7|-4.7|es|Bernuy
+Alojamiento Posada La Reja|mo||15||||1it|15z|o
+Hostal Restaurante El Olivar|h||||||1i3|16x|o
+Holiday Home Calle Vega|ap|||Calle Vega 7|45693||1pu|si|mo

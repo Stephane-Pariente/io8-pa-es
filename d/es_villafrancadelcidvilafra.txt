@@ -1,0 +1,4 @@
+@es_villafrancadelcidvilafra|0|0|es|Villafranca Del Cid/vilafranca
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Los Arcos|h|2|19|Calle Ares, S/n|12150|||||4
++llosar|ap|2|2|Carretera Cv 15 -masia Llosar, Km 68,5|12150||||m|4

@@ -1,0 +1,22 @@
+@es_villablino|41.9|-6.5|es|Villablino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arandanos|h|1||Plaza Sierra Pambley, 10|24100|||||8
+Casa El Pereiro|pe|||Calle FONTANON 12|24100|||||8
+Central|pe|||Carretera VILLABLINO, S/N|24140|||||8
+Dc|h|2|||||z5|l50|o
+El Bodegon|pe|||Avenida AVDA. ASTURIAS, 13|24100|||||8
+El Cantabrico|pe|||Sierra Pambley, 8|24100|||||8
+Gredos|pe|1||Calle EL MATO 2|24140||z8|l4v||8
+Hotel Orquidea Real|h|3||Calle GARCIA BUELTA 4|24100|||||8
+La Aldeya|h|2||Avenida AV. ASTURIAS, 4 4|24100|||||8
+La Bolera|h|3||Plaza DE LA IGLESIA 4|24139|||||8
+La Brañina|h|2||Calle LA BRAÑINA, 20|24100||80m|1fk||8
+La Campanona|h|1||Carretera ALTO LA COLLADA-GUARDO, KM. 8,900|24112|||||8
+La Mora|h|2||Calle c/LAS LILAS, 3|24141|||||8
+La Tintoreria|h|1||Av. Laciana, 17|24100|||||8
+Marga I|pe|||Calle SANTA LUCIA, 2|24100|||||8
+Marga Ii|h|1||Calle SANTA LUCIA, 2|24100|||||8
+Reguera Del Arco|pe|||Calle REGUERA DEL ARCO s/n|24110|||||8
+Ámgeles|ah|1|||||z7|l4v|o
+Casa Rural El Tirabeque|ch||||||11m|ksp|mo
+Mil Madreñas Rojas|ap||||||7bs|1g0|mo

@@ -1,0 +1,8 @@
+@es_villanuevadelareina|37.8|-4.1|es|Villanueva De La Reina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Restaurante Payber|h|2|14|Enlace Cr. N-iv Con Cr. J-232|23730||1lb|1g4||1
+Payber Ii|pe||6|Cr. De Andujar, 4|23730|||||1
+Casa Postas|pe||5|Cr Autovia De Andalucia.km.310 0|23730|||||1
+Pension Restaurante "sysy"|pe||5|Cr Andujar, 4|23730||1lb|1g0||1
+Casa Rural "Oda Andaluza"|mh||||||1fc|1ot|o
+Hostal-Restaurante Casa de Postas|h||||||1xf|1hx|o

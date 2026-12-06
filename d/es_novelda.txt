@@ -1,0 +1,4 @@
+@es_novelda|0|0|es|Novelda
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Pasaje|h|2|12|Pasaje Isidro Seller, 11|03660|||||4
+Suiza|h|1|6|Calle Tirso De Molina, 50|03660|||||4

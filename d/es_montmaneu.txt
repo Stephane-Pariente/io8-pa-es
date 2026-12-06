@@ -1,0 +1,5 @@
+@es_montmaneu|41.8|-7.5|es|Montmaneu
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Bayona|h||25|Carretera N-II KM 532|08717||1f7|1lq||3
+Apartamentos Rurais O Bolaño|mh||||||21y|1su|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1od|y9|mo

@@ -1,0 +1,27 @@
+@es_arandadeduero|41.0|-3.9|es|Aranda de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alisi|h|2|37|Avenida CASTILLA 25|09400||55h|1m5|o
+Aranda|h|2||Cl/san Francisco, 51|09400||57w|1ni||8
+Casa Carmen|h|1||Cl/burgo De Osma, Nº 6|09400|||||8
+Castillo de la Vega|ah||||||530|13d|o
+Duero|pe|||Ctra. Madrid- Irun, Km. 160,2|09400|||||8
+El Cruce|h|1||Calle SAN ANTÓN 28|09400|||||8
+Elvira|h|1||Burgo De Osma, 9-1º|09400||1hg|102u||8
+Entre Puertas|h|3||Calle Puerta Nueva, 16|09400|||||8
+Essenzia de Castilla|h|||Avenida Castilla 52|09400||54y|1lz|o
+Finca Torremilanos|h|4||Camino CAMINO TORREMILANOS, S/N|09400|||||8
+Hostal El Ventorro|h||||||54a|17v|o
+Hostería Rural Isabel La Católica|h|2||Carretera SALAS DE LOS INFANTES, BU925- KM 4,5 4,5|09400|||||8
+Hotel Bancho|h||||||53o|1ls|o
+Hotel Torremilanos|h||||||525|1b9|o
+Hotel V Ciudad|h|3||Avenida Castilla, 66|09400||53v|1lp||8
+Julia|h|2||Plaza Virgencilla s/n|09400|||||8
+La Cepa De Oro|pe|||Calle BENJAMIN PALENCIA, 5|09400|||||8
+La Tinada|pe|||Calle CORRALÓN DE LOS CAIDOS 2|09400|||||8
+Montermoso|h|3||Carretera CTRA. MADRID-IRUN, KM. 163|09400||5h6|1mw||8
+Pensión "casa Ribera Maya"|pe|||Calle SORIA 53|09400|||||8
+Pensión "hostería Pastor"|pe|||Plaza LA VIRGENCILLA 11|09400|||||8
+Prado Marina|h|1||Calle Valladolid, 137|09400|||||8
+Rosales|h|1||Calle Rosales 5|09400||54z|1lt||8
+Villa De Aranda|h|4||Calle San Francisco, 1|09400||57w|1ni||8
+El Plantío|ch||||||59b|17i|mo

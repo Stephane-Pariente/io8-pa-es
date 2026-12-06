@@ -1,0 +1,9 @@
+@es_canpastilla|39.4|2.6|es|Can Pastilla
+Aparthotel Fontanellas Playa|h|4|227|carrer de la Caravel·la|07610||10o|z7|o
+Hotel Amic Gala|h|3|126|Carrer del Xabec 5|07610||11w|x4|o
+Hotel Amic Can Pastilla|h|2|77|carrer de l'Oratge 4|07610||11s|xd|o
+Hotel Amic Miraflores|h|3|69|Carrer del Xabec 4|07610||11q|x5|o
+El Cid|h|4||Carrer del Vaixell 2|07610||11g|y0|o
+Isla del Sol|h|||carrer dels Pins 5|07610||126|vs|o
+Java|h|||Carrer de la Goleta 6C|07610||110|z0|o
+Rodes|h|||Carrer del Vaixell 51|07610||117|y1|o

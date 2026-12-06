@@ -1,0 +1,9 @@
+@es_campillodealtobuey|39.4|-2.1|es|Campillo de Altobuey
+Hotel del Sol|h|3|45||||19x|1fx|o
+Hostal Restaurante Cuenca|h||||||19v|1f0|o
+Hotel Restaurante Seto|h||||||19j|1dg|o
+Hotel Restaurante Seto del Palancar|h|2|||||19k|1df|o
+Hotel Setos|h||||||18r|1hv|o
+Posada de Campillo|h|||Calle de la Virgen|||1m6|2da|o
+Altobuey Ciudad Rural|ch|||Calle Camino del Convento|16210||1la|2dt|mo
+Casa rural El Acebo|ch||||||2ia|1j2|mo

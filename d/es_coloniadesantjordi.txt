@@ -1,0 +1,8 @@
+@es_coloniadesantjordi|39.2|2.8|es|Colònia de Sant Jordi
+Universal Hotel Romántica|h|3|245|Carrer Caravel·la 4|07638||xy|1fn|o
+Universal Hotel Marqués|h|4|191|Carregador de sa Sal|07638||yx|1g2|o
+Universal Hotel Cabo Blanco - Adults Only|h|4|66|Carrer Caravel·la 2|07638||xx|1fd|o
+Apartamentos Andreas|h|||Carrer Caravel·la 18|07638||y4|1g8|o
+El Coto|h|4||Avinguda Primavera|07638||ye|1g2|o
+Villa Piccola|h|4||Avinguda Primavera 2|07638||ym|1g2|o
+Universal Casa Marquesa|ap||21|Avinguda Primavera|07638||yi|1g3|mo

@@ -1,0 +1,4 @@
+@es_revilladecamargo|43.3|-4.0|es|Revilla de Camargo
+Hotel San Juan|h||||||t9|13t|o
+Hotel Villa Maria|h|||Barrio El Carmen 66|39600||v8|12l|o
+Posada El Tocinero|mo||||||se|v6|o

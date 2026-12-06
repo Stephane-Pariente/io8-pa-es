@@ -1,0 +1,20 @@
+@es_losrealejos|28.2|-16.7|es|Los Realejos
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Panoramica Garden|h|3|242|La Longuera, S/N,|38418||1iv|ww||2
+Precise Resort Puerto De La Cruz Tenerife|h|4|237|El Burgado, 1, 1|38008|||||2
+Precise Resort Puerto De La Cruz Tenerife|h|4|142|Camino El Burgado, S/N,|38000|||||2
+Tierra De Oro|h|4|50|Tierra De Oro, S/N. Urb., 39|38410||1en|126||2
+Casablanca|h||20|C/ Real, 146, 146|38410|||||2
+Bentor|h||19|C/ Guillermo Camacho Y Perez Galdós, 6, 6|38410|||||2
+Cañas, Las|h||7|C/. Del Medio Arriba, 21, 40|38410|||||2
+Villa Montemar|h|3|6|El Parque, 6, 6|38410|||||2
+Hotel Rural Las Cañas|h||||||1dk|vv|o
+Meson Playa de Los Roques|h|3|||||1ko|y8|o
+Precise Resort Tenerife|h|4||Calle El Burgado 1|38410||1lf|zw|o
+Route Active Hotel|h|||Calle La Longuera 114|38410||1ih|wt|o
+Rural Bentor|h||||||1ft|v0|o
+Casa Torre Socorro|ch||||||1i2|va|mo
+Chalet (nom non renseigné)|ch|||Calle Gorvorana|||1iu|zn|mo
+Finca El Quinto|ap||||||1gu|su|mo
+Finca Rural Las Llanadas|ch|||Chanajiga 108|||16m|zc|mo
+Finca Yugoslavia|ch|||Las Llanadas 91|38415||16e|yb|mo

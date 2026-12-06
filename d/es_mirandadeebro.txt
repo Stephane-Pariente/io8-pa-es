@@ -1,0 +1,19 @@
+@es_mirandadeebro|42.5|-3.2|es|Miranda de Ebro
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Abades Vía Norte|h|3||Camino FUENTE BASILIO, 14|09200|||||8
+Achuri|h|2||Calle Estación 86|09200||1go|200||8
+Albergue Municipal de Peregrinos Andrés Terrazas|ah||||||1f5|1xy|o
+Casa rural Campajares|mh||||||15p|1eq|o
+Casona Indiana De Ayuelas|h|4||Travesía San Andrés, 11|09200|||||8
+Castilla|pe|||Carretera Logroño 14|09200|||||8
+Ciudad De Miranda|h|4||Cl/la Estación, 80|09200||1gk|1zy||8
+Conchi I|pe|||Calle CID, 15-4º DCHA.|09200|||||8
+Ferroviaria|h|1||Cl/ciudad Jardin, Nº 1|09200|||||8
+Hospedería El Convento|h||||||1e1|1wv|o
+Hotel El Convento Miranda|h|3||Calle SAN FRANCISCO 15|09200|||||8
+La Picota|pe|||Calle LA FUENTE, 12-14|09200|||||8
+La Taberna Grande|h|1||Cl/san Juan, 25-27|09200||1f6|1wl||8
+Las Matillas|pe|||Calle Santa Teresa, 18 1 A-B|09200||1gx|1x1||8
+Tudanca Miranda|h|3||Carretera CTRA/N-I MADRID-IRÚN, KM. 318|09200||1gd|1we||8
+Via Norte|h||||||1fy|1u6|o
+Hôtel (nom non renseigné)|h||||||1ea|1ru|mo

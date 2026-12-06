@@ -1,0 +1,6 @@
+@es_pechon|43.2|-4.6|es|Pechón
+Casa Rural la Bolera de Pechon|mh|||Barrio Quintana|39594||1gv|va|o
+Hospedaje La Espina|mh||||||1gu|tb|o
+Hotel Don Pablo|h||||||1gy|tq|o
+Hotel Tinas de Pechón|h|||Barrio Quintana 64|39594||1gr|uq|o
+Posada Mellante|mh|||Barrio el Collado 5|39594||1gn|t5|o

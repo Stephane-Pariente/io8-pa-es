@@ -1,0 +1,25 @@
+@es_benissa|38.4|-0.3|es|Benissa
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Cases De Sant Jaume|h|3|26|Partida Paratella, Nº 44 - Apartado De Correos Nº 337, 44|03720|||||4
+La Fonda|pe||11|Calle Orxelles, 36|03720|||||4
+Montemar|h|1|10|Baladrar, F-8-9|03720|||||4
+Caballito De Mar|pe||9|Calle Cantabria - Urb. San Jaime, 10|03720||12m|19w||4
+La Madrugada|h|2|8|Partida Benimarraig, 61 B|03720|||||4
+Recibar La Torre|pe||8|Calle Capitan Cabrera, 3|03720|||||4
+B&b Abeniss|mh||7|Camí d'Orxelles 5|||2e0|2nu|o
+Casa Canibrilo|mh||7||||2dx|2u7|o
+Baladrar|pe||6|Partida Baladrar, S.n|03720||24r|34b||4
+Villa Riu Blanc|h|3|5|Partida Benimarraig, 79|03720||25r|2m7||4
+La Casa Del Maco|h|2|4|Partida Pou Roig, 15 A|03720|||||4
+Nº 4 Benissa|pe||4|Calle Angel, 4|03720|||||4
+Beautiful Benissa Views|mh||||||2bp|2qq|o
+Casa Alba Benissa|mh||||||2i6|2hg|o
+Hotel BBB|h|||Calle de los Tulipanes 6|||12n|1a0|o
+Hotel Jaime I|h||||||12x|19m|o
+Hotel La Fonda María|h|||Carrer Orxelles 36|||2f1|2nz|o
+La Torre|h||||||2f3|2ov|o
+Paillote|h||||||23y|32p|o
+Refugio Marnes|h||||||26e|243|o
+Venta La Chata|mh||||||24y|2m1|o
+Boutique B&B Número Cuatro|ap|||Carrer Àngel 4|03720||2fv|2pp|mo
+Los Olivos|ap|||Partida Lleus 9D|03720||25h|2dm|mo

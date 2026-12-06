@@ -1,0 +1,5 @@
+@es_lumbrales|40.8|-6.9|es|Lumbrales
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Chore|h||||||1fu|tt|o
+Hotel Abadengo|h|2||Carretera ESTACION 12|37240||11q|1dc||8
+Casa Rural El Mirador de Las Arribes|ch||||||wi|s3|mo

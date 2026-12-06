@@ -1,0 +1,13 @@
+@es_garrucha|37.0|-2.0|es|Garrucha
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortes|h|1|37|Paseo Maritimo, 200|04630|||||1
+Manolo Ii|h|2|37|Cl Virgen Del Mar, 45|04630|||||1
+Bf Rooms Garrucha|h|2|30|C L. Mayor, 2|4630|||||1
+Cervantes|h|2|26|Cl Colon, 2|04630|||||1
+Tikar|h|2|6|Ctra. Vera-garrucha, 17|04630|||||1
+Hotel Y Restaurante Nautico Dreams|h|1|4|PASEO PASEO DEL MALECON Nº 17 Pta/Letra 17|04630|||||1
+Hostal Cervantes Playa|ah||||||1e1|1d9|o
+Hostal Dreams Náutico|ah|||Paseo del Malecón|04630||1dv|1dk|o
+Hostal Manolo|h|2|||||1hc|1e3|o
+Hostal Villa de Garrucha|ah|||Calle Mayor|04630||1fz|1dz|o
+Hôtel (nom non renseigné)|h||||||1gv|1e4|mo

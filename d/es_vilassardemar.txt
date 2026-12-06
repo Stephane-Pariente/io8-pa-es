@@ -1,0 +1,8 @@
+@es_vilassardemar|41.4|2.2|es|Vilassar de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vilassar|h|4|25|Avinguda Carles III 15-21|08340|||||3
+Hostal Tres Leones|h||6|Carrer Sant Pau 21|08340|||||3
+Can Mora BedBreakfast|h||2|Carrer Santa Coloma 65|08340|||||3
+Hotel Tres Lleons|h|3||Carrer Sant Pau 21|08340||sa|1h6|o
+Vilassar|ap|2|9|Carrer Colon 20|08340||||m|3
+Hôtel (nom non renseigné)|h||||||tk|1g4|mo

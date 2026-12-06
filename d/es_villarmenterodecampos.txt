@@ -1,0 +1,4 @@
+@es_villarmenterodecampos|42.1|-4.6|es|Villarmentero de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Amanecer|ah||2|Calle José Antonio 2|34447||1ix|s5|o
+La Casona De Doña Petra|h|3||Calle RAMON Y CAJAL 14|34447|||||8

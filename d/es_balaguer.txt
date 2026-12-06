@@ -1,0 +1,10 @@
+@es_balaguer|41.6|0.7|es|Balaguer
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Santuari Sant Crist de Balaguer|h|2|31|Parc Reial s/n|25600|||||3
+Balaguer|h|1|30|Carrer La Banqueta 7|25600||1gs|tk||3
+Sant Miquel|h||19|Carretera Tremp 2|25600|||||3
+Hostal Residencia Urgell|h||18|Carrer Urgell 25|25600|||||3
+Hotel Jaume D'urgell|h|3|17|Carrer d' Urgell 2|25600||1hr|ua||3
+La Calma de Pamies|ah||5|Camí de la Primera Marrada|25600||1d9|t5|o
+Lo Palauet De La Muralla|h|2|4|Carrer Miracle 7|25600||1gi|tf||3
+Hotel Santuari|h|2||Carrer del Pla d'Almatà|25600||1il|tl|o

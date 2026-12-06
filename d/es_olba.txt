@@ -1,0 +1,6 @@
+@es_olba|40.0|-0.8|es|Olba
+La Casa de Los Moyas|mh||8|Barrio de Los Moyas 1 y 2|44479||101|1ci|o
+Hotel-cafetería-restaurante: “L’Abadia|h||||||t3|1m5|o
+Molino de Olba|ah||||||112|1d0|o
+Multiservicio Rural El Mijares|ah|||Calle Cantón 9|44479||10o|1cd|o
+La Casuna de la Una|ch||||||10d|17n|mo

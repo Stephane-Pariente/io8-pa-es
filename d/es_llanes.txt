@@ -1,0 +1,31 @@
+@es_llanes|43.2|-4.9|es|Llanes
+La Hacienda de Don Juan|h|4|32||||1nx|14v|o
+Hotel Puerto de Llanes|h|2|18|Calle Gutiérrez de la Gándara 10|33500||1ot|14x|o
+Albergue de Peregrinos - Aves de Paso|ah||1|Lugar Pendueles 106|33598||1ih|20y|o
+Albergue de Santa Marina|ah||||||1hd|26n|o
+Albergue de la Juventudes|ah||||||1qa|12y|o
+Albergue la Estacion Llanes|ah||||||1pj|12v|o
+Arpa de Hierba|h|3|||||1je|z3|o
+Bar Albergue Castiellu|ah||||||1im|216|o
+Cantabrico|h|2|||||1ot|14x|o
+El Cerezal|h||||||1e1|1s0|o
+El Otero|h||||||1cg|217|o
+Finca La Mansion|h|4|||||1ls|134|o
+Gran Paraiso|h|3|||||1ot|14l|o
+Hotel La Arquera|h|3|||||1l4|138|o
+La Casona de Tresgrandas|h||||||1do|289|o
+La Palma de Llanes|h|3|||||1lk|135|o
+La Paz|h|1|||||1pm|12y|o
+La Quinta Escencia|h|2|||||1j1|100|o
+Mira Olas|h|3||Paseo de San Antón 14|33500||1p7|15p|o
+Miraolas|h|||San Antón 18|||1p8|15q|o
+Pensión Los Pinos|h|||Avenida de las Gaviotas 28|||1qg|13c|o
+Prau Riu|h|1|||||1kr|129|o
+Puerta del Oriente|h||||||1d5|28a|o
+Villa de Llanes|h|3|||||1mx|14f|o
+Apartamentos Rurales La Arquera|ap||||||1l2|13f|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1l7|13e|mo
+Chalet (nom non renseigné)|ch||||||1de|1zm|mo
+Hôtel (nom non renseigné)|h||||||1l4|13a|mo
+La Casina de La Arquera|ap|3|||||1l4|13b|mo
+San Pedro|ap||||||1q9|13u|mo

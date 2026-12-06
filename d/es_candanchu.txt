@@ -1,0 +1,9 @@
+@es_candanchu|42.6|-0.7|es|Candanchú
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Tobazo|h|3|48|Ctra. De Francia, Km. 184|22889||1g9|1bi||7
+Candanchú|h|3|46|Ctra. Francia, S/n|22889|||||7
+Edelweiss|h|3|42|Ctra. Francia, Km. 189|22889|||||7
+Albergue Aysa|ah|||Carretera de Francia|||1ic|1cq|o
+Albergue el Aguila|ah||||||1g4|1bc|o
+Snö Candanchú|h|3|||||1gh|1bl|o
+Valle de Aragon|ah||||||1g5|1be|o

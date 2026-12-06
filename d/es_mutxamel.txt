@@ -1,0 +1,10 @@
+@es_mutxamel|38.3|-0.8|es|Mutxamel
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Bonalba|h|4|276|Calle Vespre, 10|03550|||||4
+Lovex Bonalba|pe||2|Calle La Nit, 1 Blq 6|03110|||||4
+Casa Rural Masía L'Ancornia|ah||||||1kq|1tk|o
+Partida Rochet, 03698 Agost|mh||||||10i|1d6|o
+Estels Naturalicante|ch|||60a|03110||158|22r|mo
+Finca Lo del Abuelo Rubén|ch|||10b|03110||114|25w|mo
+Villa Evita|ch|||Carrer de la Vall d'Alcalà 33|03110||17j|27s|mo
+Villa Reva Costa Blanca|ch|||Carrer la Vall de Cofrents 1|03110||17z|275|mo

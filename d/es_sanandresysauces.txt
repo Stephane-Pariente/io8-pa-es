@@ -1,0 +1,5 @@
+@es_sanandresysauces|0|0|es|San Andres Y Sauces
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+El Drago|pe|1|13|Carretera General, S.N.|38720|||||2
+Argeo|pe|1|4|San Sebastian, 4|38720|||||2
+Las Lonjas|pe|1|4|San Sebastian, 16|38720|||||2

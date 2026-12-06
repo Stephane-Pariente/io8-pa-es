@@ -1,0 +1,4 @@
+@es_riegodelavega|0|0|es|Riego de la Vega
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Galicia|h|1||Calle CTRA. MADRID CORUÑA KM. 309 (A-6 salida 306-314)|24794|||||8
+Hotel La Ruta Gallega|h|2||Avenida LA BAÑEZA 24|24794|||||8

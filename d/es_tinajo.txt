@@ -1,0 +1,22 @@
+@es_tinajo|28.9|-13.8|es|Tinajo
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Club La Santa S.A.|h|4|96|Krogager, S/N|35560|||||2
+Flor de Timanfaya|h||10||||168|wb|o
+AirBnB|mh||||||17h|16r|o
+Apartamento Los 4 Nobles|h|||Coruja 9|||1ch|yv|o
+Apartments La Santa|h|||Alisios 7|||1li|10u|o
+Casa El Quinto|h|||15|||13z|132|o
+Casa Las Huertas|mh||||||110|125|o
+Casa de la Nobleza|h|||Calle Barranco Tinache 14|35560||1ej|10z|o
+Casa el Jable|mh||||||1ex|136|o
+Finca Marisa|h|||Calle La Costa 9|||1bs|xv|o
+Finca del Moral|h|||El Peñon 15|||14g|172|o
+Joy House|mh||||||1b1|1a6|o
+Kalufa Surf Camp Hostel|h|||Barranco Tinache 10|||1e7|10v|o
+Villa Amatista|mh||||||12y|14t|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1kx|12h|mo
+Brisa Del Mar|ap|||Calle Sotavento 5|||1lt|114|mo
+Hôtel (nom non renseigné)|h|||Camino Cantarilla 2|||15j|uc|mo
+Hôtel (nom non renseigné)|h|||Calle Laja del Sol 9|||1dj|w9|mo
+Hôtel (nom non renseigné)|h|||Recalmon 10|||1ly|10w|mo
+Villa Amonita|ch||||||177|1ai|mo

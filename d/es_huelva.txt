@@ -1,0 +1,20 @@
+@es_huelva|37.1|-7.1|es|Huelva
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Senator Huelva Hotel|h|3|162|Calle Pablo Rada Nº 10|21003|||||1
+Nh Luz Huelva|h|4|106|Alameda Sundheim Nº 26|21003||16u|17e||1
+Eurostars Tartessos|h|4|100|Avenida Martin Alonso Pinzon Nº 13|21003|||||1
+Ac Hotel Huelva|h|4|65|Avdª. De Andalucia, S/n|21005|||||1
+Familia Conde|h|3|54|Alameda Sundheim Nº 14|21003||16w|170||1
+Marina|h|2|47|C/CUMBRES MAYORES, Nº. 7 y 9|21007|||||1
+Hotel Costa De La Luz|h|2|35|Calle Jose Maria Amo Nº 8-10|21001|||||1
+Hacienda Montija|h|4|25|P.a.u. Nº. 3 - San Antonio-montija/cn. Huelva-sevilla, Km. 431|00000||1ge|1is||1
+Hotel Growers Huelva|h|4|15|AVENIDA Manuel Siurot Nº 7|21004|||||1
+Hostal Huelva Art|h|1|8|AVENIDA Escultora Miss Whitney Blq. 54 Compl.Dom. Entrada por calle Matadero|21003|||||1
+La Vega Rooms|pe||8|Avdª. Alemania, Nº. 96|21002|||||1
+AC Hoteles|h||||||1cr|1cg|o
+Dorma Tartessos|h||||||179|167|o
+Exe Tartessos|h|||calle Martín Alonso Pinzón 13|21003||||o
+Hotel La Rábida|h||||||xx|1p2|o
+Hotel Senator|h|3|||||18c|16b|o
+Josefa House|mh|||Avenida Alemania 16|||17j|13s|o
+Hostel Costa De La Luz|x||9|CALLE BEJAR Nº 28 Plta/Piso BAJO|21001||||m|1

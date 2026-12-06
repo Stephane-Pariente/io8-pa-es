@@ -1,0 +1,6 @@
+@es_larestinga|27.5|-18.1|es|La Restinga
+Apartamentos La Marina|ap|||Avenida Marítima|||134|x0|mo
+Apartamentos Los Saltos|ap|||Avenida Marítima|||132|wq|mo
+Apartamentos Rocamar|ap|||Avenida Marítima|||132|wt|mo
+Apartamentos Tere|ap||||||134|wm|mo
+Arenas Blancas|ap||||||131|w8|mo

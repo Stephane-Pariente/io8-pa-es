@@ -1,0 +1,3 @@
+@es_guajareslos|0|0|es|Guajares, Los
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostel Los Guajares|pe||7|CALLE Motril Nº 28|18615|||||1

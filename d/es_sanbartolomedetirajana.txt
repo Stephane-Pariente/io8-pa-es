@@ -1,0 +1,209 @@
+@es_sanbartolomedetirajana|27.6|-15.8|es|San Bartolome De Tirajana
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Lopesan Costa Meloneras Resort & Spa|h|5|1137|Mar Mediterráneo, 1|35100||129|1jh||2
+Maspalomas Tabaiba Princess|h|4|799|Avda Tour Operador Tui, S/N|35100|||||2
+Abora Buenaventura By Lopesan Hotel|h|4|724|Avda. De Ansite, 1|35100|||||2
+Lopesan Baobab Resort|h|5|677|Mar Adriático, 1|35100||136|1jo||2
+Hotel Riu Gran Canaria|h|4|639|Mar Mediterráneo, S/N|35100||130|1i6||2
+Lopesan Villa Del Conde Resort & Thalasso|h|5|561|Avda. Mar Mediterraneo, 7|35100|||||2
+Riu Palace Meloneras|h|5|515|Mar Mediterráneo, S/N|35100||12q|1im||2
+Waikiki|h|3|505|Gran Canaria (De), 20|35100|||||2
+Beverly Park|h|3|497|Calle Hamburgo, 10 / Calle Hannover, 3|35100||3d9y|2ynz||2
+Barcelo Margaritas|h|4|491|Gran Canaria (De), 38|35100|||||2
+Hotel Riu Papayas|h|4|468|Gran Canaria (De), 22|35100||19k|1r9||2
+Gloria Palace San Agustin Thalasso & Hotel|h|4|448|Margaritas (Las),|35100|||||2
+Mirador Maspalomas|h|3|436|Calle Einstein, S/N|35100|||||2
+Gran Canaria Princess|h|4|431|Gran Canaria (De), Avda., 18|35100||19e|1rs||2
+Abora Interclub Atlantic By Lopesan Hotels|h|4|420|Jazmines (Los), Parcelas I-J, 2|35100|||||2
+Riu Palace Oasis|h|5|415|De Las Palmeras, 3|35100||125|1ke||2
+Abora Catarina By Lopesan Hotels|h|4|410|Avda. De Tirajana, 1|35100||15h|1pw||2
+Abora Continental By Lopesan Hotels|h|3|404|Avda. Italia, 2|35100||19t|1uc||2
+Bull Eugenia Victoria & Spa|h|3|400|Avda Gran De Canaria, 26|35100||19n|1qq||2
+H10 Playa Meloneras Palace|h|5|374|Mar Caspio, 5|35100||14s|1gj||2
+Riu Palace Maspalomas|h|5|368|Plaza De Fuerteventura, S/N|35100||14q|1q2||2
+Palm Beach|h|5|327|Del Oasis, S/N|35100||126|1kt||2
+Green Field|h|3|324|Tenerife (De), Avda., 6|35100||19g|1t2||2
+Salobre Hotel Resort And Serenity|h|5|324|Swing, S/N|35290|||||2
+Paradisus Gran Canaria|h|5|297|C/ Las Retamas|35100|||||2
+Servatur Don Miguel|h|3|281|Avenida De Tirajana|35100||18i|1po||2
+Riu Palace Palmeras|h|4|274|De Estados Unidos, 1|35100||179|1rk||2
+Corallium Dunamar By Lopesan Hotels|h|4|272|Helsinki, 08|35100||17k|1sc||2
+Dunas Maspalomas Resort|h|4|262|Touroperador Air Marin, S/N|35100|||||2
+Playa Del Inglés|h|3|258|Italia (De), 21|35100|||||2
+Seaside Sandy Beach|h|4|256|Avda. Los Menceyes, Nº 001|35100||17r|1rr||2
+Orquidea Bahia Feliz|h|4|255|Carretera General Del Sur, Km. 44,|35107|||||2
+Bull Escorial & Spa|h|3|250|Italia (De), 06|35100|||||2
+Sunprime Atlantic View|h|4|250|De Gran Canaria, 48|35100||19a|1o0||2
+Bull Costa Canaria & Spa|h|4|245|Las Retamas, 1|35100|||||2
+Dunas Suites & Villas Resort|h|4|244|Avenida Touroperador Sunair, S/N|35100|||||2
+Don Gregory By Dunas|h|4|243|Calle Las Dalias, 11|35100|||||2
+Palm Oasis|h|3|234|Einstein, S/N|35290|||||2
+Hotel Hd Parque Cristobal|h|3|233|Holanda, S/N|35100||18u|1ok||2
+Koala Garden Suites|h|4|233|Geminis, 1|35100|||||2
+Parque Tropical|h|4|227|Italia (De), 01|35100|||||2
+Playa Feliz|h|4|220|Avenida de Wind Surfing 4|35100||1ea|25n|o
+Corallium Beach By Lopesan Hotels|h|3|210|Jazmines (Los), 25|35100||1bo|205||2
+Europalace|h|3|204|Hamburgo, 12|35100||19k|1ut||2
+Bluesea Marieta Spa|h|4|192|Avda Italia, 11|35100||191|1tk||2
+Lucana|h|4|182|Sol (De), 04|35100||19p|1us||2
+Santa Monica Suites Hotel|h|4|182|Costa Canaria, , 116 Parcela 73|35100||15x|1rc||2
+Hotel Faro, A Lopesan Collection Hotel|h|5|179|C/ Cristobal Colon, 1|35100||11o|1k3||2
+Caserio|h|4|170|Avda. De Italia, 8|35100||19e|1tq||2
+Neptuno Gran Canaria|h|4|166|Alf.Provisionales, 29|35100|||||2
+Bluesea Rey Carlos|h|3|160|Tirajana (De), 14|35100|||||2
+Hotel Akeah Broncemar|h|4|145|Calle San Cristobal De La Laguna|35100|||||2
+Kumara Serenoa By Lopesan Hotels|h|4|144|Avenida Touroperador Fritidresor|_U|||||2
+Cay Beach Princess|h|3|137|Avenida Touroperador Thomson Hol. 04|_U|||||2
+Club Maspalomas Suites & Spa|h|4|133|Touroperador Ols Wings, 1|35100||17a|1ki||2
+Gold By Marina|h|4|133|Estados Unidos, 15|35100|||||2
+Anamar Suites|h|4|128|De Estados Unidos, 38|35100||17o|1rb||2
+Dunagolf|h|3|120|Tour Operador Fritisresor, 2|35290|||||2
+Principado|h|3|119|Bonn (De), 14|35100||177|1r6||2
+Canary Garden Club|h|3|116|Touroperador Old Wings, 1|35100||17o|1kk||2
+Maritim Playa|h|3|116|Avda. De Tenerife, , 10|35100||18n|1s9||2
+Eó Suite Hotel Jardín Dorado|h|4|114|Ttoo Tjaereborg, S/N|35100|||||2
+Il Rondo|h|4|101|Tirajana (De), 38|35100|||||2
+Grand Hotel Residencia|h|5|93|Del Oasis, 32|35100|||||2
+Eó Maspalomas Resort|h|3|84|Touroperador Neckermann, S/N|35100||17i|1n0||2
+Folias|h|3|79|Las Retamas, 17|35100|||||2
+Calderones, Los|h|4|78|Ttoo Air Marin, 2|35100|||||2
+Bluesea Veril Playa|h|3|70|Hamburgo, 8|35100|||||2
+Vital Suites Residencia Salud & Spa|h|4|68|Avenida De Gran Canaria|_U||171|1ot||2
+Bohemia Suites & Spa|h|5|67|Avda Estads Unidos, 28|35100||17d|1ru||2
+San Agustin Beach Club|h|4|65|Cocoteros (De Los), 2|35100||1ai|1z0||2
+Hapimag San Agustin|h|2|60|Jazmines (Los), 23|35100|||||2
+San Fernando|pe|1|57|Palma (La), Bloque 16, P.13,|35109|||||2
+Tirajanas (Las)|h|4|50|Oficial Mayor José Rubio,|35290|||||2
+Hotel Palmitos|h|4|48|Diseminado Lomo Los Palmitos|_U|||||2
+Nayra|h|4|46|Irlanda, 25|35100|||||2
+Sanom Beach Resort & Spa|h|4|35|Sargentos Provisionales, 38|35100|||||2
+Seven Hotel & Wellness|h|4|16|Touroperador Tjaereborg, S/N|35100|||||2
+Alvarez|pe|1|15|Americas (De Las), 29|35109||3dn6|24qn||2
+Hacienda Del Molino (La)|h||8|C/ Los Naranjos, 2|35290|||||2
+Lofi|pe|1|6|Americas (De Las), 41|35109|||||2
+Aevum Resort|h|5|5|Avenida Sargentos Provisionales|35100|||||2
+Agaete Parque|h||||||19i|1st|o
+Aida|mh||||||17v|1sj|o
+Apartamentos Alegranza II|h||||||19a|1tw|o
+Apartamentos Aloe|h|||Avenida de Tirajana 3|35100||162|1pv|o
+Apartamentos Calma|h||||||19d|1tz|o
+Apartamentos Dolores|h||||||16v|1rm|o
+Apartamentos Don Quijote|h||||||199|1u1|o
+Apartamentos Dunasol|h||||||16j|1r0|o
+Apartamentos Judoca Beach|h|2|||||16e|1rf|o
+Apartamentos Melusina|h||||||16e|1r7|o
+Apartamentos Nogal|h||||||164|1r4|o
+Apartamentos Parque Mar|h|||Avenida de Gran Canaria 28|35100||19e|1qf|o
+Apartamentos Taidia|h||||||16v|1pj|o
+Apartamentos Tivoli|h||||||195|1tx|o
+Arco Iris 1|h||||||165|1rd|o
+Arco Iris 2|h||||||167|1rf|o
+Arco Iris 3|h||||||169|1rh|o
+Arco Iris 6|h||||||16k|1rk|o
+Atlantic Sun Beach|h|||Calle Roma 13|35100||16j|1rb|o
+Ausonia|h||||||171|1rf|o
+Bambu|h||||||1an|1yt|o
+BlueBay Beach Club|h|4||Paseo Pablo Picasso 6|35107||1ep|27a|o
+Bungalows Las Almenas|h||||||17f|1md|o
+Bungalows Las Vegas Golf|h||||||175|1n2|o
+Bungalows Side Shore|h|||Calle de los Pinos 2|35100||1cz|23a|o
+Bungalows Tenesoya|h||||||18v|1s6|o
+Casa Camping Pasito Blanco|h||||||16n|1c8|o
+Casas Pepe|h|2|||||16p|1rh|o
+Cay Beah Meloneras|h|3||Calle Mar Báltico|_U|||||2
+CayBeach Princess|h|||Avenida Touroperador Thomson Holidays 2|||17e|1jw|o
+Club Excelsior|h||||||15k|1q4|o
+Club Porto Mare|h||||||14r|1c1|o
+Club Primavera|h||||||18s|1np|o
+Club Torso|h||||||17m|1mw|o
+Corona Blanca|h||||35290||18s|1sc|o
+Corona Roja|h|3||Calle Pez|_U||19v|1uo||2
+Costa Canaria|h||||||1bg|1zv|o
+Costa Oasis|h||||||11x|1kq|o
+Cristobald|h||||||18w|1os|o
+Danubio|h||||||19m|1u2|o
+Duna Beach|h||||||165|1o7|o
+Duna Golf|h||||||165|1nw|o
+Dunas Mirador Maspalomas|h||||||19n|1jb|o
+El Palmar|h||||||17b|1ry|o
+Escorial|h|3|||||19j|1tv|o
+Fayna|h||||||17j|1rm|o
+Gold|h||||||17j|1ra|o
+Green Garden - Green Park|h|||Avenida de Tenerife 4|||19g|1t8|o
+Holycan|h||||||18d|1og|o
+Hotel Palm Oasis Maspalomas|h||||||19o|1jq|o
+Hotel Palmeral Oasis|h||||||151|1ji|o
+Hotel Ritual|h|3||Avenida 8 De Marzo|_U|||||2
+Hotel Ritual Maspalomas|h||||||18b|1po|o
+Isabel|mh||||||17r|1sj|o
+Jardín del Atlántico|h||||||193|1sv|o
+Kiwi|h|||Avenida de Touroperator Finnamakat 8|||17z|1me|o
+Las Faluas|h|||Avenida de Tenerife 9|35100||190|1sk|o
+Las Margaritas|h||||||19g|1op|o
+Las Olas|h||||||18r|1sp|o
+Las Rosas|h||||||175|1rc|o
+Las Vegas Golf|h||||||175|1n2|o
+Lenamar|h||||||16r|1ps|o
+Los Albaricoqes|h||||||17c|1lb|o
+Los Arcos|h||||||186|1oj|o
+Los Grotos|h||||||17k|1mn|o
+Los Porches|h||||||16z|1qb|o
+Los Tunos|h||||||17q|1lc|o
+MRC Maspalomas Resort|h||||||187|1ld|o
+Maba Playa|h||||||172|1ra|o
+Marbella Golf|h||||||19d|1ne|o
+Maspalomas Villas Premium By Dunas|h|4||Av. Touroperador Air Marín|_U|||||2
+Monte Feliz|h||||||1f3|275|o
+Monte Golf|h||||||194|1nl|o
+Occidental Margaritas|h|||Avenida de Gran Canaria 40|||19c|1p2|o
+Paraiso Maspalomas|h||||||19i|1o0|o
+Parque Golf|h||||||16b|1o3|o
+Parque las Palmas|h||||||19j|1oe|o
+Rainbow Golf Bungalows|h|||Avenida de Touroperator Finnamakat 5|35100||17w|1mr|o
+Reina Dunas|h||||||16s|1rp|o
+Rey Carlos|h|4|||||168|1py|o
+Servatur Monte Feliz|h|3||Avenida Pablo Picasso, (Parcela "C")|_U|||||2
+Servatur Playa Bonita|h|||Avenida de Tenerife 2|35100||19k|1ti|o
+Sholeo Lodges|h||||||19i|1qw|o
+Sholeo Lodges Maspalomas|h|4||Avenida De Gran Canaria|_U|||||2
+Starboysresort|h||||||16l|1qp|o
+Sun Club|h||||||16v|1p4|o
+Sun Club|h|||Calle de los Pinos 3|||1cz|234|o
+Tamaragua|h||||||17x|1rk|o
+Tamaran|h||||||16k|1pv|o
+Tanife|h||||||18c|1p9|o
+Tenesor|h||||||16r|1pn|o
+Terrazas de Mar|mh||||||17n|1si|o
+Tinguaro|h||||||17w|1m6|o
+Vere Mar|h||||||17i|1mk|o
+Vista Bonita|h||||||18k|1ja|o
+Águila Playa|h||||||1d3|23j|o
+SanCarli Apartment|ap||1|Calle de los Pinos 9|35100||1cj|22i|mo
+Alhambra Boutique Apartments|ap|||Calle Roma 7|35100||16a|1r6|mo
+Apartamentos Bogotá|ap|||Calle Roma 18|35100||16a|1rc|mo
+Apartamentos Monterrey|ap||||||17k|1rn|mo
+Apartamentos Nara|ap|||Calle Bremen 4|35100||16d|1r2|mo
+Apartamentos Paraguay|ap|||Calle Roma 14|35100||167|1r4|mo
+Apartamentos Patricia|ap|||Calle Milan 17|35100||164|1rb|mo
+Apartamentos Perú|ap|||Calle Roma 22|35100||16g|1rf|mo
+Apartamentos Roque Nublo|ap||||||18b|1pg|mo
+Apartamentos Veracruz|ap|||Calle Roma 9|35100||16c|1r9|mo
+Apartamentos las Góndolas|ap||||||17h|1s0|mo
+Apartments Don Gregorio Studios|ap||||||17l|1ri|mo
+Ascona|ch||||||16j|1rf|mo
+Caracas 2|ap|||Calle Bremen|35100||16h|1r8|mo
+Caracas 3|ap||||35100||16k|1r5|mo
+Club Canario|ap|||Calle Roma 5|35100||16c|1qz|mo
+Cordial Macaro Beach|ap||||||16p|1qn|mo
+Haus 15|ch||||||16o|1rq|mo
+Hôtel (nom non renseigné)|h||||||17a|1m8|mo
+Hôtel (nom non renseigné)|h||||||14y|1gs|mo
+Hôtel (nom non renseigné)|h||||||14g|1h7|mo
+Las Isas|ap||||||17o|1rj|mo
+Los Álamos|ap|||Calle Roma 3|35100||16i|1qw|mo
+Residencial Tingaro|ap||||||17u|1ma|mo
+Rocas Rojas|ap|||Calle Las Pitas 6|35100||1bw|1zg|mo
+Sun Club Appartment 301|ap||||||1cu|238|mo
+Tagoror Beach Apartments|ap||||||17j|1ru|mo
+Tajinaste Gay Beache|ap|||Calle Lisboa 3|35100||16o|1qv|mo
+Todoque|ch|||Avenida de Alemania|35100||16c|1qo|mo

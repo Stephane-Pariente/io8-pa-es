@@ -1,0 +1,8 @@
+@es_turre|37.0|-2.1|es|Turre
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+HPB El Pueblito de Alfaix|h||105||||13q|136|o
+Tio Tomas|h|1|21|Paraje Cortijo El Gitano|04639|||||1
+El Pago|pe||9|Av De Almeria|04638||16c|1mr||1
+Finca El Listonero|h|2|9|Barriada Cortijo Grande|04639|||||1
+Los Cerezos 32B|mh||2||||18p|1bu|o
+Hostal Rural Turre|h|||Carretera de Los Gallardos a Turre|04639||15x|1fx|o

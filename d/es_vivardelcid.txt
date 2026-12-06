@@ -1,0 +1,6 @@
+@es_vivardelcid|42.3|-3.9|es|Vivar del Cid
+Hotel Rural La Morada del Cid|h||10|Avenida del Cid Campeador 20|09140||y5|1py|o
+Voluntared|ah||||||ut|1g1|o
+Casa Doña Elvira|ch|||Calle Diego Laínez 2|09140||y4|1pa|mo
+Casa Doña Sol|ch|||Calle Doña Sol 1|09140||y4|1pb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||w4|1mo|mo

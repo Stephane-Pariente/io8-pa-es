@@ -1,0 +1,4 @@
+@es_ventallo|0|0|es|Ventalló
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Boutique Hotel Can Pico|h|1|9|Carrer de Can Picó 1|17137|||||3
+Fundació l'Olivar|h|1|4|Carrer Disseminats 73|17473|||||3

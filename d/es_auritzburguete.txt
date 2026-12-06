@@ -1,0 +1,8 @@
+@es_auritzburguete|42.8|-1.5|es|Auritz / Burguete
+Loizu|h|3|27|San Nicolás 13|31640||1g5|199|o
+Burguete|h||12|San Nicolás 71 S/N|31640||1gz|19u|o
+Don Jauregui|mh||7|Calle San Nicolás 32|31640||1ga|19g|o
+Casa Pedroarena|mh||6|Calle Berexi 6|31640||1gp|1a0|o
+Juandeaburre|ah|2|4|San Nicolás 28|31640||1g5|19d|o
+Loperena|mh||3|San Nicolas karrika 25|31640||1gb|19d|o
+Loigorri|mh||2|San Nicolas karrika 27|31640||1gd|19e|o

@@ -1,0 +1,3 @@
+@es_villanuevadeloscastillej|0|0|es|Villanueva De Los Castillejos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Restaurante Andalucia|h|1|16|Cl/ Cruz, S/n|21540|||||1

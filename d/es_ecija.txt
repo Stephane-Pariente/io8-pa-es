@@ -1,0 +1,18 @@
+@es_ecija|37.4|-5.2|es|Ecija
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+B&B HOTEL Écija|h|3|75|CARRETERA ÉCIJA A OSUNA Km 01 Compl.Dom. CENTRO COMERCIAL N4|41400|||||1
+Hotel Ciudad Del Sol|h|3|32|Cl Miguel De Cervantes Nº 52|41400|||||1
+Infanta Leonor|h|4|29|Avda De Los Emigrantes, Nº 41|41400|||||1
+Santiago|pe||24|Cr Nal Iv, Km. 455|41400|||||1
+Astigi|h|2|18|Cr Nacional Iv Km. 450|41400|||||1
+Plateria|h|2|18|Cl Garcilopez 1|41400||13c|xu||1
+Hotel Restaurante Bar Campiña Del Rey|h|1|16|Cr Madrid-cadiz, Km. 460|41400|||||1
+Santa Ana|h|2|16|Ctra Nacional Iv, Km 441,500|41400|||||1
+Los Molinos|h|1|14|Cr 333 Ecija Jerez Km. 7,8 0|41400|||||1
+Palacio De Los Granados|h|2|11|C/ Emilio Castelar, Nº 52|41400|||||1
+Hostal Amphora|h|1|10|Plaza Santa Maria Nº 8|41400|||||1
+La Casa En El Centro|pe||2|C/ Cinteria, 15|41400|||||1
+Hotel Ciudad del Sol-Pirula|h|||Avenida Miguel de Cervantes 50|41400||11q|ye|o
+Hotel Rural "La Sentencia"|h||||||1ab|yq|o
+Palacio de Granados|h|||Calle Emilio Castelar 42|41400||13m|yp|o
+Hacienda de la Palma|ch||||||23a|108|mo

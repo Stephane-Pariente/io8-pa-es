@@ -1,0 +1,9 @@
+@es_galdar|27.9|-15.8|es|Galdar
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Agaldar|h||20|De Santiago, 14|35460||1w4|141||2
+Posada De Juncalillo|h|1|9|Plaza De Juncalillo|35460|||||2
+Hacienda De Anzo|h|3|6|Pablo Diaz, 37|35460|||||2
+Casa Arte|mh||4|La Plaza Caideros 2|35468||1d7|160|o
+Albergue de Guia|ah||||||1u5|1ab|o
+Villa Deportiva Gáldar|ah||||||1ug|126|o
+Casa Rural Las Cadenas de Silva|ch||||||1ux|15z|mo

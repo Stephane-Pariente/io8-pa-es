@@ -1,0 +1,5 @@
+@es_elescamplero|43.2|-6.1|es|El Escamplero
+Albergue de Peregrinos del Escamplero|ah|||El Escamplero|33190||1i4|14y|o
+Casa Rural El Zapato|mh||||33190||1nw|ya|o
+Palacete Peñanora|mh||||||1d3|1c8|o
+Maison d'hôtes (nom non renseigné)|mh||3||||19q|x5|mo

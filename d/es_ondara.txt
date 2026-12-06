@@ -1,0 +1,7 @@
+@es_ondara|38.7|-0.2|es|Ondara
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Asa La Marina By Sh Hoteles|ap|4|73|Calle Alcali Esquina Calle Vall De Laguard, S/n|03760|||||4
+Ramis|h|1|27|Calle Mariano Benlliure, 6|03760|||||4
+Montecarlo|pe||8|Avenida De Alicante, 79|03760|||||4
+Alberg de Segària|ah|||Partida Vinyals|03760||11f|1gg|o
+Hotel Adhoc Vitae Retreats & Health|h|||Carrer Riu Girona 23A|||xw|1jg|o

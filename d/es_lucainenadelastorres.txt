@@ -1,0 +1,4 @@
+@es_lucainenadelastorres|0|0|es|Lucainena De Las Torres
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Museo Lucainena|h|2|18|Calle Maestro Paco Nº 6|04210|||||1
+Pensión La Troje|pe||4|Calle Acueducto Nº 1|04210|||||1

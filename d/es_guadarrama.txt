@@ -1,0 +1,25 @@
+@es_guadarrama|40.5|-8.1|es|Guadarrama
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue Juvenil San Rafael|ah||||||1mv|u96|o
+Albergue La Tablada|ah||||||1mj|uo0|o
+Casa Rural Los Labradores|mh||||||1n7|u8f|o
+Casa Tere|h|||Avia A-6 54|28480|||||9
+Casa rural del Albergue Juvenil Campamento Alto de León|h||||||1oe|udc|o
+Gonzalez|pe|||CALLE de los Voluntarios 2|28440|||||9
+Hostal Gonzáles|mh|||Calle de los Voluntarios 2|28440||1c4|uyc|o
+Hostal do Labrego|mh||||||da7|1hp|o
+Hotel Conde|h||||||dks|227|o
+Hotel Lucia|h||||||1nb|u6l|o
+Hotel Rural Las Farolas|h||||||1n4|u7h|o
+Miravalle|h|||Avia A-6 44|28440||dif|1tf||9
+Motel Venecia|mo||||||dlq|21p|o
+Pepe's|h|||Avia A-6 52,5|28440||1ib|uof||9
+Piquio|h|||PASEO Molino del Rey 1|28440||1bd|uyy||9
+Piquio|h|||CALLE Cuerda Larga 1|28440||1bd|uyy||9
+Rock Star|mo|||Crta. Nacional 525, Km 222.2, 32690 Taboadela, Ourense|||dbs|1z1|o
+Sala|h|||CTRA Carretera de Los Molinos 1|28440|||||9
+Sierra De Oriente|h|||Avia A-6 51,500|||1gh|uq4||9
+Torreblanca|h|||CALLE Doctor Gómez Ruiz 7|28440||b7p|13w6||9
+Valladolid|h|||CALLE Alfonso Senra 43|28440|||||9
+Auberge de jeunesse (nom non renseigné)|ah||||||1mu|u96|mo
+Chalet (nom non renseigné)|ch||||||ddk|1qb|mo

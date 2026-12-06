@@ -1,0 +1,16 @@
+@es_caldasdereis|42.4|-8.8|es|Caldas de Reis
+Albergue Agarimo|ah||5|Avenida Pedro Mateo Sagasta 48|36650||1l1|17m|o
+Albergue Albor|ah||5|Rúa Real 62|36650||1l1|175|o
+Albergue de Caldas de Reis Urraca|ah||5||||1l4|16z|o
+Albergue Vintecatro|ah||4|58|36655||1gl|16v|o
+Aires do Umia|mh|||Avenida Pedro Mateo Sagasta 12|36650||1kj|17u|o
+Albergue municipal|ah||||||19c|175|o
+Cano Alto|h||||||1ti|168|o
+Estrella do Camiño|mh|||Rúa de San Roque 6|36650||1me|16z|o
+Hotel Pousada Real|h|4||Rúa Real 58|||1l3|176|o
+Hotel Roquiño|h|||Rúa Fornos 8|36650||1kz|17h|o
+Martínez Rooms Caldas|mh|||Rúa da Constitución 6 3C|36650||1ku|16t|o
+Molino Cascada Segade|mh||||||1kv|1dg|o
+Pazo da Buzaca|h||||||17e|1r3|o
+Pensión Río Umia|mh||||||1kj|17v|o
+Torre do Río|h|||Baxe nº1 San Andrés de César|||1mb|1dh|o

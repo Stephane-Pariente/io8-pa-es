@@ -1,0 +1,10 @@
+@es_velezblanco|37.5|-2.2|es|Velez-blanco
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Velad Al Abyadh|h|2|27|Cl Balsa Parra|04830|||||1
+Casa De Los Arcos|h|3|14|Cl. San Francisco, 2|04830||1hm|sj||1
+La Sociedad|pe||12|Cl Corredera, 5|04830||qxy|j2p||1
+Martinez|pe||7|Cr Velez Blanco (topares) Nº 3|04830|||||1
+Cortijo La Estrella|mo||||||sp|183|o
+Hostal Casa Laure y María José|ah|||Calle Larga 3|||qy3|j29|o
+Hotel Lo + Natural|h||||||15a|y9|o
+Appartement touristique (nom non renseigné)|ap||||||13k|1y3|mo

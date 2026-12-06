@@ -1,0 +1,5 @@
+@es_barruera|42.3|0.6|es|Barruera
+Casa Milagros|mh||||||1ks|1jy|o
+Farré d'Avall|h|||Carrer Major|||1kx|1jt|o
+Hostal Rural Aude|ah|2|||||1j0|1pk|o
+Casa Peiró|ch||||||1c0|1bj|mo

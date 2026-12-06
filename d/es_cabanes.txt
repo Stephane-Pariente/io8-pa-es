@@ -1,0 +1,8 @@
+@es_cabanes|43.1|-4.8|es|Cabañes
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Raco De Navarrete|h|1|11|Avenida España, 1|12180|||||4
+Via Natura|h|3|5|Calle La Fira, 1|12180|||||4
+Albergue de Cabañes|ah||||||vg|1fa|o
+Albergue público de Cabañes|ah||||||v2|1ej|o
+Posada de Cabañes|h||||||u2|1cv|o
+Casa rural El Desfiladero|ap||||||vg|1lr|mo

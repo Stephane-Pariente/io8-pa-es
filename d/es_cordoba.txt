@@ -1,0 +1,222 @@
+@es_cordoba|27.9|-16.9|es|Córdoba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cordoba Center|h|4|207|AVDA. DE LA LIBERTAD Nº - Calif.Nº 4|14006||253n|2lhn||1
+Hotel Mezquita Center|h|4|190|Calle Bulevar Hernan Ruiz Nº 4|14005|||||1
+Crisol Jardines De Cordoba|h|4|157|Poeta Alonso Bonilla, Nº 3|14012||259z|2lc7||1
+Hotel Eurostars Palace|h|5|155|Paseo De La Victoria , S/n|14004||250k|2lh2||1
+Hesperia Córdoba|h|4|152|Avda. Fray Albino, Nº 1|14009||24yq|2ljh||1
+Macià Alfaros|h|4|143|Calle Alfaros, Nº 20|14001||2520|2ljq||1
+Conquistador|h|4|128|Magistral González Francés, Números 15-17|14003|||||1
+Nh Collection Palacio De Cordoba|h|5|108|Pza. De Maimonides, Nº 3|14004|||||1
+Sercotel Cordoba Medina Azahara|h|3|107|Avda. Medina Azahara, Nº 7|14005||251k|2lgn||1
+Selu|h|3|104|Eduardo Dato, Nº 7|14003|||||1
+H10 Palacio Colomera|h|4|103|Plaza De Las Tendillas Nº 3|14002|||||1
+Exe Las Adelfas|h|4|101|Avda. De La Arruzafa, S/nº|14012||2580|2ldq||1
+Petit Palace Córdoba|h|4|99|Avenida de América 19|14008||252x|2lhi|o
+Ac Cordoba|h|4|98|Avda. De La Libertad, 24|14006||2532|2lgl||1
+Averroes|h|3|97|C/ Campo Madre De Dios, Nº 38|14002|||||1
+Los Abetos Del Maestre Escuela|h|4|96|Ctra. San José De Calasanz, Km. 2,800|14012|||||1
+Parador De Turismo De Córdoba|h|4|94|Avenida De La Arruzafa, 37|14012|||||1
+Soho Boutique Córdoba|h|4|93|Calle Fernando De Córdoba Nº 10|14008|||||1
+Hotel Exe Ciudad De Cordoba|h|4|89|Avda. De Cadiz, S/nº|14013||24vq|2lhs||1
+Hotel Eurostars Maimonides|h|4|82|Torrijos Nº 4|14003||2502|2lih||1
+Sercotel Cordoba Delicias|h|4|69|CALLE Islas Chafarinas, 1 Esquina Isla Graciosa Nº 1|14011||251f|2lbr||1
+Hotel Nh Califa|h|4|65|Lope De Hoces, Nº 14|14003||2510|2lhj||1
+Las Casas De La Juderia|h|4|65|C/ Tomas Conde, 10|14004||24zt|2li3||1
+Eurostars Patios De Cordoba|h|4|64|Diario De Cordoba 13|14002||251c|2ljn||1
+Serrano|h|2|64|Benito Perez Galdos, Nº 6|14001|||||1
+El Triunfo|h|2|56|Corregidor Luis De La Cerda, Nº 79|14003|||||1
+El Oasis|h|1|50|Avda. De Cadiz, Nº 78|14013|||||1
+Hotel Hospes Palacio Del Bailio|h|5|48|Ramirez De Las Casas Deza, 10-12|14001|||||1
+Hotel Eurostars Azahar|h|4|45|Calle García Lovera Nº 1|14002||251o|2ljc||1
+Cisne|h|2|44|Avda. Cervantes Nº 14|14008|||||1
+La Lancha|h|1|44|Ctra. Madrid-cadiz, Km. 393|14610||2mdd|2efp||1
+Itaca Colon|h|2|40|Alhaken Ii, Nº 4|14008||252x|2lhp||1
+Hostal La Fuente|h|1|39|C/ San Fernando, Nº 51|14003|||||1
+Hacienda Guadalquivir|h|2|38|CARRETERA NACIONAL IV P.K. 388 Km 388 Compl.Dom. ALCOLEA-TERMINO MUNICIPAL DE CÓRDOBA|14610|||||1
+Casa Ollerias|pe||37|Avda. Ollerias, Nº 45|14001|||||1
+Marisa|h|2|37|Cardenal Herrero, Nº 6|14003||2507|2lip||1
+Hotel Casa Museo De La Mezquita|h|2|31|Pza. Santa Catalina, Nº 1|14003|||||1
+Abadi|h|1|30|Avda. De Libia, Nº 31|14007|||||1
+Arriadh Hostel|h|1|30|Avda. Cadiz, 58|14009||1wle|2isx||1
+Hotel La Chiquita|h|2|29|Calle Manriquez, Nº 3|14003||2g5c|49fw||1
+Hotel Los Omeyas|h|2|29|Encarnacion, 17|14003||250b|2lix||1
+Riviera|h|2|29|Pza. De Aladreros, Nº 7|14008||251r|2lhl||1
+Capuchinos|h|4|27|Calle Conde De Torres Cabrera Nº 32|14001|||||1
+La Boutique Puerta Osario|h|3|27|C/ Osario, 7|14001|||||1
+Pk2|pe||27|CALLE GABRIEL RAMOS BEJARANO Nº 110 Calif.Nº C|14014|||||1
+Maestre|h|1|26|Romero Barros, Nº 4-6|14003|||||1
+Safestay Cordoba Mezquita Catedral|pe||26|Calle Lineros, Nº 36 Nº 36|14003||250p|2lkk||1
+Cordoba Centro|h|3|25|Jesus Y Maria, 8|14003||2519|2lip||1
+Hotel Gran Plaza|h|2|24|Calle Rodríguez Marín Nº 5|14002|||||1
+Los Patios|h|1|23|Cardenal Herrero, Nº 14|14003||2506|2lim||1
+Palacio Del Corregidor|h|1|23|Calle Sánchez Peña Nº 6|14002|||||1
+El Cisne Verde|pe||22|Pintor El Greco, Nº 6|14004||24xh|2lfe||1
+Hospedería Lucano|pe||22|CALLE LUCANO Nº - Calif.Nº 1|14003|||||1
+Patios Del Orfebre|h|1|22|Calle Tejón Y Marín Nº 1|14003||250t|2lhh||1
+Casa De Los Naranjos|h|2|20|Isabel Losa, 8|14001|||||1
+Hospederia Luis De Gongora|h|1|20|Horno De La Trinidad, Nº 7|14003||250w|2lhv||1
+Hotel BESTPRICE Córdoba|h|3|20|Calle Buen Pastor Nº 19|14003|||||1
+La Alegria|pe||20|Menendez Pelayo, Nº 1|14008|||||1
+Maestre|h|1|20|Romero Barros, Nº 16|14003|||||1
+Hotel Cetina Casa De Aguilar|h|2|19|Calle Barroso Nº 4|14003||250u|2lil||1
+Posada De Vallina|h|4|19|Calle Corregidor Luis De La Cerda,|14003||24zr|2liy||1
+Vitium Cordoba|h|2|18|Cardenal Gonzalez, Nº 25|14003|||||1
+Los Arcos|pe||17|Romero De Barros, Nº 14|14003|||||1
+Porteria Santa Clara Hotel Boutique By Sojo|h|2|17|CALLE PORTERIA DE SANTA CLARA Nº 4 Compl.Dom. CALLE OSIO 3|14003|||||1
+La Torre De San Carlos|pe||16|Ctra. Madrid-cadiz, Km. 399|14009|||||1
+Emperador Maximiano Herculeo|h|2|15|C/ Al Andalus, 13-15|14011|||||1
+Hotel De Los Faroles|h|2|15|C/ Alfaros, 34-36|14001||2523|2ljq||1
+Cortijo Cabriñana|pe||14|CARRETERA CO 3408 Compl.Dom. FINCA CORTIJO MARQUÉS DE CABRIÑANA|14012|||||1
+Hostal San Rafael|h|2|14|Carretera De Madrid, 120|14610||1uto|2mum||1
+Los Angeles|pe||14|Consolacion, Nº 9|14002|||||1
+El Antiguo Convento|pe||13|Rey Heredia, Nº 26|14003|||||1
+Funky Cordoba|pe||13|Lucano, Nº 16|14003|||||1
+La Bartola|h|2|13|Ctra. Badajoz-granada, Km. 296|14820|||||1
+La Palmera|pe||13|Avda. De Libia, 27 2º-1|14007|||||1
+San Miguel|pe||13|Ctra. Palma Del Rio, Km. 6,6|14193|||||1
+The Dreamers & Co|pe||13|Calle Fernandez Ruano, Nº 11|14003|||||1
+Arc House Córdoba|h|2|12|C/osio, 6|14003|||||1
+Arc House Mezquita|pe||12|Conde Y Luque, Nº 7|14003|||||1
+Azahara|pe||12|Ctra. N. 432 Badajoz-granada, Km. 264|14014||172|1cs||1
+Conde De Cardenas|h|2|12|C/ Conde De Cardenas Nº 9|14002||251b|2ljb||1
+Plateros|h|1|12|Plaza Seneca, 4|14003||250v|2ljg||1
+Hotel Madinat|h|4|11|Calle Cabezas Nº 17|14003||250c|2ljl||1
+Hotel Riad Arruzafa|h|2|11|Avda. Arruzafa Nº 46|14012|||||1
+Hotel San Miguel|h|2|11|San Zoilo, 4|14002|||||1
+Hostal La Despensa De La Corredera|h|1|10|Plaza De La Corredera Nº 2|14002|||||1
+Hotel Balcon De Córdoba|h|4|10|C/ Encarnación, 8|14001||250d|2lix||1
+Hotel Don Paula|h|2|10|Plaza Pineda, 2|14003||25wc|2lac||1
+Hotel Suite Generis|h|2|10|CALLE PEDRO LOPEZ Nº 20 Compl.Dom. ESQUINA C/ JURAMENTO|14002|||||1
+La Galga|h|2|10|Ctra. Badajoz-granada, Km. 296|14820|||||1
+Almanzor|h|1|9|Corregidor Luis De La Cerda, Nº 10|14003||2508|2ljr||1
+Boutique Caireles|h|2|9|Calle Cardenal Herrero Nº 12|14003|||||1
+Casa De Los Azulejos|h|2|9|Fernando Colon, 5|14002||251b|2ljt||1
+Internacional|pe||9|Juan De Mena, Nº 14|14002|||||1
+La Llave De La Judería|h|3|9|Calle Romero Nº 38|14003||250c|2li0||1
+La Piquera|pe||9|Corregidor Luis De La Cerda, Nº 68|14003||24zv|2lj5||1
+Los Omeyas Ii|h|2|9|Calle Encarnación Nº 15|14003|||||1
+Alcazar|pe||8|San Basilio, Nº 2|14004|||||1
+Alcazar I|h|1|8|San Basilio, 1|14004|||||1
+Casa Patio de la Vega|mh||8||||250r|2lig|o
+Hospederia Alma Andalusi|h|1|8|Fernandez Ruano, 5|14003|||||1
+Hospederia Baños Arabes De Cordoba Dos|h|1|8|Calle Fernandez Ruano Nº 7|14003|||||1
+Villazahar|h|1|8|CALLE Leiva Aguilar Nº 10|14003|||||1
+Belmonte Rooms|h|1|7|Calle Blanco Belmonte Nº 9|14003|||||1
+El Portillo|pe||7|Cabezas, Nº 2|14003||250k|2ljl||1
+Hospederia Baños Arabes De Cordoba|h|1|7|C/ Almanzor Nº 18|14003|||||1
+Hotel La Ribera|h|2|7|Calle Ronda De Los Martires, 3|14002|||||1
+La Milagrosa|h|1|7|Rey Heredia, Nº 12|14003||250h|2lj2||1
+Viento 10|h|2|7|C/ Ronquillo Briceño, 10|14002||250m|2llj||1
+El Sueño|mh||6|Calle Rey Heredia 6|14003||250n|2lis|o
+La Ermita Suites|h|2|6|Plaza Abades Nº 8|14003||2505|2lja||1
+Trinidad|pe||6|Corregidor Luis Cerda, Nº 58|14001|||||1
+Cibeles|pe||4|La Cara, Nº 12|14003|||||1
+Deanes|pe||4|Deanes, Nº 6|14003|||||1
+Patio Del Posadero|h|1|4|CALLE MUCHO TRIGO Nº 21 Compl.Dom. CALLEJA DEL POSADERO|14002|||||1
+Torre De La Mezquita|pe||4|Calle Leiva Aguilar Nº 1|14003|||||1
+Agustina|pe||3|Zapateria Vieja, Nº 5|14003||2506|2ljf||1
+Al Katre|mh|||Calle Martínez Rücker 14|14003||2504|2lj7|o
+Albergue Turístico|ah|||Calle de Murillo 35|||2mbt|2ef9|o
+Albucasis|h|2|||||250g|2li8|o
+Alma Andalusí Hospedería|ah||||||250k|2lht|o
+Apartamentos Rurales El Colmado|h||||||2md8|2eff|o
+Baños Árabes de Córdoba|mh|1|||||250i|2lhy|o
+Caireles Hotel Boutique|h|2|||||2506|2lio|o
+Casa Rural El Yedrón|h||||||2mct|2ef8|o
+Casa Rural Fuente El Boticario|h|||Calle de la Renta 78|||2mdk|2efw|o
+Casa Vegana|mh||||||2505|2lhm|o
+Castillo de Maimón|h||||||259u|2ljn|o
+Chiquete|h||||||2mcp|2ef1|o
+Don Juan de Austria|h||||||2mcr|2epk|o
+El Cortijo|h||||||1wjd|2iwy|o
+El Reposo de Bagdad|mh||||||250j|2lht|o
+Eurostars Conquistador|h|4||Calle del Magistrado González Francés 15-17|14003||2501|2lj1|o
+Finca La Guzmana|h||||||1wgp|2iza|o
+Funky Hostel|mh|||Calle Lucano 12|14003||250b|2lk1|o
+H10|h|4|||||251e|2liv|o
+Hospedería Los Ángeles|mh|1|||||250l|2lkp|o
+Hostal Arcos|mh|||Calle Romero Barros 14|14003||250j|2ljy|o
+Hostal La Posada de Pizarro|mh|2||Cuesta de los Carros 1|||2mcf|2eps|o
+Hostal Noga|ah|||Calle del Maestro Aparicio 37|||2mcq|2eex|o
+Hostal Osio|ah||||||250d|2lj4|o
+Hostal San Francisco|mh|||San Fernando 24|14003||2513|2ljk|o
+Hostal X|h||||||25yo|2llc|o
+Hostería Lineros 38|h|2||Calle Lineros 38|||250q|2lkl|o
+Hotel Abetos del Maestre Escuela|h|||Av. de San José de Calasanz,|14012||25cz|2lfe|o
+Hotel Palacete Mirador|h|||Avenida del Brillante 5|||25bp|2lbp|o
+Hotel Rural Puerto del Emperador|h|||Avenida de Extremadura 86|||2mdw|2egi|o
+Hotel Rural San Giles|h||||||2m78|2ej1|o
+Hotel Ruta Imperial|h|4|||||2mch|2eoj|o
+Hotel Soho Boutique Capuchinos & Spa|h|4|||||252h|2lj6|o
+La Boutique Puerta Osari|h|3|||||252l|2liu|o
+Maximiano Herculeo|h||||||252u|2lf9|o
+Option Be|mh||||||250t|2lig|o
+Palacio del Bailío|h|5|||||252a|2lje|o
+Parador Nacional de Jarandilla de la Vera|h|4|||||2mcz|2epr|o
+Patio de la Platería|mh|||Calle Rey Heredia 33|||250b|2ljg|o
+Pensión Lucano|mh|||Calle Lucano 1|14003||250a|2ljy|o
+Puerta de la Ribera Suites|h|2|||||250i|2lk5|o
+Residencia Lucano|ah||||||259r|2ly2|o
+Rincón de la Fuenseca|mh||||||252c|2ljz|o
+Séneca|mh|||Calle del Conde y Luque 7|14003||250b|2lif|o
+Vitium Códoba|h||||||2505|2ljn|o
+Cats Hostels Córdoba|x||24|Calle C/ Santa Marta Nº 9|14001||||m|1
+Albergue Rural Y Aula De Naturaleza|x||11|CARRETERA DE VILLAVICIOSA Km 6|14012||||m|1
+Backpacker Alkatre S.l.|x||10|CALLE Martínez Rucker Nº 14|14003||||m|1
+Las Casas del Potro - Casa 12|ch||6||||250j|2lk2|mo
+Casa del Cardenal|ap||5|Calle Cardenal González 63|14003||24zx|2lja|mo
+Las Casas del Potro - Casa 14|ch||4||||250k|2lk1|mo
+Alberca|ap|||Fernando Colón 15|14002||2517|2ljs|mo
+Alberca ApartaSuites|ap|3|||||2516|2ljr|mo
+Apartamento turístico|ap||||||2mck|2een|mo
+Apartamento turístico El Cuco|ap||||||2mct|2ef0|mo
+Apartamento turístico La Vera|ap|||Avenida de España 34|||2mc2|2ees|mo
+Apartamentos Barroso Centro|ap||||||250u|2lij|mo
+Apartamentos El Potro|ap|2|||||250l|2lk1|mo
+Apartamentos El balcón de la Trinidad|ap|||Plaza de la Trinidad 3|||2510|2lhu|mo
+Apartamentos La Casita de Santa Marina|ap||||||253d|2ljt|mo
+Apartamentos María Cristina|ap||||||251o|2lji|mo
+Apartamentos Plaza|ap|1|||||250l|2lk2|mo
+Apartamentos Turísticos Rurales Dos Fuentes|ap||||||25gc|2lsk|mo
+Apartamentos Victoria|ap||||||2527|2ljp|mo
+Appartement touristique (nom non renseigné)|ap||||||24zx|2lhq|mo
+C5|ap||||||250c|2lim|mo
+Casa Arcadia|ap||||||2508|2ljm|mo
+Casa Crisal|ch||||||1wpo|2iuj|mo
+Casa La Mezquita|ap||||||250l|2liy|mo
+Casa Rural La Bodega|ch|||Calle Machín 4|||2mc4|2eq7|mo
+Casa touristica La Torre|ch||||||2504|2lii|mo
+Casas del Císter|ap||||||2522|2lje|mo
+Chalet (nom non renseigné)|ch|||perales|||25hl|2md3|mo
+Chalet (nom non renseigné)|ch|4||Calle Machín 19|||2mc7|2eqf|mo
+Cuevas del Pino|ch||||||24x5|2ke6|mo
+Edf. Don Juan|ap|||Paseo Marítimo Rey de España 99|||1utg|2mub|mo
+Edf. Las Gaviotas|ap|||Paseo Marítimo Rey de España 103|||1uts|2mur|mo
+HomeSuiteHome|ap||||||2525|2ljp|mo
+La Casa de Don Valeriano|ch|||Calle de la Renta 63|||2mdp|2eg2|mo
+La Casa de los Julios|ap||||||250r|2lkl|mo
+La Casa del Aceite|ap||||||250w|2lig|mo
+La Posada de Pilar|ap||||||2534|2lk6|mo
+La Sultana|ap||||||250a|2lho|mo
+Las Cabañas de la Vera|ch||||||2mdv|2ej1|mo
+Los Patios del Carmen|ap||||||251l|2lkq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1uth|2muf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle Doctor Barraquer 2|||24zv|2lhe|mo
+Medina Qurtuba|ap||||||250j|2lji|mo
+Palm Beach Block A|ap|||Paseo Marítimo Rey de España 95|||1ut3|2mu2|mo
+Palm Beach Block C|ap|||Calle Las Deblas 2|||1ut7|2mtw|mo
+Patio San Andres|ap|||Calle Pintor Bermejo 1|14002||251s|2lkn|mo
+Patio de la Escalera|ap||||||250q|2lm2|mo
+Patio del Lino|ap|||Calle Rejas de Don Gome 4|||252l|2lkm|mo
+Planeta Vera|ch|||Calle de Ramón y Cajal 3|||2mc1|2eq6|mo
+Puerta de la Ribera Centro Suites|ap|2|||||250v|2lij|mo
+San Basilio's Red House Córdoba|ap||||||24z9|2lhh|mo
+San Fernando 76|ap|1|||||250o|2ljp|mo
+Tandem El Patio|ap|||Calle Ambrosio de Morales 11|14003||2512|2ljg|mo
+Tandem Torre de la Calahorra|ap|||Plaza Tejar 2|14009||24z9|2ljv|mo
+Tejares Suite|ap|||Avenida Ronda de los Tejares 10|||252p|2lij|mo
+Tendillas Suite|ap|||Calle Domingo Muñoz 1|14001||2522|2lix|mo
+Urban Vida Judería|ap|2|||||250q|2li9|mo
+Urban suites "El Postigo"|ap||||||252b|2li8|mo
+bn Suites|ap||||||2515|2lig|mo

@@ -1,0 +1,4 @@
+@es_carmenes|0|0|es|Cármenes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Pescador Ii|h|2||Carretera LEON COLLANZO, KM. 38|24837|||||8
+Las Nieves|h|2||Calle CTRA LEON COLLANZO, KM.44|24838|||||8

@@ -1,0 +1,19 @@
+@es_villarcayodemerindaddeca|42.7|-3.8|es|Villarcayo de Merindad de Castilla la Vieja
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Ana Mari|h|2||Calle San Lorenzo 24|09556|||||8
+Casa Rural Ana María|mh||||||1v5|1jy|o
+Casa Rural La Ondina|mh||||||25i|1ej|o
+Casa Rural Punto y Aparte|mh||||||249|1xz|o
+Doña Jimena|h|3||Carretera CTRA. DE BURGOS (HORNA)|09550||1ry|1q4||8
+Futuro Albergue Turístico Deportivo|ah||||||1w4|1ri|o
+Hotel Rural Santa Cruz|h||||||1q5|1wj|o
+La Torre De Bisjueces|h|4||Calle San Juan, 58|09554|||||8
+La Ventilla Del Tirabeque|h|3||Calle Real 1|09553|||||8
+Merindades|h|2||Calle DOCTOR ALBIÑANA 70|09550||1vi|1t8||8
+Molino de Butrera|ah||||||2ay|1q9|o
+Plati|h|2||Calle NUÑO RASURA 20|09550||1u4|1ru||8
+Punto Y Aparte|h|3||Camino de Torme, s/n|09553|||||8
+Santa Cruz|h|3||Calle Real, 23|09513|||||8
+Casa Rural Antigua escuela bajo la Tesla|ch||||||1hi|1li|mo
+Casa Rural La Tesla|ch|||Calle Nuño Rasura 14|||1u6|1ro|mo
+El Campillo|ch||||||287|1zo|mo

@@ -1,0 +1,4 @@
+@es_somahoz|43.0|-4.2|es|Somahoz
+Hostal - Restaurante Fleming|h||12|17|39400||1w4|12d|o
+La Casona de Somahoz|h|3|||||1w6|129|o
+Posada El Rinco De Valdeiguña|ch||||||1h6|xu|mo

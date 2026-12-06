@@ -1,0 +1,11 @@
+@es_saldes|42.1|1.6|es|Saldes
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Pedraforca|h|2|24|Carrer Barri Massanes s/n|08697||zl|1a7||3
+Cal General|h||8|Carrer Afores s/n|08697|||||3
+Hotel l'Indret|h|3|6|Carretera de lObaga - Ca lAndreu S/N|08697|||||3
+Alberg Cal Manel|ah||||||zo|11h|o
+Cal Ferrer|ah||||||13m|15l|o
+Cal Xic|h||||||yn|zk|o
+Can Cadí|mh||||||yw|183|o
+L’indret del Pedraforca|h|||Carretera de la Obaga|08697||y3|174|o
+Refugi Gressolet - Santuari|ah||||||183|yt|o

@@ -1,0 +1,10 @@
+@es_megina|40.4|-2.1|es|Megina
+Apartamentos El Pajar del Abuelo|mh||||||1he|1hb|o
+Apartamentos El Rincón del Tajo|mh||||||1hx|1hf|o
+Apartamentos Las Fuentes|mh||||||1h7|1gp|o
+Apartamentos Los Acebos|mh||||||1i4|1hg|o
+Apartamentos rurales Casa Chon|mh||||||1hp|1he|o
+Apartamentos rurales Los Quiñones|mh||||||1hr|1hv|o
+Fonda Pura|mh||||||1hx|1hb|o
+Hostal del Tajo|ah||||||1hc|1gs|o
+Las Aliagas|ch||||19315||1u7|1r8|mo

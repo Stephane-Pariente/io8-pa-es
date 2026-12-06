@@ -1,0 +1,9 @@
+@es_xerta|40.7|-8.3|es|Xerta
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Villa Retiro|h|5|17|Camí Molins 2|43592||h7a|166||3
+Casa Ceremines|h|3|8|Carrer Santa Teresa 14|43592||1l9|1vu2||3
+Alberg Xerta|ah|||Carrer Major 63|||1lh|1vum|o
+Alberg d'Alfara|ah||||||1cj|1v3j|o
+Casa de Xerta - Allotjament Rural|mh|||Carrer d'Antoni Añón 47|||1m6|1vu0|o
+Hotel - Restaurant Villa Retiro|h|||Camí dels Molins 2|||1mx|1vtn|o
+Hotel La Puerta de Arzúa|h||||||h7e|163|o

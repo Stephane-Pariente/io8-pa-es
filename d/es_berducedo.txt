@@ -1,0 +1,6 @@
+@es_berducedo|43.1|-6.9|es|Berducedo
+Albergue de Peregrinos Berducedo|ah||1||33887||11n|11a|o
+Albergue Camino Primitivo|ah||||||119|10x|o
+Albergue Casa Marqués|ah||||||11f|115|o
+Albergue Rural Camín Antiguo|ah|||Plza. de la Iglesia|33887||113|10f|o
+Casa Uría Berducedo|ap|||Lugar Berducedo 18|33887||112|10x|mo

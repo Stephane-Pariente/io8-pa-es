@@ -1,0 +1,4 @@
+@es_villegardetoranzo|43.1|-4.1|es|Villegar de Toranzo
+Hotel De Borleña|h||||||11m|165|o
+Las Casucas de Villegar|ch||||||y0|160|mo
+PAS Rural Coliving|ch||||||y1|163|mo

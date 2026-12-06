@@ -1,0 +1,5 @@
+@es_poboleda|41.1|0.7|es|Poboleda
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Populetus|h||9|Carrer Raval 16|43376|||||3
+Hostal Restaurant MUSSONS|h||6|Carrer de Sant Jaume 67|43376|||||3
+Populetus Hostal Restaurante|mh|||Carrer del Raval 16|43376||116|14i|o

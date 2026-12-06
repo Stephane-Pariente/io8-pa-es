@@ -1,0 +1,4 @@
+@es_beranga|43.2|-3.7|es|Beranga
+La Torre de los Isla|h||6|Barrio El Acebal 12|39730||1ph|zb|o
+Casa Hórreo de Hazas|mh|||Barrio Toca 2|||1hf|wt|o
+EL Paso|mo||||||1nd|12l|o

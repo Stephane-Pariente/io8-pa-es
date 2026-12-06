@@ -1,0 +1,4 @@
+@es_segura|42.9|-2.4|es|Segura
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Imaz|h|2||Nagusia, 27|20214||u2|14o||11
+Ondarre|mh|||Segura barreiatua 5|20214||v9|14t|o

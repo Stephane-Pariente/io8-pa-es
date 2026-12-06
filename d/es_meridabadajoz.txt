@@ -1,0 +1,4 @@
+@es_meridabadajoz|38.8|-6.5|es|Merida (Badajoz)
+Zeus|h|3|44|Avenida Reina Sofía 8|06800||ur|18f|o
+Velada Mérida|h|4|||||vn|1aj|o
+Auberge de jeunesse (nom non renseigné)|ah|||camino del peral|||u4|18z|mo

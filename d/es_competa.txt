@@ -1,0 +1,20 @@
+@es_competa|36.7|-4.1|es|Cómpeta
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Balcon De Competa|h|3|26|Cl San Antonio 75|29754|||||1
+Casa La Mina|h|2|16|Paraje|29754|||||1
+La Posada Del Cani|pe||9|Calle Eusebio Garcia Nº 8|29754|||||1
+Los Montes|pe||9|Pl Almijara 2|29754|||||1
+Alberdini|pe||8|Ps Paraje La Lomilla 0|29754|||||1
+La Madrugada|pe||6|LUGAR PAGO DEL CERRO Nº 130 Calif.Nº C|29754|||||1
+Salamandra Plaza|pe||6|Plaza Almijara Nº 5|29754|||||1
+La Vista Cómpeta|pe||4|Calle Panaderos 43-45|29754|||||1
+Casa Granada|mh||||||115|ym|o
+Hotel Balcon|h|3|||||11h|xy|o
+La Hospederia|ah||||||113|ym|o
+Malaga Hills Boutique , Wellness & Hiking Eco-Hotel|h|||Pago el Altajo 28|29754||zx|vy|o
+Paco Hernandez|mh||||||10q|yz|o
+Casa de Camelion|ch||3|85t|||10h|zy|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Trinidad 17|||10h|yg|mo
+Chalet (nom non renseigné)|ch||||||11h|xr|mo
+Finca Loma La Tapia|ch||||||wm|105|mo
+Hôtel (nom non renseigné)|h||||||11h|xy|mo

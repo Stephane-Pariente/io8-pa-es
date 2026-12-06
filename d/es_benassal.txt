@@ -1,0 +1,8 @@
+@es_benassal|0|0|es|Benassal
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Roig 86|h|2|58|Balneario Fuente Ensegures, S/n|12160|||||4
+Pinos Ii, Los|h|2|48|Balneario Fuente En Segures, S/n|12160|||||4
+Roig|h|1|47|Balneario Fuente Ensegures, S/n|12160|||||4
+Piqueta, La|h|2|22|Avenida Villafranca, 9|12160|||||4
+Hotel Novella Benasal|h|3|13|Carretera Culla, 1|12160|||||4
+La Castellana|h|2|7|Avenida Doctor Puigvert, S/n|12160|||||4

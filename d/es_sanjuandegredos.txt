@@ -1,0 +1,4 @@
+@es_sanjuandegredos|0|0|es|San Juan de Gredos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Capra Hispanica|h|1||Carretera CARRETERA DE AVILA, 40|05633|||||8
+Gredos Maria Justina|h|4||Calle LA PUENTE S/N|05633|||||8

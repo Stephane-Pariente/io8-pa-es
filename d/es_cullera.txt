@@ -1,0 +1,25 @@
+@es_cullera|39.0|-0.5|es|Cullera
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Santamarta|h|4|199|Avenida Del Racó, 52|46400||1dc|207||4
+Cullera Holiday|h|4|126|Avenida Del Raco, 27|46400||1d9|1zl||4
+Sicania|h|3|116|Carretera Del Faro-playa Del Raco, S/n|46400||1e5|22w||4
+Blue Sea Faro Cullera|h|2|35|Calle Rellano S. Antonio, 2|46400|||||4
+Imperial|h|3|34|Calle Rellano San Antonio, 4|46400|||||4
+L'escala|h|2|34|Calle Marqués De La Romana, 4|46408|||||4
+Chalet, El|h|3|21|Calle Joaquin Rodrigo Vidre, 7|46408|||||4
+Costa San Antonio|h|2|18|Calle Churruca (rellano S. Antonio Subida Castillo 1º), 18|46400||1a4|1yp||4
+Carabela Ii|h|2|15|Avenida Pais Valenciano, 49|46400|||||4
+Cordobes,el|h|1|15|Carretera Del Estany, S.n|46400|||||4
+Luna De Gavin|h|2|12|Calle Cabañal, 5|46400|||||4
+Acuamar Playamar|h|1|11|Avenida Blasco Ibañez, 9|46400|||||4
+Libertador|h|1|11|Calle Maestro Serrano, 2|46400||19c|1yk||4
+La Reina|h|2|10|Avenida Pais Valencia (zona San Antonio), 59|46400|||||4
+The Corner Of Dreams|h|1|9|Calle Joaquin Rodrigo Vidre, 1|46408|||||4
+Castellana|pe||7|Calle Caminas Dels Homens, 13|46400|||||4
+Carmen Habitaciones|pe||4|Avenida Blasco Ibañez, 8|46400|||||4
+Blau Cafe I Habitacions|pe||3|Paseo Doctor Alemany, 21|46400|||||4
+Apartahotel el Faro|h|3||Carrer del Montgó 7 A|46408||1ft|265|o
+Apartamentos Calablanca|h||||||1f2|262|o
+Dos Pontets|h||||||1kg|1hn|o
+Hotel Carabela 2|h||||||193|1ya|o
+Yemanya Patrimonial|h||||||1e6|25p|o

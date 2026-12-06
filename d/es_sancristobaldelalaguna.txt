@@ -1,0 +1,25 @@
+@es_sancristobaldelalaguna|28.3|-16.5|es|San Cristobal De La Laguna
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+La Laguna Gran Hotel|h|4|123|C/. Nava Y Grimon Esq. C/. San Roque,|38201|||||2
+Neptuno|h|3|104|Ctra. General Bajamar-Punta Hidalgo, 163|38200|||||2
+Oceano Hotel Health Spa Tenerife|h|4|100|C/. Oceano Pacifico, 1|38240|||||2
+Laguna Nivaria|h|4|80|Pza. Del Adelantado, 11|38201||1fy|1fv||2
+Delfin Bajamar|h|3|69|Avda. Del Sol, 39|38250|||||2
+Aguere|h|1|31|Carrera, 55, 55|38201||1gp|1ed||2
+Berlin|pe|1|20|Marcelino Perdomo Reyes, 1, El Coromoto, 1|38206|||||2
+Medina|pe|2|20|Eduardo Roo, 68, 68|38320|||||2
+Padron|pe|1|20|C/. Nuñez De La Peña, 29|38202|||||2
+Angeles, Los|pe|1|14|C/. Juan De Vera, 37|38200|||||2
+Cervantes|pe|1|13|Rodriguez Oliva, 5, 5|38200|||||2
+Costa Magica Suites & Spa|h||12|Cmno. La Costa, S/N. (Finca Oasis),|38270|||||2
+Velazquez|pe|1|12|Los Escudos, 8, 10|38108|||||2
+San Diego|h|2|5|Avda. San Diego, 40|38201||20tl|3cqr||2
+Mc San Agustin|h|5|4|C/. San Agustin, Esq. C/ Viana, 12|38201||1gl|1fm||2
+Patio Hostel|ah||4|Plaza del Cristo 6|38201||1hk|1g6|o
+Aguere nest hostel|ah||||||1ey|1ft|o
+La Asomada del Gato|h|||Calle Anchieta 45|38201||1h3|1ej|o
+La Macadamia|mh||||||1cd|16o|o
+San Diego|h|2||Avda. San Diego, 40|_U||20tl|3cqr||2
+Appartement touristique (nom non renseigné)|ap||||||1b0|1kv|mo
+Appartement touristique (nom non renseigné)|ap||||||1ez|1c5|mo
+Yahi|ap|||Calle Valle Inclán|||153|1i0|mo

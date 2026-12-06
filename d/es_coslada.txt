@@ -1,0 +1,10 @@
+@es_coslada|38.4|-3.7|es|Coslada
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Casa Huéspedes Avenida 57|ah|||Avenida de la Cañada 57|||fnc|190|o
+Hostal Coslada Sl|h|||CALLE de San Pedro 02|28822|||||9
+San Pedro|h|||CALLE de San Pedro 10|28823|||||9
+Travelodge Madrid Coslada Aeropuerto|h|3||AVDA de la Constitución 75|28821||fnc|12l||9
+Airbnb|ap|||Calle de Maches Gómez 3|||fmx|11r|mo
+Cañada, 57|x|||AVDA de la Cañada 57|||||m|9
+Fleming|x|||PLAZA de Ortega y Gasset 2|28821||12h|ri7|m|9
+K Aribia|x|||CALLE de San Pedro 56|28823||||m|9

@@ -1,0 +1,19 @@
+@es_lalfasdelpi|38.4|-0.2|es|L'alfàs Del Pi
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Sun Palace Albir Hotel & Spa|h|4|215|Calle Hércules, 1|03581|||||4
+Kaktus Albir|h|4|203|Paseo De Las Estrelllas (playa El Albir), 11|03581||1cv|11i||4
+Albir Playa Hotel|h|4|202|Camino Viejo De Altea, 51|03581||1cg|ys||4
+Roberpalas|h|3|82|Calle Jupiter, 2|03581|||||4
+Europa|h|2|42|Avenida Europa, 161|03581|||||4
+Noguera|h|2|35|Avenida Europa, 210|03580||1e0|zk||4
+Princess Garden Resort|h|1|28|Calle Miguel Angel, 2|03580|||||4
+Niagara|pe||27|Calle L'hort, 5|03580||8md|mqf||4
+Ventorrillo|h|1|19|Carretera Alicante Valencia Km 152|03580|||||4
+El Tiburón|h|1|17|Calle Neptuno, 19|03580|||||4
+La Riviera|h|1|16|Camino Cami Vell Del Far, 1|03580|||||4
+Moli, El|h|3|13|Calle Calvario, 12|03580|||||4
+Entre Naranjos Y Flores|h|1|3|Calle Insula Barataria, 3|03580|||||4
+Sha Wellness Clinic|ap|5|88|Calle Verderol, 5 - L'albir|03581||18f|z3|m|4
+Camp El Planet|ap|1|11|Camino Volador Dels Corbs, 38|03580||||m|4
+Appartement touristique (nom non renseigné)|ap||||||1d7|11g|mo
+Jardin Foya Blanca|ch||||||1hk|wj|mo

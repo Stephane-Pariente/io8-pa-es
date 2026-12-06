@@ -1,0 +1,9 @@
+@es_valldalba|40.0|-0.2|es|Vall d'Alba
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+L'ermita|h|2|19|Ermita Sant Cristòfol, S/n|12194|||||4
+Pou De Beca Allotjaments I Agroturisme|h||5|Masia Beca, S/n|12194|||||4
+Hotel La Cava (cerrado)|h||||||16w|1wu|o
+Hotel Rural Mas El Cuquello|h||||||1tc|v8|o
+L'Ermita Casa Ripo|h|||Paratge San Cristòfol|12194||1ei|17c|o
+Mas de les Garroferes|ch||||||1er|sl|mo
+Más del Sandungo|ch||||||1ov|tc|mo

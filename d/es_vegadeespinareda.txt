@@ -1,0 +1,11 @@
+@es_vegadeespinareda|36.8|-3.6|es|Vega de Espinareda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Ana|h|4||Calle LA MOURA 4|24434|||||8
+Ctr Fulguera|h|1||Travesía LA RAMPLA 3|24439|||||8
+La Cuesta|h|2||Avda. Ancares, 50|24430||xc|1gc||8
+Los Trobos|h|1||Carretera DE LOS ANCARES KM 5,5|24434|||||8
+Piñera|h|2||Calle La Conchera,18|24430|||||8
+The Glass House|mh||||||yp|1lc|o
+Alpujarra Arena|ch|||Carretera de Órgiva a Trevélez|||yf|1lb|mo
+Dreams Alpujarra|ch|||Carretera de Órgiva a Trevélez|||y0|1od|mo
+Finca Las Fuentezuelas|ch|||Carretera de Órgiva a Trevélez|||yi|1jz|mo

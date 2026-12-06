@@ -1,0 +1,58 @@
+@es_calella|38.9|-0.3|es|Calella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+H Top Olympic|h|3|517|Carrer Benavente s/n|08370|||||3
+htop Olympic|h|3|517|Carrer de Benavente|08370||kyb|ms3|o
+H Top Calella Palace|h|4|339|Carrer de Maria Cardona 10-40|08370|||||3
+htop Jadhe|h||325|Carrer de Maria Cardona|08370||kyc|msl|o
+President|h|3|315|Carrer Valldebanador 37|08370||ky3|mrq||3
+H Top Amaika|h|4|228|Carrer Diputació 2|08370|||||3
+Mar Blau|h|3|220|Avinguda Valldebanador 23|08370|||||3
+htop Amaika|h||219|Carrer de la Diputació 2|08370||kxd|msj|o
+Hotel Santa Monica|h|4|216|Avinguda DEL TURISME 72-78|08370|||||3
+Bon Repòs|h|3|210|Carrer Vallderoure 17-23|08370||kxr|mrl||3
+Terramar|h|3|210|Carrer Diputació 38-50|08370|||||3
+Hotel Oasis Park Splash|h|4|208|Carrer MONTNEGRE 54|08370|||||3
+Kaktus Playa|h|5|201|Carrer GAUDI 12|08370||kx3|mro||3
+Esplai|h|3|198|Carrer Ramón y Cajal 2-16|08370|||||3
+Hotel Vila|h|3|164|Carrer de Sant Josep, 64-70, C. Bruguera, 83-89 i 93-95|08370|||||3
+Volga|h|4|164|Carrer Jovara 350|08370||kya|mw7||3
+Hotel Maritim|h|4|162|Passeig LES ROQUES s/n|08370||pyq|qpk||3
+Garbí|h|3|154|Passeig Roques 3-5|08370||n1w|qu7||3
+Continental|h|2|147|Carrer Cervantes 101|08370|||||3
+Miami|h|3|145|Carrer Monturiol 39-43|08370|||||3
+Bernat II|h|4|137|Avinguda Turisme 42|08370||kxc|mrp||3
+Hotel Checkin Catalonia|h|3|130|Carrer Sant Jaume 42-50|08370|||||3
+Internacional|h|2|120|Carrer Gaudí 2|08370|||||3
+Mont Rosa|h|3|120|Passeig Roques 13-25|08370|||||3
+Haromar|h|3|111|Passeig Roques 32|08370|||||3
+Hotel Las Vegas|h|4|110|Carrer Sant Jaume 1|08370|||||3
+Neptuno|h|3|100|Carrer Sant Josep 82-84|08370|||||3
+DWO Les Palmeres|h|4|96|Carrer Diputació 1-21|08370||kxa|msk||3
+Marisol|h|2|85|Carrer Sant Antoni 268|08370||kz7|mwf||3
+Espanya - 30º Hotels|h|3|80|Carrer d' Anselm Clavé 80 / Jovara 152-154|08370|||||3
+Summer Hotel|h|4|74|Carrer Montnegre 15|08370||kxv|mrj||3
+Sauló Aparthotel|ap|2|61|Carrer Sant Jaume 87|08370|||||3
+Racó d'en Pepe|h|2|56|Carrer Vallderoure 33|08370||ky0|mrk||3
+Calella Park|h|3|54|Carrer Jovara 257|08370|||||3
+Sant Jordi|h|5|37|Avinguda Turisme 80-88|08370|||||3
+Express II|h|2|36|Carrer Riera 25-31|08370|||||3
+Bonavista|h||30|Carrer Monturiol 155-159|08370|||||3
+Hostal Univers|h||25|Carrer Sant Jaume 219 Bis|08370||pwg|qva||3
+Hostal Colibri|h||21|Carrer de Sant Joan 101|08370|||||3
+Apartaments Atzavara Hotel Apartament|ap|1|19|Carrer Riera 32|08370|||||3
+Pekinaire|h||18|Carrer Colom 57|08370|||||3
+Rocapins|h||16|Carretera N-II-La Petona KM 666|08370|||||3
+Casa d'Àustria|h||9|Carrer Església 350|08370|||||3
+Coll|h||6|Carrer Sant Isidre 54|08370|||||3
+Estrella del mar youth hostel|ah||||||kx7|mrl|o
+Hostal International|h||||||kwz|mrq|o
+Hotel Checkin Garbi|h||||||kx7|msn|o
+Hotel Espanya|h|||Carrer d'Anselm Clavé 80|08370||kxm|mug|o
+Hotel GHT Maritim|h||||||kx7|msi|o
+Hotel Miami Calella|h||||||kyy|mv8|o
+Med Playa Hotel|h||||||kx8|mrf|o
+Balmes|ap|3|176|Carrer Balmes 123|08370||kz9|mw3|m|3
+Miami Park|ap|3|102|Carrer Monturiol 34|08370||||m|3
+Safari|ap|2|60|Carrer Valldebanador 18-20|08370||se|11w|m|3
+Chalet (nom non renseigné)|ch||||||n17|qtm|mo
+Hôtel (nom non renseigné)|h||||||kx7|mrg|mo

@@ -1,0 +1,4 @@
+@es_hozdeanero|43.2|-3.8|es|Hoz de Anero
+Casona Camino de Hoz|h||||||1ie|122|o
+Apartamentos Toraya|ap|||Barrio Mortera|39794||1jv|13p|mo
+Hostería El Laurel|ch|||Barrio Solegrario|39794||1kp|wf|mo

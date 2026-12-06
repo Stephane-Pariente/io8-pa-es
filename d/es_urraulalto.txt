@@ -1,0 +1,5 @@
+@es_urraulalto|42.6|-1.4|es|Urraúl Alto
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Hospedería de Santa Fe|h|1||Santa Fe 2|31448||1cq|16r||10
+Perotx|pe|1||San Esteban 5|31448|||||10
+Casa Rural Juliana|ch||||||16r|2b9|mo

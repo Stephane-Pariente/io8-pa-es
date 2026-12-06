@@ -1,0 +1,3 @@
+@es_destriana|42.2|-6.2|es|Destriana
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Habanero|h|3||Calle VIZCONDE 12|24730||yn|sn||8

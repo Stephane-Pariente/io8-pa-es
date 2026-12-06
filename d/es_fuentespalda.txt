@@ -1,0 +1,7 @@
+@es_fuentespalda|40.7|-0.1|es|Fuentespalda
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Torre Del Visco|h|4|17|Partida Torre Del Visco, S/n|44587||180|1cz||7
+Mas De La Serra|h|3|8|Partida Mas De La Serra, S/n|44587||tz|1i3||7
+Aparicio|pe||6|C/ San Miguel, 8|44587|||||7
+Albergue Barranc de la Serra|ah|||Carretera de Valderrobres a Monroyo|44587||up|1ch|o
+Casa Les Valeres|ap|||Calle Mayor / Carrer Major 14|||tq|19k|mo

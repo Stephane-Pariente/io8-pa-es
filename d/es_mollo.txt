@@ -1,0 +1,4 @@
+@es_mollo|0|0|es|Molló
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Restaurant Calitxó|h|3|26|Carrer Sant Sebastià, 28 / Passatge del Serrat, s/n s/n|17868|||||3
+El Quintà|h||13|Barri Espinavell s/n|17868|||||3

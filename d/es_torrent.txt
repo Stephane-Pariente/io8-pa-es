@@ -1,0 +1,8 @@
+@es_torrent|0|0|es|Torrent
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+As Hotel Express Torrent|h|2|52|Carretera Autovia A-7, Km 519,3, S/n|46900|||||4
+Mas de Torrent|h|5|38|Carrer Afores de Torrent s/n|17123|||||3
+Sevillano Ii|h|1|20|Calle Gomez Ferrer, 71|46900|||||4
+Pension Z|pe||16|Calle Tirant Lo Blanch, 60|46900|||||4
+El Sevillano|pe||5|Calle Gomez Ferrer, 74|46900|||||4

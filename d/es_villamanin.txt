@@ -1,0 +1,5 @@
+@es_villamanin|0|0|es|Villamanín
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Gonzalez|h|1||Calle LAS TRES MARIAS 10|24688|||||8
+Posada El Embrujo|h|1||Calle EL PARQUE 4|24688|||||8
+Rio Viejo|h|1||Calle SIETE PUERTAS 19|24688|||||8

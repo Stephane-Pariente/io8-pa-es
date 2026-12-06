@@ -1,0 +1,6 @@
+@es_fatarellala|41.0|0.1|es|Fatarella, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Rius|h||6|Avinguda Misericòrdia 71|43781|||||3
+Casa Ecològica|h||4|Camí Mare de Déu del Carme s/n|43781||1a1|2vg||3
+Albergue Municipal|ah||||||1lf|13j|o
+Hostal Roca|h||||||1uo|1t2|o

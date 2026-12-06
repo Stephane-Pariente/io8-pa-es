@@ -1,0 +1,14 @@
+@es_cacabelos|42.4|-6.9|es|Cacabelos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Villa De Cacabelos|h|3|34|Plaza PLAZA DEL PARQUE, 8|24540||1iz|1cm|o
+Hostal Santa Maria|h|2|20|Calle SANTA MARIA 20 A|24540||1ji|1cs|o
+La Gallega|ah|1|19|Calle SANTA MARIA, 23|24540||1jj|1cp|o
+Albergue Municipal de Peregrinos Las Angustias|ah|||Calle del Foyo|24540||1jo|1av|o
+El Molino|pe|||Santa Maria, 10|24540|||||8
+Hostal Siglo XIX|h|||Calle Santa María 2|||1jg|1cf|o
+La Casita De Terobe|pe|||Calle CIMADEVILLA 72|24540|||||8
+Lamagrande Siglo Xix|h|2||Calle SANTA MARIA 2|24540|||||8
+Miralrio Cacabelos|h|3||Avenida GALICIA 38|24540|||||8
+Moncloa De San Lazaro|h|2||Plaza DE SAN LAZARO 9|24540|||||8
+Palacio de Canedo|h||||||1w3|1i6|o
+Saint James Way|h|1||Calle SANTA MARIA 60|24540||1jh|1dc||8

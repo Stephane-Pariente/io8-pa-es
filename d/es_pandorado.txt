@@ -1,0 +1,6 @@
+@es_pandorado|42.6|-6.3|es|Pandorado
+Hotel Pandorado|h|||Le-493|||1eq|2ip|o
+Refugio del Peregrino Vegarienza|ah||||||1gi|1z4|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1g7|1yv|mo
+Chalet (nom non renseigné)|ch||||||1gn|12x|mo
+Hôtel (nom non renseigné)|h||||||1ep|2iw|mo

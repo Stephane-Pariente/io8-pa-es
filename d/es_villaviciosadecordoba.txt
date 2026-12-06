@@ -1,0 +1,3 @@
+@es_villaviciosadecordoba|0|0|es|Villaviciosa De Cordoba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sierra Morena|pe||12|Ctra. De Cordoba, S/nº|14300|||||1

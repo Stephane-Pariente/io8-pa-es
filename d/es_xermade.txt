@@ -1,0 +1,6 @@
+@es_xermade|43.2|-8.0|es|Xermade
+Hostal Fornos|ah||||||1x2|144|o
+Hotel Pontes do Eume|h||||||1yy|14t|o
+Hotel Spa Attica21 Villalba|h||||||zv|1xw|o
+O Cantábrico|mo||||||1wx|130|o
+Casa de Xacobe|ch|||O Chao - O Reguengo 13|27834||1hl|1hc|mo

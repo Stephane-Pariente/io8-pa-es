@@ -1,0 +1,12 @@
+@es_oleiros|43.1|-8.5|es|Oleiros
+Noa Boutique|h|4|32|Avenida Concepción Arenal 51|15179||1x3|16o|o
+A Gramalleira|h|||Avenida de Alvedro 45|||1in|zv|o
+A Marisqueira|h|||Rúa da Barcala 51|15176||1lr|14x|o
+AFTER Surf Hotel|h|||Avenida Ernesto Che Guevara 117|15172||1un|11g|o
+Alyma|mh||||||1tu|y5|o
+Hostal La Paz|h||||||1ih|zw|o
+Hotel Brial|h|1||Avenida Ernesto Che Guevara 30|15172||1te|yc|o
+Hotel Pazo do Río|h|4||Rúa Pazo do Río 16|||1rz|13e|o
+Motel Jardín|mo|||Rúa Fonte do Ouro 49|15171||1pk|1g0|o
+Hôtel (nom non renseigné)|h||||||1hu|12r|mo
+Motel (nom non renseigné)|mo||||||1uq|1jr|mo

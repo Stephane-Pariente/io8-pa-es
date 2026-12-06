@@ -1,0 +1,22 @@
+@es_olot|42.0|2.3|es|Olot
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Sant Bernat|h|3|37|Carretera Feixes 29-31|17800||1fp|1he||3
+Riu Fluvià|h|4|32|Carretera Santa Pau 74|17800||1cd|1hu||3
+La Perla|h|2|26|Carretera Deu 11|17800||1b2|1d6||3
+La Vila|h||25|Carrer Sant Roc 1|17800||1eq|1gl||3
+Borrell|h|3|24|Carrer Notari Nonet Escubós 8|17800||1ds|1ew||3
+Olot Centre|h||23|Carrer de Sant Pere Màrtir 29|17800|||||3
+Estació|h|3|16|Avinguda Estació 2|17800|||||3
+Can Blanc|h||12|Passatges de la Deu|17800||1a6|1fr|o
+La Mallorquina|h||8|Carretera Vella de les Preses 30|17800|||||3
+Cal Fuster|h||5|Carretera Santa Pau 297|17800||1je|334||3
+Amolls|h||4|Carrer Avet 33|17800|||||3
+Pavellons Les Cols|h||4|Avinguda Mas Les Cols 2|17800|||||3
+Can Prim|mh||||||11g|1as|o
+Hotel Bar l'Estació|h|||Avinguda de l'Estació|17800||1ct|1ed|o
+Hotel OlotCentre|h|||Carrer Sant Pere Màrtir 29|17800||1ek|1fa|o
+Hotel Vall de Bas|h||||||z6|13i|o
+Les Cols Pavellons|h|||Avinguda de les Cols 2|17800||1i0|1jt|o
+Torre Malagrida - Youth Hostel|ah|||Passeig de Barcelona 15|||1da|1ey|o
+Perla d'Olot|ap|3|36|Avinguda Santa Coloma 97|17800||||m|3
+Can Morera|ap|1|8|Carrer Verge de la Guia 33|17800||13v|17v|m|3

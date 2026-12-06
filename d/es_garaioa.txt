@@ -1,0 +1,6 @@
+@es_garaioa|42.8|-1.4|es|Garaioa
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Aróstegui|h||9|Chiquirrín 13|31692||101|176|o
+Auñak hotela|h||||||14v|v1|o
+Lorea|pe|2||Txikirrin 0 S/N|31692|||||10
+Lorea Ostatua|mh|||Calle Txikirrin|31692||105|17d|o

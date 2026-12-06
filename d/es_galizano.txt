@@ -1,0 +1,7 @@
+@es_galizano|43.3|-3.8|es|Galizano
+Hotel Gastronómico Torre de Galizano|h|||Barrio La Iglesia 37|39160||1b3|ze|o
+Hotel La Vijanera|h|3||Calle La Canal 1|39160||1b7|za|o
+Appartement touristique (nom non renseigné)|ap|||Urabnización El Parque II 61-69|||1af|zh|mo
+Las Cinco Calderas|ch||||||1a4|12l|mo
+Posada El Solar|ch||||39160||19l|12x|mo
+Pura  Agro Vuda|ch|||Barrio Baceña 6|39160||18i|td|mo

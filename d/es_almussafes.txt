@@ -1,0 +1,12 @@
+@es_almussafes|39.1|-0.6|es|Almussafes
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ramada By Wyndham Valencia Almussafes|h|3|133|Avenida De La Foia, S/n|46440|||||4
+Bartos|h|4|79|Calle Lira Almusafense, 15|46440||1gk|1ex||4
+Isabel|h|2|22|Calle San Vicente, 31|46440|||||4
+Isabel Ii|h|1|16|Calle Maestro Cardona Esq. San Vicente,, 31|46440|||||4
+Nadal|pe||7|Calle Lira Almussafense, 6|46440|||||4
+Parador de El Saler|h||||||1pc|2at|o
+Ramada|h||||||1lf|1g2|o
+Key Reig|ap|2|49|Calle Dels Llauradors, 13|46440||||m|4
+Appartement touristique (nom non renseigné)|ap|||Camí de Gos Guss|||1kg|2du|mo
+Chalet (nom non renseigné)|ch||||||1lk|2cu|mo

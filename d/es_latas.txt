@@ -1,0 +1,4 @@
+@es_latas|42.4|-0.5|es|Latas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Exe Las Margas Golf|h|4|52|Calle Mirador del Valle|22613||yk|18z|o
+Sercotel Las Margas Golf|h|4|52|Ctra. N-330, Desvío Larrede|22613|||||7

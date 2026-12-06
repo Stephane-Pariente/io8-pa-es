@@ -1,0 +1,75 @@
+@es_vilanovailageltru|41.1|1.5|es|Vilanova i la Geltrú
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gatell|h|1|60|Carrer Puigcerdà 12-16|08800||xz|1rs||3
+Hotel Cèsar|h|3|30|Carrer d Isaac Peral 6|08800|||||3
+Solvi|h|2|29|Passeig Ribes Roges 1|08800|||||3
+Ceferino|h|3|22|Passeig Ribes Roges 2-3|08800||vu|1qg||3
+Hostal La Plaça|h||18|Carrer Pla Lladoners 10|08800|||||3
+Mumm By Pillow|h|2|12|Passeig Marítim 88|08800|||||3
+Ribes Roges|h|2|12|Carrer Joan d'Àustria 7|08800||vr|1pk||3
+Braseria-Vinateria - Hostal La Treva|h|2||Plaça dels Lledoners 10|08800||yw|1rd|o
+Llb-000314|mh|||Carrer de Mossèn Cinto Verdaguer 4-12|08800||x2|1q0|o
+Llb-000479|mh|||Avinguda de Cubelles 55|08800||x2|1oe|o
+Llb-000503|mh|||Carrer del Canigó 5D|08800||x1|1p6|o
+Masia Notari|mh|||Carrer del Mas Galceran|08800||14x|1p9|o
+Masia de l'Alonso - Mas Espíol|ah||||||15k|1qr|o
+Ricard|h|||Passeig Marítim 88|08800||we|1sn|o
+Xalet del Nin|h|||Passeig de Salvador Espriu 1|08800||uw|1n7|o
+Ceferino Ii|ap|3|15|Passeig de Ribes Roges 9|08800||||m|3
+Reitel Vilanova Apartment By Hlclub Agency|ap||2|Passeig Marítim de Ribes Roges 5|08800||vs|1qb|mo
+Appartement touristique (nom non renseigné)|ap|||Avinguda de la Torre del Vallès 105|08800||x2|1l1|mo
+Appartement touristique (nom non renseigné)|ap|||Avinguda de la Torre del Vallès 141|08800||w7|1lq|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer Josep Coroleu 155|08800||wt|1pt|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Santa Anna 31|08800||z0|1pj|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Santa Madrona 17|08800||z0|1qu|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer del Tigre 23|08800||yz|1s0|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer Major 1B|08800||zh|1qq|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Lurdes 32|08800||yd|1ii|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Castellet 32|08800||xh|1o7|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Juan de la Cosa 6|08800||vd|1oa|mo
+Appartement touristique (nom non renseigné)|ap|||Plaça d'Adarró 4 03 01|08800||v1|1nk|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de la Riera de Marmellar 4|08800||z4|1hr|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de les Canàries 18|08800||wy|1s9|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de la Unió 103|08800||xx|1rj|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer dels Escolapis 29|08800||y0|1qy|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer dels Oms 36|08800||x8|1dz|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Josep Maria Bultó 10-12|08800||yp|1tb|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer del Trill 3|08800||wc|1ha|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de la Fitora 5|08800||sz|1fe|mo
+Appartement touristique (nom non renseigné)|ap|||Passeig de Voramar 14|08800||t2|1fx|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de les Gavines 16|08800||td|1ff|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer del Llagut 8|08800||t8|1es|mo
+Appartement touristique (nom non renseigné)|ap|||Passeig del Carme 43|08800||w5|1ri|mo
+Appartement touristique (nom non renseigné)|ap|||Passeig del Carme 17|08800||w0|1qy|mo
+Appartement touristique (nom non renseigné)|ap|||Rambla de Lluís Companys 13|08800||w7|1qd|mo
+Appartement touristique (nom non renseigné)|ap|||Passeig de Ribes Roges 19|08800||vk|1pi|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer Juan Sebastián Elcano 17|08800||vw|1oy|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Pere el Cerimoniós 57|08800||vh|1ou|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer dels Carlets 35|08800||wr|1sw|mo
+Appartement touristique (nom non renseigné)|ap|||Passeig Marítim 84|08800||wf|1sg|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de Pere Jacas 13|08800||wi|1r7|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de la Nansa 7|08800||th|1fw|mo
+Appartement touristique (nom non renseigné)|ap|||Passeig de Voramar|08800||sn|1ew|mo
+Appartement touristique (nom non renseigné)|ap|||Avinguda de l'Aragai 44|08800||vg|1jv|mo
+Appartement touristique (nom non renseigné)|ap|||Corral d'en Roc|08800||146|1ek|mo
+Atenea Park Suites Apartaments|ap|3|||||vp|1pg|mo
+Hutb-013556|ap|||Avinguda de Francesc Macià 63|08800||y4|1pl|mo
+Hutb-015174|ap|||Carrer dels Oms 32|08800||x5|1e7|mo
+Hutb-017935|ap|||Avinguda del Terme 44|08800||wk|1dh|mo
+Hutb-017940|ap|||Rambla de Salvador Samà 101|08800||x4|1qj|mo
+Hutb-017942|ap|||Rambla de Salvador Samà 101|08800||x5|1qj|mo
+Hutb-031154|ap|||Carrer dels Oms 8|08800||wg|1ey|mo
+Hutb-035034|ap|||Carrer de les Mèlies 39|08800||x3|1ek|mo
+Hutb-056992|ap|||Avinguda de Cubelles 58|08800||xc|1os|mo
+Hutb-057888|ap|||Carrer de les Mèlies 18B|08800||wo|1ea|mo
+Hutb-058171|ap|||Carrer de l'Estany 5|08800||ww|1q1|mo
+Hutb-062079|ap|||Carrer de Soler i Morell 14|08800||x1|1qu|mo
+Hutb-062820|ap|||Carrer dels Llorers 13|08800||vw|1e2|mo
+Hutb-071724|ap|||Carrer de les Mimoses 10|08800||ws|1di|mo
+Hutb-073862|ap|||Carrer Joan Maragall 11|08800||x1|1q6|mo
+Hutb-074892|ap|||Carrer Josep Coroleu 155|08800||wt|1pt|mo
+Lukan Marina|ap|||Carrer dels Aiguamolls 14|08800||t7|1f2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer de les Gavines 12|08800||t9|1fi|mo
+Marea Apartments|ap|||Passeig Marítim de Ribes Roges 9|08800||vq|1q3|mo
+Masia Can Xicarró|ap|||Camí de la Masia Xicarró|08800||11o|1mg|mo
+Residència Universitària Vilanova|ap|||Rambla de l'Exposició 41|08800||xz|1s1|mo

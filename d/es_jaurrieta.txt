@@ -1,0 +1,5 @@
+@es_jaurrieta|0|0|es|Jaurrieta
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Sario|h|||LLana 11|31691|||||10
+Eseverry|h|2||Llana 35|31691|||||10
+Irati|h|2||Ezcaroz 4|31691|||||10

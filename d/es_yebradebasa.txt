@@ -1,0 +1,4 @@
+@es_yebradebasa|42.3|-0.4|es|Yebra de Basa
+Casa Gabriel|mh||4|Calle Oturia 19|22610||1fs|wy|o
+Albergue de Yebra de Basa|ah|||Calle Oturia 23|22610||1ft|wz|o
+Casa Pérez|ap||||||1fr|wi|mo

@@ -1,0 +1,6 @@
+@es_orce|37.6|-2.6|es|Orce
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Morata|pe||6|Avenida Los Caños Nº 1|18858||xp|xp||1
+Albergue Villa de Orce|ah||||||xj|xk|o
+Posada Los Caños|h||||||xn|xr|o
+Albergue Y Catering Villa De Orce|x||15|Cl Mercedes Ortiz, 6|18858||||m|1

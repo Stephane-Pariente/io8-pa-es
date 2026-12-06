@@ -1,0 +1,11 @@
+@es_arjonilla|37.7|-4.3|es|Arjonilla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Posada Del Trovador|pe||6|Calle Ramon Y Cajal Nº 3|23750|||||1
+Hostal Restaurante "arjonilla"|h|1|4|Camino Arjona Nº 71|23750||23t|1k0||1
+Albergue Municipal|ah||||||1e4|wv|o
+Casa Rural "Casa Paquita"|mh||||||1dp|223|o
+H Ben Nassar|h||||||1t8|1sx|o
+Pensión La Muralla|h||||||23q|1jz|o
+Casa Rural Los Cardos|ch||||||1b6|ve|mo
+Chalet (nom non renseigné)|ch||||||1bx|yb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b1|wj|mo

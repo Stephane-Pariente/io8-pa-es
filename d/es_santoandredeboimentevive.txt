@@ -1,0 +1,5 @@
+@es_santoandredeboimentevive|43.4|-7.7|es|Santo André de Boimente, Viveiro
+MANA Viveiro|mh||3|Suaigrexa 1|27864||1j2|109|o
+Hotel O Val do Naseiro|h|4|||||1qm|v5|o
+Hotel Vila do Val|h|3|||||15n|1zw|o
+Hôtel (nom non renseigné)|h||||||1ny|xl|mo

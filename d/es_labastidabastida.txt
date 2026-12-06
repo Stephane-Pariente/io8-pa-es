@@ -1,0 +1,6 @@
+@es_labastidabastida|42.4|-2.9|es|Labastida/Bastida
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Jatorrena|h|2||La Florida, 10|01330||1gq|ta||11
+Larrazuria Enea|mo||||||1h3|t6|o
+Osante|mh||||||1gq|tx|o
+Pensión San Vicente|mh|||Calle Remedios 37|||19l|131|o

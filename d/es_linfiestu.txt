@@ -1,0 +1,4 @@
+@es_linfiestu|43.2|-5.5|es|L'Infiestu
+Apartamentos turísticos La Pontiga|h|||Calle Covadonga 44|33530||14j|12c|o
+Hotel Piloñés|h|1||Plaza Mayor|33530||159|11t|o
+La Posada de Barro|h|||Calle'l Quesu 9|33530||157|11x|o

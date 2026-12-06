@@ -1,0 +1,8 @@
+@es_arino|40.8|-0.7|es|Ariño
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Balneario De Ariño|h|4|52|Ctra. Ariño-albalate, Km. 2|44547||1wi|wf||7
+Los 5 Arcos|h||11|Ctra. Albalate-oliete, 9|44547|||||7
+Hostal Los Cinco Arcos|h||||||1sc|sl|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1b6|1cl|mo
+Chalet (nom non renseigné)|ch||||||1wd|w3|mo
+Hôtel (nom non renseigné)|h||||||1wm|w9|mo

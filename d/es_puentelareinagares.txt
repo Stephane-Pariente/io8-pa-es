@@ -1,0 +1,13 @@
+@es_puentelareinagares|42.5|-2.0|es|Puente la Reina/Gares
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Jakue|h|3|28|Irunbidea 34|31100||1cy|1hs|o
+Albergue Gares|ah||8|Calle Cortes de Navarra 11|31100||1bu|1g3|o
+Albergue Estrella Guía|ah|||Calle La Población 4|31100||1bs|1ei|o
+Albergue Puente|ah|||Paseo de Los Fueros 57|31100||1bn|1ft|o
+Bidean|h|||Mayor 20|31100|||||10
+El Cerco|h|1||Rodrigo Ximénez de Rada 36|31100|||||10
+Hostal Ilzarbe|h|||Calle Irunbidea 32|31100||1cp|1hl|o
+Hotel el Peregrino|h|||Calle Irunbidea 38|31100||1d5|1hz|o
+La Plaza|h|||Don Rodrigo 39|31100||1bw|1f6||10
+Zubi XXI|h|||Irunbidea 28|31100|||||10
+Apartamento Ganbara|ap|1|2|Calle Mayor 86|31100||1bq|1ex|mo

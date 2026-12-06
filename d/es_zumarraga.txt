@@ -1,0 +1,10 @@
+@es_zumarraga|42.9|-2.5|es|Zumarraga
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Balentiña|pe|||Urola 8|20700|||||11
+Etxeberri|h|2||Etxeberri auzoa, 3|20700|||||11
+Hotel Etxe-berri|h|||Barreiatua 3|20700||1jm|1f8|o
+Pensión Balentiña restaurante|h||||||1ge|1e7|o
+Santa Barbara aterpetxea|mh||||||1hg|19y|o
+Urola|pe|||Antonino Oraa, 2|20700|||||11
+Zelai|pe|||Legazpi 5|20700|||||11
+Hôtel (nom non renseigné)|h|||27a|20700||1oj|1d9|mo

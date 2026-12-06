@@ -1,0 +1,13 @@
+@es_puertoreal|36.4|-6.3|es|Puerto Real
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ciudad Del Sur|h|4|77|Ctra. Puerto Real-medina, Km. 0|11510|||||1
+Catalan|h|1|28|Av De La Constitución, 4|11510||12c|y8||1
+Pinar (el)|h|2|26|Cr C.n. Iv Km. 667 0|11510|||||1
+Caballo Negro (el)|h|2|22|Cr Medina Km. 115 0|11510|||||1
+Bahia De Cadiz|pe||19|Cl La Palma 68|11510||zt|ur||1
+Brisas Del Mar|h|1|18|C/. Estuario, S/n|11510|||||1
+Canteras De Puerto Real (las)|h|1|17|Av.de La Contitucion, 8|11510|||||1
+Casa Teo|pe||8|Cl San Fernando, 25-b|11510|||||1
+Gran Hotel Ciudad del Sur|h|3|||||11x|116|o
+Residencia Escolar Las Canteras|ah|||Tierra|11510||10t|vz|o
+Residencia Universitaria Bahía|ah|||Calle San Alejandro 179|||115|st|o

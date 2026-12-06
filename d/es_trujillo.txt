@@ -1,0 +1,18 @@
+@es_trujillo|39.3|-6.0|es|Trujillo
+Palacio Chaves Hotel|h||7||||18h|w2|o
+Hotel Boutique Casa de Orellana|h||5|Calle de las Palomas 5-7|10200||18k|w2|o
+Alojamiento Plaza Mayor|mh||||||18o|wt|o
+El Mirador de las Monjas|h|2|||||18o|we|o
+Eurostars Palacio de Santa Marta|h|4||Calle de los Ballesteros 6|10200||18s|wu|o
+Hostal Hueso|h|2||Calle d'Arquillo 4|10200||18e|wt|o
+Hostal Paulino|ah||||||18c|zl|o
+Hotel Las Cigüeñas|h|||Avenida de Madrid 52|10200||18m|107|o
+Hotel rural|h||||||y5|1uz|o
+Isla del Gallo|h|2|||||180|wt|o
+Nuevo Hostal Paulino|ah||||||18d|zj|o
+Parador de Trujillo|h|4|||||18t|xs|o
+Perú|h||||||1ci|13i|o
+Plaza Sandra|mh|||Calle de Mingo Ramos 6|||18n|xa|o
+Appartement touristique (nom non renseigné)|ap||||||187|wg|mo
+Hôtel (nom non renseigné)|h|1|||||18n|wr|mo
+Turaca|ap||||||18k|xe|mo

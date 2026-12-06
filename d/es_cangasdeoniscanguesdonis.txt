@@ -1,0 +1,14 @@
+@es_cangasdeoniscanguesdonis|43.2|-5.3|es|Cangas de Onís / Cangues d'Onís
+Arcea Los Lagos|h|3|||||161|1bi|o
+Hotel El Sella|h||||||15r|1az|o
+Hotel Eladia|h||||||15x|1bp|o
+Hotel Granda|h|4|||||16j|1a1|o
+Hotel Los Robles|h|1|||||15o|1bl|o
+Hotel Puente Romano|h||||||15y|1ae|o
+Hotel Águila Real|h|3|||||167|1ci|o
+Imperion|h|4|||||15t|1ae|o
+La Cepada|h||||||180|1b7|o
+Monte Verde|h||||||163|1c1|o
+Nochendi|h|||Calle de Constantino González 4|||163|1b7|o
+Santa Cruz|h||||||16a|1b4|o
+Virgen de Covadonga|h||||||15b|1b8|o

@@ -1,0 +1,15 @@
+@es_benalupcasasviejas|36.2|-6.0|es|Benalup-casas Viejas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fairplay Golf & Spa Resort|h|5|134|S.a.u. 5 Los Humeruelos. C/. La Torre, S/n|11190||11s|1dd||1
+Utopia|h|4|16|Dr. Rafael Bernal, Nº 32|11190|||||1
+Benalup Golf|h|1|12|CALLE LA TORRE Km 0|11190|||||1
+Posada De Casas Viejas|h|2|12|Carretera Del Castaño, 4|11190|||||1
+Cortijo De Las Grullas|h|2|10|Cruce Benalup-vejer|11190|||||1
+Hostal Abuela Beatriz|h|1|10|Calle Paternilla Nº 52|11190|||||1
+Atalaya|h|1|8|Plaza Nuestra Señora Del Socorro Nº 2|11190|||||1
+Garcia|pe||5|Cl Medina 95|11190|||||1
+Molino de Badalejos|h||||||1bj|z7|o
+casa canario|mh|||las lagunetas|||sr|261|o
+Area Recreativa Del Embalse Del Celemin / Wakana Lake|x||10|CARRETERA A-2226 Km 6 Compl.Dom. BENALUP - LOS BARRIOS|11190||||m|1
+Mirador De La Janda (el)|ap|2||Calle La Torre Nº 64|11190||||m|1
+Tulpa Cádiz|ch||||||175|x3|mo

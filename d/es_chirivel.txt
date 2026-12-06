@@ -1,0 +1,5 @@
+@es_chirivel|0|0|es|Chirivel
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Restaurante Casa Lorenzo|h|3|37|AUTOVIA A-92N Km 82|04825|||||1
+El Retiro|pe||17|Paraje El Retiro, Nº 3|04825|||||1
+Reina De Los Angeles|h|1|10|Paraje Misa De Once|04825|||||1

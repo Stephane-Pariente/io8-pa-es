@@ -1,0 +1,5 @@
+@es_hoyodepinaresel|40.4|-4.6|es|Hoyo de Pinares (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Estanco|h||||||sg|1d0|o
+Quinta De Los Enebrales|h|3||Paraje PARAJE DE LOS ENEBRALES, CTRA.AV-502-Km. 10|05250||x0|157||8
+Casas Rurales Las Escuelas|ch||||||s0|1ca|mo

@@ -1,0 +1,9 @@
+@es_fermoselle|36.4|-6.4|es|Fermoselle
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arribes Del Duero|h|1||Calle Portal del Villar 10|49220|||||8
+Dos Aguas Arribes|h|3||Calle Alfredo Díez Marcos 36|49220|||||8
+El Antiguo Casino De Los Arribes|h|2||Calle ISIDRO CABEZAS 2|49220|||||8
+El Rincón Del Tarabilla|h|3||Calle Alfredo Díez Marcos 46|49220|||||8
+La Casa Del Regidor|h|3||Calle Requejo 17|49220||1ji|1d7||8
+La Enoteca Del Marqués|h|3||Calle REQUEJO 247 BJ|49220|||||8
+Terraplen Seis|h|5||Calle TERRAPLEN 6|49220|||||8

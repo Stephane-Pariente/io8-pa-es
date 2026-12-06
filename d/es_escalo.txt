@@ -1,0 +1,7 @@
+@es_escalo|38.5|1.4|es|Es Caló
+Hostal Marblau Formentera|mh|2|10||07860||1d9|wp|o
+Hostal Rafalet|mh|||Carrer de Sant Agustí 1|07872||1da|wl|o
+Apartamentos Es Caló|ap||||||1d4|wy|mo
+Pinomar|ap|||Cami de Sa Pujada|||1bz|y6|mo
+Pinomar2|ap|||Cami de Sa Pujada|||1c2|y9|mo
+Sa Cala Suites|ap||||||1d0|wu|mo

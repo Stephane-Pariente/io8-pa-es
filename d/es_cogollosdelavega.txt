@@ -1,0 +1,5 @@
+@es_cogollosdelavega|37.1|-3.7|es|Cogollos de la Vega
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Pajaro Loco, El "|h|1|10|Cr Carretera Instituto S/ 0|18197|||||1
+Solana de Granada|mh||2|Calle Solana de la Mora 52|18211||1cj|10s|o
+Hotel-Restaurante "El Nacimiento"|h||||||1sl|vw|o

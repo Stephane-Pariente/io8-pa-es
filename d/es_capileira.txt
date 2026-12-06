@@ -1,0 +1,24 @@
+@es_capileira|36.8|-3.5|es|Capileira
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Finca Los Llanos "|h|3|44|Cr De La Sierra S/ 0|18413||191|13m||1
+Meson Poqueira|h|2|22|Cl Doctor Castilla 6|18413|||||1
+Real Del Poqueira|h|3|19|Cl Real, S/n|18413||18s|12z||1
+Meson Poqueira Ii|h|2|15|Cl Doctor Castilla, 5|18413||18t|138||1
+Alfajía De Antonio|h|1|12|Carril, S/n|18413||191|133||1
+El Cascapeñas De La Alpujarra I|pe||12|Cr Sierra Nevada 5|18413|||||1
+" Atalaya "|h|1|10|Cl Perchel 3|18413|||||1
+Ruta De Las Nieves|pe||8|Ctra. De La Sierra, S/n|18413|||||1
+Moraima|h|1|6|Carretera De La Sierra, S/n|18413||18q|13d||1
+El Rincon de Capileira|h||2|Calle Tajo 7|18413||18n|12d|o
+San Roque de Capileira|h||2|Calle Tajo 7|18413||18m|12e|o
+Apartamentos Las Chimeneas|h||||||193|138|o
+Apartamentos Rurales Rosendo|h|||Calle Barranco de Poqueira 13|18413||191|136|o
+El Cascapeñas|h|||Calle Barranco de Poqueira|||18x|139|o
+Hostal Rural Atalaya|h|||Calle Perchel 1|18413||18k|13d|o
+Meson Poquera|h||||||18v|138|o
+Apartamentos Entre Senderos|ap|||Calle Pedro Antonio de Alarcón 2|||194|13a|mo
+Apartamentos Vista Veleta|ap||||||190|12t|mo
+Casa Rural Catifalarga Alpujarra|ch|||Carretera de la Sierra|18413||191|14j|mo
+Casa Rural Los Castaños de Capileira|ch||||||18a|14g|mo
+Cerro Negro|ap||||||191|139|mo
+Muley Hacén|ap||||||195|13c|mo

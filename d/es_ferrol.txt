@@ -1,0 +1,28 @@
+@es_ferrol|43.3|-8.5|es|Ferrol
+Parador de Ferrol|h||36|Praza do Contralmirante Azarola Gresillón|15401||1e8|206|o
+A Cochera|ah||||||1tn|1su|o
+Albergue de peregrinos de Ferrol|ah|||Estrada Alta do Porto 25|15401||1ey|1y2|o
+Gran Hotel de Ferrol|h|4||Estrada de Castela 75|15403||1gf|24u|o
+Hospedaje Ferrol|ah|||Rúa Sánchez Calviño 48|||1g1|25t|o
+Hostal Chollo II|mh||||||1eh|249|o
+Hostal La Frontera|mh||||||1ez|238|o
+Hostal Porta Nova I|h||||||1h0|25o|o
+Hostal da Madalena|mh||||||1f2|229|o
+Hotel Almendra|h|||Rúa da Almendra 4|15402||1ft|21r|o
+Hotel América|h|3||Rúa Sánchez Calviño|15404||1g3|26h|o
+Hotel Carrís Almirante|h|4||Rúa María 2|15402||1fq|22x|o
+Hotel El Suizo|h|3||Rúa Dolores 67|15402||1es|218|o
+Hotel Real|h|||Rúa Dolores 11-13|15402||1f3|21x|o
+Hotel Silva|h|||Rúa Río Castro 42|15404||1hd|26e|o
+Hotel Valencia Ferrol|h|3||Estrada de Catabois 390|15405||1ju|24y|o
+Hotel apartamento Calle Pardiñas|mh|||Rúa Pardiñas 5-7|15401||1fm|218|o
+Magallanes|ah|||Estrada de Castela 401|||1i5|29c|o
+Naturxabre Surfhouse|mh|||115|15593||1nw|1g3|o
+Pensión la parra|mh||||||1f7|22r|o
+Porta Nova|mh|||Rúa Naturalista López Seoane 33;35|15403||1ey|24j|o
+Residencia Fina|mh|||Estrada de Castela 200-202|15404||1h7|277|o
+Val de Serantes|mh|||280|15405||1ln|20e|o
+Zahara|mh|||Rúa Pardo Baixo 28|||1f7|230|o
+Maison d'hôtes (nom non renseigné)|mh|||Estrada de Castela 399|15404||1i5|29c|mo
+Mar y Montaña|ch|||Bailadora 50|15595||1pw|1y1|mo
+SeaScape Ferrol|ch|||Camiño da Barca de Arriba 57|15591||1i6|1v3|mo

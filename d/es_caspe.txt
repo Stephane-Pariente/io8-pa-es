@@ -1,0 +1,14 @@
+@es_caspe|41.1|-0.2|es|Caspe
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mar De Aragon|h|2|38|Conde Guadalhorce, 23|50700||12r|17g||7
+Magallon|h|2|34|Obispo Garcia, Angular A Pza.e|50700||12q|17h||7
+Visit Hotel|h|3|25|Avda. Chiprana, 9|50700||11t|16p||7
+El Surtidor|h||12|C/ Joaquín Costa, 37|50700|||||7
+Astrid Zumbusch|pe||4|Urb.pl.chacon, P.200 C/abedul|50700|||||7
+Casa Rio|pe||4|Playas Chacón, P. 402, Manz.32|50700|||||7
+Alojamientos La Buena Vida|mh|||Calle de San Bartolomé 17|50700||15s|15n|o
+Pensión Camino Jacobeo del Ebro|mh||||||11l|18u|o
+Pensión La Cabaña|mh|||Calle de Pellicer 14|50700||11n|18x|o
+Pensión los Jardines|mh|||Calle Obispo García 1|50700||12o|17j|o
+Apartamentos Caspe|ap|||Calle del Carrete|50700||15w|16c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||148|19c|mo

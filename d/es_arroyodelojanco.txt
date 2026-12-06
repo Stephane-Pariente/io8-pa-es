@@ -1,0 +1,4 @@
+@es_arroyodelojanco|0|0|es|Arroyo Del Ojanco
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Arroyo|h|2|18|CR CORDOBA-VALENCIA, km 215 0|23340|||||1
+La Veguilla|h|2|7|Ctra. Linares-orcera. Km.67,5|23340|||||1

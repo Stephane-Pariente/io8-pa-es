@@ -1,0 +1,6 @@
+@es_fuencalientedelapalma|28.3|-18.0|es|Fuencaliente De La Palma
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Teneguía La Palma Princess|h|4|625|De La Costa, 10 Cerca Vieja|38740|||||2
+Central|pe|1|6|Yaiza, 4|38740|||||2
+Fuencaliente|pe|1|5|General, 35|38740|||||2
+Los Volcanes|pe|2|4|General, 72|38740||1hy|178||2

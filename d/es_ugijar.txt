@@ -1,0 +1,4 @@
+@es_ugijar|36.8|-3.2|es|Ugijar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Vidaña|pe||13|Cr Carretera De Almeria S/ 0|18480||196|14z||1
+Cortijo Fray Leopoldo|mh||||18480||1ap|18p|o

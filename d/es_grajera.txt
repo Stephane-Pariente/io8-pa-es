@@ -1,0 +1,4 @@
+@es_grajera|0|0|es|Grajera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Cason De Los Poemas|h|3||Calle EL LABRADOR 10|40569|||||8
+Jarpar|h|1||Plaza De La Constitucion, 1|40569|||||8

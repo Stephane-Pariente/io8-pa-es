@@ -1,0 +1,8 @@
+@es_santadriadebesos|41.3|2.1|es|Sant Adrià de Besòs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sls Barcelona|h|5|471|Carrer de la Pau 2|08930||w3|z5||3
+Ciutat de Sant Adrià|h|2|24|Carrer Santa Caterina 38|08930||102|xp||3
+Hostal Athenas|h||23|Carrer Andreu Soler 2|08930||10n|ws||3
+Hostal La Costa|h|||Avinguda d'Alfons XIII 611|||110|wg|o
+Tembo Barcelona|ap|4|280|Carrer Ramon Llull 479-487|08930||||m|3
+Appartement touristique (nom non renseigné)|ap|||Carrer de la Mare de Déu del Carme 64|08930||yw|yk|mo

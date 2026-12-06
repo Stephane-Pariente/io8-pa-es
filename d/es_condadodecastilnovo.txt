@@ -1,0 +1,10 @@
+@es_condadodecastilnovo|41.0|-4.0|es|Condado de Castilnovo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Hoces del Duratón|ah||||||1qu|1gv|o
+Casa Rural Casa Benja|h||||||1gt|1kt|o
+Casa Rural La Botica De Doña Luisa|h||||||1h9|1lb|o
+Casa Rural Perorrubio|h||||||1wb|28z|o
+Casa Rural Torrecalera|h||||||1h8|1lj|o
+Castillo De Castilnovo|h|2||Carretera SG-205, KM. 15|40318|||||8
+Hotel Rural El Labrador|h||||||1r8|1h4|o
+La Casona De Castilnovo|h|3||Calle LA FUENTE 6|40318||1s7|1rj||8

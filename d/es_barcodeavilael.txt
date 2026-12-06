@@ -1,0 +1,6 @@
+@es_barcodeavilael|0|0|es|Barco de Ávila (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Bellavista|h|3||Carretera De Ávila, 15|05600|||||8
+Hotel Mirador De Gredos|h|4||Carretera CARRETERA N-110 SORIA - PLASENCIA KM. 337 337|05600|||||8
+La Pineda|h|2||Francisco Mateos, 48 (poligono Prado Pineda)|05600|||||8
+Puerta De Gredos|h|4||Carretera FINCA "EL LAVADERO", CTRA. DE LOS LLANOS, S/N|05600|||||8

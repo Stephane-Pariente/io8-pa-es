@@ -1,0 +1,5 @@
+@es_santiz|41.1|-6.0|es|Santiz
+Albergue "F&M"|ah||||||16z|285|o
+Albergue Municipal de Peregrinos|ah||||||16w|27n|o
+Albergue de peregrinos "Torre de Sabre"|ah||||||16o|299|o
+Casa Rural La Molina|mh||||37110||th|sv|o

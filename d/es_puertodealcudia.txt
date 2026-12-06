@@ -1,0 +1,4 @@
+@es_puertodealcudia|39.7|3.0|es|Puerto de Alcudia
+Caprice Tamarindos|h|2|44|Carrer de Cíbel·le 33|07400||125|xd|o
+Olive Beach|h||||||12e|xl|o
+Sunwing|h||||||128|y8|o

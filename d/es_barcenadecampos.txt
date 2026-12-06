@@ -1,0 +1,3 @@
+@es_barcenadecampos|0|0|es|Bárcena de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Cachabas|h|1||Calle LA CARRETERA S/N|34477|||||8

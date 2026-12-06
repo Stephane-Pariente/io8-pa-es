@@ -1,0 +1,21 @@
+@es_sabinanigo|42.3|-2.5|es|Sabiñánigo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mi Casa|h|3|65|Avda. Del Ejército, 32|22600|||||7
+La Pardina|h|3|63|C/ Sta. Orosia, 36|22600||1pr|gea||7
+Ciudad De Sabiñánigo|h|3|50|C/ Serrablo, 45|22600|||||7
+Sabiñanigo Camp & Hotel|h|2|48|Ctra. Nacional 330 Circunvalac|22600|||||7
+Villa Virginia|h|4|22|Avenida Del Ejército, 25|22600|||||7
+Laguarta|h|1|16|C/ Serrablo, 21|22600||1ox|gfp||7
+Valle De Tena|h|2|14|C/ Oturia, 6,|22600||1ox|ggg||7
+Olimpic|h||13|C/ Serrablo, 111|22600||1oy|ght||7
+La Casa de Luminosa|mh||9||||13e|ge2|o
+Pensión El Parque|mh||8|Calle de Sancho Ramírez 14|22600||1p6|ghj|o
+Santa Elena|h|2|8|Ctra. Biescas, S/n|22600||7th|tr||7
+La Borda De Pastores|h|1|7|Pardina De Ayes|22600|||||7
+Escartín|h||5|C/ Coli Escalona, 28|22600||1ou|gh1||7
+Casa O'Porrón|mh||4|Calle La Coroneta 7|22609||1np|ge6|o
+Albergue Hostel Pirenarium|ah|||Avenida del Ejército 27|22600||1lh|gjd|o
+Casa Rural Sardas|mh|||Calle Baja|22613||1lc|gop|o
+Hotel Restaurante Santa Elena|h||||||1ug|gfs|o
+La Borda de Fadrín|mh||||||13a|ge1|o
+Casa Min|ch||||||xw|fx4|mo

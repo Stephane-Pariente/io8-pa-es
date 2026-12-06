@@ -1,0 +1,18 @@
+@es_oliva|28.6|-14.0|es|Oliva
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Oliva Nova Beach & Golf Hotel|h|4|200|Avinguda Dalí 4|46780||27h1|2zk5|o
+Oliva Nova Golf Beach & Golf Hotel|h|4|198|Avenida Dalí, 4|46780|||||4
+Tropical|h|1|26|Paseo Francisco Brines, 9|46780|||||4
+Azahar|h|1|15|Calle Ausias March, 16|46780|||||4
+Font Salada|h|3|14|Camino Sant Pere, S/n|46780||27er|2zdb||4
+Oliva|pe||6|Calle San Luis, 35|46780|||||4
+Hotel Playa Oliva|h||||||27ok|2z9r|o
+Island Home Corralejo|h|||Calle Guirre 2|35660||vy|104|o
+Residencial Las Dunas|h|4||Carrer de Degas|46780||27e6|2zno|o
+Villa 8.1|h|||Bahiazul 8.1|||u9|zf|o
+Apartamentos Cabagua|ch|||Avenida Matisse 26|46780||27dm|2zm4|mo
+Appartement touristique (nom non renseigné)|ap|||carrer de la Mar Mediterránia 32|46780||27ow|2zb5|mo
+Appartement touristique (nom non renseigné)|ap||||||27ch|2zrf|mo
+Appartement touristique (nom non renseigné)|ap||||||27aj|2zub|mo
+Katis villas|ap||||||ua|ze|mo
+Palmera Park|ap||||||27ah|2zrf|mo

@@ -1,0 +1,15 @@
+@es_gava|41.1|1.9|es|Gavà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+AC Gavà Mar|h|4|69|Carrer Tellinaires 33-35|08850||1an|yl||3
+Motel Punt 14|h||58|Carrer Josep Lluís Sert 48|08850|||||3
+Restaurante Tropical Gava Mar S.l.|h|4|13|Carrer de Tellinaires 17|08850|||||3
+Apartments La Gavina Beach Barcelona Airport|mh|||Autovia de Castelldefels 138|08850||1b6|uk|o
+Playa Grande Tropical|h|||Carrer de Tellinaires 17|08850||1ar|107|o
+Amity Be my Guest Castelldefels|ap|||Carrer de Palafrugell 9|08850||1ai|vs|mo
+Appartement touristique (nom non renseigné)|ap||||||1b4|114|mo
+Be my Guest Castelldefels Riva|ap|||Carrer d'Arenys 6|08850||1b4|10f|mo
+Casa Ponce Gava|ap|||Avinguda d'Europa 111|08850||1ax|w3|mo
+Gavamar Castelldefels Beachfront Apartment- Direct access to the beach|ap|||Carrer de Premià 2|08850||1ay|113|mo
+Gavà Beach Apartment|ap|||Carrer de Cunit 5|08850||1b2|zh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b6|t0|mo
+Sybaris Be my Guest Castelldefels|ap|||Carrer de Calafell 8|08850||1af|uy|mo

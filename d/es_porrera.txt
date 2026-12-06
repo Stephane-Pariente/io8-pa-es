@@ -1,0 +1,4 @@
+@es_porrera|0|0|es|Porrera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Cassola|h|1|8|Carretera de Falset-Gratallops km 8,5 5|43739|||||3
+Petit Hotel Porrera|h|2|6|Carrer de l' Obac 1|43739|||||3

@@ -1,0 +1,4 @@
+@es_ponteareas|41.9|-8.7|es|Ponteareas
+Casa do Cribeiro|h|3|4|O Cribeiro 66|36867||1ty|1cj|o
+Casa da Urcela|h|3|3|O Cribeiro 66|36867||1u0|1ch|o
+Casa da Breas|mh||||||1fx|1qs|o

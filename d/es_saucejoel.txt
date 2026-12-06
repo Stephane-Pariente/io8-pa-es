@@ -1,0 +1,3 @@
+@es_saucejoel|0|0|es|Saucejo, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Aragón|h|1|6|Doctor Alcalá, 12|41650|||||1

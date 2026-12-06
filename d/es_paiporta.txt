@@ -1,0 +1,3 @@
+@es_paiporta|0|0|es|Paiporta
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Bonavista|h|1|12|Calle Juan Xxiii, 2|46200|||||4

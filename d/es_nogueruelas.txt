@@ -1,0 +1,4 @@
+@es_nogueruelas|40.1|-0.8|es|Nogueruelas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Casa Grande|h||22|C/ Hispano America, 2|44414|||||7
+Crucica|h||6|C/ Crucica, 5|44414||11t|19j||7

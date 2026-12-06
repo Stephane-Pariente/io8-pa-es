@@ -1,0 +1,5 @@
+@es_yunqueradehenares|40.6|-3.3|es|Yunquera de Henares
+Hostal La Granja|h||||||16n|11c|o
+Hostal Los Robles|h||||||15x|11m|o
+Hostal Taracena|h|||Calle Real 49|19210||16j|11g|o
+Hotel Rural Victoria|h||||||1r5|13q|o

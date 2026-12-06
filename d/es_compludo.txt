@@ -1,0 +1,3 @@
+@es_compludo|42.3|-6.6|es|Compludo
+Casa del Ermitaño|ch||||24414||1d3|119|mo
+La Herrería|ch||||24414||1d6|114|mo

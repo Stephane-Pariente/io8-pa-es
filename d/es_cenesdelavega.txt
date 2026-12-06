@@ -1,0 +1,7 @@
+@es_cenesdelavega|37.0|-3.7|es|Cenes de la Vega
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Don Gonzalo|h|3|26|Ctra. Sierra, 51|18190|||||1
+Hotel Boutique Cerro Del Sol|h|2|15|CALLE Salvador Dalí Nº 1|18190|||||1
+Hotel Calderón|h|||Avenida de Sierra Nevada|||18h|181|o
+Hotel La Fonda De Don Gonzalo|h|3|||||189|18y|o
+La Casita de Rufo|mh||||||180|17w|o

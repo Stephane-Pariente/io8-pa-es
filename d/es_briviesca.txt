@@ -1,0 +1,9 @@
+@es_briviesca|42.4|-3.5|es|Briviesca
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de peregrinos|ah||||||162|1dk|o
+Casa Jerónimo|h|1||Cl/ Santa María Bajera, Nº 15|09240|||||8
+El Vallés|h|4||Carretera CTRA/MADRID-IRÚN, KM. 280|09240||16j|1ew||8
+Hosteria El Valles|h|1||Carretera Madrid-Irún, km. 280|09240|||||8
+Hotel Isabel|h|2||Calle Santa María Encimera, 21|09240|||||8
+La Vid|h|2||Cl/fray Justo Pérez De Urbel, 3|09240|||||8
+Las Majadas De San Pelayo|h|4||Carretera Briviesca-Reinoso PK 3,5|09240|||||8

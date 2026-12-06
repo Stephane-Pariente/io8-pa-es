@@ -1,0 +1,4 @@
+@es_visodelmarques|38.3|-3.7|es|Viso del Marqués
+La Almazara del Marqués|h|||Calle Almagro|13770||1qv|12f|o
+Casa Rural "Huerta del Pelícano"|ch||||||1rj|17i|mo
+Casa Rural Valle de los Perales|ch||||||1e2|sh|mo

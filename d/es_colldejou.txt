@@ -1,0 +1,4 @@
+@es_colldejou|40.9|0.7|es|Colldejou
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Aire de Colldejou|h|2|5|Carrer La Coma s/n|43310||1j6|1gk||3
+Casa rural la Massona|ch|||Camí de Pratdip a Colldejou|||1b5|1gm|mo

@@ -1,0 +1,39 @@
+@es_monachil|36.9|-3.7|es|Monachil
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Melia Solynieve|h|4|257|Plaza Pradollano Nº S/n|18196|||||1
+Melia Sierra Nevada|h|4|221|Plaza Pradollano Nº S/n|18196||1i2|2bs||1
+The Mountains Hotel|h|3|147|Pl Andalucia S/ 0|18196|||||1
+Granada Palace|h|5|97|Cl Granada, 60|18193|||||1
+Ghm Monachil|h|3|80|Cl Pradollano S/ 0|18196||1hg|2cs||1
+Kenia Nevada|h|4|67|Plaza Pradollano Nº S/n|18196||1hw|2bz||1
+Nevasur|h|3|62|Calle Virgen De Las Nieves, Pradollano Nº 17|18196||1ii|2be||1
+Telecabina|h|2|47|Pl Plaza Andalucia S/ 0|18196||1hq|2bl||1
+Vincci Rumaykiyya|h|5|46|Ur Urbanizacion Solynieve S/ 0|18196|||||1
+Mont Blanc|h|3|45|Plaza Pradollano - Edif. Mont Blanc Nº S/n|18196||1ia|2bk||1
+Reino Nevado|h|3|40|Ur Urbanizacion Pradollano S/ 0|18196||1ip|2bn||1
+Maribel|h|4|29|Plaza Maribel - Urbanización Pradollano|18196|||||1
+Montesol Arttyco|h|2|23|Ur Pradollano Alto. Edf.acongra 0|18196|||||1
+Hotel El Lodge|h|2|21|CALLE MARIBEL Nº 8 Compl.Dom. SIERRA NEVADA|18196||1hd|2ch||1
+Huerta Del Laurel|h|2|21|Cl Trinidad Carreras, 2|18193|||||1
+Los Cerezos|h|3|17|Ur Urb. Los Llanos-bo.monachil 0|18193|||||1
+La Almunia Del Valle|h|4|15|Camino De La Umbria, S/n|18193||1ps|1a6||1
+Hospedería Puerta a los Cahorros|pe||14|Cl Rio, 2|18193|||||1
+Hotel Rural La Encina Centenaria|h|2|14|Camino De Velez, S/n|18193|||||1
+Yety|h|1|12|Cl Fuente Alta , Sierra Nevada|18198|||||1
+Alicia Carolina|h|2|8|Cl Granada, 1|18193|||||1
+Casa Hitos|mh||3||||1t4|15n|o
+Casa Rural "El Rio"|mh||||||1se|19a|o
+Cortijo Los Llanos|mh||||||1px|17f|o
+Cueva de la Golondrina|h||||||1ry|18h|o
+Hotel Restaurante Los Cerezos|h|3||Avenida de la Libertad|18193||1r5|13y|o
+Hotel Rural de Huerta del Laurel|h||||||1sk|190|o
+La Encina Centenaria|h|2||Calle Júpiter|18193||1ot|178|o
+Montesol|h||||||1j6|2ca|o
+El Ciervo|x||52|Plaza Pradollano Nº S/n|18196||||m|1
+Sierra Nevada Hostel|x||4|CALLE Virgen de las Nieves S.N Edf. Piornos Bajo derecha Plta/Piso Baja Compl.Dom. Entrada directa por terraza|18196||||m|1
+Balcón de Monachil|ap||||||1r3|17h|mo
+Casa Cueva Muntasal|ap||||||1sp|18g|mo
+Hôtel (nom non renseigné)|h||||||1hd|2ch|mo
+Las Cuevas de Monachil|ap||||||1sq|18f|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1s2|19p|mo
+Trevenque|ap|3||Pl Andalucia S/ 0|18196||||m|1

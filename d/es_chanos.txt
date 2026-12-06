@@ -1,0 +1,9 @@
+@es_chanos|42.8|-6.0|es|Chanos
+Albergue Santuario de Bendueños|ah||1||||28p|1eb|o
+Albergue Cascoxu|ah||||||1v8|1me|o
+Albergue de Peregrinos de Payares|ah||||||1on|1qu|o
+Entreladeras|mh||||||1ex|263|o
+Hotel Entreríos|h||||||1qg|198|o
+Casa Rural Peñalaza|ch||||||1fj|2el|mo
+Posada Real de Pajares|ch||||||1p0|1qb|mo
+Valle del Sol I|ch||||||1os|1qo|mo

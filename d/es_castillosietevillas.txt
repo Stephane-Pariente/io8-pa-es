@@ -1,0 +1,4 @@
+@es_castillosietevillas|43.3|-3.7|es|Castillo Siete Villas
+Las Torres|h|||Barrio San Pantaleón 23|39193||19x|19f|o
+Apartamentos turísticos El Pontón|ap||||||18g|15h|mo
+Apartamentos turísticos Los frutales|ap||||||1aw|16x|mo

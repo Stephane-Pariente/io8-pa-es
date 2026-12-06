@@ -1,0 +1,15 @@
+@es_molinosdeduero|41.7|-2.9|es|Molinos de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Lagunas de Urbión|h||9|Paseo Reina Sofía 22|42156||1fd|ve|o
+Hostal Río Duero I|h||||||1fg|vl|o
+Hotel Real Posada de la Mesta|h|||Calle Cañerías|42156||1fd|uo|o
+Lagunas De Urbion|h|2||Paseo REINA SOFIA 22|42156|||||8
+Pinares De Soria|h|4||Calle JUAN CARLOS I 16|42156|||||8
+Rio Duero|h|2||Plaza MARTIN XIMENEZ 7|42156|||||8
+San Martin|h|2||Plaza MARTIN XIMÉNEZ 3|42156|||||8
+Apartamento junto al Duero en la Sierra de Urbión|ap|||Paseo Reina Sofía 32|42156||1f7|vm|mo
+Casa Rural El Último Carretero|ch|||Calle Real 9|42156||1fq|vh|mo
+Casa Rural La Martina|ch|||Calle Constitución 34|42156||1fb|vb|mo
+Casa Rural Pinares de Soria|ch|||Avenida de Juan Carlos I 18|42156||1fu|vd|mo
+Casa del Tío Benito|ch|||Calle Constitución 5|42156||1fe|v5|mo
+El Mirador de los Molinos|ch|||Calle Juan José Lucas 21|42156||1f6|ve|mo

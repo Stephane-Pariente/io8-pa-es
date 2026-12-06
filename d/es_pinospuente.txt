@@ -1,0 +1,6 @@
+@es_pinospuente|37.0|-4.1|es|Pinos Puente
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albenzaire|h|3|24|Nueva Apertura, S/n|18328||1e2|1j2||1
+Montserrat|pe||10|Cr Cordoba 13|18240|||||1
+Los Olivos|h|1|9|Cno Illora, S/n|18250|||||1
+La Choza De Trasmulas|x||8|Calle Cuartel Nº 4|18328||||m|1

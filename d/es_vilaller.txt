@@ -1,0 +1,8 @@
+@es_vilaller|42.3|0.6|es|Vilaller
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Montsant|h|3|19|Carretera N-230 s/n|25552||1ah|vw||3
+Mas|h|1|16|Avinguda Progrés 2|25552|||||3
+Maurin|h||12|Avinguda Catalunya 10|25552||1cv|wg||3
+Muntanya|h||10|Avinguda Progrès 9|25552|||||3
+Sarreres|h||6|Avinguda Catalunya 11|25520|||||3
+Fonda Mas|h||||||1cz|wm|o

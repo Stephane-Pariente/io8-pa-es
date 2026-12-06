@@ -1,0 +1,4 @@
+@es_castiltierra|41.2|-3.8|es|Castiltierra
+Villa Rural Alma|h||10|Calle Real 16|40518||1fh|225|o
+Centro de ocio Luis Miguel|ah||||||1gu|195|o
+Cristobal|mh||||||1uw|y2|o

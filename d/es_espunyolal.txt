@@ -1,0 +1,5 @@
+@es_espunyolal|41.9|1.6|es|Espunyola, l'
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Serra del Pla|h|1|6|Carretera Solsona-Berga C-26 KM 139|08614|||||3
+Hostal Cal Majoral|h|2|5|Carretera C-26 Solsona-Berga KM 134|08614||16j|13c||3
+Molí de Montanyà|mh||||||ze|ye|o

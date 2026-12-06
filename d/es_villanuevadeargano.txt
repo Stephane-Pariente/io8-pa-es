@@ -1,0 +1,4 @@
+@es_villanuevadeargano|0|0|es|Villanueva de Argaño
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Linares|h|1||Calle RODRIGUEZ VALCARCEL 9|09652|||||8
+Las Postas De Argaño|h|2||Avenida AVDA. RODRIGUEZ VALCARCEL, S/N|09132|||||8

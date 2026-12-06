@@ -1,0 +1,11 @@
+@es_lekeitio|43.2|-2.7|es|Lekeitio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Zubieta|h|3|23|Atea, 3|48280||18b|1i5|o
+Oxangoiti|h|2|7|Gamarra, 2|48280||19j|1im|o
+Aterpetxea|ah||3||||17f|1ho|o
+Altzoa|mh||||||10f|1c6|o
+Hotel Rural Natxiondo|h||||||16b|136|o
+Piñupe|h|1||Paskual Abaroa, 10|48280||19a|1i0||11
+Silken Palacio Uribarren|h|3||Santa Elena etorbidea, 1|48280||19a|1j2||11
+Trinkete-etxea|ah||||||1ae|1i5|o
+kurtxia landetxea|h||||||16g|1fw|o

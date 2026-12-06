@@ -1,0 +1,12 @@
+@es_molletdelvalles|41.4|2.1|es|Mollet del Vallès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ibis Mollet|h|2|118|Carrer Nicaragua 5|08100|||||3
+BB Hotel Barcelona Mollet|h|1|80|Avinguda dels Rabassaires 46|08100|||||3
+Catalán|h|3|65|Carrer Can Flaquer 30|08100|||||3
+B B HOTEL Barcelona Mollet Porta de Gallecs|h|3|64|Carrer GALLECS, LOCAL 1 68|08100|||||3
+Casa Maria|h||7|Carrer Francesc Macià 67|08100|||||3
+Hermanos Navas|mh|1||Carrer de Francesc Macià 67|||119|wa|o
+Hotel Catalan Barcelona|h|3||Carrer de Can Flequer 30|||14b|x7|o
+Hotel Porta de Gallecs|h|3||Carrer de Gallecs 68|08100||15g|u1|o
+Ibis Barcelona Mollet|h|||Carrer de Nicaragua 5|||15c|t9|o
+sidorme|h|||Avinguda dels Rabassaires 46|||13d|y6|o

@@ -1,0 +1,4 @@
+@es_castronuno|0|0|es|Castronuño
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Sevilla|pe|||Calle REAL, 78|47520|||||8
+San Jose|pe|||Ctra. Alaejos-toro|47520|||||8

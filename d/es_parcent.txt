@@ -1,0 +1,5 @@
+@es_parcent|38.6|-0.2|es|Parcent
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Casa Julía|h|3|8|Avenida Constitución, 30|03792|||||4
+Casa Orbeta|mh||||||1ce|141|o
+Finca Asmoladora|ap|||Partida Esmoladora 8|03792||14y|14i|mo

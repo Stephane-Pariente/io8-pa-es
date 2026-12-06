@@ -1,0 +1,12 @@
+@es_buendia|40.2|-2.9|es|Buendia
+Albergue Juvenil Entrepeñas|ah||||||29w|14z|o
+Casa Rural El Rincón Perdido|mh||||||280|19l|o
+Hostal España Casa Goyo|mh||||||22y|28f|o
+Hostal Plaza|mo||||||264|1aa|o
+Hostal-Restaurante Casa Obispo|h|1||Calle Frontón 5|16512||1ac|144|o
+Hotel Mariblanca|h||||||268|1aq|o
+Hotel Rural Casa de las Medicas|h|||Calle San Pedro 2|16512||1ad|13m|o
+La Botería Hostal Rural & Spa|h||||||26b|1an|o
+Posada de Francisco Pérez|mh||||||260|1ac|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2qk|1xp|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1aq|129|mo

@@ -1,0 +1,9 @@
+@es_armilla|37.0|-3.8|es|Armilla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Ibis|h|1|97|Calle Graham Bell 3|18100||175|1g9|o
+Ibis Granada|h|1|97|Calle Graham Bell - Carretera De Armilla Nº 3|18006|||||1
+Mk Armilla Sl|h|1|96|AVENIDA DE LA INVESTIGACION Nº 3 Compl.Dom. RESIDENCIA DE ESTUDIANTES MK ARMILLA|18100|||||1
+Urban Dream Nevada|h|3|67|Parque Comercial San Isidro, S/n|18100||16w|1g5||1
+Codomo Living Granada|h|1|29|AVENIDA del Conocimiento Nº 50 Plta/Piso 5 y 6|18100|||||1
+Los Galanes|h|2|27|Cl Carretera Bailen Motril Km. 136|18100|||||1
+Auberge de jeunesse (nom non renseigné)|ah||||||12h|1ea|mo

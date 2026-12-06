@@ -1,0 +1,5 @@
+@es_villanova|0|0|es|Villanova
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Arcas|h|3|12|Ctra. Benasque, P.k.51|22467|||||7
+Barrau|h|1|9|Ctra. Benasque, S/n|22467|||||7
+La Casa Del Rio|h|2|9|Ctra De Benasque Km. 49,90|22467|||||7

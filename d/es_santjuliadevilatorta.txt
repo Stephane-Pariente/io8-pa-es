@@ -1,0 +1,5 @@
+@es_santjuliadevilatorta|0|0|es|Sant Julià de Vilatorta
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Albereda|h|4|20|Avinguda Sant Llorenç 68|08504|||||3
+Ca La Manyana|h||19|Avinguda de Nostra Senyora de Montserrat 38|08504|||||3
+Torre Martí|h|3|8|Carrer Ramon Llull 11|08504|||||3

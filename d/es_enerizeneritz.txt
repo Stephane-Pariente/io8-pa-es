@@ -1,0 +1,3 @@
+@es_enerizeneritz|42.5|-1.9|es|Enériz/Eneritz
+Albergue Mesón del Camino|ah|||Calle Mayor-Kale Nagusia 2|31153||1bm|1bt|o
+Apartamentos Eneriz|h|||Calle San José 4|31153||1bu|1bn|o

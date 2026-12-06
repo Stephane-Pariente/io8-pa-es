@@ -1,0 +1,178 @@
+@es_marbella|36.3|-5.2|es|Marbella
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Club Med Magna Marbella|h|4|502|Calle Camino Del Trapiche S/n|07004|||||1
+Hardrock Hotel Marbella|h|4|383|Ur Nueva Andalucia 0|29600|||||1
+Aluasun Marbella Park|h|4|332|Cr Nacional 340 192|29600|||||1
+Marbella Playa|h|4|331|Ctra.cadiz-malaga, Km. 189|29600||1iy|32u||1
+Cortijo Blanco|h|3|310|Cr Nacional 340 Pk 172 0|29670|||||1
+Hotel Don Carlos Marbella|h|5|304|CARRETERA CÁDIZ-MÁLAGA Km 198|29600|||||1
+Hotel El Fuerte Marbella|h|5|251|Av El Fuerte|29600|||||1
+Puente Romano|h|5|245|Cr Nal 340 K 177 0|29600|||||1
+Bluebay Banus|h|4|239|Cr N 340 K 173 0. Nueva Andalucia|29600||1fq|1s6||1
+Amare Marbella Beach|h|4|236|Cl Severo Ochoa.c/estepona 0|29600|||||1
+Globales Pueblo Andaluz|h|3|214|Cr Nacional 340.pk.172 0|29670||1fg|1q2||1
+Barcelo Marbella Golf|h|4|207|Urbanizacion Guadalmina Alta/granadillas|29670|||||1
+Melia Marbella Banus|h|5|200|Cr Cadiz K 175 0|29600|||||1
+Hotel Kimpton Los Monteros|h|5|195|CALLE LINCE URBANIZACION LOS MONTEROS Nº 187 Compl.Dom. HOTEL KIMPTON LOS MONTEROS|29603|||||1
+Gran Melia Don Pepe|h|5|194|Ur Finca Las Merinas 0|29600||1ln|2ak||1
+Alanda Hotel Marbella|h|5|187|Cr.nal.340.km.176,5|29600||1kt|242||1
+Senator Marbella|h|4|185|Avda. Alfonso Holenlohe Parcela Ng.7|29600||1mc|2a9||1
+Guadalmina Spa & Golf Resort|h|4|178|Urbanizacion Guadalmina Baja S/n|29670|||||1
+Los Monteros Spa & Golf Resort|h|5|178|Cr N 340 K 187 0|29600|||||1
+Iberostar Selection Marbella Coral Beach|h|4|170|Urbanización Coral Beach|29600||1iu|1zl|o
+Iberostar Marbella Coral Beach|h|4|167|Cr Nacional 340 K.176 0|29600|||||1
+Nh Marbella|h|4|163|Avenida Conde Rudi Nº 531|29600||1ml|28z||1
+Diverhotel Marbella|h|3|140|Cr Ctra. N. 340 Km. 189 0|29600||1j4|32n||1
+Gran Marbella Resort & Beach Club|h|5|135|AUTOPISTA DEL MEDITERRÁNEO Compl.Dom. KM. EN LA VÍA 1034 A|29600|||||1
+Marbella Club Hotel Resort & Spa|h|5|131|Boulevard Principe Alfonso Von Hohenlohe S/n|29600||1ld|260||1
+Óbal Urban Hotel|h|4|110|Cl Ramon Y Cajal 3|29600|||||1
+El Rodeo|h|3|100|Victor De La Serna, 66|29600||1m4|2ex||1
+Hotel Monarque El Rodeo|h|3|100|Calle Victor De La Serna Nº 66|29600|||||1
+Boutique Paloma Blanca|h|2|75|Calle Pablo Picasso.urbanizacion Cortijo Blanco. Nº 12-14|29670|||||1
+Eurostars Oasis Marbella|h|4|68|Urbanizacion Villa Parra Palomeras Nº 42-45|29602||1jt|20i||1
+Sisu Boutique|h|3|64|Ctra.nac. 340. Km. 173|29660|||||1
+Lima|h|4|61|Av Antonio Belon 2|29600|||||1
+Kimpton Los Monteros Marbella, an IHG Hotel|h|5|60|Calle del Lince 187|29603||1l0|2w6|o
+Nh San Pedro|h|3|60|Jerez, 1|29670||1f1|1mi||1
+B51 Boutique Hotel Puerto Banús|h|4|51|Urb. Benabola. Pº.armenara, 9|29600|||||1
+Doña Catalina|h|3|43|Malaga, 5|29670|||||1
+Only Me Hotels|h|3|40|Av Trapiche 0|29600|||||1
+Baviera|h|3|39|Cl Camino Calvario 4|29600|||||1
+Hotel Kuve|h|1|30|Platino S/n|29603|||||1
+Rio Real Golf|h|4|30|Urb. Golf Rio Real|29600||1n4|2qq||1
+San Felipe|h|2|28|Galicia|29670|||||1
+Hostal Somma|pe||27|Calle Jaén Nº 13|29670|||||1
+Acemar|h|1|25|Cl Juan Ramon Jimenez 20|29670|||||1
+El Molino|h|1|23|Av Pablo Ruiz Picasso 35|29670|||||1
+Hostal Paco|h|1|22|Cl Peral 16 0|29600|||||1
+Bohemia|pe||20|Peñuelas 12|29601|||||1
+El Caprichito|h|1|20|Calle San Cristobal Nº 17|29601|||||1
+El Labrador|h|1|20|Cl Pepe Osorio 36|29670|||||1
+Enriqueta|h|1|20|Cl Los Caballeros 18|29600|||||1
+Hostal Alisol|h|1|20|Calle San Cristóbal Nº 17-19|29600|||||1
+La Fonda Heritage Hotel|h|2|20|Plaza Santo Cristo Nº 9-10|29602|||||1
+Don Alfredo|h|2|19|Portada|29600||1ms|2fu||1
+Sierra Blanca Resort Spa|h|1|19|URBANIZACION NAGUELES - CAMPANILLAS Nº 9 Calif.Nº A|29602||20l|4kl||1
+Daos|h|2|18|Calle Pirita Nº 32|29601|||||1
+Munich|pe||18|Cl Virgen Del Pilar 5 0|29600||jtb|1eva||1
+Plaza|h|2|18|Cl Juan Ramon Jimenez 21|29670|||||1
+Santa Calma|h|1|18|Calle Juan Ramon Jimenez Nº 21|29670|||||1
+Aduar|pe||17|Cl Aduar 7|29600|||||1
+Berlin|h|1|17|Cl San Ramon 21|29600|||||1
+Nagueles|h|1|17|Cr N 340 K 176.500 0|29600|||||1
+San Francisco|pe||17|Av Arias Velasco,cjo Marbella 0|29600|||||1
+Central|h|2|16|Cl San Ramon 15|29400|||||1
+Luz House Marbella|h|1|16|Calle Leganitos Nº 1|29601|||||1
+The Monkey Room|pe||16|Cl Mesoncillo 4|29600|||||1
+La Estrella|h|1|15|Cl San Cristobal 36|29600|||||1
+La Pilarica|h|1|15|Cl San Cristobal 31|29600||1ly|2gb||1
+Santo Cristo-1912 Collection|h|2|15|Plaza Santo Cristo Nº 2|29601|||||1
+Avenida|h|2|14|Cl Las Margaritas 17|29670|||||1
+Casa Vargas|pe||14|C/ 19 De Octubre, Nº. 3|29670|||||1
+Linda Boutique Hotel|h|2|14|Cl Ancha 21|29601|||||1
+Villa San Francisco|h|3|14|Finca San Francisco Parcela A|29603|||||1
+Cortijo Boutique Marbella|h|3|13|Calle Los Chopos Nº 264|29600|||||1
+El Castillo|h|4|13|Plaza San Bernabé Nº 2|29601|||||1
+La Colonia|h|1|12|Av. Oriental, 18|29670||3fm|cz4||1
+The Touch Puerto Banus|h|2|12|Calle Vicente Alexandre Nº 2|29660|||||1
+Alisol San Pedro|h|1|11|Calle 19 De Octubre Nº 12|29670|||||1
+Bluebelle|pe||11|Cr Cadiz K 184.700 0|29600|||||1
+Finlandia|h|1|11|Cl Finlandia 12|29600||1m0|2ef||1
+La Luna|h|1|10|Cl Luna 7|29601|||||1
+The Old House Marbella|h|1|10|Plaza Altamirano Nº 1|29601|||||1
+The Town House|h|2|10|Cl Alderete 7 0|29600|||||1
+Casa Postigos|h|1|9|CALLE POSTIGOS Nº 21 Compl.Dom. BAJO|29600|||||1
+Figueredo|pe||9|Cl Haza Del Meson 9|29600|||||1
+Galea Centro|h|2|9|Cl Dependiente 2|29670|||||1
+Maison Ardois- 1912 Collection|h|4|9|CALLE Ancha Nº 9|29601|||||1
+San Ramon|h|1|9|C/ San Ramon, N°25|29600||1m1|2ge||1
+Sentire Marbella|h|1|9|Calle San Juan De Dios Nº 3|29601|||||1
+El Gallo|h|1|8|Lobatas, 46|29600|||||1
+Gonzalez|h|1|8|Dependientes 4- 4ª Planta|29670|||||1
+Lofeda|pe||8|Cl El Cangrejo.p.pescadores .urb.arroyo Segundo|29600|||||1
+Princesa|pe||8|Cl Princesa 2|29600|||||1
+Fonda Marbella|pe||7|Ur Oasis-villa Salma 35|29600|||||1
+Hostal Tak|h|1|7|Calle San Ramon Nº 41|29600|||||1
+Hotel Claude|h|4|7|Calle San Francisco Nº 5|29600|||||1
+Sanchez|pe||7|Cl Pepe Osorio 32|29670||1b6b|157d||1
+El Olivar|h|1|6|CALLE NARCISOS - REAL PANORAMA Nº 154 Compl.Dom. EL OLIVAR|29603||uw7|i74||1
+El Tio Mateo|h|1|6|Cl Las Albarizas, Arroyo Segund 0|29600|||||1
+Guerra|pe||6|Cl Llanos San Ramon 2|29600||vrk|bk6||1
+Le Cle Boutique|h|1|6|Calle Ancha Nº 15|29602|||||1
+The Courtyard Marbella|h|1|6|Calle Princesa Nº 6|29601|||||1
+Lucero 12|h|1|5|Calle Lucero Nº 12|29601||1m1|2gm||1
+Sunnydom|h|1|5|Av Jose Ribera 1|29604|||||1
+The Marbella Heights|pe||5|Calle Balcon Del Golf, Urbanizacion Rio Real Nº 97|29602|||||1
+Tribeca|pe||5|CALLE MONTENEBRO Nº 5 Pta/Letra A|29601|||||1
+Aranda|pe||4|Cl Fernando El Catolico 9|29600||15hg|bom||1
+Isabel De Pacheco|pe||4|Cl La Luna 24|29600|||||1
+Juan|pe||4|Cl Luna 18|29600|||||1
+La Morada Mas Hermosa|h|2|4|Montenebros, 16|29600||1mt|2fh||1
+La Villa Marbella|h|1|4|Principe, 10|29600||1mx|2fi||1
+Villa Tiphareth|pe||4|Urb. El Real Panorama.c/ Narcisos, 151|29603|||||1
+Las Palmeras|pe||3|Urbanizacion El Rosario. Calle Los Olivos 239|29604|||||1
+Amàre Beach|h|4||Avenida de Severo Ochoa 25|29601||1lu|2gk|o
+Apart Hotel Banús Lodge|h||||||1fb|1ta|o
+Apartahotel Monarque Sultan|ap|4||CALLE ARTURO RUBINSTEIN Nº 1 Blq. 1|29600|||||1
+Apartamentos Marina mariola|ah|||Pepe Carletón 1|29602||1li|2ab|o
+Aparthotel Puerto Azul|h||||||1lp|2cz|o
+Barcelo Marbella|h||||||1f0|1hv|o
+Benabola Hotel & Apartments|ap|4||Paseo De Benabola, Bl.iii, Bajo|29660||1fi|1w7||1
+Club Playa Real|h||||||1gi|3cz|o
+El Nácar - B&B Adults Only|h|||Avenida 1 188|29604||1ip|3ex|o
+Fischer-Appartments-Rooms|mh||||||1jk|32d|o
+Fuerte Nagüeles|ah||||||1pu|24v|o
+Gran Marbella|h||||||1i3|37f|o
+Guadalpin|h|5|||||1m8|29a|o
+Gvadalpin Banus|h||||||1es|1sv|o
+Hapimag Marbella|h||||||1lp|2c6|o
+Hard Rock Hotel Marbella|h|||Urb. Nueva Andalucía, s/n|29660||1gn|1u9|o
+Hotal Artola Golf|h|3||Nacional 340|29604||1gz|3he|o
+Hotel Bluebelle Marbella|h|||Bulevar del Príncipe Alfonso de Hohenlohe|29602||1lo|26c|o
+Hotel Don Carlos|h||||||1hh|3at|o
+Hotel El Fuerte|h||||||1lm|2fm|o
+Hotel Marbela Playa|h||||||1io|32n|o
+Hotel Marbella Banus|h||||||1i7|1y9|o
+Hotel PYR|h|||N-340 Nueva Andalucía|||1gk|1vy|o
+Hotel Playa Esmeralda|h||||||1j2|208|o
+Hotel San Cristóbal|h||||||1m6|2f9|o
+Hotel Thailandia|h||||||1kw|24f|o
+Hotel Villa San Fransisco|h||||||1q7|2fy|o
+La Curandera|ah||||||jmq|1etk|o
+Las Brisas de Ibiza Boutique Hotel|h|||Carrer de la Plana de Porroig 25|07830||jsh|1e6c|o
+Marriott's Marbella Beach Resort|h||||||1h6|3bc|o
+NH Hoteles|h||||||1ky|24j|o
+Nobu|h||||||1kp|24d|o
+Oasis Club|h||||||1jl|21g|o
+Ona Alanda Club Marbella|h|||Km 192 N-340|29604||1hq|3a6|o
+Ona Marbella Inn|h|||Calle de Juan Ramón Jiménez|29601||1mm|2e8|o
+Ona Princesa Playa|h|||Paseo Maritimo|29602||1lm|2g2|o
+Puente Romano Marbella|h||||||1kl|248|o
+Sunny Dom Boutique Villa|mh||||||1hj|36z|o
+VIME Reserva de Marbella|h||||||1i3|3gk|o
+Villas Altos de Marbella|mh|||Avenida de la Florida 33|29602||1q8|2bt|o
+Appartement touristique (nom non renseigné)|ap||||||1ii|3ak|mo
+Appartement touristique (nom non renseigné)|ap||||||1gz|39y|mo
+Atlantic Club Reserva Marbella|ap|4||Ctra.nal.340. Km. 193,6|29600||||m|1
+Cazorlas|ch||||||1gw|3il|mo
+Comunidad de Propietarios Romana Playa|ap||||||1h2|39k|mo
+Conjunto Residencial Aldamar|ap||||||1hd|3a1|mo
+Edf. Elena|ap|||N-340 17|||20o|4kn|mo
+Edf. Iberia|ap|||Calle Alberto Ferjandez 1|||20i|4kf|mo
+Edificio El Alabraj|ap|||Paseo Marítimo Rey de España 104|||20k|4kt|mo
+El Faro|ap|3||Virgen Del Pilar, 11|29600||||m|1
+Golden Mile Beach Resort|ap|3||Urb. Coral Beach, Km. 176|29600||||m|1
+Host Super Six|ap|||Av. Concha Nácar, 8|||1hm|39p|mo
+Hôtel (nom non renseigné)|h||||||1h5|3a6|mo
+Lunamar|ap||||||20k|4kj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fw|1kr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ii|1yj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h7|3fc|mo
+Marbella Inn|ap|3||Cl Jacinto Benavente 0bl.6.edif.marbella Inn|29600||||m|1
+Marbella Village|ap|2||Calle Aduar, 25,27 Nº -|29600||||m|1
+Mi Capricho|ch||||||1jp|32e|mo
+Occidental Puerto Banus|ap|4||Avenida Rotary Internacional|29600||||m|1
+Princesa Playa|ap|4||Cl Duque De Ahumada 0|29600||||m|1
+Residencial Concha del Sol|ap|||Calle Alberto Fernandez 2|||20k|4kd|mo
+Residencial El Toro|ap||||||20h|4k7|mo
+Sultan Club Marbella|ap|4||Cl Arturo Rubenstein 0|29600||||m|1

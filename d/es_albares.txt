@@ -1,0 +1,4 @@
+@es_albares|40.1|-3.3|es|Albares
+Casona De Torres|h|||Calle Mayor 1|||1py|1gy|o
+El Molino de los Secretos|mh||||||1iy|2hu|o
+Rincones de Albares|ch|||Calle Quiñón 6|19112||1mt|28c|mo

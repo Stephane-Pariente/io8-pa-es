@@ -1,0 +1,5 @@
+@es_taramundi|43.2|-7.3|es|Taramundi
+Casa Petronila|h|||Plaza del Campo|33775||18n|1hc|o
+Hotel La Rectoral|h|4||Calle El Loureiro|33775||195|1gy|o
+Taramundi|h||||||18n|1h8|o
+Casa Rural TAReira|ch||||||17s|1cp|mo

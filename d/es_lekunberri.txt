@@ -1,0 +1,27 @@
+@es_lekunberri|42.8|-2.2|es|Lekunberri
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Alliko Errota|mh||||||1hz|2cc|o
+Apeztegia landetxea|mh||||||1gl|24y|o
+Ayestarán I|h|||Aralar 22|31870|||||10
+Ayestarán II|h|||Aralar 27|31870|||||10
+Azpikoetxea|mh||||||1mf|2ht|o
+Elosta|h|||Alde Zaharra 44 B|31870||1kx|2ci||10
+Errexil Borda|mh||||||1pk|1qf|o
+Hostal Ayestaran|h|||calle Aralar kalea 22|31870||1ke|2cy|o
+Juanduztenea|mh||||||1qd|1ov|o
+Kaardel landetxea|mh||||||1p9|1gc|o
+Labetxea landetxea|mh||||||1gq|24j|o
+Mattonetxiki|mh||||||1rh|21u|o
+Olano|ah||||||1ln|1uo|o
+Perunea landetxea|mh||||||1ow|1gn|o
+Perunea landetxea|mh||||||1nc|1m4|o
+Sorabile nekazal turismoa|mh||||||1mx|1kq|o
+Utsusabar|mh||||||1nm|1lx|o
+Anatxo enea|ch||||||1gp|24m|mo
+Arotzeneko borda|ch||||||1dm|27c|mo
+Artola Landetxea|ch||||||1gp|24o|mo
+Errexil borda|ch||||||1pa|1qu|mo
+Etxeberriko borda|ch||||||1f7|1xy|mo
+Iturburu|ch|||Alde Zaharra 11 Bis|31870||1le|2cs|mo
+Kaardel|ch||||||1p9|1gc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qw|1oi|mo

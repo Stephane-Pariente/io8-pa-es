@@ -1,0 +1,8 @@
+@es_canillasdealbaida|36.7|-4.2|es|Canillas De Albaida
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Finca El Cerrillo|h|1|10|Finca El Cerrillo 2|29755||14r|1la||1
+Posada La Plaza|h|1|9|Pza. Generalisimo, 6|29755|||||1
+Mirador|h|2|6|Carril Santana, 1|29755|||||1
+Finca Floretta|mh||||||158|1nq|o
+Albergue Municipal|x||8|Calle Agua Nº 44|29755||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||16v|1d0|mo

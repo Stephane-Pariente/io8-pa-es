@@ -1,0 +1,8 @@
+@es_almansa|38.7|-1.3|es|Almansa
+Albergue|ah||||||1b3|1kq|o
+Casa Almántica|h|2|||||1ap|1jx|o
+Confortel Almansa|h|||Avda.de Madrid|02640||1bi|1i8|o
+El Estudio|h||||||1a3|1k0|o
+Hotel Blu|h||||||1d7|1jf|o
+Los Rosales (Cerrado)|h|||Calle Circunvalación 12|||1do|1jq|o
+Hôtel (nom non renseigné)|h||||||1d2|1ek|mo

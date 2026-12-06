@@ -1,0 +1,8 @@
+@es_rubielosdemora|40.0|-0.8|es|Rubielos De Mora
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Montaña Rubielos|h|3|37|Avda. Los Martires, S/n|44415|||||7
+De La Villa|h|3|14|Pza. Del Carmen, 2|44415|||||7
+Los Leones|h|2|11|Pza. Igual Y Gil, 3|44415||1gw|15i||7
+Masia Del Cura|h||11|Ctra. De Nogueruelas, Km. 1,45|44415|||||7
+Hotel de la Villa|h||||||1h0|15p|o
+Masía Los Toranes|ap||||||1d1|15z|mo

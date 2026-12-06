@@ -1,0 +1,5 @@
+@es_sanctispiritus|0|0|es|Sancti-Spíritus
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Ponderosa|h|1||Ctra. Nacional 620,p.k.303|37470|||||8
+La Villarina|pe|||Calle ARROYO 4|37470|||||8
+Sancti-spiritus|pe|||Plaza MAYOR 3|37470|||||8

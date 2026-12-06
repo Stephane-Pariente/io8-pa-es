@@ -1,0 +1,3 @@
+@es_escanuela|0|0|es|Escañuela
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albergue El Pilar|x||5|Cl. El Pilar, S/n|23657||||m|1

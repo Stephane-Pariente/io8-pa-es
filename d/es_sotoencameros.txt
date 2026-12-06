@@ -1,0 +1,4 @@
+@es_sotoencameros|42.1|-2.6|es|Soto en Cameros
+Las Huellas de Cameros|ah||10|Calle San José / LR-250|26132||1fv|1c1|o
+Casa Conejos|mh||||||11d|10o|o
+Casa Tío Conejo|mh|||Calle del puente|||11g|10k|o

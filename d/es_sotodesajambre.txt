@@ -1,0 +1,5 @@
+@es_sotodesajambre|43.0|-5.2|es|Soto de Sajambre
+Albergue Peña Santa|ah|||Soto de Sajambre|24916||19a|19o|o
+Hostal Peña Santa|h|||Soto de Sajambre|24916||19a|19n|o
+Casa Rural Brigida|ch|||Soto de Sajambre|24916||19d|1ag|mo
+Casas Rurales El Encanto de Picos de Europa|ch||||24916||19d|1ac|mo

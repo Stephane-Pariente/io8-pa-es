@@ -1,0 +1,8 @@
+@es_huermeces|42.3|-4.0|es|Huérmeces
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de turismo La Casa del Páramo|ah||||||2iv|265|o
+Casa Rural Los Cazillos|h||||||2j0|26i|o
+Hotel Rural Los Faroles|h|3||Calle REAL 7|09150||1pp|1rr||8
+Voluntared|ah||||||1dx|1oi|o
+Casa Rural Martínez|ch||||||1fb|1h7|mo
+Hôtel (nom non renseigné)|h||||||1p8|1rd|mo

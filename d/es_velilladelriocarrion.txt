@@ -1,0 +1,17 @@
+@es_velilladelriocarrion|42.7|-4.9|es|Velilla del Río Carrión
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue El Caserón de Fuentes Carrionas|ah||||||1p9|11y|o
+Areños|h|1||Avenida AREÑOS 50|34886|||||8
+Camporredondo|pe|||Calle EL PUENTE, S/N 9|34888|||||8
+Casa Mauro|h|1||Calle MAYOR 18|34886|||||8
+El Abuelo|h|2||Calle LA VEGA|34888|||||8
+Hostal Tia Goya|h|1||Calle LAS ERAS 3|34888||1i7|16f||8
+Hostal- Bar " Stop "|h|1||Calle San Juan 4|34886|||||8
+Hotel Pico Espiguete|h|3||Calle BARRIO NUEVO SN|34888|||||8
+Hotel Rural Orquidea|h|1||Calle MAYOR 42|34886|||||8
+Kyomu Resort|h|4||Poblado COMPUERTO 1|34886|||||8
+La Leyenda del Curavacas|h||||||1m8|1cy|o
+El Encinar|ch||||||xe|1sm|mo
+Hôtel (nom non renseigné)|h||||||1ly|1ck|mo
+Hôtel (nom non renseigné)|h||||||1id|175|mo
+Paraíso Desconocido|ch||||||1pi|11x|mo

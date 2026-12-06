@@ -1,0 +1,3 @@
+@es_ventasdehuelma|36.9|-4.0|es|Ventas De Huelma
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Luciano|h|2|18|Ctra. De Alhama-alora, 3|18131||1aw|1eh||1

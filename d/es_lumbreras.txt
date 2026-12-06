@@ -1,0 +1,7 @@
+@es_lumbreras|42.0|-2.8|es|Lumbreras
+Albergue El Asilo|ah||||||sl|1dy|o
+Casa Rural Arca|mh|||Calle del Peso|||sv|1dl|o
+Casa Rural Isabel|mh|||Calle Solana|26126||sx|1dm|o
+Hotel Rural Camero Viejo|h||||||1cc|1zf|o
+Centro Rural de Ajamil de Cameros|ch||||||1an|2eq|mo
+Hôtel (nom non renseigné)|h||||||1cc|1zg|mo

@@ -1,0 +1,24 @@
+@es_sanmartindelcastanar|38.2|-6.8|es|San Martín del Castañar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Abadia De San Martin|h|3||Calle PAIPEREZ, 24|37659|||||8
+Albergue Municipal "Molano"|ah||||||2dy|2nq|o
+Apartamento Rural "Heredero"|mh||||||1en|1lr|o
+Apartamento Rural "La Fuentina"|h||||||2es|1se|o
+Casa Rural "Buenaventura"|mh|||Plaza de la Iglesia 9|37659||hwx|5ol|o
+Casa Rural "Requies"|h||||||2er|1sc|o
+Casa Rural El Castillo|mh|||Calle de la Iglesia 7|37659||hwt|5on|o
+Casa Rural Inma|mh|||Calle La Barrera 10|37659||hxb|5oy|o
+Casa Rural López|mh|||Calle Cerrada 4|37659||hwy|5oa|o
+Casa Rural Teresa|mh|||Calle Penilla 1|37659||hx4|5o1|o
+Casa Rural Troylo|mh|||Calle Alta del Castillo 21|37659||hwo|5op|o
+Casa Troylo|h|3||Calle ALTA DEL CASTILLO 21|37659|||||8
+Casas Rurales "Chozos de la Canal"|ah||||||1lx|2fs|o
+El Camionero|ah||||||1cl|1m8|o
+El Campito|h|1||Calle LA VEGA 3|37659||1tb|2ty||8
+Hostal Rural "El Campito"|mh|||Calle La Vega 3|37659||hxa|5oa|o
+Hotel Convento de La Parra|h||||||2hf|1co|o
+Hotel Rural Abadía de San Martín|h|||Calle Paipérez 24|37659||hx9|5o3|o
+Hotel Rural Porta Coeli|h|||Carretera de Béjar a Ciudad Rodrigo|37659||hzj|5tw|o
+La Posada de San Martín|mh|||Calle Larga 1|37659||hx3|5o6|o
+Porta Coeli|h|3||Carretera DEL CASARITO 6|37659|||||8
+Appartement touristique (nom non renseigné)|ap||||||1ta|2tz|mo

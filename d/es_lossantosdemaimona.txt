@@ -1,0 +1,5 @@
+@es_lossantosdemaimona|38.3|-6.5|es|Los Santos de Maimona
+Albergue Juvenil|ah||||||134|yg|o
+Albergue Municipal "Vía de la Plata"|ah||||||16f|x9|o
+Hostal-Restaurante "Rosa"|h|||Av. de la Constitución|06320||14z|xh|o
+Hotel-Restaurante-Cafetería "Sanse II-Michey"|h|||Calle del Guadiana 10|06230||151|zi|o

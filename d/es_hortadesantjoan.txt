@@ -1,0 +1,8 @@
+@es_hortadesantjoan|40.8|0.1|es|Horta de Sant Joan
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Miralles|h|1|45|Avinguda Generalitat 21|43596||17s|1o1||3
+Les Capçades|h|3|13|Partida Les Capçades s/n|43596|||||3
+Casa Barceló|h||12|Avinguda Generalitat 27|43596|||||3
+Els Olivers|ah||||||16g|1mr|o
+Casa Brenchat|ch||||||175|1d2|mo
+Lo Portalet|ap||||||16u|1oa|mo

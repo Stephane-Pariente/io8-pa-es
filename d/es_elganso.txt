@@ -1,0 +1,5 @@
+@es_elganso|42.3|-6.4|es|El Ganso
+The Indian Way|ah||3||||19j|1i4|o
+Albergue Gabino|ah|||Calle Real 9|24718||197|1h1|o
+Albergue Sigo Mi Camino|ah||||||198|1hk|o
+Hotel Rural El Molinero de Santa Colomba de Somoza|h||||||13r|17o|o

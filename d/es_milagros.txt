@@ -1,0 +1,7 @@
+@es_milagros|41.3|-3.9|es|Milagros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Sendas de Riaza|ah|||Calle Fuente 4|40542||1p5|21b|o
+Hotel El Señorío de la Serrezuela|h||||||189|xr|o
+La Posada de Moradillo|ah||||||1yg|vg|o
+Milagros Río Riaza|h|3||Avda/castilla, 53|09460||23u|1i8||8
+Casa Rural CTR La Huerta|ch||||||1x8|1xb|mo

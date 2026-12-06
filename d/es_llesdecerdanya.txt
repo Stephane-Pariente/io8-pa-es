@@ -1,0 +1,11 @@
+@es_llesdecerdanya|42.2|1.5|es|Lles de Cerdanya
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mirador|h|2|22|Plaça Sant Pere 4|25726||1hb|1fz||3
+Domingo|h||18|Carrer Travessera 10|25726|||||3
+Pas de la Pera|h||17|Plaça Carrer Clos 1|25726||1lr|197||3
+Ca l'Abel|h||7|Carrer Major s/n|25726|||||3
+La Fonda Cal Fuxet|h||4|Carrer Font s/n|25726||1lu|18q||3
+Cal Rei|h||||||1gs|1fw|o
+Cal Mateuet|ap||||||1cl|1g7|mo
+Cal Rei - Turisme Rural|ch|||Carrer la Travessera 16|25726||1gt|1fx|mo
+Can Mateuet|ch||||||1cv|1g5|mo

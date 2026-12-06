@@ -1,0 +1,20 @@
+@es_tazacorte|28.5|-18.1|es|Tazacorte
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hacienda De Abajo|h|4|32|C/ Miguel Unamuno, 11|38770||13u|19y||2
+App Leyma|h|||Avenida Felipe Lorenzo 8|38770||12x|1aq|o
+Casa Mirasol La Palma|mh||||||177|16e|o
+Casa Pilar|mh||||||187|169|o
+Casa Rural Ecofinca de Teresa|mh||||||18e|15i|o
+Costa Paraiso|mh||||||1a8|165|o
+La Flamenca|h||||||188|156|o
+Residencial Tazacorte City|h||||||12w|1a8|o
+Apartamentos Finca la Cruz|ap||4|Finca la Cruz 16|||14m|1aw|mo
+Vista Panorámica|ap||3|Calle Progreso 24|38770||12s|1ab|mo
+Apartamento Pequeña Perla|ap||2|Calle Nueva 28|38770||13a|1a4|mo
+Apartamentos Casher|ap|||Avenida Felipe Lorenzo 7|||12w|1aq|mo
+Apartamentos Isa|ch|1|||||131|1a4|mo
+Balcón del puerto|ch|||Avenida del Emigrante 10|||15c|177|mo
+Casa Punta del Sol|ch||||||1a6|16a|mo
+Finca Marina BuenVivir|ch|||Los Serradores, Lugar Marina Alta 31|38779||11p|1d2|mo
+Primavera|ap|||Calle Primero de Mayo 16A|38770||12j|1ae|mo
+Vivienda Vacacional Los Geranios|ap||||||15g|198|mo

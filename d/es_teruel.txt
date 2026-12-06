@@ -1,0 +1,38 @@
+@es_teruel|40.2|-1.3|es|Teruel
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Ciudad De Teruel|h|3|101|Avda. De Los Hostales, Nº 1|44195||17v|19u||7
+Reina Cristina|h|4|101|Paseo Del Ovalo, 1|44001|||||7
+Isabel De Segura|h|3|62|Ronda Del Turia, 1|44002||115|1ha||7
+Parador De Teruel|h|4|60|Ctra. Sagunto-burgos, S/n|44195|||||7
+Civera|h|3|55|Avda. Sagunto, 37|44002||119|1j1||7
+Gran Hotel Botanicos|h|4|53|Camino De La Estacion, Nº 27|44001|||||7
+Oriente|h|3|39|Avda. Sagunto, 7|44002|||||7
+Puerta De Teruel|h||30|Ctra. Sagunto-burgos, Km. 114||||||7
+Torico Plaza|h|3|29|C/ Yagüe De Salas, 5|44001|||||7
+El Mudayyan|h|3|28|C/ Nueva, Nº 16-18|44001||13e|1hc||7
+Aragon|h|2|26|C/ Santa Maria, 5|44001|||||7
+Suite Camarena|h|3|24|Urb. Pinilla, Edif.camarena|44002||zw|1hu||7
+Alcazaba|h||21|C/ Joaquin Costa, 34|44001|||||7
+Amantes De Teruel|h||21|C/ Rosario, 14|44003||12q|1i9||7
+Casa Amalia|h||20|Camino De La Estación, 6, Bajo|44001|||||7
+Continental|h||20|C/ Juan Perez, 9|44001|||||7
+La Salle|h||19|C/ Tenor Marin, 6|44002|||||7
+Teruel Plaza|h|3|18|Pza. Tremedal, 3|44001|||||7
+Serruchi|h||17|C/ Ollerias Del Calvario, 4|44003||14l|1i5||7
+El Secreto|h||13|C/ Lisboa, Nº 2, Poliíg.la Paz|44195|||||7
+El Tozal|pe||13|C/ Rincon, 5|44001||f0n|bvs||7
+Viñas 17|h|1|13|C/ Santa Amalia, 17|44003||15i|1g9||7
+Cla|h|2|12|Travesia Miguel Ibañez, Nº 3 B|44003|||||7
+Estudios Los Arc9s|h||11|C/ Los Baches, Nº 13, Bajo|44003|||||7
+Plaza Habana|pe||10|Ctra. Sagunto-burgos, Km. 115||||||7
+El Bugar|h||9|C/ Arreñales Del Portillo, 7|44003||14r|1im||7
+El Cartero|h||9|C/ Cuevas Puente La Reina, 8|44003||14m|1h8||7
+El Seminario|h||9|Pza. Perez Prado, 2|44001|||||7
+El Busto|h||8|Camino Arquillo, S/n|44003||15x|1ha||7
+Norte|pe||6|Ctra. Alcañiz, 62|44003|||||7
+Botánicos|h||||||13i|1h1|o
+Casa del Canónigo|mh||||||14a|1h8|o
+Hostal Alpino|ah||||||z9|1xr|o
+Hotel Sercotel Plaza Boulevard|h|||Plaza del Treedal 3|||131|1hu|o
+Parador Nacional de Teruel|h|||Ctra Sagunto-Burgos Km 122.5|44003||164|1cf|o
+Apartamento Mudéjar|ap||||||16x|1ha|mo

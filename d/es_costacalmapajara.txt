@@ -1,0 +1,7 @@
+@es_costacalmapajara|28.0|-14.4|es|Costa Calma - Pájara
+Playitas Aparthotel|h||||||1qy|35h|o
+R2 Bahia Playa|h||||||1hf|266|o
+R2 Rio Calma|h|4||Calle Artistas Canarios 8|35627||1ah|1h0|o
+R2 Romantic Fantasia Suites|h||||||1hx|263|o
+Motel (nom non renseigné)|mo||||||1my|2xe|mo
+Sol y Mar Gran Tarajal Atico|ap|||Avenida Paco Hierro 19|||1mw|2xl|mo

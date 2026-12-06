@@ -1,0 +1,5 @@
+@es_trescasas|40.8|-4.2|es|Trescasas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Trescasas|pe|||Calle REAL 31|40194||17c|18h||8
+El Salón de los Abuelos|ap|||Calle Real de Trescasas|40194||18n|191|mo
+El Sitio|ap||||||18n|199|mo

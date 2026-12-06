@@ -1,0 +1,5 @@
+@es_garroboel|36.2|-6.2|es|Garrobo, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Cumbres|h|2|18|Cr De Extremadura Km 445|41888||11b|ud||1
+Hostal Puerto Blanco|h|1|10|Cl Ctra. Extremadura, Km. 781|41888|||||1
+Maison d'hôtes (nom non renseigné)|mh||||||11k|u5|mo

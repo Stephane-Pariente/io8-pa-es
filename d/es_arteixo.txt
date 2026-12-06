@@ -1,0 +1,10 @@
+@es_arteixo|43.1|-8.7|es|Arteixo
+Hotel Florida|h|2|29|Avenida de Fisterra 19|15142||1ny|1ky|o
+Hotel Rústico San Miguel de Pastoriza|h|2|14|Praza do Santuario 3|15140||1t8|1sk|o
+Pensión Washington|mh|2|10|Travesía de Pastoriza 123|15140||1t6|1ti|o
+A Solaina|mh|||Rua de Larin, 8|15143||1av|1ef|o
+Caola|mh|||Rúa José Pérez Ballesteros 3|15141||1ov|1mz|o
+Hotel Europa|h|2||Avenida de Fisterra 31|15142||1nz|1kg|o
+Hotel Las Camelias|h|2||Avenida Alcalde Manuel Platas Varela 64|15141||1o7|1oi|o
+Pensión Brisa|mh|2||Avenida Alcalde Manuel Platas Varela 60|15142||1o7|1oe|o
+curcubion|h||||||1hc|1lp|o

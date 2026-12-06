@@ -1,0 +1,6 @@
+@es_ogassa|42.1|2.1|es|Ogassa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Costas|h||11|Avinguda Mines 20|17861|||||3
+Alberg de joventut El Negre|mh||||||17i|143|o
+Can Camps|ch||||||1bl|1ao|mo
+Casa Les Oficines -Apartaments rurals|ch|||Carrer de la Màquina 1|17861||1ag|1d2|mo

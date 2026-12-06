@@ -1,0 +1,8 @@
+@es_casares|36.2|-5.5|es|Casares
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gran Hotel Cortesín|h|5|77|Sector Ur-10a.finca Cortesin|29690|||||1
+Rural De Casares|h|2|17|Cl Copera 0|29690||1vz|1re||1
+Hermitage|h|3|11|Pasaje De La Celima|29690||rab|1rtz||1
+Ochomin Hostel|pe||10|PLAZA LA PAZ Nº 2 Plta/Piso 1|29690||11w|1fq||1
+Plaza|pe||9|PL ESPAÑA 6 Compl.Dom. CASARES COSTA|29690|||||1
+Hotel Finca Cortesín Golf and Spa|h||||29690||1in|24o|o

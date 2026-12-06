@@ -1,0 +1,16 @@
+@es_banezala|42.1|-6.1|es|Bañeza (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Hacienda|h|2|30|Autovia AUTOVIA A-6, SALIDA 303|24750||1g2|1ft|o
+Los Angeles|h|2|10|Plaza OBISPO ALCOLEA, 2|24750||1j6|1k9|o
+Albergue de peregrinos|ah||||||1if|1k0|o
+Alda Via De La Plata Rooms|h|2||Calle JUAN DE MANSILLA 18|24750|||||8
+Bedunia|h|3||Carretera GENERAL BENAVIDES 53|24750||1lp|1h5||8
+Caminito|h|1||Calle MEDIODÍA 1|24750||1io|1im||8
+Hostal Astur|h|||Calle Astorga 9|||1jp|1k2|o
+Hotel Galicia|h||||||1xo|162|o
+Industrial|pe|||Ramon Y Cajal, 12|24750|||||8
+Mirador Del Ermitage|h|2||Carretera MADRID-CORUÑA, KM. 300|24750|||||8
+Roma|h|1||Calle ASTORGA, 56|24750|||||8
+San Cristobal|h|1||Carretera MADRID-CORUÑA, KM. 303|24750|||||8
+Casa Gabriela Rural|ap|||Calle los Barreros 6|||19o|1bt|mo
+Casa rural Palacios de Valduerna|ch||||||1rl|19d|mo

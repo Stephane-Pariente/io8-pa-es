@@ -1,0 +1,68 @@
+@es_vitoriagasteiz|42.7|-2.9|es|Vitoria-Gasteiz
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+NH Canciller Ayala|h|4|174||||13t|1q0|o
+AC Hotel General Álava|h||107|Gasteiz hiribidea 79|01009||15x|1os|o
+Abba Jazz|h|3||Florida 7|01005||13w|1qi||11
+Albergue de la Catedral|ah|||Aiztogile kalea 87|01001||15t|1rd|o
+Amaya|pe|||La Paz 15|01004|||||11
+ApartaHotel Eire|ap|||Arantzabal kalea 4|01008||14a|1oo|o
+Apartahotel Líbere Vitoria|h|4||Gasteiz hiribidea 45|01008||153|1ol|o
+Aparthotel Eire 2|ap|1||Arantzabal, 8|01008|||||11
+Aparthotel Jardines de Aristi|h|2|||||19h|1wv|o
+Aparthotel Salburua|ap|1|||01002|||||11
+Araba|h|3||Avenida Los Huetos,17|01010||16p|1je||11
+Araba|pe|||Independencia 30|01005||16p|1je||11
+Araba 2|pe|||La Florida 25|01005|||||11
+Arts Gasteiz|h|2||Colegio de San Prudencio 2|01001||15d|1rz||11
+B&b Hotel Vitoria General Alava|h|3||Avenida Gasteiz, 79|01009|||||11
+Barrachi|h|1||Barratxi 6|01013||1bm|1wi||11
+Benta Zaharra|pe|||Elorriaga, 23|01192|||||11
+Casa 400|pe|||La Florida 46|01005|||||11
+Centro Vitoria|h|2||General Alava, 11|01005||14e|1rh||11
+Dato 2|pe|||San Antonio 17|01005||141|1qr||11
+Dato 28|h|2||Eduardo Dato 28|01005|||||11
+Domaika|h|||Oto hiribidea 62|01010||17r|1ep|o
+Duque De Wellington|h|2||Duque de Wellington 14|01010|||||11
+Eire Apartahotel|ap|2||Arantzabal, 4|01008|||||11
+El Coto|h|2||Lermanda 7|01195|||||11
+Gobeo Park|h|3||Avenida Los Huetos 48|01010||17i|1gg||11
+Gorbea|h|1||Teodoro Gonzalez de Zárate, 50|01007||147|1l6||11
+Gran Hotel Lakua|h|5||Tarragona, 8|01010||1aw|1mj||11
+Habitaka|mh||||||14i|1ri|o
+Holiday Inn Express Vitoria|h|3||Paduleta, 59|01015||zs|15y||11
+Hostal del Arquitecto|ah|||San Frantzisko kalea 2|01001||14v|1rp|o
+Hostel El Jardin|pe|||Busturbi, 7|01013|||||11
+Hotel Hito|h|1||La Florida, 11|01005|||||11
+Ibis Budget Vitoria-gasteiz|pe|||Martín de Saracibar, 2|01010||17b|1lo||11
+Iradier|h||||||13n|1s9|o
+La Bilbaina|h|1||Prudencio María Verastegui 2|01002|||||11
+La Casa De Los Arquillos|pe|2||Los Arquillos 1|01001||14v|1r7||11
+La Paz|pe|||La Paz 3|01004|||||11
+La Zuyana|pe|||Betoño, 48|01013|||||11
+Logune Rooms|ah||||||15c|1s1|o
+Maitane|pe|||Senda Los Canónigos 9|01002|||||11
+Nh Canciller Ayala Vitoria|h|||Santiago Ramón y Cajal, 5|01007|||||11
+Nirea Hotel|h|2||Calle Eduardo Dato, 25|01005|||||11
+Ocean|pe|||Reyes de Navarra, 3|01013|||||11
+Palacio De Elorriaga|h|3||Elorriaga 15|01192||15x|1zy||11
+Pensión Amaia|h|||Bake kalea 15|01002||14j|1sf|o
+Peña Mardones|pe|||Francia 26|01002|||||11
+Portal De Vergara|pe|||Portal de Bergara, 20|01013|||||11
+Ruta De Europa|h|2||Subijana de Alava/Subillana-Gasteiz, 0 -B A|01195||ww|xp||11
+Silken Ciudad De Vitoria|h|4||Portal de Castilla, 8|01008||13w|1p2||11
+Vas Hotel|h|||Errioxa kalea 11|01005||13r|1se|o
+Vas Vitoria|h|1||Rioja, 11|01005|||||11
+Sercotel Boulevard Vitoria|ap|4|90|Zaramaga , 3|01013||18l|1tq|mo
+ALM Base de Araca|ap||||||1ef|1oc|mo
+Agroturismo Arkaia|ch||||||133|21p|mo
+Alava Velascotarren etxea|ap||||||163|1qw|mo
+Apartamento VI-VI|ap|||Olagibel kalea 6|||14n|1rs|mo
+Apartamentos Divan|ap|||Wellingtongo dukearen kalea|01010||18u|1lb|mo
+Apartamentos Irenaz|ap|||Hondarribia kalea 3|01010||1a2|1ks|mo
+Apartamentos Ondoloin|ap|||Errioxa kalea 15|01005||13q|1se|mo
+Apartamentos San Fermín|ap|||Iruñea kalea 45|01010||19s|1je|mo
+Jardines De Aristi|ap|2||Portal de Zurbano, 2|01013||||m|11
+Jardines De Uleta|ap|4||Uleta, 1|01007||118|1kt|m|11
+Kora Green City|ap|2||Plaza del Renacimiento, 12|01004||138|1su|m|11
+Limehome - Vitoria - Zapatería|ap|1||Zapatería, 101|01001||||m|11
+Líbere Vitoria|ap|2||Avenida Gasteiz, 45|01008||||m|11

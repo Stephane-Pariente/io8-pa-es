@@ -1,0 +1,4 @@
+@es_vecinos|40.6|-6.1|es|Vecinos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos|ah||2||||22l|xs|o
+El Porton De La Huebra|h|2||Larga, 6|37450||1dw|1q9||8

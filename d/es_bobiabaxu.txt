@@ -1,0 +1,5 @@
+@es_bobiabaxu|43.2|-5.1|es|Bobia Baxu
+La Corte del Rondiellu I|mh||4||||y2|xe|o
+Las Covachuelas|mh||4||||y3|xa|o
+La Corte del Rondiellu II|mh||3||||y2|x9|o
+La Fuentona|mh||3||||y9|xc|o

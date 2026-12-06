@@ -1,0 +1,3 @@
+@es_villanuevadelariscal|0|0|es|Villanueva Del Ariscal
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Casa Góngora|h|4|16|Calle Beato Jose Limón Nº 1|41808|||||1

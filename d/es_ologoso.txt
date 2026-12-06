@@ -1,0 +1,5 @@
+@es_ologoso|42.8|-9.2|es|O Logoso
+Pensión A Pedra|ah||4|Logoso 8|15151||1c8|10w|o
+Albergue O Casteliño|ah||3||||1f9|yg|o
+O Logoso|ah||||||1c7|10t|o
+Apartamentos A Pedra|ap||||||1dp|116|mo

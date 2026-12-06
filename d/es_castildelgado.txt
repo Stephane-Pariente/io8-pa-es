@@ -1,0 +1,3 @@
+@es_castildelgado|42.3|-3.2|es|Castildelgado
+El Chocolatero|ah|2|37|Carretera Logroño S/N|09259||12g|w8|o
+Albergue Bideluze|ah|||Calle Mayor 8|09259||121|wj|o

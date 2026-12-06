@@ -1,0 +1,7 @@
+@es_moraledadezafayona|37.0|-4.1|es|Moraleda De Zafayona
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Cruce 08|h|2|15|Ctra. Competa Cruce A-92|18370|||||1
+Paraiso|h|3|15|AUTOPISTA A-92 Km 214|18370||1ee|1bp||1
+Maria Jose|h|2|12|Cr Ctra.c-335-cruce Moraleda 0|18370||j0s|szr||1
+Garballo|h|1|11|Cr Ctra.nacional 342 Km. 312|18370|||||1
+Hotel Poniente|h|||Carretera de Moraleda a Cómpeta|18370||1f4|13b|o

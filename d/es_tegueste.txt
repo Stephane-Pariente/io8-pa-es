@@ -1,0 +1,12 @@
+@es_tegueste|28.4|-16.5|es|Tegueste
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Atlantis Park|h|3|68|Calle Océano Ártico 1|38240||1ap|1b3|o
+Doña Justa|h||5|C/ Astrofisico Pedro Alvarez Martin, 24,|38280||yv|199||2
+Edificio Miramar|h||||||14b|14q|o
+Edificio Teodoro n4|h||||||14f|14u|o
+Finca Los Geranios|mh|||Camino Zoilo Rodríguez 1|38293||w7|1gp|o
+Hotel Rural Costa Salada|h|3|||||13r|v3|o
+Océano|h||||||1a9|1av|o
+Apartamentos Altagay|ap||||||1ax|1ah|mo
+Appartement touristique (nom non renseigné)|ap||||||19g|1b7|mo
+Finca El Vergel Rural|ap||||||vg|114|mo

@@ -1,0 +1,10 @@
+@es_osejadesajambre|42.9|-5.2|es|Oseja de Sajambre
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Caserio de Ponton|ah||||||1dd|1dx|o
+La Cuna Del Sella|h|2||Calle CARRETERA, 51|24916||1tw|18t||8
+Les Bedules|pe|||Carretera NACIONAL 625 s/n|24916||1ta|192||8
+Peñasanta|h|1||Calle GUADALUPE NORIEGA S/N|24916|||||8
+Casa Jamín|ch||||24916||1tt|18y|mo
+Las casitas de Andrea|ch||||24916||1tx|19d|mo
+Mesón el Arcediano|ap|||Carretera Mansilla de las Mulas-Arriondas|24916||1t9|193|mo
+Sajambre rural|ch||||24916||1tg|18g|mo

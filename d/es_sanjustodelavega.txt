@@ -1,0 +1,7 @@
+@es_sanjustodelavega|42.2|-6.2|es|San Justo de la Vega
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Refugio Amanecer|ah||3|Calle Real 61|24710||1yp|1eu|o
+Casa Rural A-Ti Bed & Breakfast|h|||Plaza de España 9|24793||1i4|1dc|o
+Juli|h|1||Calle REAL, 58|24710|||||8
+La Paz|h|2||Carretera MADRID-CORUÑA, KM. 323|24395|||||8
+Mesón Ruta Gallega|h|2|||||1f1|1nm|o

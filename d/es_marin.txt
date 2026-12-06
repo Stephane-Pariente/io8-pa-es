@@ -1,0 +1,3 @@
+@es_marin|42.2|-8.8|es|Marín
+Hotel Villa de Marín|h|3||Rúa Concepción Arenal 37|36900||1h9|s1|o
+Casamary|ch||||||1ht|yh|mo

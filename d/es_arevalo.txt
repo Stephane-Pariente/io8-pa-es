@@ -1,0 +1,7 @@
+@es_arevalo|40.9|-4.9|es|Arévalo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Del Campo|h|1||Eusebio Revilla, 9|05200|||||8
+Fray Juan Gil|h|2||Avda. Deportes, 2|05200|||||8
+Hotel Spa Viña Real|h|4||Calle AMAYA 1|05200|||||8
+Las Fuentes|h|2||Polígono POL. IND. TIERRAS DE AREVALO|05200|||||8
+Posada Los Cinco Linajes|h|||Plaza del Tello 5|||19b|1e6|o

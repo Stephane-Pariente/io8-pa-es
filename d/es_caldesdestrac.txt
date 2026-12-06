@@ -1,0 +1,8 @@
+@es_caldesdestrac|41.4|2.4|es|Caldes d'Estrac
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Colón|h|4|84|Plaça Barques s/n|08393|||||3
+Dynamic Hotels Caldetes Barcelona|h|3|30|Carrer Santema 25|08393|||||3
+Santema|h||15|Carrer Santema 11|08393|||||3
+Hotel Kalima|h||11|Passeig de les Moreres 7|08393||1b4|100||3
+Romaní|h||4|Carrer Sant Josep, 17-Santa Teresa 1|08393|||||3
+Hotel Jet|h||||||1c1|zh|o

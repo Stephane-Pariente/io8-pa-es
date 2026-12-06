@@ -1,0 +1,11 @@
+@es_sinarcas|39.6|-1.5|es|Sinarcas
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Sinarcas|pe||9|Avenida Cerro Carpio, 2|46320|||||4
+Pocholo|pe||5|Calle Ctra. Utiel- Teruel, 2, 2|46320|||||4
+Albergue Bellavista|ah||||||zi|30w|o
+Albergue El Pino|ah||||||zl|313|o
+Albergue municipal|ah||||||17g|3w8|o
+Apartamento Rural "Las Cambrillas"|h||||||ti|32x|o
+Centro de Vacaciones Embalse de Benagéber|ah||||||zo|315|o
+Casa Rural Baltasar|ch|||Calle Horno 8|||13b|1ct|mo
+Las Viñuelas|ch|||Calle Protectora 57|46320||110|253|mo

@@ -1,0 +1,12 @@
+@es_arahal|37.0|-5.8|es|Arahal
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Dos Naranjos|pe||30|Cr Autovia-92,sevilla-malaga,km 42|41600|||||1
+Alojamiento Turístico "cafa"|h|1|24|Vereda De Sevilla Nº 1|41600|||||1
+Hotel Chamizo|h|1|21|Avenida Virgen De Montemayor Nº 4|41600||1x2|1x2||1
+El Cordobes|pe||8|AUTOPISTA A92 SENTIDO SEVILLA-MALAGA Km 37|41600||5p7|1268||1
+Hostal Restaurante El Cordobes|h|2|8|AUTOPISTA A-92 Km 37|41600|||||1
+Hostal-Restaurante Nueva Andalucía|h||||||23o|2dn|o
+Hostal-Restaurante Nueva Andalucía 2|h||||||235|2ax|o
+Hotel Frontera|h||||||195|1j5|o
+La Hospedería Santa María|mh||||||2kn|2yg|o
+Appartement touristique (nom non renseigné)|ap|||Calle Ancha 62|41530||wx|2p6|mo

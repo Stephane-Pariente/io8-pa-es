@@ -1,0 +1,140 @@
+@es_torremolinos|36.5|-4.7|es|Torremolinos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sol Principe|h|4|799|Cl Paseo Del Colorado 26|29620|||||1
+Club Hotel Riu Costa Del Sol|h|4|621|Ps Maritimo 165|29620|||||1
+Melia Costa Del Sol|h|4|540|Paseo Maritimo 11|29620||xl|1kl||1
+Occidental Torremolinos Playa|h|4|508|Paseo Marítimo De Torremolinos Nº 11|29620||13e|1oi||1
+Puente Real|h|4|473|Cl Prolong.playa Del Lido 0|29620||12f|1nk||1
+Hotel Sol Don Pedro-marco|h|4|452|Paseo Maritimo Nº S/n|29620|||||1
+Ocean House Costa Del Sol|h|4|445|Cl Salvador Allende 45|29620|||||1
+Tent Torremolinos|h|3|440|Calle Hoyo Nº 28|29620||zl|1jv||1
+Sol Don Hoteles|h|4|437|Ps Maritimo 0|29620|||||1
+Sandos Griego|h|4|420|AVENIDA SOROLLA Nº - Calif.Nº 7|29620||yr|1io||1
+BLUESEA Gran Cervantes|h|4|398|Calle de las Mercedes|29620||yf|1ka|o
+Leonardo Hotel Torremolinos Costa Del Sol|h|4|398|Calle Cl Las Mercedes 0|29620|||||1
+Aluasun Costa Park|h|4|378|Calle El Pinar 2 Nº -|29620||129|1jz||1
+Grupotel Ocean House|h|4|373|Calle de Salvador Allende 45|29620||rw|1gk|o
+Hotel Riu Palace Nautilus|h|4|313|Cl Salvador Allende 39|29620||sa|1gw||1
+Palia Las Palomas|h|4|309|Cl Carmen Montes 1|29620||wd|1ix||1
+Ms Amaragua Hotel & Convention Center|h|4|275|Av Los Nidos 23|29620|||||1
+Ibersol Torremolinos Beach|h|4|260|CALLE PONTIENENTAL 2 Compl.Dom. HOTEL IBERSOL TORREMOLINOS BEACH|29620|||||1
+Aluasoul Costa Málaga|h|4|243|Avenida Isabel Manoja 8|29620|||||1
+Pez Espada|h|4|239|Calle Salvador Allende 11|29620||tg|1hi||1
+La Barracuda|h|3|234|Av España 1|29620||sm|1h5||1
+Bluesea Al Andalus|h|4|206|Al Andalus 3|29620||w3|1ie|o
+Blue Sea Al Andalus|h|4|204|Cl Al Andalus 3|29620|||||1
+Bluesea Costa Serena|h|3|180|Cl Sistema Iberico 0, Urb Los Alamos|29620|||||1
+Roc Lago Rojo|h|4|180|Cl Miami 1|29620|||||1
+Hotel Parasol By Dorobe|h|4|176|Ps Del Colorado 44|29620|||||1
+Ms Aguamarina Costa Del Sol|h|4|130|Calle Bajondillo Nº 57|29620|||||1
+Kristal|h|3|129|Cl Cauce 0|29620||ya|1jo||1
+Fénix Torremolinos|h|4|126|Las Mercedes 22|29620||yd|1kl||1
+Torremolinos Centro|h|1|106|Plaza De La Independencia 12|29620||yl|1j9||1
+Hotel Torremolinos Centro|h|3|103|Plaza De La Independencia Nº 12|29620||yl|1j9||1
+Sun Sport|h|3|100|Calle Marujita Diaz Nº 14|29620||u7|1go||1
+Los Jazmines|h|3|95|Av Del Lido 6|29620||zd|1lg||1
+Tarik|h|3|92|Paseo Maritimo 49|29620||zm|1m0||1
+Ms Tropicana Costa Del Sol|h|4|86|Calle Tropico Nº 6|29620|||||1
+Isabel|h|4|82|Ps Maritimo 97|29620||zk|1lt||1
+Princesa Solar|h|4|80|Av Carlota Alessandri, 94|29620||vh|1ia||1
+Lloyd|h|3|72|Avda Carlota Alessandri, 74|29620|||||1
+Don Paquito|h|4|70|Av Lido 0|29620|||||1
+Hotel Nogalera|h|2|59|Avenida Joan Miro Nº 1|29620||xr|1jp||1
+Hotel Sireno Torremolinos|h|3|59|Avenida Manantiales 1|29620|||||1
+Zen|h|4|56|Cl Los Fresnos 9|29620|||||1
+Arcos De Montemar|h|3|51|Av Carlota Alessandri 192|29620|||||1
+Bluesea Alborán|h|4|48|Calle Los Nidos 7 Nº 7|29620|||||1
+Tres Torres|h|3|47|Av Los Manantiales 0|29620||j6o|1c5c||1
+Natursun|h|3|46|Av C.alessandri,pje Sta Monica 4|29620||wg|1ip||1
+Carmen Teresa|h|3|41|Av Carlota Alexandre 180|29620||uc|1hc||1
+N.ch|h|2|39|Plaza De La Gamba Alegre Nº 5|29620|||||1
+Bluesea Solaris|h|3|36|CALLE CARMEN Nº 43 Compl.Dom. LA CARIHUELA|29620|||||1
+Costa Del Sol Torremolinos|h|3|36|Paseo Del Colorado Nº 29|29620|||||1
+Hotel Costa Del Sol|h|3|36|Paseo Del Colorado Nº 29|29620|||||1
+Villa Albero|h|3|33|Av Carlota Alessandri 82|29620|||||1
+El Pozo|h|3|30|Calle Casablanca Nº 2|29620||xz|1k3||1
+Gomez|pe||30|Cr Benalmadena 59|29620|||||1
+Ella Torremolinos Centro|h|2|29|Calle La Cruz Nº 6|29620|||||1
+Miami|h|2|26|Cl Aladino, Montemar 14|29620|||||1
+Guillot|pe||24|Cl Rio Mundo 4|29620||yt|1jv||1
+Victoria|pe||24|Cl Urb. Los Naranjos 103 0|29620|||||1
+Perla Del Sur|h|2|22|Calle Peligro Nº 9|29620||xz|1kq||1
+Lucia|pe||21|Cl Lucia Marquez 3|29620|||||1
+Castilla|pe||20|Cl Manila 3|29620||qui|3c0||1
+Hotel Cabello|h|1|18|Cl Chiriva 28|29620|||||1
+Los Alcores|pe||18|Cl Cruz 10|29620|||||1
+Micaela|pe||17|Cl Bajondillo 4|29620||y1|1kl||1
+Escandinavia|pe||16|Cr Cn 340 K 226 0|29620||x4|1jp||1
+Selecta|h|1|16|Cr Benalmadena 38|29620|||||1
+Bajondillo Beach Cozy Inns|h|2|15|PASAJE DEL BAJONDILLO Nº 13 Compl.Dom. PLAYA BAJONDILLO|29620|||||1
+Los Geraneos Del Pinar|h|1|15|Cl Sierra Guadarrama-urb. El Pi 0|29620|||||1
+Manantiales|h|1|15|Rio Salazar 2|29620||yu|1j7||1
+The Red Parrot|pe||15|Av Manantiales 2|29620|||||1
+Virgen Del Rocio Ii|pe||15|Cl Isabel Manoja 21|29620||yg|1ix||1
+Pedro|h|1|14|Cl Bulto 1 0|29620||uq|1ip||1
+Años 50|h|2|13|Fresnos, 3|29620|||||1
+Europa|h|2|13|Cl Via Imperial 34|29620|||||1
+Guadalupe|h|2|13|Peligros 15|29620||xy|1kt||1
+La Palmera|pe||13|Av Palma De Mallorca 37|29620|||||1
+Flor Blanco|pe||12|Pasaje De La Carihuela 4|29620|||||1
+Flores|pe||12|Cl Colegial, 2 0|29620|||||1
+Lanjaron|pe||12|Av Rafael Quintana 13|29620|||||1
+Beatriz Charming Hostal|h|1|11|Cl Peligros 17 0|29620|||||1
+Solroom|h|1|11|Calle Emilio Esteban, 1. Esc. A, 1-a|29620|||||1
+Solroom|h|1|11|CALLE Emilio Esteban Nº 1 Plta/Piso 1 Pta/Letra iz|29620|||||1
+Carlos I|h|2|10|CALLE Loma del Colegial Nº 10 Plta/Piso 00 Compl.Dom. Edificio carlos I|29620|||||1
+Joy Beach B&b|h|2|10|Peligro Nº 6|29620|||||1
+The Launch Hotel|h|1|10|CALLE CARMEN Nº 35 Plta/Piso 1-2 Compl.Dom. Plantas 1ª y 2ª|29620|||||1
+La Luna Blanca|h|2|9|Marujita Diaz|29620||tz|1gh||1
+Pixel|h|1|8|Avenida Benyamina Nº 22|29620|||||1
+Torreluz|pe||7|Cl Huerta Del Colegial 0|29620|||||1
+La Villa|pe||5|Cl Cantarranas 1|29620|||||1
+AluaSun Lago Rojo|h|4||Calle Miami 5|29620||uv|1ik|o
+Aquamarina Costa Del Sol|h||||||yx|1kt|o
+Carihuela Park|h||||||uz|1id|o
+Catalonia Royal Ses Estaques|h||||||j68|1c63|o
+Hadi Center|h||||29620||xv|1kp|o
+Hostal Beatríz|mh|||Calle Rio Balazote 4|29620||y0|1ks|o
+Hostal Sola|mh|||Calle de la Cuesta del Tajo|||xx|1ke|o
+Hostel Inturjoven Torremolinos|h|2||Avenida Carlota Alessandri 127|29620||si|1fz|o
+Hostel Málaga Inn|h|1|||||y0|1ii|o
+Hotel Aguas de Ibiza|h||||||j6h|1c61|o
+Hotel Complejo Los Rosales|h|2||Avenida Ricardo Gross 8|29140||16m|1lq|o
+Hotel Kross - Los Alamos|h|3|||||13z|1md|o
+Hotel Mediterráneo|h|||Calle de Carmen 43|29620||ut|1ir|o
+Hotel Riu Costa del Sol|h|4||Paseo Marítimo 165|29620||11s|1n1|o
+Hotel Royal Costa|h|3||Calle Sistema Ibérico|29620||14m|1nn|o
+Hotel Sireno|h|||Avenida de los Manantiales 1|29620||yn|1ji|o
+Hotel Sol Don Pablo|h|||Calle del Bajondillo 36|29620||yx|1l4|o
+Hotel Zen Airport|h|||Calle de los Fresnos 9|29620||12t|1jq|o
+LEONARDO Hotel|h||||||yi|1kg|o
+Los Arcos Montemar|h||||||u3|1h2|o
+MS Amaragua|h|||Calle Los Nidos 23|29620||tx|1ht|o
+Marconfort Beach Club Hotel|h|||Calle Hotel Pontinental|29620||125|1no|o
+Meliá Sol Principe|h|4||Paseo del Colorado 26|29620||10m|1m5|o
+Moon Dream Hotel|h|||Calle Los Nidos 7|29620||ub|1i1|o
+Pierre & Vacances Hotel Costa Málaga|h|4||Avenida Isabel Manoja 9|||y7|1j7|o
+Ritual Hotel - Adults only|h|||Calle Brasil|29620||wz|1jz|o
+Sol Don Marco|h|||Paseo Marítimo|29620||z0|1lf|o
+Sol Don Pedro|h||||||z5|1l9|o
+Tropicana|h||||||ts|1ht|o
+Apartamentos Carihuela Beach|ap|||Calle de Carmen 1|29620||v3|1iy|mo
+Apartamentos Guaquin|ap|||Calle de Carmen 37|29620||uu|1is|mo
+Apartamentos J&K|ap||||||vr|1il|mo
+Apartamentos La Proa|ap||||||v6|1iy|mo
+Apartamentos Marea Beach|ap||||||v7|1iy|mo
+Apartamentos Turísticos Castillo del Vigía|ap|||Calle Castillo del Inglés 9|29620||wp|1k5|mo
+Apartamentos Zenbeach|ap|||Calle de Chiriva 6|||vr|1j4|mo
+Bajondillo|ap|4||PASEO MARÍTIMO Nº S/N Compl.Dom. APARTAMENTOS BAJONDILLO|29620||||m|1
+Carihuela Suites|ap|2||Avenida Salvador Allende Nº 37|29620||||m|1
+Casa Rural Carpe Diem|ch|||Calle Mediterráneo 6|29140||16y|1ff|mo
+Chalet (nom non renseigné)|ch|||Calle Francisco de Quevedo 14|||ug|1gn|mo
+Club Playa Flores|ap|||Calle de la Colina 154|||12q|1li|mo
+De Klikspaan|ap|||Calle de Carmen 19|29620||uz|1iw|mo
+El Molino de la Torre|ap|||Calle de la Cuesta del Tajo|||xu|1kf|mo
+Hôtel (nom non renseigné)|h||||||14p|1nm|mo
+Kora Olea|ap|2||CALLE Copacaban Nº 12|29620||||m|1
+Palm Beach Club Apartamentos|ap|||Calle Ciudad de Porcuna 14|29620||v2|1ii|mo
+Playa Miguel|ap|3||C/ Mar, 3|29620||||m|1
+Ritual Torremolinos|ap|3||Ur La Roca 0|29620||||m|1
+Sol Timor Apartamentos|ap|||Calle Salvador Allende 43|||s2|1gp|mo

@@ -1,0 +1,4 @@
+@es_pardines|42.2|2.1|es|Pardines
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Serra|h||5|Plaça del Pedró 11|17534|||||3
+Casa Rural Cal Rellotger|h|||Carrer de Camprodon|||v6|vx|o

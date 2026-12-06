@@ -1,0 +1,12 @@
+@es_lladurs|41.9|1.3|es|Lladurs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Vella Farga|h|4|9|Cases La Fàbrega s/n|25283||11i|1ia||3
+Hotel Japonès Puigpinós|h|4|8|Disseminat Mas Puigpinós s/n|25283||1cf|1bx||3
+Casa Albets|h|4|7|Cases Albets s/n|25388||z6|18y||3
+Casa Serra de Dalt|h||||||158|19s|o
+Casa Villaró|ch||||||za|19o|mo
+Casanova|ch||||||1gc|1lg|mo
+Palou del Call|ch||||||1h1|1fe|mo
+Solé de Timoneda|ch||||||191|1eh|mo
+Vilardell|ch||||||1av|1dc|mo
+la Moixella|ch||||||16h|1go|mo

@@ -1,0 +1,8 @@
+@es_beteta|40.2|-2.3|es|Beteta
+Casas de Tejadillos|ah||7||||1if|2fn|o
+Hostal Rural Amador|ah|2|||||2k4|15i|o
+Hotel Caserio de Vadillos|h|2|||||2k8|159|o
+Hotel Real Balneario de Solán Cabras|h|||Ctra. del Solán|16830||2eb|1c3|o
+RB Solán de Cabras Apartamentos|ah||||||2e9|1bu|o
+Chalet (nom non renseigné)|ch||||||1jy|26c|mo
+Chalet (nom non renseigné)|ch||||||2fm|1bx|mo

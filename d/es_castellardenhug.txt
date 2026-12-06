@@ -1,0 +1,9 @@
+@es_castellardenhug|0|0|es|Castellar de N'Hug
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Les Fonts|h||16|Carretera Castellar KM 8|08696|||||3
+Alt Llobregat|h||9|Carrer Portell s/n|08696|||||3
+Peremiquel|h||8|Plaça MAJOR s/n|08696|||||3
+Fanxicó|h||7|Plaça Major 1|08696|||||3
+La Neu|h||6|Carrer Font s/n|08696|||||3
+La Font de Dalt|h||5|Carrer Barcelona s/n|08696|||||3
+La Muntanya|h||5|Plaça Major 4|08696|||||3

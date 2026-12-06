@@ -1,0 +1,3 @@
+@es_vilardomato|42.2|-7.4|es|Vilar do Mato
+Casa Rural O Verxel|mh||5|Vilar do Mato 1|27310||1xt|wo|o
+Albergue Os Biocos|ah||||||1i8|t2|o

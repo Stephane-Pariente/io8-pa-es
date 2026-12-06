@@ -1,0 +1,4 @@
+@es_fuentescalientes|40.5|-1.1|es|Fuentes Calientes
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Los Quiñones|h||6|Plaza De La Iglesia, 2|44711||1jm|xr||7
+Casa Rural La Yedra|h||||||174|1on|o

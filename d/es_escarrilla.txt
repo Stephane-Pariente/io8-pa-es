@@ -1,0 +1,7 @@
+@es_escarrilla|42.6|-0.5|es|Escarrilla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Sarao|h|1|26|Ctra. Francia, S/n|22660|||||7
+Escarra|h|1|10|Ctra. Francia, S/n|22660||11l|1fz||7
+Hotel Asador Sarao|h|1||Carretera de Francia 10|22660||10z|1gb|o
+Marieta Casa Rural|mh|||Carretera de Biescas a Francia 24|22660||11r|1fy|o
+SNÖ Escarrilla|ap|||Calle El Tillo 2|22660||11w|1fx|mo

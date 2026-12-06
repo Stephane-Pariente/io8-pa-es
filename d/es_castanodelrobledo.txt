@@ -1,0 +1,10 @@
+@es_castanodelrobledo|37.7|-6.9|es|Castaño Del Robledo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada Del Castaño|pe||9|C/ Jose Sanchez Calvo, 33|21292||1i0|1i9||1
+Casona del Duende|h||||||1c8|1tj|o
+El Retiro de Alájar|h||||||1dm|1ui|o
+Finca La Colorá|mh||||||1gk|1so|o
+La Posada|h||||||1cg|1sw|o
+Posada de San Marcos|h||||||1c1|1tg|o
+Finca "La Viriñuela"|ch||||||1mq|1jg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1aa|1rc|mo

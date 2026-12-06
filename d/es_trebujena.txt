@@ -1,0 +1,4 @@
+@es_trebujena|0|0|es|Trebujena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Chozas Marismeñas|h|2|12|Carretera Rio Guadalquivir, S/n|11560|||||1
+Lo De Miguelin|h|1|8|Avenida Sevilla Nº 108|11560|||||1

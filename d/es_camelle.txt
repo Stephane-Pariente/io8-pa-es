@@ -1,0 +1,16 @@
+@es_camelle|43.0|-9.2|es|Camelle
+O Refuxio do Náufrago|ah||4|Rúa Principal 66|15121||1e2|tu|o
+Casa «El Rincón de Alberto»|ch||6|Rúa Tarasca 7|15121||1fj|tr|mo
+Alojamiento vacacional Mari&Fernando|ch||5|Rúa Principal 94|15121||1dr|tp|mo
+A Casa de Inés|ch||4|Rúa Principal 58|15121||1e4|tw|mo
+Apartamento playa Camelle bajo|ap||3|Rúa Tarasca 20|15121||1fo|tw|mo
+Apartamento Camelle|ap||2|Rúa do Muelle 10|15121||1f5|u5|mo
+Apartamento playa Camelle 2º|ch||2|Rúa Tarasca 8|15121||1fj|ts|mo
+Casa do Flaire|ch||2|Rúa Nova 5|15121||1fc|tz|mo
+CasadeLucía|ch||1|Rúa Fornelle 10|15121||1fe|tt|mo
+Camelle Angel|ch||||||1do|ul|mo
+Casa Cheiña|ch|||Rúa Agra de Abaixo|15121||1d2|ug|mo
+Casa Manolo y Lola|ch|||Travesía Rociñas 12|15121||1fs|tn|mo
+Casa Ruchelo|ch||||||1e5|ty|mo
+Casa Rural Camelle Casa Dos Avós|ch||||||1e6|tw|mo
+Casa da Alta|ch|||Rúa do Flaire|15121||1gd|ul|mo

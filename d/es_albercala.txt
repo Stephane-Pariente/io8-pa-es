@@ -1,0 +1,22 @@
+@es_albercala|38.0|-6.8|es|Alberca (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Abadia De Los Templarios|h|4||Carretera CTRA. SALAMANCA-LA ALBERCA, KM. 76|37624||ja0|59w||8
+Antiguas Eras La Alberca|h|3||Avd. Batuecas 29|37624|||||8
+Casa Rural Las Espeñitas|mh||||||j75|5bt|o
+Doña Teresa|h|4||Carretera CTRA. MOGARRAZ, S/N|37624||j76|5cd||8
+El Castillo|h|2||Ctra. Mogarraz, S/n|37624|||||8
+El Rincon Del Trillo|h|2||Calle PEDRAGAL 11|37624||j7j|5bd||8
+Hernandez|pe|||Calle TABLADO 3|37624||137|tv||8
+Hostal El Palaero|mh||||||j74|5b0|o
+Hostal La Alberca|h|2||Plaza SAN ANTONIO 2|37624|||||8
+Hostal La Balsa|h|1||Calle LA BALSA 2 1|37624|||||8
+Hotel Antiguas Eras|h|3|||||j78|5ac|o
+Las Batuecas|h|3||Avda.de Las Batuecas, Nº 6|37624||j7q|5b0||8
+San Blas|h|2||Avda. Batuecas, 27|37624|||||8
+Apartamentos Turísticos Anita|ch||||||j7q|5b7|mo
+Casa Rural El Burro|ch||||||j76|5bq|mo
+Casa Rural El Conventino|ch||||||j75|5bw|mo
+Casa Rural Esquina de las Ánimas|ch||||||j7b|5bp|mo
+Casa Rural La Puente|ch||||||j73|5c0|mo
+Casa Rural del Tablao|ch||||||j7o|5b9|mo
+Villa Dolores|ch||||||j7g|5be|mo

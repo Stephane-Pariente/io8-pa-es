@@ -1,0 +1,7 @@
+@es_burgoel|41.4|-3.2|es|Burgo, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Casa Grande Del Burgo|h|3|23|Calle Mesones Nº 1|29420|||||1
+La Rejertilla|pe||15|CAMINO DE LOS SAUCES Km 4|29420|||||1
+Posada Del Canonigo|h|1|12|Cl Mesones 24|29420||1fk|zk||1
+Sierra De Las Nieves|pe||12|Cl Comandante Benitez 26|29420|||||1
+AT El Balcón de la Catedral|ap|||Plaza de la Catedral 6|||1fh|zx|mo

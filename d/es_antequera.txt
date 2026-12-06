@@ -1,0 +1,45 @@
+@es_antequera|36.8|-4.7|es|Antequera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Silken Antequera Hills|h|4|182|Avenida Alcalde José María González|29200|||||1
+Parador De Turismo De Antequera|h|4|57|Cl Garcia Del Olmo 0|29200|||||1
+Lozano|h|3|52|Cl Poligono Industrial 6|29200||15g9|n77||1
+La Sierra|h|4|48|CARRETERA AUTOVÍA A-45 Km 110|29200|||||1
+Coso Viejo|h|3|42|Encarnacion, 3|29680||1o8|13g||1
+Los Dolmenes|h|3|42|Cruce El Romeral|29200||1st|1bu||1
+Hotel Villa De Antequera|h|3|33|Av.de La Cruz Blanca, 3|29200|||||1
+Finca Eslava|h|4|30|Ctra.cordoba, Km. 120|29200||1su|12g||1
+Colon|h|1|27|Cl Infante D.fernando, 29|29200|||||1
+Hostal Efebo 24h|h|1|25|CALLE EFEBO 8 Compl.Dom. POLIGONO INDUSTRIAL DE ANTEQUERA|29200|||||1
+Toril|h|1|25|Toril, 3|29200|||||1
+Casa Del Conde De Pinofiel|h|4|24|Tercia, 10|29200|||||1
+Plaza San Sebastian|h|2|23|Pl San Sebastian 5|29200||1o4|12z||1
+La Yedra|h|1|22|Cr Cordoba Malaga K 138 0|29200|||||1
+El Numero Uno|h|2|21|Cl Lucena 40|29200|||||1
+La Magdalena|h|5|21|Finca La Magdalena|29200|||||1
+Hotel Infante Antequera|h|3|20|Calle Najera Nº 22|29200||1o2|13m||1
+Las Pedrizas|h|2|20|CARRETERA MADRID-MÁLAGA (ALTO LAS PEDRIZAS) Compl.Dom. ALTO LAS PEDRIZAS|29200||18s|1y4||1
+Castilla|h|2|18|Cl Infante D.fernando 40|29200||1om|12j||1
+Bella Vista|pe||15|Cr Archidona 27|29200|||||1
+La Fuente Del Sol|h|4|14|Paraje Rosas Bajas|29200|||||1
+Reyes|pe||14|Cl La Tercia 4|29200|||||1
+Arte De Cozina|h|2|13|Cl Calzada 25|29200|||||1
+Nuevo Infante|h|1|12|Cl Infante 13|29200|||||1
+Pepe|pe||6|Cl Najera 1|29200|||||1
+Airbnb|mh|||Calle de Juan Casco|||1pk|141|o
+Albergue Juvenil Alhama|ah||||||15j1|mrz|o
+Albergue de Peregrinos|ah||||||15ia|mqu|o
+Albergue de Peregrinos|ah|||Plaza Santiago 2|||1p5|14i|o
+Cortijo Sabila|h||||||1i5|2f0|o
+HM Alfaro|h|||Calle San Antón 32|26540||15il|mru|o
+Hospederia Colon|h||||||1om|12g|o
+Hostal 24H|mo||||||1ri|19s|o
+Hotel Antequera Golf|h||||||1p6|yx|o
+Hotel Las Villas de Antikaria|h||||||1q4|12n|o
+Hotel Mesón el Número Uno|h|||Calle Lucena 40|||1p4|12x|o
+Hotel Restaurante Lozano|h|3||Avenida Principal 2|||1qt|18y|o
+La Cereza|h||||||1i6|2jv|o
+Palacios|h||||||15hu|mpn|o
+Parador Nacional de Antequera|h||||||1qh|11t|o
+Casa rural Cortijo Alzamigaja|ch||||||26i|26l|mo
+Hôtel (nom non renseigné)|h||||||1sw|12a|mo
+Hôtel (nom non renseigné)|h||||||1q7|12j|mo

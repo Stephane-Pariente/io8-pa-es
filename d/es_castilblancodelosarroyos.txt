@@ -1,0 +1,14 @@
+@es_castilblancodelosarroyos|37.4|-6.1|es|Castilblanco De Los Arroyos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Castillo Blanco|h|2|19|Cr Sevilla-cazalla,km34 0|41230||226|u3||1
+El Encinar De Escardiel|pe||10|Finca Linde De Escardiel Nº 1|41230|||||1
+Albergue de peregrinos Castilblanco|ah|||Calle Tenada|41230||230|vd|o
+Vivienda Rual "Los Dos Doncellas I"|h||||||24g|vh|o
+Vivienda Rural "Altos de la Malena"|h||||||23b|uc|o
+Vivienda Rural "Callejón de la Mora"|h||||||247|vm|o
+Vivienda Rural "Casa Salvadora"|h||||||24i|v1|o
+Vivienda Rural "Cruz Alta"|h||||||22t|uo|o
+Vivienda Rural "Las Lilieras"|h||||||236|vj|o
+Vivienda Rural "Villa Periañe"|h||||||231|uj|o
+Vivienda Rural Casa Ana|h||||||1g0|10x|o
+Albergue "la Posada De Escardiel"|x||2|Calle Pilar Nuevo Nº 15|41230||||m|1

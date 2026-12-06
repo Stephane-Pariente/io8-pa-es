@@ -1,0 +1,5 @@
+@es_aznalcazar|37.0|-6.5|es|Aznalcázar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Lince|h|1|17|C/ Seguirilla, S/n|41849|||||1
+Casa Rural La casita de Hatos Pinos|h|||Camino del Bujeo|41849||1d9|1gl|o
+Kukutana|h||||41849||1da|1gc|o

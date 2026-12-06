@@ -1,0 +1,11 @@
+@es_opino|42.8|-8.5|es|O Pino
+Albergue The Way|ah||40||||wi|1gm|o
+O Pino|h||15|A Rúa 9|15821||wb|15d|o
+O Muíño de Pena|h||7|A Ponte Puñide 24|15823||151|18x|o
+Albergue El Chalet|ah||2|Camiño Francés 5|||wc|1gu|o
+A Casa Cuberta|mh||||||1d2|1kq|o
+B&B Twin Pines Pilgrims Rooms|mh|||Lugar Boimil 5|15819||1dv|20h|o
+Casa Rico de Medín|mh|||Lugar Couto Pequeno 8|15821||1bd|1rf|o
+Hostal O Cruceiro|mh||||||1h0|1mv|o
+Hotel Rústico Lar da Mota|h||||||1fr|26e|o
+Pensión Café-Bar O'Mesón-Brea|mh|||O Mesón - Cerceda|15821||wp|1i2|o

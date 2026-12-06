@@ -1,0 +1,6 @@
+@es_poyalesdelhoyo|0|0|es|Poyales del Hoyo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Alfayales|h|3||Paraje LAS LAGUNILLAS - POLIGONO 7 - PARCELA 32|05492|||||8
+El Joyo|h|3||Finca LA RINCONADA 1|05492|||||8
+La Carretera|pe|||Calle NICOLAS MAQUEDA 35|05492|||||8
+Las Praderas|h|3||Camino de las Praderas 6|05492|||||8

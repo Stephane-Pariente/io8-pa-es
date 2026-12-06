@@ -1,0 +1,233 @@
+@es_calvia|36.0|-6.3|es|Calvià
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Fergus Club Europa|h|4|506|Carrer SAVINA, 16. 07160 Peguera, CALVIÀ, Mallorca|07160||rbd|1veq||5
+Sol Guadalupe|h|4|493|LA PORRASA, S/N. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Samos|h|4|444|Avinguda S´OLIVERA, 12. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+Hotel Vibra Beverly Playa|h|4|443|ISAAC ALBENIZ, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Sol Barbados|h|4|428|Carrer VIOLETA, 1. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Zafiro Rey Don Jaime|h|4|416|PUIG MAJOR, 4. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r56|1vry||5
+Sol Katmandu Park & Resort|h|4|404|Avinguda OLIVERA, ESQ. C/GALIO, ESQ. C/ PEDRO VAQUER, S/N. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Sol House The Studio|h|4|373|Carrer BLANCA, 2. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+Santa Lucia|h|4|332|DUQUE DE EXTREMERA, 6. 07181 Palmanova, CALVIÀ, Mallorca|07181||1gcm|3zg||5
+Fergus Club Mallorca Waterpark I|h|4|328|Carrer BLANCA, 8. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Fergus Club Mallorca Waterpark II|h|4|328|Galeón, 11. -, -||||||5
+Sol Palmanova I|h|4|327|Carrer PINZONES, 6. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Sol Palmanova Ii|h|4|326|Carrer PINZONES, s/n. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Pionero|h|4|319|PUIG DES TEIX, 5. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Melia Calvia Beach|h|4|316|Carrer VIOLETA, 1. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Fergus Club Palmanova Park|h|4|305|Carrer VORANOVA, 6. 07181 Palmanova, CALVIÀ, Mallorca|07181||r7r|1w87||5
+Bella Paguera|h|4|299|Carrer JOSEP MARIA PEMAN, 15-17. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Mimosa Park|h|4|287|Avinguda C´AS SABONES, 28. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Riu Palace Bonanza Playa|h|4|285|D´ ILLETES, 21- 22. 07181 Cas Català-Illetes, CALVIÀ, Mallorca|07181|||||5
+Tent Calvia Beach|h|3|280|Carrer BLANCA, 7. 07181 Magaluf, CALVIÀ, Mallorca|07181||r29|1w4w||5
+Innside By Melia Calvia Beach|h|4|272|De L´olivera, 4. -, -||||||5
+Santa Ponsa Park|h|4|269|PUIG DES TEIX, 3. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Lido Park|h|4|268|Carrer JOSE GUEVARA (URB. LA ROMANA), 4. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Fergus Style Tobago|h|5|261|Carrer MARTIN ROS GARCIA, S/N. 07181 Palmanova, CALVIÀ, Mallorca|07181||r3k|1w7r||5
+Iberostar Selection Jardín del Sol Suites|h|4|260|carrer Huguet des Far 5|07180||r5o|1vo3|o
+Aluasun Torrenova|h|4|256|TORRENOVA, 6. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Melià South Beach|h|4|256|Avinguda NOTARI ALEMANY, 1. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Atlantic Park|h|4|252|Carrer CALDERON DE LA BARCA, 2. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+Elba Sunset & Thalasso Spa|h|4|252|URB.TORRENOVA,25-27, S/N. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Globales Cala Viñas|h|4|248|Carrer LAS SIRENAS, 17. 07184 Cala Vinyes, CALVIÀ, Mallorca|07184||qzc|1w6l||5
+Valentin Park Club Hotel|h|3|247|LUZ, 5, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+H10 Casa Del Mar|h|4|245|Gran Via Del Puig Major, 2||||||5
+Valentin Reina Paguera|h|4|237|Carrer MALLORCA, 1. 07160 Peguera, CALVIÀ, Mallorca|07160||rb1|1vjc||5
+Sentido Punta Del Mar|h|4|234|Carrer HUGUET DES FAR (URB.ES CASTELLOT), 11. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Alua Calvia II|h|4|231|Carrer NOTARI ALEMANY, 26. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Tent Palmanova|h|3|231|Carrer PARIS, 1. 07181 Palmanova, CALVIÀ, Mallorca|07181||r5h|1w5p||5
+Leonardo Royal Hotel Mallorca|h|4|230|URBANITZACIÓ TORRENOVA, 1. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Son Caliu Spa Oasis|h|4|223|SON CALIU, 8. 07181 Son Caliu, CALVIÀ, Mallorca|07181||r7l|1w8u||5
+Hotel Caramelo Calvià Beach|h|4|211|Carrer ALTA CANTONADA PINEDA, S/N. 07181 Palmanova, CALVIÀ, Mallorca|07181||r3a|1w6x||5
+Bahia Del Sol|h|4|210|REY JAIME I, 74, S/N. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r3p|1vq5||5
+Globales Palma Nova|h|4|210|Carrer MIQUEL DELS SANTS OLIVER, 15. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Playa Santa Ponsa|h|3|209|Carrer PUIG DES TEIX, 4. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Hilton Mallorca Galatzó|h|5|208|Carretera ANDRATX, km20. 07160 Peguera, CALVIÀ, Mallorca|07160||r84|1voq||5
+Bq Bulevar Peguera|h|4|205|Eucaliptus, 15||||||5
+Florida|h|4|205|Carrer TORRENOVA, 33. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+Hotel Florida Magaluf|h|4|204|carrer Torrenova 33|07181||r2q|1w8c|o
+O7 Vistanova|h|3|198|Carrer BERGANTI, 2. 07182 Magaluf, CALVIÀ, Mallorca|07182||r3c|1w7n||5
+Hotel Gran Fornells Thalasso & SPA|h|5|195|Carretera DE CALA FORNELLS, 80. 07160 Cala Fornells, CALVIÀ, Mallorca|07160|||||5
+Reverence Mare Hotel|h|4|192|GERMANS MONCADA, 17. 07181 Palmanova, CALVIÀ, Mallorca|07181||r5u|1w6c||5
+Globales Palmanova Palace|h|4|185|Carrer MIGUEL DE LOS SANTOS OLIVER, 15. 07181 Palmanova, CALVIÀ, Mallorca|07181||r6u|1w63||5
+Coral Playa|h|4|184|TORRENOVA, 41. 07181 Magaluf, CALVIÀ, Mallorca|07181||2t2|yr||5
+Marina Portals|h|4|184|ANDRATX, KM.10, S/N. 07181 Portals Nous, CALVIÀ, Mallorca|07181||ra8|1wfv||5
+HM Isabela|h|4|183|PUIG DES TEIX,1, S/N. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Tangerine by Honne Hotels|h|3|182|Carrer CALDERON DE LA BARCA, 14. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+Alua Calvia I|h|4|180|Carrer NOTARI ALEMANY, 12. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Fergus Style Cala Blanca Suites|h|4|175|Carrer HUGUET DES FAR -URB. ES CASTELLOT, 27. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r6g|1vo3||5
+Zel Mallorca|h|4|165|Carrer DUQUE DE EXTREMERA , 16. 07181 Palmanova, CALVIÀ, Mallorca|07181||r5a|1w6f||5
+Linda Playa|h|3|162|Carrer TARONGERS, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Secrets Mallorca Villamil Resort & Spa|h|5|162|Paguera, 66. -, -|||raj|1vjh||5
+S´olivera|h|4|161|EUCALIPTUS, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160||s7y|2357||5
+Purobeach Resort Santa Ponsa Oasis del Mar|h|5|160|Avinguda NUNYO SANÇ, 14. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Europe Playa Marina|h|4|159|Passeig ILLETAS, 68. 07183 Cas Català-Illetes, CALVIÀ, Mallorca|07183||rb8|1wmb||5
+Don Antonio|h|4|151|Carrer BONAVIDA, 11. 07160 Peguera, CALVIÀ, Mallorca|07160||rbn|1vet||5
+Cormoran|h|4|150|Carrer PUTXET, 1. 07160 Peguera, CALVIÀ, Mallorca|07160||rb5|1vjq||5
+Hotel Palmira Paradise & Suites|h|4|150|Carrer LES GAVINES, 22-24. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Valentin Paguera|h|3|148|Carrer PERAL, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Gran Melia De Mar|h|5|144|D´ILLETAS, 7. 07184 Cas Català-Illetes, CALVIÀ, Mallorca|07184|||||5
+Reverence Life Hotel|h|4|143|Carrer LISBOA, 4. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r3u|1vr1||5
+Riu Bonanza Park|h|4|138|D´ ILLETES, 23. 07181 Cas Català-Illetes, CALVIÀ, Mallorca|07181|||||5
+Son Matias Beach|h|4|135|DUC D´EXTREMERA, 2. 07181 Palmanova, CALVIÀ, Mallorca|07181||r4b|1w6u||5
+Mandarín Oriental Punta Negra Mallorca|h|5|131|Carrer Punta Negra, 10. 07181 Costa D´En Blanes, CALVIÀ, Mallorca|07181|||||5
+Flamboyan|h|4|130|Carrer MARTIN ROS GARCIA, 16. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+The St. Regis Mardavall Mallorca Resort|h|5|130|DE CALVIA, S/N. 07181 Costa D´En Blanes, CALVIÀ, Mallorca|07181|||||5
+Barcelo Illetas Albatros|h|4|128|Passeig ILLETAS, 15. 07181 Cas Català-Illetes, CALVIÀ, Mallorca|07181||rc2|1wms||5
+Lindner Hotel Mallorca Portals Nous|h|4|128|carrer de l'Arquitecte Francesc Casas 18|07181||rbn|1wk7|o
+Mar Hotels Paguera & Spa|h|4|128|Carrer GAVINES, 19. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Palia Tropico|h|4|127|Passeig DE LA MAR, 38. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Fergus Bermudas|h|4|126|PINZONES,20, S/N. 07181 Palmanova, CALVIÀ, Mallorca|07181||r59|1w5z||5
+Lindner Golf And Wellness Resort|h|4|118|ARQUITECTE FRANCESC CASAS, 18. 07181 Portals Nous, CALVIÀ, Mallorca|07181|||||5
+Mar De Portals|h|4|118|CALDENTEY,15, S/N. 07015 Portals Nous, CALVIÀ, Mallorca|07015|||||5
+Nilo&spa|h|4|117|MALGRAT, 9. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Reverence Sky Hotel|h|4|114|Carrer REI SANXO, 11. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Agua Beach|h|4|109|DE LA MAR, 26. 07181 Palmanova, CALVIÀ, Mallorca|07181||r6m|1w6y||5
+Morlans Suites|h|4|108|Carrer MONTE, 1. 07160 Peguera, CALVIÀ, Mallorca|07160||rb1|1vjv||5
+Cala Fornells|h|4|94|Carretera CALA FORNELLS, 76. 07160 Cala Fornells, CALVIÀ, Mallorca|07160||r90|1vf2||5
+Bonsol|h|4|93|Passeig D´ ILLETAS, 30. 07181 Cas Català-Illetes, CALVIÀ, Mallorca|07181||180o|1ynl||5
+Fergus Style Palmanova|h|4|93|Passeig DEL MAR, 14. 07181 Palmanova, CALVIÀ, Mallorca|07181||r71|1w7a||5
+Allsun Hotel Paguera Vera Beach|h|3|92|Carrer PALMIRA, 10. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Comodoro Playa|h|4|88|Carrer CALA BLANCA, 9. 07181 Palmanova, CALVIÀ, Mallorca|07181||r3l|1w7g||5
+Hotel Exe Portals Nous|h|4|88|Carrer VAQUER, 16. 07181 Portals Nous, CALVIÀ, Mallorca|07181||ra6|1whk||5
+Hotel Globales Torrenova|h|3|87|Carrer SANT MIQUEL DE LIRIA, 6. 07181 Magaluf, CALVIÀ, Mallorca|07181||r3a|1w81||5
+Casablanca|h|3|86|REI SANCHO, 6. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Tora|h|3|81|GALATZO, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Bq Paguera Boutique Hotel|h|4|80|Carrer PALMIRA, 29. 07160 Peguera, CALVIÀ, Mallorca|07160||rbg|1vil||5
+Cupido Boutique Hotel|h|3|80|EUCALIPTUS, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Hotel Kimpton Aysla Mallorca|h|5|79|Avinguda GOLF, 35-37. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r2p|1vx0||5
+Leonardo Boutique Hotel Mallorca Port Portals|h|4|77|Carrer TOMAS BLANES TOLOSA, 4. 07181 Portals Nous, CALVIÀ, Mallorca|07181|||||5
+Roc Oberoy|h|4|75|Carrer AMETLLERS, 5. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Caribe|h|4|74|Carrer MIQUEL ALTOLAGUIRRE, 2. 07181 Magaluf, CALVIÀ, Mallorca|07181|||||5
+Fortuna|h|2|69|LA LUZ,3, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160||1f4|29p||5
+Flor Los Almendros|h|3|68|PAGUERA, 36. 07160 Peguera, CALVIÀ, Mallorca|07160||raf|1vht||5
+Vista Port Adriano|h|5|68|SES PENYES ROTGES, S/N. 07180 Toro (El), CALVIÀ, Mallorca|07180|||||5
+The Donna Portals|h|5|66|Carrer FALCONER, 19. 07015 Portals Nous, CALVIÀ, Mallorca|07015||r9m|1whf||5
+Bahia|h|4|65|PAGUERA, 81. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Playas Del Rey|h|3|64|Avinguda JAUME I, 76. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r3s|1vqa||5
+Bendinat|h|4|62|Carrer ANDRÉS FERRET SOBRAL, 1. 07181 Portals Nous, CALVIÀ, Mallorca|07181||r99|1wij||5
+Aethos Mallorca|h|5|61|Carrer MADRESELVA, 2. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Hotel Santa Ponsa Pins|h|4|60|Rei Jaume I, 115. -, -||||||5
+Morlans|h|3|60|GAVINES, 16. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Bon Repos|h|3|56|REI SANCHO, 8. 07180 Santa Ponça, CALVIÀ, Mallorca|07180|||||5
+Plaza Santa Ponsa|h|4|55|Plaça SANTA PONÇA, 2. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r4f|1vru||5
+Morlans Garden|h|3|54|GAVIOTAS, 6. 07160 Peguera, CALVIÀ, Mallorca|07160||raj|1vka||5
+Playas De Paguera|h|3|53|Avinguda BULEVARD, 70. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Villas Bonsol|h|4|53|Passeig D´ ILLETAS, 66. 07184 Cas Català-Illetes, CALVIÀ, Mallorca|07184|||||5
+Maricel|h|5|52|D´ANDRAITX, 11. 07181 Cas Català-Illetes, CALVIÀ, Mallorca|07181||rdg|1wn5||5
+Venecia|h|3|51|ROSAL, 8. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Gaya|h|3|47|NIÇA, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Castell Son Claret|h|5|43|Carretera ES CAPDELLÀ-GALILEA, KM. 1,5. 07196 Capdellà (El), CALVIÀ, Mallorca|07196||rpv|1vqr||5
+Carabela|h|4|42|PAGUERA, 44. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Morlans Garden 5|h|3|42|GAVINES,10, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Boutique Hostal Villa Rosa|h|3|41|MALGRAT, 11. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Zhero|h|1|39|PALMA-ANDRATX, KM.6, S/N. 07181 Cas Català-Illetes, CALVIÀ, Mallorca|07181|||||5
+Maria Eugenia|h|1|38|Avinguda PAGUERA, 64. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Paguera Treff Boutique Hotel|h|4|38|Avinguda DE PEGUERA, 31. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Petit Cala Fornells|h|5|37|CALA FORNELLS, 78. 07160 Cala Fornells, CALVIÀ, Mallorca|07160||r95|1vf2||5
+Bella Colina|h|3|36|Carrer ATALAIA, 4. 07160 Peguera, CALVIÀ, Mallorca|07160||rap|1vhe||5
+Golf Beach|h|2|36|Avinguda REI JAUME I, 106. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r4n|1vs9||5
+La Concha Soul|h|2|36|Carrer LA ROMANA, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+4U Miranda|h|3|35|Via PUIG BLANCH, 12. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r4e|1vsd||5
+Don Carlos|h|2|32|MALGRAT, 22. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Morlans Garden 3|h|3|32|DE PAGUERA, 69. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Agua Beach|h|4|30|PASSEIG DEL MAR, 28. 07181 Palmanova, CALVIÀ, Mallorca|07181||r6m|1w6y||5
+Diamante Paguera Boutique Hotel|h|4|30|PALMIRA, 4. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Gabarda|h|2|30|Carrer ROSES BERMEJO, 26. 07181 Palmanova, CALVIÀ, Mallorca|07181||r7u|1w7p||5
+Morlans Garden 4|h|3|30|Carrer GAVIOTAS, 13. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Villa Columbus|h|1|30|Carrer PALMIRA, 12 pis BJS. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Floridita|h|1|29|Carrer LLEVANT, 6. 07182 Magaluf, CALVIÀ, Mallorca|07182||r3c|1w8p||5
+Neptuno|h|3|28|Carrer ROSER, 2. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Morlans Garden 2|h|3|27|Carrer GAVINES, 9. Peguera, CALVIÀ, Mallorca||||||5
+Ca Sa Madona|h|2|26|MALGRAT, 2. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Cupid´or|h|3|25|CAPDELLA, 4. 07160 Peguera, CALVIÀ, Mallorca|07160||rav|1vjk||5
+Gil|h|1|25|ROSES BERMEJO, 24. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Villa Cati|h|2|25|PALMIRA, 8, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Valentín Paguera Hotel|h|3|21|Carrer PERAL, 3. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Flor Amistad|h|1|20|Carrer EIVISSA, 1. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Belgica|h|1|18|JAUME I, 25. 07181 Palmanova, CALVIÀ, Mallorca|07181||r62|1w5d||5
+Nima|h|1|18|MALLORCA,9, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Sutimar|h|3|18|PALMIRA, 9, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160||rb0|1vip||5
+Jakiton|h|1|16|SAN MIGUEL DE LIRIA,8-URB.TORRENO, S/N. 07182 Magaluf, CALVIÀ, Mallorca|07182|||||5
+Creta|h|3|15|EUCALIPTUS, 2. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Atalaya|h|1|12|ANDRATX, KM 235, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Golf Santa Ponsa|h|4|12|URB.SANTA PONSA, S/N. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r3k|1vw9||5
+Roberto|h|1|12|JAUME I, 4. 07181 Palmanova, CALVIÀ, Mallorca|07181||r5n|1w67||5
+Villa Ampurdan|h|1|9|Carrer VAQUER, 10. 07181 Portals Nous, CALVIÀ, Mallorca|07181|||||5
+Hostal Villa Senese|h|1|8|Talaia, 5. -, -||||||5
+Alua Calvia Mallorca|h|4||avinguda del Notari Alemany 34|07181||r0t|1w5p|o
+Azuline Hotel Palmanova Garden|ap|3||Carrer COSTA I LLOBERA, 15. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Barbados|h||||||r11|1w5d|o
+Beverly Playa|h|||carrer d'Isaac Albéniz 3|07160||r9w|1vky|o
+Bonanza Playa|h||||||rbj|1wmm|o
+Calviá Beach|h|||carrer de la Violeta 1|07181||r17|1w5o|o
+Canyamel Sun|h||||||s8d|234u|o
+Casa Rural La Parra|mh||||||1gnp|416|o
+Casa Rural Los Calderones|mh||||||1gno|413|o
+Castillo de Piedrasecha|mh||||||1gnh|40r|o
+Holiday Park|h||||||r5w|1vrw|o
+Hostal La Mimosa|h||||||rdt|1wn9|o
+Hotel Apartaments Palmira Paguera & Suites|ap|4||Carrer ALMENDROS, 7. 07160 Peguera, CALVIÀ, Mallorca|07160|||||5
+Hotel Roc Illetas & SPA|ap|4||Passeig DE ILLETAS, 64. 07184 Cas Català-Illetes, CALVIÀ, Mallorca|07184||ray|1wm2||5
+Hotel- Apartamento Globales Panamá|ap|4||PARIS, 4. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Jutlàndia|h||||||r3v|1vsg|o
+Kompas|h||||||r5o|1w6a|o
+La Cabaña|h||||||s84|2358|o
+Leonardo Boutique Hotel|h||||||r9r|1weq|o
+Leonardo Royal Hotel Palmanova Bay Calvia|ap|4||Carrer TORRENOVA 5, S/N. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Leonardo Suites Hotel Mallorca Calvia|ap|4||Carrer SAN MIGUEL DE LIRIA, 10. 07181 Palmanova, CALVIÀ, Mallorca|07181|||||5
+Los Tilos II|h||||||rb9|1vjh|o
+Mallorca Zhero|h||||||rdk|1wn5|o
+Mardavall|h||||||r7x|1waj|o
+Marsenses Rosa del Mar Hotel & Apartamentos|ap|4||Avinguda CAS SABONERS, S/N. 07181 Palmanova, CALVIÀ, Mallorca|07181||r3p|1w6g||5
+Melià de Mar|h|5|||||rce|1wn7|o
+Olivia|h|||avinguda del Notari Alemany 26|||r0q|1w5b|o
+Palmira|h||||||rb6|1vis|o
+Portals Hills Hotel & Residence|ap|5||DE SEGUI, 4. 07181 Portals Nous, CALVIÀ, Mallorca|07181||ran|1wgr||5
+Punta Negra|h|5|||||r7u|1wb5|o
+Pure Salt|h||||||qy6|1vqr|o
+Sinfoni|h||||||s7s|2355|o
+Son Estades|h||||||rfu|1vvq|o
+Sotavento|h||||||r2y|1w8b|o
+South beach|h||||||r1e|1w5g|o
+Sureda|h||||||s7w|2352|o
+TRH Magaluf|h||||||r37|1w83|o
+Tomir|h||||||r9t|1wf2|o
+Trópico|h||||||r62|1w6n|o
+allsun Hotel Bella Paguera|h||||||r9z|1vlh|o
+sa Torre|h||||||s81|2355|o
+Villa Palmer|x||12|Carrer GAVINES, 17. 07160 Peguera, CALVIÀ, Mallorca|07160||||m|5
+Appartement touristique (nom non renseigné)|ap||||||r7k|1w9d|mo
+Aquasol|ap|4||Carrer GERMANS PINZON, 61. 07181 Palmanova, CALVIÀ, Mallorca|07181||r50|1w5i|m|5
+Bahia Azul Apart No 1A|ch||||||qzw|1w6h|mo
+Can Caragol|ch||||||sbl|22x0|mo
+Casa Rural la Oca|ch||||||1gfu|4as|mo
+Chalet (nom non renseigné)|ch||||||rkq|1vyq|mo
+Deya|ap|3||RAMON DE MONCADA, 7. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||||m|5
+Hm Martinique|ap|4||Carrer TIRS DE MOLINA, 1. 07181 Palmanova, CALVIÀ, Mallorca|07181||||m|5
+Holiday Center|ap|3||RAMON DE MONCADA, 40. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||r5s|1vs7|m|5
+Hôtel (nom non renseigné)|h||||||rw8|1vu1|mo
+Hôtel (nom non renseigné)|h||||||rj1|1vvg|mo
+Hôtel (nom non renseigné)|h||||||rgc|1vx6|mo
+Jardin Del Sol|ap|4||Carrer HUGUET DES FAR (URB ES CASTELLOT), 5. 07180 Costa De La Calma, CALVIÀ, Mallorca|07180||||m|5
+Martha´s|ap|2||JARDIEL PONCELA, 1. 07181 Palmanova, CALVIÀ, Mallorca|07181||r7w|1w8s|m|5
+Martinez|ap|2||CALVIA, 3. 07181 Palmanova, CALVIÀ, Mallorca|07181||||m|5
+Massanet|ap||||||s8b|235a|mo
+Montenova|ap||||||r6i|1w5h|mo
+Morlans|ap|3||ORIENTE 8, S/N. 07160 Peguera, CALVIÀ, Mallorca|07160||||m|5
+Novo Mar|ap|3||GAVINES, 3. 07160 Peguera, CALVIÀ, Mallorca|07160||ram|1vjz|m|5
+Occidental Cala Viñas|ap|4||Carrer CORAL - URBANITZACIÓ BADIA DE PALMA, 2 - 4. 07184 Cala Vinyes, CALVIÀ, Mallorca|07184||qyo|1w62|m|5
+Ocean View|ch||||||rbe|1whb|mo
+Paguera Beach|ap|4||Carrer EUCALIPTUS, 11. 07160 Peguera, CALVIÀ, Mallorca|07160||||m|5
+Paguera Park|ap|4||Carrer PALMIRA, 17. 07160 Peguera, CALVIÀ, Mallorca|07160||rbj|1vil|m|5
+Palmanova Suites By Trh|ap|4||Carrer MARTIN ROS GARCIA, 15. 07181 Palmanova, CALVIÀ, Mallorca|07181||||m|5
+Pinos mar|ap||||||r67|1w6g|mo
+Playas Ca´s Saboners|ap|3||CA´S SABONERS, 7. 07181 Palmanova, CALVIÀ, Mallorca|07181||||m|5
+Ponent Mar|ap|4||Carrer MARQUES DE LA TORRE, 9. 07181 Son Caliu, CALVIÀ, Mallorca|07181||r75|1w8v|m|5
+Portofino|ap|3||JAIME I, 86. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||||m|5
+Sol Wave House Mallorca|ap|4||Avinguda MAGALLUF, 18. 07181 Magaluf, CALVIÀ, Mallorca|07181||||m|5
+Sorrento|ap|3||REI FERNANDO DE ARAGON, 35. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||||m|5
+Tomir Portals Suites|ap|4||Carrer CERVANTES, 4. 07181 Portals Nous, CALVIÀ, Mallorca|07181||||m|5
+Trh Jardin Del Mar|ap|3||Carrer HUGUET D´ES FAR, S/N. 07180 Santa Ponça, CALVIÀ, Mallorca|07180||||m|5
+Zafiro Palace Palmanova|ap|5||PARÍS (AV. CAS SABONERS, 22-24), 3. 07181 Palmanova, CALVIÀ, Mallorca|07181||r5c|1w5b|m|5
+Zafiro Palmanova|ap|4||URBANITZACIÓ CAS SABONERS, 5. 07182 Palmanova, CALVIÀ, Mallorca|07182||r3y|1w6b|m|5

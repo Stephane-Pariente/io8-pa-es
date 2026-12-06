@@ -1,0 +1,5 @@
+@es_marchena|0|0|es|Marchena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gm Hotel|h|2|25|Calle San Sebastian Nº 17|41620|||||1
+Ponce|pe||20|Pl Alvarado 2|41620|||||1
+Hostal At|h|1|6|Calle Londres Nº 9|41620|||||1

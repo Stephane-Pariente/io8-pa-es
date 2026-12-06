@@ -1,0 +1,7 @@
+@es_quintanamartingalindez|42.6|-3.4|es|Quintana Martín Galíndez
+Albergue Valle de Tobalina|ah|||Carretera De Miranda|09210||1ga|12d|o
+Casa Rural La Torre de Herrán|mh||||||1q5|1bl|o
+Hostal Valle Tobalina|h||||||1hj|10f|o
+Hotel Torre Arcena|h||||||1q7|1b8|o
+La Casita Inglesa|ch|||Calle Real 21|||181|1up|mo
+La Casita de Pajares|ch||||||1kx|1g3|mo

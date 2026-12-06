@@ -1,0 +1,7 @@
+@es_castillejadelacuesta|37.2|-6.2|es|Castilleja De La Cuesta
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Leflet Castilleja|h|3|66|Real, 106|41950|||||1
+Hotel Hacienda Santa Barbara|h|2|26|CALLE principe de asturias Nº 48|41950|||||1
+La Casa de Carmen|pe||5|CALLE Real Nº 93|41950|||||1
+Casa El Marqués|h||||||1fy|143|o
+Hotel Santa Bárbara|h|2||Calle Convento 13|41950||1gb|152|o

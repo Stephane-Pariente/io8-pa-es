@@ -1,0 +1,5 @@
+@es_valdelinares|0|0|es|Valdelinares
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Meson Casa Vicenta|h||15|C/ Teruel, 3|44413|||||7
+Casa Damian|h||5|Pza. De La Iglesia, Nº 2|44413|||||7
+Casa Vicenta|pe||4|Pza. De La Iglesia, 8|44413|||||7

@@ -1,0 +1,5 @@
+@es_maneru|42.5|-2.0|es|Mañeru
+Albergue de Peregrinos El Cantero|ah||26|Itxaropen kalea 2|31130||1aw|120|o
+Casa Rural Isabel|mh||2|Calle de la Caridad 10|31130||1at|120|o
+Albergue Lurgorri|ah||1|Itxaropen kalea 5|31130||1ay|124|o
+Maison d'hôtes (nom non renseigné)|mh||||||zi|19l|mo

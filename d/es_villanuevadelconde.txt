@@ -1,0 +1,18 @@
+@es_villanuevadelconde|40.4|-6.2|es|Villanueva del Conde
+Casa Rural Casa Castellana|mh|||Calle del Barrio Nuevo 1|37658||v4|1g3|o
+Casa Rural El Lagar|mh|||Calle Don Felicísimo 24|37658||u6|1ge|o
+Casa Rural El Pórtico|mh|||Calle Postigo 15|37658||uf|1fy|o
+Casa Rural Hidalgo|mh|||Calle Eras 19|37658||ud|1gk|o
+Casa Rural La Casita|mh|||Calle Don Felicísimo 13|37658||u6|1gd|o
+Casa Rural La Fuente|mh||||||um|1g8|o
+Casa Rural Teresa|mh||||||ux|1fz|o
+Casa de Turismo Rural Alconde|mh||||||uz|1fy|o
+Casa rural El Aguamanil|mh||||||u5|1gf|o
+Casa rural El Jardín de los Cerezos|mh||||||v0|1g1|o
+Casa rural Lauri Martín|mh||||||u7|1ge|o
+Hostal Las Madras|mh||||||ub|1g0|o
+Las Madras|h||||||up|1g5|o
+Posada Las Madras|mh|||Plaza del Obispo Marijuán 12|37658||un|1g9|o
+Casa Rural El Cerezal|ch|||Calle Cerezal 9|37658||ud|1fw|mo
+Casa Rural La Calle Abajo|ch|||Calle Don Felicísimo 53|37658||ub|1g6|mo
+Casa Rural el Llanito|ch|||Calle el Llanito 1|37658||u5|1h4|mo

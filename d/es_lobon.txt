@@ -1,0 +1,5 @@
+@es_lobon|38.7|-6.9|es|Lobón
+Albergue municipal|ah||||||19g|24s|o
+Hostal Velasco|h||||||1g2|1ja|o
+Hotel Don Pepo|h|||Avenida de Adolfo Suárez 35|06498||149|259|o
+Hotel Gran Sol De Extremadura|h|||Avenida del Progeso 20|||1li|29n|o

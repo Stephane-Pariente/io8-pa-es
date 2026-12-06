@@ -1,0 +1,8 @@
+@es_sanfulgencio|38.0|-0.8|es|San Fulgencio
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+B6 Hotel|h|3|24|Calle Mar Del Norte, S/n|03177|||||4
+Mari Loli|pe||23|Carretera N-332 Alicante-cartagena, Km. 73,400|03177||ux|12z||4
+Hostel Costablanca Explore|ah||||||zg|14d|o
+Hotel Montemar|h||||||12u|16d|o
+Residencia XPERT-CAMPS|ah|||Carrer Costa Bella 70|03140||ze|14b|o
+Auberge de jeunesse (nom non renseigné)|ah||||||z3|14w|mo

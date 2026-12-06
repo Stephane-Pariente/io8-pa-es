@@ -1,0 +1,19 @@
+@es_santodomingodelacalzada|42.3|-3.1|es|Santo Domingo de la Calzada
+Parador Bernardo de Fresneda|h||47|Plaza de San Francisco 1|26250||12q|13l|o
+Hotel El Corregidor|h||32|Calle Mayor 14|26250||132|15i|o
+Hostal El Molino de Floren|ah||10|Calle de Margubete 5|26250||13n|14l|o
+Albergue de la Abadía Cisterciense Nuestra Señora de la Anunciación|ah||5|Calle Mayor 31|26250||131|15i|o
+Albergue Peregrinos;Casa del Santo|ah|||Calle Mayor 42|26250||135|14z|o
+Carpe Viam Hostel|ah||||||130|14e|o
+Hospedería Cisterciense|h||||||12u|15f|o
+Hostal Rey Pedro I|h||||||12r|14u|o
+Parador de Santo Domingo de la Calzada|h|||Plaza del Santo 3|26250||133|14i|o
+492|ch|||492|||14n|1f6|mo
+493|ch||||||14o|1f5|mo
+494|ch||||||14o|1f3|mo
+495|ch||||||14p|1f2|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||131|15a|mo
+Barricas (467)|ch|||467|||14f|1fd|mo
+Barricas (475)|ch||||||14f|1fc|mo
+Barricas (483)|ch||||||14f|1fb|mo
+Chalet (nom non renseigné)|ch||||||14t|1fh|mo

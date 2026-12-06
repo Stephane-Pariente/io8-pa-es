@@ -1,0 +1,10 @@
+@es_lebrija|38.4|-0.3|es|Lebrija
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mellizo|h|1|19|C/ Tetuan Nº 40|41740|||||1
+Hotel Lebrija|h|1|18|Calle Tetuan Nº 22|41740|||||1
+Renaul|h|1|15|Avda. Antonio Calvo Ruiz S/n|41740|||||1
+Cotero|h|1|8|Doctor Fleming, 10|41740|||||1
+Hostal Fleming|h|1|8|Calle Doctor Fleming Nº 10|41740||12h|19r||1
+Hotel Barrio Nuevo|h|2|8|Calle Céspedes Nº 3|41740|||||1
+Lb Lebrija|h|2|8|Avenida Juan Peña El Lebrijano Nº 10|41740|||||1
+Venta San Benito|h|1|5|Cr Las Cabezas, Km. 27|41740|||||1

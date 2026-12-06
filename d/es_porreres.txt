@@ -1,0 +1,18 @@
+@es_porreres|39.3|2.8|es|Porreres
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Sa Bassa Rotja|h||38|SON ORELL,PARC.45-POL.10, S/N. 07260 PORRERES, Mallorca|07260||1hw|1w5||5
+Es Riquers|h|4|21|Carretera CARRETERA LLUCMAJOR A PORRERES, KM 9.00, S/N. 07260 PORRERES, Mallorca|07260||1n4|1ig||5
+Son Mercadal|h||8|Camí de Son Pau|07260||1dg|1v1|o
+Finca Son Roig Agroturismo|h|4||camí de sa Torre|07260||1r3|237|o
+Sa Franquesa Nova|h|4|||||1w0|2lx|o
+10 Grados Más|ch||||||16y|1u4|mo
+Chalet (nom non renseigné)|ch||||||1uo|2kg|mo
+Es Lledoner|ch||||||1k4|1su|mo
+Finca Linda|ch||||||156|21f|mo
+Hôtel (nom non renseigné)|h|||Camí de s'Olivar|07260||1po|1kp|mo
+Hôtel (nom non renseigné)|h||||||1av|1os|mo
+Hôtel (nom non renseigné)|h||||||1u8|2os|mo
+S'Alqueria Blanca|ch||||||1mo|1xp|mo
+Son Bou nou|ch||||||1uy|28u|mo
+es Misser nou|ch||||||1jl|1s6|mo
+sa Posada|ap||||||1o8|1r1|mo

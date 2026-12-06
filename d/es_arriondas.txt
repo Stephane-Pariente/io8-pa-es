@@ -1,0 +1,5 @@
+@es_arriondas|43.2|-5.3|es|Arriondas
+El Búho de la Remolina|h||||||1ii|100|o
+Hotel El Quintanal|h||||||1jg|10u|o
+Hotel Posada del Valle Asturias|h|3|||33549||1ma|s8|o
+Casas de los Picos|ch||||||1lu|u8|mo

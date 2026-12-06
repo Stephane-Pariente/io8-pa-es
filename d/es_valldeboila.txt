@@ -1,0 +1,35 @@
+@es_valldeboila|42.4|0.7|es|Vall de Boí, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Manantial|h|4|119|Carrer Afores s/n|25528||18v|12w||3
+Boí-Taüll Resort|h|3|92|Disseminat l'Ermita-St. Quirze s/n|25528|||||3
+Hotel Taull|h|2|67|Urbanització Muntanya s/n|25528|||||3
+Caldes|h|3|65|Carrer Afores s/n|25528|||||3
+Fondevila|h|1|47|Carrer Únic s/n|25528|||||3
+Hotel Romànic|h|3|41|Carrer MAJOR s/n|25528||vw|17y||3
+Aparthotel Siente Boí Spa|ap|4|39|Carrer Parcel·la 19|25528||v9|186||3
+El Rantiner|h|2|28|Carrer Trestaüll 5|25528||ws|15r||3
+Pascual|h||21|Carrer Pont de Boí s/n|25528|||||3
+Noray|h||20|Passeig Sant Feliu 15|25527|||||3
+L' Aüt|h|1|19|Carrer Santa Eulàlia 7|25528|||||3
+Pey|h||19|Plaça Treio s/n|25528|||||3
+La Plaça|h||18|Plaça DE L'ESGLÉSIA 1|25528|||||3
+Pey 2|h|1|16|Plaça Treio 3|25528|||||3
+Ferrer d'Avall|h|1|14|Carrer Major 10|25527|||||3
+El Petit Muntanyó|h|4|11|Urbanització Pla de l'Ermita-Ed.Muntanyó 2|25528|||||3
+La Coma|h||10|Carrer Únic s/n|25528|||||3
+Sant Climent|h|1|10|Avinguda Les Feixes 8|25528|||||3
+El Bouquet|h||9|Disseminat L'Ermita-Ed.Cosmos s/n|25528|||||3
+Casa Peyro|h|1|8|Carrer La Plaça 7|25526|||||3
+El Residencial|h||8|Carrer Sant Quirze s/n|25528|||||3
+Pernalle|h||7|Cases Pernalle 16|25528||z1|z7||3
+El Xalet de Taüll|h||5|Carrer Como 5|25528|||||3
+Hostal Montiberri|h||5|Carrer Plano Minguero 5|25528|||||3
+La Bordeta|h||4|Avinguda Feixes 4|25528|||||3
+Alberg Taüll|h|||Carrer Feixanes 5-7|||xd|15e|o
+Caldas|h|3|||||19a|13j|o
+Pensió Fontdevila|mh||||||ya|116|o
+Snö Vall de Boí|h||||||vn|17r|o
+Alta Muntanya|ap|2|8|Carretera Durro 5|25527||||m|3
+Antic Forn|ap|2|3|Plaça Batllo 3|25528||xs|11g|m|3
+Apartamentos La Solana|ap|||Carrer Major|25528||w4|17i|mo
+Petit sauc Apartaments Turístics|ap|||Tossalet 3|||xi|14r|mo

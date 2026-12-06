@@ -1,0 +1,7 @@
+@es_bormujos|37.2|-6.2|es|Bormujos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Apartahotel Covadonga|h|3|135||||1ds|zu|o
+Vertice Aljarafe|h|4|132|Avenida Republica Argentina, Nº 1|41930||1ee|10m||1
+B&B HOTEL Sevilla Bormujos|h|2|99|CALLE El Aceitunillo Nº 52|41930||1e2|zp||1
+Apartamentos ATH Domocenter|h|3||Calle Chile 4|41930||1d4|y5|o
+Hotel Vereda Real|h||||||1kq|y8|o

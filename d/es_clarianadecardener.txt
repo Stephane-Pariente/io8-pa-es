@@ -1,0 +1,9 @@
+@es_clarianadecardener|41.8|1.4|es|Clariana de Cardener
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Puig|h|3|14|Carretera Manresa 76|25290||19v|1an||3
+Can Bajona|ah||||||1an|1fd|o
+Cel·les de Nostra Senyora|mh||||||w3|yj|o
+Cel·les de Sant Benet|mh||||||w6|ym|o
+Granja-escola Can Joval|mh||||||1cp|1a3|o
+Hotel Villaró del Bosc|h||||||vp|1cd|o
+Restaurant hotel El Pi|h||||||1bu|18r|o

@@ -1,0 +1,29 @@
+@es_muxia|42.9|-9.4|es|Muxía
+Parador Costa da Morte|h||63|Lugar de Lourido|15125||1fy|1bh|o
+Atlantico|h||15|Lago de Merexo 108|15125||1if|1pf|o
+Casa Castiñeira|h||9|Buiturón|15124||vx|1kr|o
+A de Loló|h||8|Rua Virxe da Barca 37|15124||1lg|1ep|o
+Pensión Rústica O Rincón Da Baiuca|h||6|Carretera Praia Espiñeirido|15124||1ik|1gy|o
+Albergue Arribada|ah||4|Calle José María del Río 30|15125||1ky|1ej|o
+Albergue Bela Muxía|ah||4|Rúa da Encarnación 30|15124||1lh|1en|o
+Albergue Muxía|ah||2|Rúa Enfesto 12|15124||1k4|1f4|o
+Albergue de Peregrinos de Muxía|mh||2|Rúa Enfesto 22|15125||1jz|1f9|o
+Albergue da Costa|ah||1||15124||1js|1e4|o
+A Casa da Reina|mh||||||xq|12d|o
+Albergue Muxía Mare|ah|||Rúa Castelao 14|15124||1k6|1ej|o
+As Camposas de Nemiña|mh|||Playa de Nemiña|15124||ve|11d|o
+Camiño da Barca|h||||||1li|1er|o
+Casa Isolina|mh||||||1ki|1f1|o
+Casa de Trillo|h|||Santa Mariña 1|15125||14f|1lr|o
+Hostal Habitat|ah||||||1ku|1em|o
+Hostal La Cruz|ah||||||1k1|1fo|o
+Hostal Playa de Lago|h|||Playa do Lago|15126||1ky|1tj|o
+Pedra d'Abalar|mh||||||1l6|1eo|o
+Pensión Rústica Alemana|mh||||||1l9|1eq|o
+Solpor do Coído|h||||||1kj|1et|o
+Apartamentos A Buginha|ap||||||1l8|1ep|mo
+Apartamentos Nemiña|ap|||Playa de Nemiña|15124||vb|10u|mo
+Apartamentos Vida Muxía|ap||||||1l0|1er|mo
+Casiña|ch||||||1ek|1bo|mo
+Playacruz|ap||||||1ka|1fi|mo
+Praia do Capitán|ch||||||1lh|1es|mo

@@ -1,0 +1,5 @@
+@es_labuerda|0|0|es|Labuerda
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Peña Montañesa|h|3|49|Ctra. Aínsa-bielsa, Km.2|22360|||||7
+Turmo|h|3|43|Carretera Bielsa, S/n|22360|||||7
+Carrera|pe||13|Plaza Mayor, 1|22360|||||7

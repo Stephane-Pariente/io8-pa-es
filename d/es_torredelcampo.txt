@@ -1,0 +1,4 @@
+@es_torredelcampo|0|0|es|Torredelcampo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Torrezaf|h|3|38|Cl San Bartolome 90|23640|||||1
+Hacienda Juncal|h|2|5|CARRETERA NACIONAL 321 Km 6590|23640|||||1

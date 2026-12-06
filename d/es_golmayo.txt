@@ -1,0 +1,9 @@
+@es_golmayo|41.6|-2.8|es|Golmayo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal El Ciervo|h||||||195|1c2|o
+Hostal Rural Los Canteros|mo||||||1a1|24x|o
+Hotel Valonsadero|h||||||1my|1wp|o
+La Cantina Del Tobero|h||||||1cs|1u9|o
+Lazaro|h|2||Camino CAMINO DEL ALTO, 4|42190|||||8
+Los Canteros|h|2||Carretera VALLADOLID 40|42196|||||8
+Casa rural La Majada|ch|||Calle Real 14|42190||1aa|25b|mo

@@ -1,0 +1,4 @@
+@es_villoldo|42.1|-4.7|es|Villoldo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Pantano|pe|||Carretera CTRA. PALENCIA-RIAÑO, KM. 29|34131|||||8
+Estrella Del Bajo Carrion|h|4||Ctra. Palencia-riaño, Km. 29,6|34129||14u|sl||8

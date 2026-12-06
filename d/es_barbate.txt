@@ -1,0 +1,71 @@
+@es_barbate|36.0|-6.2|es|Barbate
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pozo Del Duque|h|3|80|Crtra. Atlanterra, Km. 32|11393||113|2r7||1
+Gran Sol|h|3|65|Cl Dres. Sanchez Rodriguez S/n 0|11393|||||1
+Porfirio|h|3|53|Crtra. Atlanterra, 33|11393||10s|2ro||1
+Doña Lola Zahara|h|4|49|Plaza Thomson Nº 1|11160|||||1
+Complejo Sajorami Beach|h|2|43|Calle Pago De Zahora Nº 175|11159|||||1
+Porfirio Picota|h|3|28|Calle Picota Nº 3|11393|||||1
+Hacienda Montenmedio|h|4|27|Ctra. Nac. 340. Km. 42.5. Dehesa Montenmedio|11160|||||1
+Miramar|h|1|26|Cl Av. Trafalgar S/n.caños Meca 0|11159|||||1
+Alhambra|h|2|25|Cr Los Caños De Meca, P.k. 9,5 0|11159|||||1
+Capi (el)|h|2|25|CARRETERA CAÑOS DE MECA Km 10|11160|||||1
+Hostal los Pinos|h||25||||1jr|19q|o
+Pinos (los)|h|1|25|Cr Los Caños S/n(zahora) 0|11160|||||1
+Minigolf|h|2|24|Caños De Meca, S/n|11160|||||1
+Mar De Frente|h|2|23|AVENIDA TRAFALGAR Calif.Nº 3|11159||1er|1j6||1
+Mediterraneo|pe||23|Avda. Andalucia, Nº 7|11160|||||1
+Adiafa|h|3|19|Ruiz De Alda, Nº 1|11160||1g5|253||1
+Barbate|h|2|19|Av De La Mar Nº 13-15|11160||1ht|268||1
+Fortuna|h|2|19|Av Trafalgar, S/n (c De Meca) 0|11159||1f4|1hx||1
+Madreselva|h|1|19|Av Trafalgar(caños De Meca) 0|11160||1fo|1ft||1
+Trafalgar Adventure|h|1|19|Avenida Rio Barbate Nº 6|11160|||||1
+Hotel Nuro|h|1|18||||1hy|26h|o
+Sofia Playa|h|2|18|Cl Yerbabuena, 14 (zah.atunes)|11393||11y|2pq||1
+Colores De Zahara|h|2|17|C/ Ola Nº 12|11393||114|2qx||1
+Caños (los)|pe||16|Avda.trafalgar, 48|11159|||||1
+Doña Lola Marina|h|1|16|Cl Marina, S/n(zahara Atunes) 0|11393|||||1
+Hostal Las Acacias|h|1|16|Cr Caños De Meca Nº 264|11159|||||1
+Playa Del Carmen|h|2|16|Av Ruiz De Alda 46|11160||1gb|25q||1
+Palomar De La Breña (el)|h|2|15|Pago De La Porquera, 1|11160|||||1
+Almadraba (la)|h|2|14|Calle Maria Luisa Nº 15|11393|||||1
+Casa Grande|h|1|12|Paseo Del Pradillo Nº 57|11393|||||1
+Montemar|pe||12|Calle Peñon Nº 12|11393|||||1
+Palma (la)|pe||12|Cr.atlanterra, 60|11393|||||1
+Almadrabeta|h|1|11|Cl Maria Luisa, 5|11393||122|2qf||1
+Casa Arco Iris|h|1|11|Calle Hibisco Nº 18|11159|||||1
+Muralla (la)|h|2|10|Plaza De Las Flores Nº 1|11393|||||1
+Posada De Trafalgar (la)|pe||10|Carretera Faro De Trafalgar Nº 262|11160|||||1
+Trafalgar Barbate|h|1|10|Ramon Y Cajal, 26|11160|||||1
+Boutique Luz Del Sol|h|1|9|AVENIDA DEL MAR Nº 126 Plta/Piso BAJO|11160|||||1
+Guadalupe Hotel Boutique|h|1|9|Avenida Trafalgar Nº 56|11159|||||1
+Mero (el)|h|2|9|Cl Caños De Meca, S/n 0|11160|||||1
+Avenida Playa|h|2|8|Avda.hnos.doctores Sanchez Rodriguez, 12|11393||11v|2q1||1
+Casa Puerta El Refugio|h|1|8|Calle Rinconete Y Cortadillo Nº 14|11393|||||1
+Hostal Doña Lola Zahara Ii|h|1|8|Calle Cachón Nº 1|11393|||||1
+Breña (la)|h|2|7|Av.de Trafalgar, 4|11160|||||1
+Jadraza|pe|2|6|Sagasta Esquina Almadraba, S/n|11393||11y|2q9||1
+La Floristeria Zahora|pe||5|Carril La Aceitera, 260|11160|||||1
+Tarayuela (la)|h|1|5|JUAN RAMON JIMENEZ, Nº - Calif.Nº 4 Compl.Dom. TAMBIEN POR AVENIDA JUAN CARLOS I|11160|||||1
+Zahora Beach Room|h|1|5|Calle Pago Zahora Nº 204|11159|||||1
+La Escama|h|1|4|CALLE HERMANOS MIRALLES Nº 3 Portal DER|11160|||||1
+Ancla (el)|h|1|3|Av.trafalgar, 148|11160|||||1
+Castillejos (los)|pe||3|Cl Caños De Meca 10|11159|||||1
+Casa Rincon El Zahora|h||||||1j6|19s|o
+Casas Guemon|mh||||||1j7|1ae|o
+Doña Lola|h|4|||||124|2q5|o
+Hostal Luz del Sol|mh|1|||||1fx|24h|o
+Hotel - Restaurante La Breña|h||||||1eu|1j2|o
+Mini golf|ah||||||1gq|1cm|o
+Sajorami Beach|h||||||1iu|178|o
+casara|mh||||||1if|186|o
+Apartamentos CostaTrafalgar|ap||||||1jd|19v|mo
+Apartamentos Turísticos Gran Sol|ap||||||111|2ra|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||127|2pc|mo
+Bungalows Castillejos|ch||||||1et|1j0|mo
+Bungalows puravida|ch||||||1jh|19q|mo
+Casa Entre Armonias|ch||||||1e1|2az|mo
+Hacienda Sajorami|ap|||Playa de Zahora 171|||1ix|17b|mo
+JibaZahora|ap||||||1jc|18r|mo
+Residencial La Teja|ap|1||Carretera Vejer Los Caños Km11 Nº 11|11159||||m|1
+Villa Zajara|ch||||||1mi|20e|mo

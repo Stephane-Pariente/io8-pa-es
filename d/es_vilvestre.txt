@@ -1,0 +1,9 @@
+@es_vilvestre|40.9|-7.0|es|Vilvestre
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Municipal Joaquín Gorjón González|ah||4|Calle Escuelas 6|37258||1l3|25s|o
+C.T.R. La Judería de las Arribes|h|||Calle Grande 6|37258||1l2|24d|o
+Casa del Cura|h||||||210|2e1|o
+Centro de Turismo Rural La Buhardilla|h||||||1bz|2kk|o
+La Juderia De Las Arribes|h|3||Calle GRANDE 6|37258|||||8
+Posada Real Quinta de la Concepción|h||||||10u|1i1|o
+Casa de Eva|ch||||||1c0|2kn|mo

@@ -1,0 +1,3 @@
+@es_bentarique|0|0|es|Bentarique
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sol I Daria Alpujarra Hotel|h|1|8|Paseo De La Iglesia Nº 5|04569|||||1

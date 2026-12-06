@@ -1,0 +1,5 @@
+@es_ontinyent|0|0|es|Ontinyent
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Kazar|h|4|39|Avenida Dos De Mayo, 117|46870|||||4
+Monterrey|pe||17|Avenida Almansa, 23|46870|||||4
+Habitacions Casa Roberto|pe||10|Avenida Almansa, 3|46870|||||4

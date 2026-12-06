@@ -1,0 +1,3 @@
+@es_villareslos|0|0|es|Villares, Los
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Acg|h|2|14|PLG. LOS LLANOS, C/ ALAMEDA, PARC. 19 y 20|23160|||||1

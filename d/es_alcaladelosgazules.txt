@@ -1,0 +1,7 @@
+@es_alcaladelosgazules|36.3|-5.9|es|Alcala De Los Gazules
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pizarro|pe||15|Paseo De La Playa, 9|11180|||||1
+San Jorge|h|2|15|Paseo De La Playa, S/n|11180|||||1
+Palmosa (la)|h|3|12|Cr A-381, Km.51|11180||12d|1ex||1
+Hacienda Barriche|x||20|CARRETERA ALCALA - SAN JOSÉ DEL VALLE Km 3|11180||||m|1
+Aula De La Naturaleza El Picacho|x||10|Cr. A-375 Km. 13|11180||||m|1

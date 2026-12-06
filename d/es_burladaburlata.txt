@@ -1,0 +1,7 @@
+@es_burladaburlata|42.7|-1.8|es|Burlada / Burlata
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Burlada|h|2||La Fuente 2|31600||yx|1es||10
+Casa Jacinto|h|1||Mugazuri, parcela c-11 0|31600|||||10
+Hotel AH San Fermín Pamplona|h||||||10d|1e3|o
+Maitetxu|pe|1||Mayor 18 6º B|31600|||||10
+San Fermín Pamplona|ap|4||Villava 90|31600||||m|10

@@ -1,0 +1,9 @@
+@es_taranes|43.0|-5.4|es|Taranes
+Hotel Rural Llerau|h|3|3||33557||1j8|1fn|o
+Hotel rural El Quintanal|h||2||33557||1jz|1gt|o
+Apartamentos Rurales Casa Severa|h||||||1ba|1q3|o
+Los Belenos|h||||||1h3|1tf|o
+Casa Rural El Sebargu|ch|||Barrio la Llera|33557||1jh|1fo|mo
+Casa de aldea la Pongueta|ch||||33557||1jo|1g9|mo
+Hôtel (nom non renseigné)|h||||||1l8|1ky|mo
+Venta L'Aurora|ch||||||13u|1p6|mo

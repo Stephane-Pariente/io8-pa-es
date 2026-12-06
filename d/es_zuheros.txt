@@ -1,0 +1,7 @@
+@es_zuheros|37.4|-4.5|es|Zuheros
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hacienda Minerva|h|4|24|Crta. ZUHEROS-DOÑA MENCIA,Km 9,8|14870||13p|1a3||1
+Zuhayra|h|2|19|Mirador, Nº 10|14870||143|1fb||1
+Hotel Doña Mencía|h|3|18||||153|154|o
+Albergue Municipal|ah||||||186|1q4|o
+Los Castillarejos Apartamentos Rurales|h||||||18u|1i4|o

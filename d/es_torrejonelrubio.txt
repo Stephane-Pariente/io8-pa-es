@@ -1,0 +1,6 @@
+@es_torrejonelrubio|39.6|-6.2|es|Torrejón el Rubio
+Albergue "La Dehesa"|h|||Gabriel y Galán 17|10694||1b5|1f9|o
+Hospedería Monfragüe|mh|4||Carretera de Plasencia a Zorita|10694||1e6|1f1|o
+Hotel Carvajal|h|||Paseo Pizarro 54|10694||1ap|1gi|o
+Palacio Viejo de las Corchuelas|h||||||1nd|1id|o
+Casa Rural La Cañada|ch|||Calle Cordel 2|||1an|1gc|mo

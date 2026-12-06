@@ -1,0 +1,43 @@
+@es_puebladesanabria|28.5|-18.1|es|Puebla de Sanabria
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Tierra De Lobos|h|3|9|Calle Padre Vicente Salgado 24|49300||2wky|2gj4|o
+Treixas|h|4|8|Calle de San Bernardo 11|||2wl0|2ggx|o
+Albergue Casa Luz|ah||||||2wl3|2gi8|o
+Albergue de Peregrinos de Asturianos|ah||||||2wkz|2hm4|o
+Carlos V|h|2||Avenida Braganza 6|49300|||||8
+Casa Las Penas del Corredor|h||||||2wev|2hpd|o
+Casa Rural Villas|h||||||2wli|2gia|o
+Casa rural azul Sanabria|mh||||||2wer|2hoy|o
+Hotel Rural La Guaja|h|3||Calle de la Rúa 20|||2wl2|2gh3|o
+Hotel Rural Villa Dos Infantas|ah|||Avenida del Padre Vicente Salgado 4|||2wl6|2gi3|o
+J-enrimary|h|3||Carretera NACIONAL 525 Km 83|49300||2wm2|2gm6||8
+La Casuca Sanabresa|h|1||Calle Padre Vicente Salgado 19|49300|||||8
+La Guaja|h|3||Calle Rúa 20|49300|||||8
+La Hoja De Roble|h|3||Calle Costanilla 13|49300||2wko|2gh4||8
+La Majada|h|2||Calle LA MAJADA, 13|49390||t6|1iq||8
+La Posada de Las Misas|h||||||2wl5|2gh2|o
+La Posada de la Puebla de Sanabria|h||||||2wl4|2ggz|o
+La Trucha|h|1||Calle Padre Vicente Salgado 23 1 1|49300|||||8
+Las Treixas|h|4||Calle San Bernardo 11|49300|||||8
+Los Perales|h|2||Avenida Galicia 22|49300|||||8
+Luz De Prada|h|1||Calle Matadero 6 1º|49300|||||8
+Parador De Turismo De Puebla De Sanabria|h|4||Avenida Lago 18|49300|||||8
+Parador Nacional de Puebla de Sanabria|h|||Avenida del Lago de Sanabria 18|||2wlm|2gil|o
+Posada Real La Cartería|h|||Calle de la Rúa 16|||2wl0|2gh4|o
+Posada Real La Pascasia|h|||Calle de Costanilla 11|||2wkp|2gh5|o
+Raices|h|2||Plaza ARRABAL 8 2º|49300|||||8
+San Francisco|h|2||Calle VENTA LA GALVANA 6|49300|||||8
+Tribal|h|1||Calle Matadero 3|49300||2wki|2gh1||8
+Victoria|h|1||Calle Las Ánimas 20|49300|||||8
+Villa Dos Infantas|h|2||Calle Padre Vicente Salgado 4|49300|||||8
+Atlantic Sunset|ch||||||sv|1j8|mo
+Casa A Devesa de Sanabria|ch||||||2wm6|2h4n|mo
+Casa Moja|ch||||||tm|1h2|mo
+Casa Málaga by Huskalia|ch||||||tm|1h7|mo
+Casa rural Elena|ch||||||2voq|2hky|mo
+Chalet (nom non renseigné)|ch||||||2wjn|2gi4|mo
+Chalet (nom non renseigné)|ch||||||2vp5|2hkw|mo
+El Mirador de las Candelas|ch||||||2vp5|2hkw|mo
+Hôtel (nom non renseigné)|h||||||2wlh|2giv|mo
+Las Norias Apartamentos & Grill|ap||||||t6|1hl|mo
+Villa Veni|ch||||||ty|1h9|mo

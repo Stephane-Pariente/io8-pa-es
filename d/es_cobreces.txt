@@ -1,0 +1,9 @@
+@es_cobreces|43.2|-4.4|es|Cóbreces
+Albergue El Pino|ah||||||1f9|1j0|o
+Albergue de Cóbreces|ah|||Barrio Antoñan 95|39320||1fk|1ga|o
+Albergue de Peregrinos|ah||||||1fw|1fz|o
+Hotel Sanmar|h||||||1hv|1e4|o
+Pensión Bella Vista|mh||||||1ha|1ez|o
+Viejo Lucas|ah|||Barrio El Pino 43|39320||1en|1h8|o
+Apartamentos El Cruce de Moratón|ap|3|||||1g4|1g4|mo
+Viviendas Rurales Las Fontanías|ch||||||1fe|1eq|mo

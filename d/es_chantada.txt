@@ -1,0 +1,8 @@
+@es_chantada|42.4|-8.1|es|Chantada
+Hostal Parrillada Carpinteiras|ah||3||||1wm|17o|o
+Dpaso Urban Hostel|ah||2|Rúa do Gorgullón 16|||1ml|2je|o
+Albergue Mosteiro de Oseira|ah||||32136||12k|151|o
+Gamallo|h||||||1mp|2in|o
+Hotel Mogay|h||||||1lz|2jq|o
+Hotel Río Búbal|h||||||127|26u|o
+Hotel Vilaseco|h|||Carretera Penasillás|27512||1ql|23w|o

@@ -1,0 +1,4 @@
+@es_santferrandesesroques|38.6|1.3|es|Sant Ferran de Ses Roques
+Hostal Illes Pitiüses|h|||Avinguda de Joan Castelló Guasch 48|07871||tg|17p|o
+Hostal Pepe|h|||Carrer Major 68|||ts|17y|o
+Villa Etosoto|h||||||tv|17p|o

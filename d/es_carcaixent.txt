@@ -1,0 +1,4 @@
+@es_carcaixent|0|0|es|Carcaixent
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+La Galiana Golf Resort|h|4|48|Carretera Alzira-tavernes De Valldigna Cv-50 Km 11, S/n|46792|||||4
+City Express San Fernando Carcaixent|h|3|39|Carretera Carcaixent-alzira, 2|46740|||||4

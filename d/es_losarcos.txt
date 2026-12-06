@@ -1,0 +1,13 @@
+@es_losarcos|42.4|-2.3|es|Los Arcos
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Hostal Ezequiel|h||14|Calle la Serna 14|31210||1ad|ua|o
+Albergue Isaac Santiago|ah||9|Calle San Lázaro|31210||1az|td|o
+Albergue Casa Alberdi|ah||5|Calle el Hortal 3|31210||1av|ta|o
+Albergue la Fuente - Casa Austria|ah||5|Travesía del Estanco 5|31210||1bi|tr|o
+Albergue Casa de la Abuela|ah|||Plaza de la Fruta 8|31210||1b2|u1|o
+Los Arcos|pe|2||La Carrera 8 A|31210|||||10
+Mavi|pe|2||Del Medio 7|31210||1b3|tu||10
+Ostadar|pe|1||San Lázaro 9|31210|||||10
+Pension Maui|ah||||||1b3|tt|o
+Suetxe|h|||Karramendabia 0|31210|||||10
+Villa de Los Arcos|h|3||Na-129, Km 14, 6 0|31210|||||10

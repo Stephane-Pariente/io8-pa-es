@@ -1,0 +1,4 @@
+@es_laempedrolacalpealicante|38.5|-0.1|es|La Empedrola - Calpe-Alicante
+B&B Casa Pedramala|mh||||||1fc|1ck|o
+Colina Home Resort|h||||||1a7|146|o
+Villa El Contento|ch|||F11|03710||1c6|17a|mo

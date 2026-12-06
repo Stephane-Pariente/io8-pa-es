@@ -1,0 +1,6 @@
+@es_arbancon|40.8|-3.3|es|Arbancón
+Apartamentos Rurales Fuente Vieja|ap|||C/ Arroyo Salcedo|19237||19y|1ff|mo
+Apartamentos Rurales Señora Clara|ap|||Plaza Señor Marcelo Arbancón|||19u|1fk|mo
+Casa Rural La Tahona|ch|||Calle de la Soledad 13|19237||19i|1f8|mo
+Casa Rural Las Albertas|ch|||Plaza Mayor de los Cuatro Caños|19237||19l|1f3|mo
+El Balcón de Arbancón|ch|||Calle Don José Inglés 2|19237||19q|1fp|mo

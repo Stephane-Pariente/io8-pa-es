@@ -1,0 +1,12 @@
+@es_oia|41.8|-9.0|es|Oia
+Costa verde|h||22||||1ts|x1|o
+Alojamiento Camino Portugués|ah||5||||1si|wr|o
+Albergue Turístico Aguncheiro|ah||4||||1xz|vm|o
+Albergue da Estrela|ah||2|Estrada Vella|||1sz|wv|o
+A De Bego|mh|||Camiño de Lourido 29|36309||1xn|xa|o
+Hotel A Raíña|h||||||1l0|xz|o
+Hotel Glasgow|h||||||1se|wj|o
+Hotel O Peñasco|h||||||221|tw|o
+Budiño de Serraseca|ch||||||1ul|103|mo
+Casa Carlota|ap|||Calle Chavella 22|||1j6|zc|mo
+Dany&Suley|ch|||Claudio Rodal Fandiño 1B|36794||1kb|z4|mo

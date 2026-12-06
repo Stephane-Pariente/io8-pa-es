@@ -1,0 +1,9 @@
+@es_betanzos|43.1|-8.4|es|Betanzos
+Casa da Pescadería - Albergue de Peregrinos do Camiño|ah||3|Rúa Ferreiros 2|15300||1eh|1g9|o
+Albergue Río Mandeo|ah||||||1d7|1hg|o
+Albergue Sta María del Azogue|mh||||||1ek|1gj|o
+Hostal Pórtico|mh||||||1e6|1gl|o
+Hotel Garelos|h|||Praza Alfonso IX 8|15300||1ds|1g6|o
+Hotel Villa de Betanzos|h||||||1cw|1ha|o
+Mirador de la muralla|mh||||||1ef|1gr|o
+Casita a Pena|ap||||||1fl|1m3|mo

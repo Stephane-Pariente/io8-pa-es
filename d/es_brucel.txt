@@ -1,0 +1,5 @@
+@es_brucel|0|0|es|Bruc, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Bruc|h|3|67|Carretera A2 KM 570|08294|||||3
+Can Farrés|h|3|12|Disseminat Can Farrés sn|08294|||||3
+El Celler De La Guardia|h||7|Carrer SANT PAU DE LA GUARDIA S/N|08294|||||3

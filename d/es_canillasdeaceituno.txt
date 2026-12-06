@@ -1,0 +1,3 @@
+@es_canillasdeaceituno|36.7|-4.2|es|Canillas de Aceituno
+La Vieja Botica|mh||4|Calle del Convento 7|29716||1c7|wu|o
+Casa de la Abuela|mh||||||1c0|wg|o

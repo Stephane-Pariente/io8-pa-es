@@ -1,0 +1,6 @@
+@es_olveiroa|42.8|-9.2|es|Olveiroa
+Casa Loncho - Pensión Rústica|mh||9||15151||1ad|18p|o
+Casa Loncho - Albergue Hórreo|ah||5|Olveiroa|15151||1ac|18p|o
+Albergue de Peregrinos de Santiago de Olveiroa|ah||4|Parroquia de Olveiroa|15151||1ai|18l|o
+Pensión As Pías|h|3|4||15151||1a8|18d|o
+Albergue O Peregrino|ah||||||19t|1ax|o

@@ -1,0 +1,5 @@
+@es_cardedeu|0|0|es|Cardedeu
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Xurin|h|3|30|Avinguda Rei en Jaume 4|08440|||||3
+Galícia|h||19|Carrer Riera 27|08440|||||3
+El Molí de Cardedeu|h|3|5|Carretera de Cànoves 106|08440|||||3

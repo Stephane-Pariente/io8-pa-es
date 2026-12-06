@@ -1,0 +1,6 @@
+@es_muskiz|43.2|-3.3|es|Muskiz
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Albergue Municipal de Cotorrio|ah||2||||uq|1j5|o
+Las Palmeras|h|1||Avenida Fuente Vieja 9|48550|||||11
+Muskiz|h|1||El Haya Auzoa 16|48550||134|14l||11
+Palacio Muñatones|h|1||San Julián Auzoa, 16|48550||10z|1g4||11

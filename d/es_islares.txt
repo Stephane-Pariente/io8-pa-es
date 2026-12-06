@@ -1,0 +1,3 @@
+@es_islares|43.3|-3.5|es|Islares
+Hotel Arenillas|h||||||sq|1hp|o
+Islares Hostel|ah|||Islares 23E|39798||td|1jv|o

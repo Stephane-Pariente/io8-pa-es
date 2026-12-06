@@ -1,0 +1,6 @@
+@es_cerollerala|40.7|-0.3|es|Cerollera (la)
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Villa De Cerollera|h||6|Plaza Constitucion, 6|44651||12s|1w0||7
+El Pajar de Serred|mh||||||1kl|1gd|o
+Casa Pallarés|ap|||Calle Oriente 12|||1sl|1ne|mo
+Lo Regolfo|ap|||Calle Norte 7|||1sv|1n6|mo

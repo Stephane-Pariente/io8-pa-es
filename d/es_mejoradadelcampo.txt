@@ -1,0 +1,7 @@
+@es_mejoradadelcampo|37.7|-4.9|es|Mejorada del Campo
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Boston|h|1|39|AVDA de la Constitución 29|28840||1f6|xa|o
+Boston Ii|pe|||CALLE de la Libertad 14|28840|||||9
+El Arco|h|||CALLE del Arco 1|28840|||||9
+Aoartamentos Cruz Conde 5|ap||||||1fi|x9|mo
+Emisa|x|||PASEO del Arenero 1|28840||||m|9

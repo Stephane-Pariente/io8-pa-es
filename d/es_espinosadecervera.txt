@@ -1,0 +1,6 @@
+@es_espinosadecervera|41.7|-3.7|es|Espinosa de Cervera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural los Antiguos Pajares|mh||||||1kr|1b7|o
+La Parada Del Cid|h|4||Calle San Ginés S/N|09610||1iz|1rq||8
+Casa rural Casa del Cura / Río Esgueva|ch||4|Calle de la Solana 23|||1id|1s3|mo
+Casa rural la Calandria|ch||||||1l9|1c2|mo

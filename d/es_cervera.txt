@@ -1,0 +1,12 @@
+@es_cervera|38.6|1.1|es|Cervera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Bonavista|h|3|20|Avinguda Catalunya 14|25200||npi|1ce||3
+Bona Teca|h||10|Avinguda Mil·lenari 49|25200|||||3
+La Savina|h||10|Carrer Horts 2|25200||10f|2g1||3
+Universitat|h||9|Plaça de la Universitat 15|25200||noz|1c6||3
+Calagneta Hotel Boutique|h|2|2|Travessera C. Nou 1|25200|||||3
+Hostal Nobadis|h|3||Avinguda del Mil·lenari de Catalunya 49|25200||npd|19q|o
+Hotel Restaurant Bayona|h||||||na2|2bb|o
+Residencia Sagrada Familia|ah||||||nny|1bm|o
+Ca's Carabiners|ap||||||10o|2gp|mo
+Cal Gomà|ap||||||nu0|1uj|mo

@@ -1,0 +1,28 @@
+@es_calafell|41.0|1.4|es|Calafell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+4r Miramar Calafell|h|3|215|Rambla COSTA DAURADA 1|43820||1g7|1df||3
+Hotel Canada Palace|h|4|160|Avinguda MOSSEN JAUME SOLER 44|43820||1gj|1d2||3
+Salomé|h|1|45|Carrer Monturiol 19|43820||1gb|1c1||3
+Hotel Akquaaa|h|4|40|Avinguda Sant Joan de Déu 119|43820|||||3
+Victòria|h|3|32|Carretera Barcelona 96-98|43882||1hm|1l4||3
+Hostal el Castell|h|1|20|Carrer Baix Penedès 24|43820||1k9|1ad||3
+Sant Jordi|h|1|19|Carrer Xúquer 24|43882||1ho|1m0||3
+Allotjament Antiga|h|3|16|Plaça Catalunya 29|43820|||||3
+Lleida|h|1|5|Carretera C-31 Barcelona 68|43882||1he|1kd||3
+Antiga|h|3||Carrer de l'Església 29|43820||1jp|1av|o
+Apartments Segur Kandy 1|mh|||Carrer d'Itàlia 16|43882||1hu|1j3|o
+Casa Anglada|mh|||Avinguda de França 61|43820||1il|1ii|o
+Casa de colònies Artur Martorell|ah|||Carrer de Torredembarra 23-29|43820||1j8|19x|o
+Cunit Suites Spa Hotel|h||||||1j5|1tr|o
+Dorada Apartment|mh|||Avinguda de França 2|43882||1ht|1il|o
+Edifici França|mh|||Avinguda de França 12-14|43882||1hm|1io|o
+Hotel Boutique Akquaaa|h|4||Carrer de l'Estany 1|43820||1g7|1e0|o
+Lola's Beach House|mh|||Avinguda de França 20|43882||1hr|1il|o
+Solimar|ap|3|211|Carrer Vilamar 79|43820||1ga|1cb|m|3
+Apartaments Miravent|ap||18|Carrer de Mallorca 41|43820||1gb|1bc|mo
+Apartamentos Costa d'Or|ap|3||Carrer de Vilamar 101|43820||1gd|1d4|mo
+Apartaments Calafell 66|ap|||Carrer de Monturiol 2|43820||1g1|1cb|mo
+Apartaments Costamar|ap|||Carrer de Vilamar 94|43820||1ga|1dn|mo
+Apartaments Escor 3000|ap|||Carrer del Po 9-11|43882||1hb|1np|mo
+Calafell Home Apartments|ap|||Carrer de Vilamar 73-75|43820||1g8|1c8|mo
+Mandala Apartments|ap|||Carrer de Vilamar 33|43820||1g6|1bj|mo

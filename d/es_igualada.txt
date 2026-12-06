@@ -1,0 +1,9 @@
+@es_igualada|41.4|1.5|es|Igualada
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ciutat d'Igualada|h|4|67|Passeig Verdaguer 167|08700|||||3
+Canaletes|h|3|54|Avinguda Mestre Muntaner 60|08700||1fz|xm||3
+América|h|3|49|Avinguda Mestre Muntaner 44|08700|||||3
+Somiatruites|h|4|7|Baixada SANT NICOLAU 12|08700|||||3
+Cal Roure|h|2|4|Plaça de l' Ajuntament 11|08700|||||3
+Refugi del Pelegrins|ah||2||||1es|ub|o
+Cal Maco Alberg i centre de visitants|ah|||Plaça de la Creu 18|08700||1dk|w0|o

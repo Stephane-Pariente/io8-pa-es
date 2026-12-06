@@ -1,0 +1,6 @@
+@es_orozko|42.9|-3.0|es|Orozko
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Casa Rural Etxegorri|mh||6|Urigoiti auzoa 10|48410||1g7|17a|o
+Artiñano Etxea|pe|||Beraza Auzoa, 4|48410|||||11
+Osabarena|h|2||Murueta Auzoa, 14|48410|||||11
+Patxikoren Etxea|mh||||||1gc|170|o

@@ -1,0 +1,7 @@
+@es_benaocaz|36.5|-5.6|es|Benaocaz
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Refugio Hotel-Restaurante|mh|||Plaza San Antón 5|11612||1ke|1dc|o
+Hotel Los Chozos|h|2|||||1ll|1c0|o
+Higueron De Tavizna (el)|x||12|Cr.el Bosque-ubrique, S/n|11612||||m|1
+Albergue Las Moreras|x||7|CAMINO La grande Nº s/n|11612||1iu|1ee|m|1
+Chozos (los)|ap|2||CALLE SENDERO OJP DEL MORO Calif.Nº S/N|11612||||m|1

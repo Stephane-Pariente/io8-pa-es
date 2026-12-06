@@ -1,0 +1,9 @@
+@es_arrasatemondragon|42.9|-2.7|es|Arrasate / Mondragón
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Arrasate|h|2||Biteri, 1|20500|||||11
+Arrasate Hotela|h||||||1a4|1mq|o
+Mondragon Hotela|h|3|||||19o|1mv|o
+Santa Ana|h|3||Uribarri, 37|20500|||||11
+Santa Ana Hotela|h|3|||||1a9|1j5|o
+Urizar|pe|||Ferrerias, 15|20500||1a6|1m8||11
+Uxarte|pe|||Udala Auzoa, 12|20500|||||11

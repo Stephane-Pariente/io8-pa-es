@@ -1,0 +1,4 @@
+@es_bustarviejo|0|0|es|Bustarviejo
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Mirasierra|h|||CALLE de San Sebastián 5|28720|||||9
+Posada De Bustarviejo|pe|||CTRA de Miraflores 40|28720|||||9

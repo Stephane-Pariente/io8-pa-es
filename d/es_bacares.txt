@@ -1,0 +1,3 @@
+@es_bacares|0|0|es|Bacares
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Fuentes|h|1|24|Carretera De Velefique, 1|04889|||||1

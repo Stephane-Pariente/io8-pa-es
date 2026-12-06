@@ -1,0 +1,8 @@
+@es_santjustdesvern|41.2|1.9|es|Sant Just Desvern
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Novotel Barcelona Sant Joan Despi|h|4|161|Carrer de TV3 2|||1cn|1bv|o
+Hesperia Sant Just|h|4|150|Carrer Frederic Mompou 1|08960||1co|1ce||3
+HLG Citypark Sant Just|h|4|120|Avinguda Riera 2|08960|||||3
+Sercotel Porta Barcelona|h|3|99|Avinguda DE LA GENERALITAT DE CATALUNYA 2-6|08960||1d8|1dq||3
+Auberge de jeunesse (nom non renseigné)|ah||||||1ds|1f7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c0|1ee|mo

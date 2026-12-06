@@ -1,0 +1,6 @@
+@es_encinedo|0|0|es|Encinedo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Abuelo|pe|||Avenida AVDA. CONSTITUCIÓN, S/N.|24475|||||8
+Forna|h|3||Calle LA ERMITA 3|24746|||||8
+Sabugo|pe|||General, S/n.|24743|||||8
+Virgen De Viforcos|h|1||El Campo, S/n|24743|||||8

@@ -1,0 +1,4 @@
+@es_campaspero|0|0|es|Campaspero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Páramo|h|2||Plaza Santo Domingo, 2|47310|||||8
+Pepe|pe|||Plaza PLAZA MAYOR, 13|47310|||||8

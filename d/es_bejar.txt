@@ -1,0 +1,21 @@
+@es_bejar|40.2|-9.3|es|Béjar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Juvenil Llano Alto|ah||||||1cq|rau|o
+Albergue de Peña Negra|ah||||||1c8|rad|o
+Argentino|h|2||Travesía RECREO, S/N|37700||lo8|1f4||8
+Blazquez Sanchez C.b.|h|2||Travesía SANTA ANA 6|37700|||||8
+Casa Beletri|h|3||Carretera DE LA ESTACIÓN 33 BJº|37700|||||8
+Casa Curiña|h||||||lod|1fo|o
+Centro de Acollida de Peregrinos de Berdoias|ah||||||m1c|1nl|o
+Colon|h|3||Colon, 46|37700|||||8
+Don Sancho|pe|||Calle GIBRALEON,1|37700|||||8
+Hostal Blázquez Sánchez|h||||||1fc|r9l|o
+Hostal Extremeño|h|1||Calle MANSILLA 27|37700|||||8
+Hostal Gibraleón|h|1||Calle GIBRALEON 2|37700|||||8
+Hostal Restaurante Riofrío|mo||||||1h0|rgh|o
+La Carboneria|h|2||Calle VICTOR GORZO 1|37700|||||8
+La Otra Casa|h|2||Travesía ZUÑIGA RODRIGUEZ, 15|37700|||||8
+Los Duques|h|2||Carretera Del Castañar, 8|37700||1dx|r9y||8
+Riofrio|h|1||Carretera ALAMEDA DE RIOFRIO, 19|37700|||||8
+Hôtel (nom non renseigné)|h||||||1fd|rc8|mo
+Portales de Pizarro|ap|||Calle Mayor de Pardinas 44|||1g3|r86|mo

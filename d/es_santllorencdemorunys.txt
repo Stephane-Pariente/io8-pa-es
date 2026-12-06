@@ -1,0 +1,20 @@
+@es_santllorencdemorunys|40.2|-0.3|es|Sant Llorenç de Morunys
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Piteus|h|1|25|Carretera Berga 11|25282||ey2|ela||3
+Hotel Lord|h|1|20|Carretera DE LA COMA 12|25282|||||3
+Alberg Torre del Baró|ah||9||||f0w|emc|o
+La Catalana|h||8|Plaça Doctor Ferran 1|25282||1a6|18w||3
+Alberg Rectoria de la Selva|ah||||||eii|f0v|o
+Apartamentos Fuentes En Segures|h||||||1a6|195|o
+Casa rural Culla Carrer Pla|ah||||||12i|115|o
+L'Era d'en Bella|mh||||||eyp|el6|o
+La Torre Del Forn I|ah||||||125|118|o
+Appartement touristique (nom non renseigné)|ap||||||eyn|el7|mo
+Ca la Pagesa|ap|||Carrer de la Mercè 3-5|||ey9|ele|mo
+Cal Pepito dels Hiverns|ch||||||eww|eln|mo
+Casa Rural de l'Escola del Pla del Sabater|ch||||||vj|19k|mo
+Chalet (nom non renseigné)|ch||||||exq|ejw|mo
+Chalet (nom non renseigné)|ch||||||ey6|eiy|mo
+El Pelleric|ch||||||129|119|mo
+Hôtel (nom non renseigné)|h||||||exc|elz|mo
+La Conquesta de Culla|ch||||||129|11i|mo

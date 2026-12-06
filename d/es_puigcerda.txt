@@ -1,0 +1,21 @@
+@es_puigcerda|42.3|-2.1|es|Puigcerdà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Prado|h|3|54|Carretera Llívia 1|17520|||||3
+Puigcerdà Park|h|3|54|Carretera Barcelona s/n|17520|||||3
+Hotel del Prado|h|3|53|N-154 Carretera de Puigcerdà a Llívia 1|17520||114|v5f|o
+Puigcerdà|h|2|39|Avinguda Catalunya 42|17520||zq|v2g||3
+Villa Paulita|h|4|38|Avinguda Pons y Gasch 15|17520||11l|v2k||3
+Parada Puigcerdà|h|3|27|Plaça de l'Estació s/n|17520||zz|v1z||3
+Terminus|h|2|24|Plaça Estació 1|17520||7uu|y7||3
+Hotel Del Lago|h|4|21|Carrer DOCTOR PIGUILLEM 7|17520||11h|v2a||3
+Hostal Ars|h||20|Carrer d' Espanya 5|17520|||||3
+Cerdanya|h||17|Carrer Ramon Cosp 7|17520|||||3
+Rita Belvedere|h||17|Carrer Carmelites 6-8|17520||10m|v3e||3
+Estació|h||15|Plaça de l' Estació 2|17520|||||3
+Martínez|h|1|14|Carretera Llívia 8|17520||119|v5s||3
+Cim|h|1|13|Travessia Cabrinetty 4|17520|||||3
+Fonda Prat Hostal|h||8|Avinguda de la Cerdanya 3|17520||zu|v2k||3
+Campus Cerdanya|h||||||12p|v4f|o
+Hotel Park|h||||||y9|v1l|o
+Cal Marrufès|ch||||||x1|v8e|mo
+La torreta del Llac|ap||||||11r|v28|mo

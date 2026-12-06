@@ -1,0 +1,8 @@
+@es_cabanasdepolendos|40.9|-4.3|es|Cabañas de Polendos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural El Barrero|mh||||||19u|1hb|o
+Casa Rural La Cabaña De Polendos|mh||||||1ar|1h4|o
+Casa Rural Nido de El Tuerto de Pirón|mh||||||1ac|1gx|o
+La Cabaña de Julia|mh||||||19u|1hd|o
+La Cabaña de Uge|mh||||||19t|1h8|o
+Quintanar|h|2||Finca QUINTANAR s/n|40392|||||8

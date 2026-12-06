@@ -1,0 +1,8 @@
+@es_zestoa|43.1|-2.4|es|Zestoa
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Agiña|mh|||71|20740||10g|1ak|o
+Hotel Balneario Cestona|h||||||10v|13j|o
+Ibis Styles|h|||Arroako industrialdea 939 01|20749||1b2|zt|o
+Ibis Styles Zumaia Zestoa|h|3||Arroako industrialdea, 1|20749|||||11
+Zelaikoa|mh|||Areitzagabidea 16|20749||1a0|yc|o
+Ondarbaso|ap|||Etorra bidea 11|||xv|wv|mo

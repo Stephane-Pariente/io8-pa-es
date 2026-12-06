@@ -1,0 +1,15 @@
+@es_trescantos|40.4|-3.9|es|Tres Cantos
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue de Peregrinos Tres Cantos|ah||||||1jd|1g5|o
+ByB HOTEL Madrid Tres Cantos|h|3||CALLE de Santiago Ramón y Cajal 21|28760|||||9
+Calido Tres Cantos|h|1||RONDA de la Luna 1|28760|||||9
+Content Living|h|1||AVDA de España 4|28760|||||9
+Eurostars Madrid Foro|h|4||RONDA de Europa 1|28760||1is|1f1||9
+Exe Tres Cantos|h|4||PLAZA de la Estación 2|28760||1je|1f8||9
+Gran Hostal El Chiscón|h|3||Calle de los Frailes 91|28770||21m|zv|o
+Jardin Tres Cantos|h|3||AVDA de los Encuartes 17|28760||1k1|1fo||9
+Ramada|h|3|||||1k5|1ez|o
+Ramada By Wyndham Madrid Tres Cantos|h|3||RONDA de Poniente 16|28760|||||9
+Tres Cantos|h|2||AVDA de Viñuelas 39|28760||1io|1j5||9
+UrbanA+++Hotel|h|2||SECT Músicos 37|28760||1lj|1f1||9
+Hôtel (nom non renseigné)|h||||||21j|zx|mo

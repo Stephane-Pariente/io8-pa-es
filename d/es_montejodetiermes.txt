@@ -1,0 +1,7 @@
+@es_montejodetiermes|41.2|-3.3|es|Montejo de Tiermes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Termes|h|3|12|Carretera TIERMES - YACIMIENTO ARQUEOLOGICO DE TIERMES|42344||11z|14u|o
+Albergue|ah||||||v1|2gv|o
+De La Abuela|h|3||Calle CAMINO DE TORRESUSO 41|42341|||||8
+Hostal La Muralla|mh|||Calle La Fuente 46|||v8|2gn|o
+La Ribera De Noviales|h|3||Calle DE LA IGLESIA 23|42341|||||8

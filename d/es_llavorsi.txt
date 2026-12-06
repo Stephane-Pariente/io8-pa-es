@@ -1,0 +1,11 @@
+@es_llavorsi|42.3|1.0|es|Llavorsí
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Riberies|h|4|34|Camí de Riberies s/n|25595||1ig|1o5||3
+Del Rey|h|2|21|Avinguda Pallaresa 10|25595|||||3
+Lamoga|h|2|20|Avinguda Pallaresa 4|25595||1ia|1ms||3
+la Noguera|h||15|Carretera Vall d'Aran s/n|25595|||||3
+Alberg refugi Arestui|ah|||C/Únic|25595||1lq|1ad|o
+De Rei|h||||||1i8|1mo|o
+Fonda Nadalet|h||||||1nr|1vv|o
+Hotel Castellarnau|h||||||1xb|17l|o
+Cal Domenec|ap||||||1ko|23f|mo

@@ -1,0 +1,8 @@
+@es_almenaradetormes|41.5|-1.0|es|Almenara de Tormes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Apartamentos Casona de los Sitios|h||||||161|ze|o
+Apartamentos Palacio de los Sitios|h||||||161|zh|o
+Apartamentos Zaragoza|h||||||161|yz|o
+El Descanso|h|1||C/ Los Cercados, 1|37115||16f|yc||8
+Ibis Styles Zaragoza Centro|h|||Calle del Coso 123|||162|yv|o
+M Suites Mudéjar|ap||||||16l|yh|mo

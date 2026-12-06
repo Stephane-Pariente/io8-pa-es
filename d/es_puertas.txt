@@ -1,0 +1,4 @@
+@es_puertas|43.2|-5.0|es|Puertas
+Casa Luisa|mh||5||||zz|xp|o
+Casa Dolores|mh||3||||zy|xo|o
+Astucasa I|ap||||||zs|xn|mo

@@ -1,0 +1,4 @@
+@es_meloneras|27.6|-15.8|es|Meloneras
+Bahia Meloneras|h||||||144|1h9|o
+Caybeach Meloneras|h|||Calle Mar Báltico|35100||14a|1hk|o
+Lopesan Villa del Conde|h|5||Calle Mar Mediterráneo 7|35100||13e|1hs|o

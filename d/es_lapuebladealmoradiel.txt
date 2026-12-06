@@ -1,0 +1,5 @@
+@es_lapuebladealmoradiel|39.5|-3.3|es|La Puebla de Almoradiel
+Alberge de San Isidro|ah||||||1cm|20v|o
+Albuerge Rural Villamayor|ah||||||1ps|2ww|o
+La Vega del Zurrón|mh|||Calle Veracruz|45480||t3|19j|o
+Hôtel (nom non renseigné)|h||||||1y6|12y|mo

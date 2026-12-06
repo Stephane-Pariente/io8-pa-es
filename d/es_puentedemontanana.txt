@@ -1,0 +1,5 @@
+@es_puentedemontanana|42.0|0.5|es|Puente De Montañana
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Condes De Ribagorza|h||20|Carretera, S/n|22584||15t|1hq||7
+Isidro|h||12|Ctra. Valle De Arán, N-230,s/n|22584||160|1hg||7
+Fonda Llarc|ah||||||15q|1hs|o

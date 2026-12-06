@@ -1,0 +1,7 @@
+@es_busot|38.3|-0.6|es|Busot
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Boutique Canelobre|h|2|8|Calle Las Garzas, 31|03111|||||4
+Boutique Hotel Sierra De Alicante|h|3|7|Plaza Ayuntamiento, 13|03111|||||4
+Hotel Animales|ch|3|||||1f9|1eb|o
+Hotel Sierra de Alicante|h|||Plaça de l'Ajuntament 13|||1fb|1es|o
+Casa Rural La Canaria|ch|||carrer del Colladet 4|||1et|1em|mo

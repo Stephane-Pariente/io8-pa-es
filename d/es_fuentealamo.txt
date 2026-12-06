@@ -1,0 +1,9 @@
+@es_fuentealamo|37.5|-1.7|es|Fuente Álamo
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Albergue de Peregrinos|ah||||||a89|13q|o
+Amtades|h|||de Cartagena, km 16|30320|||||12
+Hacienda Del Álamo Golf & Spa Resort|h|||Avenida Hacienda del Álamo|30320|||||12
+Hakuna Matata|mh||||||1el|49i|o
+Hostal Rolix|mh|||Plaza de España 31|02651||97g|22g|o
+Ona Hacienda del Álamo|h|||Avenida Hacienda del Álamo 11|30320||20j|3xe|o
+Venta El Campo|h|||Carretera de Cartagena-Alhama, km 23, s/n|30320|||||12

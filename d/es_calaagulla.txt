@@ -1,0 +1,5 @@
+@es_calaagulla|39.6|3.3|es|Cala Agulla
+Green Garden Aparthotel|h|4|236|Carrer Castellet 59|07590||w1|17h|o
+Alcina|h||||||wf|18l|o
+Club Hotel Cala Ratjada|h|3||carrer Esperança 18|07590||wk|189|o
+Quijote Park|h||||||wo|181|o

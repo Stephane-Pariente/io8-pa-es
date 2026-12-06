@@ -1,0 +1,23 @@
+@es_sallentdegallego|42.6|-0.5|es|Sallent De Gállego
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hg Alto Aragon|h|4|135|Urb. Aldea De Formigal, S/n|22640|||||7
+Snö Hotel Formigal|h|4|107|Urb.formigal,s/n-avda.de Huesc|22640|||||7
+Saliecho|h|4|91|Urbanización Formigal S/n|22640||1ch|11x||7
+Balaítus|h|1|26|C/ Francia, 20|22640||1br|1ae||7
+Sarrato|h|3|22|C/ Francia, Urbaniz. Sarrato|22640|||||7
+Bocalé|h|3|21|Avda. Francia, S/n|22640||1bm|19q||7
+Valle De Izas|h|3|16|Carretera Francia, S/n|22640||1bs|1aa||7
+Faure|h|1|15|Ctra Francia, S/n|22640|||||7
+El Reyno|h|2|14|C/ Francia, 10|22640||1bq|1al||7
+Familiar Maximina|h|1|13|C/ La Iglesia, 1|22640|||||7
+Tres Quiñones|h|3|11|C/. Puente Gallego, 11|22640|||||7
+Almud|h|2|10|C/. Vico, Nº 11|22640||1bx|1a7||7
+Aguas Limpias|h|1|9|C/ Aguas Limpias, Nº 39|22640|||||7
+El Centro|h||9|Ctra Francia 23-25|22640|||||7
+Hostal Restaurante Centro|mh||9|Calle de Francia 23-25|22640||1bn|1ap|o
+Hotel Maximina|h|1|9|Calle de la Iglesia 1|22640||1bu|1ac|o
+Hotel Restaurante Aguas Limpias|h|1|9|Calle Aguas Limpias 39|22640||1ch|1bj|o
+Casa Socotor|h|2|8|C/ Vico, 12|22640|||||7
+La Última Gasolinera|mh||3|Calle de Francia 24|22640||1bs|1aa|o
+Aparthotel Faure|ap|||Calle de Francia 37|22640||1bp|1ad|o
+Hotel Restaurante Socotor|h|2||Calle del Vico 9|22640||1bx|1a9|o

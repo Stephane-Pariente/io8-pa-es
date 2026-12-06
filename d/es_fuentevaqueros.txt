@@ -1,0 +1,3 @@
+@es_fuentevaqueros|0|0|es|Fuente Vaqueros
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Moli-lorc|pe||8|Ancha De Escuelas, 11|18340|||||1

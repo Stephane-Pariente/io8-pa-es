@@ -1,0 +1,131 @@
+@es_nerja|27.9|-16.9|es|Nerja
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Riu Monica|h|4|234|Avenida Mediterráneo|29780||1w89|2sfr|o
+Monica|h|4|234|Av Playa De La Torrecilla 0|29780|||||1
+Perla Marina|h|4|197|Cl Merida 7|29780||1w82|2sf8||1
+Beneste Villa Flamenca Hotel|h|3|118|Andalucia 1|29780|||||1
+Balcon De Europa|h|4|111|Ps Balcon De Europa 1|29780||1w8t|2shr||1
+Nerja Club|h|3|102|Cr Almeria K 293 0|29780|||||1
+Parador De Turismo De Nerja|h|4|98|Cl Almuñecar 8|29780|||||1
+Toboso Chaparil|h|3|58|Cl Chaparil 0|29780||1w90|2sg7||1
+Plaza Cavana|h|3|40|Pl Cavana 10|29780||1w91|2shc||1
+Al Andalus|h|3|38|Cl Siroco 1|29787|||||1
+La Ermita|h|2|36|Pl De La Ermita 3|29780||1w9t|2sgw||1
+Mena Plaza|h|3|34|PLAZA De España Nº 2 Blq. A|29780||1w96|2shd||1
+Puerta Del Mar|h|3|34|C/gomez|29780||1w91|2shi||1
+Bajamar|h|2|30|Cl Urb.chaparil.parcela 802 0|29780|||||1
+Mb Boutique|h|3|26|CALLE BELLAVISTA Nº 4 Compl.Dom. EDIF CAPRI LOCAL 1|29780||1w8p|2sfq||1
+Marissal By Dorobe|h|2|23|Ps Balcon De Europa|29780|||||1
+Fontainebleau|pe||22|Cl Alejandro Bueno 5|29780|||||1
+Nerja Sol|h|2|21|Pintada, 54|29780|||||1
+Nerja Princess|h|3|20|Cl Los Huertos 46|29780|||||1
+Nerja VG Hostal boutique|h|2|20|Calle Pintada Nº 74|29780|||||1
+La Puerta De Nerja Hostal Boutique|h|1|18|Calle De La Cruz Nº 15|29780|||||1
+Hostal Ana|h|1|17|De La Cruz, 62|29780|||||1
+Los Arcos|h|3|17|Urb. Los Arcos|29780|||||1
+Hc Calahonda Beach|h|1|16|Calle Puerta Del Mar Nº 5|29780||1w92|2sht||1
+Alhambra|h|2|14|Cl Antonio Millon 12|29780|||||1
+Andalucia|h|1|14|Los Huertos, 58|29780|||||1
+Hostal Don Peque|h|2|14|Cl Diputacion Provincial 13|29780|||||1
+Hotel Playamaro By Dorobe|h|2|14|Cl San Miguel 33|29780|||||1
+Azahara|h|1|13|AV DE PESCIA Nº - Calif.Nº 1|29780||172|1cs||1
+San Miguel|h|1|13|San Miguel 36|29780|||||1
+Mb Hostels Premium Eco|h|2|12|Calle Bellavista Nº 5|29780||1was|2sj2||1
+Portofino|h|1|12|Cl Puerta Del Mar 2|29780|||||1
+Luna|h|2|11|Calle Pintada Nº 6|29780|||||1
+Mena|h|1|11|El Barrio, 15|29780|||||1
+Nerja Casual Rooms|h|1|11|Calle Granada Nº 27|29780|||||1
+Bajamar 77|h|1|10|Calle Granada Nº 77|29780|||||1
+Casa Manuel|h|1|10|Almirante Ferrandiz, 117|29780||371b|1znc||1
+Dianes|h|1|10|Cl Pintada 67|29780||1w9y|2shn||1
+Doña Carmen|h|1|10|Calle Cruz Nº 11|29780||1w9m|2shj||1
+Marazul|h|1|10|Avenida Mediterraneo Nº 12|29780|||||1
+Montesol|h|1|10|Cl Pintada 130|29780|||||1
+Plaza Cantarero|h|1|10|Cl Pintada 117|29780||1wag|2shm||1
+Tres Soles|h|2|10|Carabeo, 40|29780|||||1
+Bajamar Ancladero|h|2|9|CALLE VIÑA Nº 2 Compl.Dom. URBANIZACIÓN CAPISTRANO PLAYA|29780|||||1
+Boutique Aurora|h|1|9|Calle Pintada Nº 126|29780|||||1
+Boutique Rooms Playa Burriana|h|1|9|Calle Filipinas Nº 30|29780|||||1
+Casa Mercedes|h|2|9|Calle Maria De Waard, 18-b|29780||1wbd|2siu||1
+Hostal Abril|h|2|9|C/ Pintada, Nº 124|29780||1wae|2shn||1
+Mirador De La Ermita|h|1|9|Calle Angustias Nº 51|29780|||||1
+Paraiso Del Mar|h|2|9|Cl Carabeo 22|29780||1wa1|2sje||1
+Avalon|h|2|8|Ur Punta Lara 0|29780||1w8r|2s9v||1
+Lorca|h|2|8|Mendez Nuñez, 20|29780|||||1
+Miguel|pe||8|Cl Almirante Ferrandiz 31|29780|||||1
+Bronce|pe|1|7|Bronce, 25|29780||1wa2|2shc||1
+Carabeo|h|2|7|Cl Hernando De Carabeo 34|29780||1w9b|2si9||1
+Carabeo I|pe||6|Carabeo, 37|29780|||||1
+Casa Jardín|h|2|6|Carabeo 11|29780|||||1
+Beneste Nerja Hostal|h|2|5|AVENIDA PESCIA Nº 41-42 Compl.Dom. URB.VERANO AZUL 41 Y 42|29780|||||1
+California|h|1|5|Maria De Waard, 21|29780|||||1
+Almijara|pe||4|Cl Res.verano Azul 41|29780|||||1
+Alegre|h||||||1wbm|2sif|o
+Almoraide Apartamentos|h||||||1wai|2sjo|o
+Apartamentos El Capistrano|h||||||1wd2|2sk5|o
+Apartamentos Río Marinas|h||||||1w8u|2sb1|o
+Aparthotel Marinas De Nerja Beach & Spa|ap|4||Cr Cn 340 Ur Riosol 0|29780|||||1
+Azahara Nerja|ah||||||1wao|2sh9|o
+Casa Almijara Canovas|mh|||Calle Jilguero 13|||1wdb|2sho|o
+Club Nerja|h||||||1wck|2sjh|o
+Hostal 3 Soles|h|||Calle Hernando Carabeo 40|||1w9d|2sic|o
+Hostal El Padrino|mh||||||371d|1zn9|o
+Hostal Marissalis|h||||||1w8w|2shq|o
+Hotel Payamaro By Dorobe|ap|3||Cl San Miguel (maro) 28|29787|||||1
+NerjaRooms|h|||Calle Chíllar 1|||1waj|2shc|o
+Nerjasol|ah|2|||||1w9r|2sho|o
+Ona Marinas de Nerja|h|4||Km 289, N-340|29780||1w8r|2sap|o
+Paradores|h||||||1wab|2sjb|o
+Sol y Mar|ah|1||Calle Pintada 130|||1wag|2shn|o
+Toboso|h||||||1w8u|2sho|o
+Villa Flamenca|h|||Calle Andalucía 1|29780||1wb2|2sis|o
+Vintersol|h||||||16p|1co|o
+Apartamentos Playa Torrecilla|ap|3|28|Calle Torrecilla 3|29780||1w88|2sg6|mo
+Charming Nerja Hostel|x||8|Calle Granada Nº 29|29780||1w99|2sh7|m|1
+Apartamentos Gran Plaza|ap||4|Plaza de España 5C|29780||1w9j|2shg|mo
+Apartamento Animas 5|ap||2|Calle Animas 5|29780||1w9l|2shf|mo
+Be Happy Hostel|x||2|Calle Antonio Millón, Local 1 Nº 14|29780||||m|1
+Hostel Time Sport|x||1|Avenida Ciudad De Pescia Nº 21|29780||||m|1
+Aldea|ch||||||1wc7|2sga|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Vélez-Málaga 20|||1wbu|2sja|mo
+Auberge de jeunesse (nom non renseigné)|ah|2|||||1w90|2sh6|mo
+Bayview Hills|ap||||||1w8c|2s6o|mo
+Casa Isabelle|ch||||||1w8q|2s7e|mo
+Casa Lola|ch||||||1w8w|2s9j|mo
+Casa Maro|ap|1||Cl Carmen (maro) 2|29787||||m|1
+Casa de la Abuela|ch||||||1w94|2s77|mo
+Chalet (nom non renseigné)|ch||||||1w8v|2s7k|mo
+Chalet (nom non renseigné)|ch||||||1w7d|2s35|mo
+Hôtel (nom non renseigné)|h|||Plaza del Olvido 10|||1w9x|2sim|mo
+Hôtel (nom non renseigné)|h||||||173|1cf|mo
+Hôtel (nom non renseigné)|h||||||1w8r|2sap|mo
+Hôtel (nom non renseigné)|h||||||1waa|2sjb|mo
+La Alcazaba B|ap||||||1w8l|2s73|mo
+Las Fuentes de Nerja|ap||||||1w89|2sgo|mo
+Lola|ch||||||1w92|2s7o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1wda|2shn|mo
+Pizco Handmade|ap||||||1w8o|2s74|mo
+Romeral|ch||||||1wcd|2sg6|mo
+Salida del Sol|ch||||||1w92|2s9o|mo
+Skyhill|ch||||||1wcv|2sih|mo
+Sun Lounge|ap||||||1w8q|2s9b|mo
+Ventanas al Mediterraneo|ap||||||1w8i|2s72|mo
+Veramar|ap||||||16m|1cx|mo
+Villa Agueda|ch||||||1w9c|2s7d|mo
+Villa Casanova Sol|ch||||||1w9p|2s77|mo
+Villa Cecilia Sol|ch||||||1w95|2s79|mo
+Villa Cornocalejo|ch||||||1wc8|2sgw|mo
+Villa Exotica|ch||||||1wcw|2sfs|mo
+Villa Jerome|ch||||||1wc8|2sgx|mo
+Villa La Sultana|ch||||||1w94|2s7u|mo
+Villa Ladera Alta|ch||||||1w91|2s8u|mo
+Villa Ladera Pasillo Andaluz|ch||||||1w8s|2s96|mo
+Villa Margaretha|ch||||||1w8r|2s7r|mo
+Villa Nadia|ch||||||1w9j|2s7c|mo
+Villa Pedros|ch||||||1wc6|2sgv|mo
+Villa Rodriguez Vivienda Rural|ch||||||1w9s|2s6z|mo
+Villa Romeral|ch||||||1wc5|2sh0|mo
+Villa Tierra Agua|ch||||||1w9b|2s8r|mo
+Villa Tierra Estrella|ch||||||1w9b|2s8t|mo
+Wilches Tejas|ch||||||1w99|2s7r|mo
+xxx|x|||CALLE DIPUTACION PROVINCIAL Nº 19 Calif.Nº BJ|29780||||m|1

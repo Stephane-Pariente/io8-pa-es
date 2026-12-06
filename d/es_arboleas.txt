@@ -1,0 +1,5 @@
+@es_arboleas|0|0|es|Arboleas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mesón Arboleas|h|2|11|C/ Venta Mateo, S/n|04660|||||1
+Gran Rosaleda|h|2|10|Paraje Los Llanos|04660|||||1
+Azabache|h|1|6|Pl. España, S/n|04660|||||1

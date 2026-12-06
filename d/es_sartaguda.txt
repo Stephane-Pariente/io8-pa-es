@@ -1,0 +1,4 @@
+@es_sartaguda|42.2|-2.2|es|Sartaguda
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Rural Sartaguda / Sartaguda Rural Etxea|mh||3|Calle Barranco|31589||1ds|13g|o
+Sartaguda|h|||Bajada a la Barca 3|31589|||||10

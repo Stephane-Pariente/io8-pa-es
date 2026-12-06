@@ -1,0 +1,18 @@
+@es_deia|39.6|2.5|es|Deià
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Es Moli|h|4|87|VALLDEMOSSA-DEIA, S/N. 07179 DEIÀ, Mallorca|07179||14t|13t||5
+Belmond La Residencia|h|5|67|Finca SON CANALS, S/N. 07179 DEIÀ, Mallorca|07179|||||5
+Costa D´or|h|4|41|LLUCALCARI, 17. 07179 Llucalcari, DEIÀ, Mallorca|07179||19w|16j||5
+Miramar|h|1|7|Camí CA´N OLIVER S/N, S/N. 07179 DEIÀ, Mallorca|07179||14d|15r||5
+Can Boi|ah||4|carrer d'es Clot 5|07179||14n|14g|o
+Corazón|h||||||1c6|1d4|o
+La Residència|h||||||15l|15g|o
+S´hotel D´es Puig (hotel De Ciutat)|ap|4||ES PUIG NÚM. 4 Y EDIFICIO CALLE SA TANCA S/N, S/N. 07179 DEIÀ, Mallorca|07179|||||5
+S‘Hotel D‘es Puig|h|||Carrer des Puig 4|||15a|153|o
+Villa Verde|h|||carrer d'en Ramon Llull 19|07179||151|14z|o
+es Puig|h|||Carrer des Puig 4|07179||158|151|o
+Villaverde|x||19|Carrer RAMON LLULL, 19. 07179 DEIÀ, Mallorca|07179||||m|5
+Ca la Dolors|ch||||||18j|12x|mo
+Can Dofí|ch||||||18n|12t|mo
+Hôtel (nom non renseigné)|h||||||178|11w|mo
+Villa Magda|ch||||||18e|13r|mo

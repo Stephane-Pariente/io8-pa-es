@@ -1,0 +1,11 @@
+@es_beasain|42.9|-2.4|es|Beasain
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Igartza|h|1|25|Oriamendi 41|20240||14x|1ih|o
+Dolarea|h|4||Nafarroa Etorbidea, 57|20200|||||11
+Dolarea etxea|h|||Nafarroa etorbidea 57|20200||151|1ha|o
+Done Jakue bideko ostatua|ah||||||14v|1h4|o
+Guregas|h|2||Nacional 1 Errepidea|20200|||||11
+Hotel Beasain|h||||||147|1iw|o
+Hotel Castillo|h||||||13a|1f5|o
+Kamiñone Landetxea|h||||||1fw|17b|o
+Salbatore|h|1||Salbatore Auzoa 4-A|20200||15m|1ba||11

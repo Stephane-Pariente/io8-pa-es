@@ -1,0 +1,8 @@
+@es_sotosalbos|40.9|-4.1|es|Sotosalbos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Finca Fuente Techada|h|5|6|Paraje FUENTE TECHADA 2|40170||133|15e|o
+Casa Malinalco|h|4||Calle Rollo 12|40170|||||8
+Casa Rural La Carreta Azul|h||||||1cy|142|o
+Hotel Boutique y Restaurante Casa Malinalco|h||||||11a|17i|o
+Mencía De Sotosalbos|h|2||Carretera N-110 PLASENCIA-SORIA 172|40170|||||8
+Salvus Altus|mh||||||11d|17d|o

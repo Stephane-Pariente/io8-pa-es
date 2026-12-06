@@ -1,0 +1,59 @@
+@es_zamora|40.3|-7.6|es|Zamora
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Gemi|h|1|9|Calle JUAN II 10A 1º|49011||9cc|ecq|o
+Albergue Municipal de Peregrinos de Zamora|ah||5|Cuesta de San Cipriano 7|49001||99o|eaf|o
+Albergue Castelos|ah||2||||ogc|2bq|o
+Hotel Restaurante Montero|h||2||||o6e|1u3|o
+A Casa de Mañas|h||||||obr|22l|o
+Ac Zamora|h|4||Avenida PRÍNCIPE DE ASTURIAS 43|49029||9cm|edi||8
+Albergue de Peregrinos|ah||||||acw|dvw|o
+Albergue de Peregrinos (Municipal)|ah||||||850|e49|o
+Albergue de Peregrinos (Privado)|ah||||||84q|e4d|o
+Albergue de Peregrinos da Gracia|ah||||||ogg|2b4|o
+Alda Centro Zamora|h|2||Calle Benavente 2 2|49014|||||8
+Alda Mercado De Zamora|h|4||Plaza MERCADO 20|49003||9ag|ebx||8
+Alfonso Ix|h|1||Avenida ALFONSO IX 5 2|49013|||||8
+Ares|h|3||Plaza Puentica 2|49031||9ao|e9r||8
+Bajo La Muralla|h|2||Calle La Feria 5|49004||9ap|eac||8
+Casa De Zamora|pe|||Calle Santiago 4 2º A|49003||xn|u3c||8
+Casa Xeada|mh||||||o9k|2bu|o
+Centrotel Zamora|h|2||Calle BENAVENTE 2 5|49008|||||8
+Costanilla Turismo|mh|||Calle de la Costanilla 11|49004||9am|eak|o
+Don Rodrigo|h|2||Calle VIRGEN DE LA CONCHA 5|49006||9av|eas||8
+Dos Infantas|h|4||Calle CORTINAS DE SAN MIGUEL 3|49015|||||8
+Doña Urraca|h|3||Plaza LA PUEBLA 8|49005||9az|ea2||8
+El Jardin|pe|||Plaza DEL MAESTRO 8|49008|||||8
+El Polígono|h|2||C/ La Hiniesta, Nº 121|49024||9d8|e8c||8
+Finca Galea|h||||||oy0|1gw|o
+Hostería Real De Zamora|h|2||Cuesta PIZARRO 7|49026||99h|ea4||8
+Hotel Zenit II Infantas|h||||||9b3|ec7|o
+Infinium|ah|||Calle del Regimiento Toledo 21|49011||9ch|ecv|o
+Infinium Zamora Suites|pe|||Calle Regimiento de Toledo 21|49012|||||8
+Jarama|h|2||Bajada Florián de Ocampo 1|49005||9bb|ea8||8
+La Reina|h|1||Calle La Reina 3 1º|49004|||||8
+Los Jeronimos|h||||||8ci|dfo|o
+Marta|pe|||Calle SAN BLAS 13 A 1 c|49023|||||8
+Nh Palacio Del Duero|h|4||Plaza PLAZA DE LA HORTA, 1|49002||99t|ebg||8
+Oasis|pe|||Calle CHURRUCA 62|49022|||||8
+Okelo|h|2||Avenida Cardenal Cisneros 1|49019|||||8
+Padornelo|pe|||Calle AIRE 4|49014||o69|1u6||8
+Parador Nacional Condes de Alba y Aliste|h|4||Plaza de Viriato 5|49001||99x|eaj|o
+Pensión Albergue O Pedregal|ah|||19|||ogw|2be|o
+Puente De Piedra|h|2||Plaza BELÉN 3|49001|||||8
+Residenza|pe|||Avenida Príncipe de Asturias 43|49010|||||8
+Rey Alfonso IX|h|||Avenida del Cardenal Cisneros|49024||9eu|e8p|o
+Rey Don Sancho|h|3||Avenida GALICIA S/N|49025||9f4|e8i||8
+San Gil Plaza|h|3||Plaza Plaza Maestro Haedo 5|49002||9ae|ebf||8
+San Isidro|h|1||Carretera Tordesillas 47|49022|||||8
+Sol|h|2||Calle Benavente 2 3º|49014||9az|ebj||8
+Trefacio|h|1||Calle Alfonso de Castro 7|49014||9b9|ebt||8
+Vía de la Plata|mo||||||9eq|e7v|o
+Alquila Zamora (AlquilaZ)|ap|||Avenida de Requejo 21|49012||9c3|ede|mo
+Apartamentos Palacio De Yolanda|ap|||Avenida de las Tres Cruces 30|49008||9ci|ech|mo
+Casa Areza|ap|||Plaza de Santa María la Nueva 7|49004||9ab|ea6|mo
+Casa Carballal|ch||||||oh4|2ao|mo
+Casa Santa María la Nueva|ap|||Plaza de Santa María la Nueva 6|49004||9ab|ea6|mo
+Casa de Rizal|ap||||||otl|161|mo
+Paulo|ch|||Calle de Vicente Espinel 12|49023||9h0|eeo|mo
+Posada Real Dehesa Congosta|ch||||||907|dk9|mo
+Troncoso Enea|ap|||Travesía del Troncoso 2|49001||994|e98|mo

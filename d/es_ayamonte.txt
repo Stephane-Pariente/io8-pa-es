@@ -1,0 +1,22 @@
+@es_ayamonte|37.0|-7.6|es|Ayamonte
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Melia Isla Canela|h|4|359|Avenida De La Mojarra, S/n|21409|||||1
+Barcelo Isla Canela|h|4|350|Paseo De Los Gavilanes, S/n|21409||1ca|1qh||1
+Hotel Vila Vale Isla Canela|h|4|300|Avenida Avdª. De La Mojarra, S/n - Isla Canela|21409|||||1
+Playamarina Spa Hotel & Resort|h|4|253|Avda. De La Mojarra, S/n|21409||1ey|1z5||1
+Playacanela|h|4|202|Avenida Avdª. De La Mojarra, S/n - Isla Canela|21409|||||1
+Isla Canela Golf|h|4|58|CALLE GOLF NORTE, S/N Compl.Dom. URB. ISLA CANELA|21409|||||1
+Parador De Turismo De Ayamonte|h|4|54|Avenida De La Constitucion, S/n|21400|||||1
+Hotel Don Diego|h|3|43|Avdª. Ramon Y Cajal, Nº 2|21400|||||1
+Hostal Puerta Salinas|h|2|28|CALLE CARRETERA Nº 2 Compl.Dom. ESQUINA CON CALLE TRAMONTANA|21420||1qi|276||1
+Riavela|h|2|25|Calle Camino Real De La Villa Nº 65|21400||1qe|1in||1
+Luz Del Guadiana|h|2|23|Avdº. De Andalucia, Nº. 119|21400||1nm|1j8||1
+Hostal Guadiana|h|1|20|C/ Ribera Del Guadiana, 1|21400|||||1
+Los Mellizos|h|2|20|AUTOPISTA AREA DE SERVICIO A-49 Km 130 Compl.Dom. SENTIDO HUELVA|21400||1uk|1o9||1
+Los Robles|h|1|11|Avdª. Andalucia, Nº 121|21400|||||1
+Ayamonte Rooms|pe||9|Avdª.alcd. Narciso Martin Navarro, Nº 43|21400|||||1
+Hotel Playa Canela|h|4|||||1es|1yt|o
+Iberostar Isla Canela|h|4||Avenida de la Mojarra|21409||1em|1yb|o
+Meliá Atlántico Isla Canela|h|4||Avenida de la Mojarra|||1fp|21e|o
+Parador de Ayamonte|h|4|||||1qt|1hq|o
+Apartamento Manuela Vista Esuri|ap||3|Avenida de Juan Pablo II 6|||1zf|1fa|mo

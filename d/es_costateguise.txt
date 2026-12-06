@@ -1,0 +1,43 @@
+@es_costateguise|28.8|-13.7|es|Costa Teguise
+Niteo House|h||3|Calle Los Dragos 18|||1ka|1lh|o
+Apartamentos Neptuno Suites|h|||Avenida El Jablillo|||1hs|1my|o
+Barceló Lanzarote Active Resort|h|||Avenida del Mar 5|35508||1g8|1gj|o
+Barceló Lanzarote Royal Level|h|||Avenida del Mar 6|35508||1fm|1gr|o
+Be live experience Lanzarote Beach|h|||Plaza El Janubio 2|||1ii|1mf|o
+Blue Sea Costa Teguise Beach|h|||Avenida El Jablillo 5|||1hu|1m1|o
+Bluesea Costa Teguise Gardens|h|||Avenida El Golf|35508||1j4|1ja|o
+Camels Spring Club|h|||La Rosa 3|||1i5|1kr|o
+Celeste Apartamentos|h|||Avenida Islas Canarias 6|||1j1|1m5|o
+Club Tahiti|h|||Isla de Lobos 12|||1l6|1m3|o
+El Molino de Guatiza|h|||La Rosa 6|||1ic|1kq|o
+El Trebol Apartamentos|h|||Avenida Las Palmeras 54|||1l2|1ng|o
+Golf y Mar|h||||||1iy|1ip|o
+Guarapo Aptos|h|||Las Tabaibas 10|||1ie|1kv|o
+H10 Lanzarote Gardens|h|||Avenida Islas Canarias 13|||1k8|1mo|o
+Hotel BlueBay Lanzarote|h|3||Avenida Las Palmeras 30|35509||1ih|1jw|o
+Hotel Paradisus by Meliá Salinas Lanzarote|h|||Islas Canarias|35509||1jp|1nw|o
+Hotel Tabaiba|h|||Las Piteras 20|||1id|1ho|o
+Lanzarote Paradise|h|||Argentina 13|||1j8|1hx|o
+Las Colinas|h|||Argentina 11|||1j2|1i0|o
+Las Coronas Apartamentos|h|||Avenida del Mar 24|||1hb|1js|o
+Las Cucharas|h|||Avenida Islas Canarias 14|||1jv|1n9|o
+Los Carmenes|h|||Las Acacias 5|||1kr|1mx|o
+Los Ficus|h|||Los Herivideros 10|||1kq|1m1|o
+Los Molinos|h|||Avenida del Mar 23|||1hy|1jq|o
+Los Zocos Club Resort|h|||Avenida Islas Canarias 15|||1kd|1ni|o
+Mar Lanzarote Apartamentos|h|||Las Tabaibas 4|||1i2|1l0|o
+Marysol Apartamentos|h|||Avenida Islas Canarias 10|||1jg|1mc|o
+Meliá Salinas|h|||Avenida Islas Canarias 16|||1jr|1nu|o
+Nautilus|h|||El Hierro|||1ho|1n5|o
+Nazaret Apartamentos|h|||Avenida Islas Canarias 1|||1io|1lq|o
+Oasis Lanz Club|h|||Avenida El Jablillo 5|||1i7|1lt|o
+Oceano|h||||||1ie|1m4|o
+Playa Bastian|h|||Avenida del Mar 28|||1hx|1k8|o
+Playa Roca|h||||||1gy|1ip|o
+Radisson Blu Hotel|h|||Avenida del Mar 26|||1hk|1jz|o
+Residencial Teguisol|h|||Las Adelfas 3|||1lb|1o3|o
+Sol Apartamentos|h|||Los Herivideros 3|||1kl|1ms|o
+Tuscan Apartamentos|h||||||1gv|1ih|o
+Vitalclass Lanzarote|h|||Avenida Las Palmeras|||1hn|1i1|o
+allsun Hotel Albatros|h|4||Avenida El Jablillo 7|35508||1i7|1ll|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1lc|1mm|mo

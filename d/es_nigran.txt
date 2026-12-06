@@ -1,0 +1,15 @@
+@es_nigran|42.0|-9.0|es|Nigrán
+Albergue San Xurxo|ah||1||||1ai|1ia|o
+Café Bar Pension Venus|ah||||||13e|1hu|o
+Hostal Rincón do Demo|mh||||||z6|1lo|o
+Hotel Holiday|h|3||Estrada Pola Vía 17|36350||11h|1gh|o
+Hotel Miramar|h|3||Estrada Pola Vía 22|36350||z7|1eg|o
+Hotel Val Convention|h|||Rúa Rosalía de Castro 6|36350||131|1hp|o
+La Chica|mh|||Rúa Tomas Mirambell 65|||15r|1cg|o
+Motel Orinoco|mo||||||17e|1ii|o
+Nigran|mh||||||13t|1e0|o
+Pension / Restaurant Montevideo|mh||||||16q|1ck|o
+Pura Costas|mh||||||13y|1dw|o
+Vinotel 7 uvas|h|||Rúa da Lagoiña 17|36350||12o|1kv|o
+A meiga das areas|ap||4|Vista do mar 3|36370||10g|1ex|mo
+Hôtel (nom non renseigné)|h||||||z3|1lk|mo

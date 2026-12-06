@@ -1,0 +1,24 @@
+@es_alcorcon|40.2|-4.0|es|Alcorcón
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+B&B Hotel|h||||||13v|1gx|o
+Bella Vista Apartments|h|1||Avda Bellas Vistas 9|28660|||||9
+ByB HOTEL MADRID ALCORCON|h|2||CALLE Industrias 1|28923|||||9
+Express By Holiday Inn Alcorcon|h|3||CALLE Argentina S/N|28922|||||9
+Galicia|pe|||CALLE la Arboleda 20|28921|||||9
+Holiday Inn Express - Madrid Alcorcón|h||||||16t|1b2|o
+Hotel Alora|h||||||13s|1gv|o
+Hotel AyM|h|1||TRVA Móstoles 8|28922|||||9
+Hotel Econonomique Madrid|h|2||TRVA Móstoles 3|28922|||||9
+Hotel Golden Alcorcon|h|1||CALLE Industrias 17|28923||134|1gb||9
+Hotel Sercotel La Princesa|h|3||Ctra M-506 Km9|28922||yl|16q||9
+Hotel ibis Madrid Alcorcón Tresaguas|h|||Avenida San Martín de Valdeiglesias 4|28922||17o|1d9|o
+Ibis|h||||||11b|14k|o
+Ibis Madrid Alcorcón Tres Aguas|h|2||AVDA de San Martín de Valdeiglesias 4|28922|||||9
+Nh Alcorcon|h|4||AVDA Europa 2|28922||15z|16p||9
+AJJ Villaviciosa|x|||AVDA de Villaviciosa 3|28922||||m|9
+Casa De Huéspedes|x|||CALLE de Sahagún 14|28925||||m|9
+Casa de Huéspedes Alcorcón|x|||CALLE Buitrago 1|28921||||m|9
+Dobo Alcorcon Vg29|x|||AVDA de Viñagrande 29|28925||||m|9
+Maison d'hôtes (nom non renseigné)|mh|||Calle Zamora 1|28922||13x|1au|mo
+Nova House Central|x|||PASEO Extremadura 3|28921||||m|9
+Sahagun 14-16|x|||CALLE de Sahagún 14|28925||||m|9

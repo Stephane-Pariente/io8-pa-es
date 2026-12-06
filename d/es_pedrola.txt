@@ -1,0 +1,7 @@
+@es_pedrola|41.6|-1.4|es|Pedrola
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Castillo Bonavia|h|3|64|Ctra. N-232, Km 271|50690||1cg|1em||7
+Maria Rosa|h|2|42|Ctra Logroño, N-232 Km. 37,4 (|50690|||||7
+Bonavia|h||9|Crta.n.232, Km.271,200|50690|||||7
+Finca El Lebrel|pe||7|Avda. Virgen Del Pilar, 32|50690|||||7
+Motel Bonavia|mo||||||1bw|1ey|o

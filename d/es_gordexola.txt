@@ -1,0 +1,5 @@
+@es_gordexola|43.0|-3.2|es|Gordexola
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Isasi|h|1||Zubiete Auzoa 53|48192|||||11
+Komentu Maitea|h|4||Sandamendi Auzoa 41|48192||1dd|ww||11
+Hôtel (nom non renseigné)|h||||||1f9|128|mo

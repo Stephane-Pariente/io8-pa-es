@@ -1,0 +1,3 @@
+@es_uterga|42.6|-1.9|es|Uterga
+Albergue Camino del Perdón|ah||4|Calle Mayor 61|31133||u4|12m|o
+Albergue Casa Baztán|ah|||Calle Mayor 46|31133||u3|12i|o

@@ -1,0 +1,6 @@
+@es_alboraiaalboraya|39.3|-0.5|es|Alboraia/alboraya
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Olympia Hotel, Events & Spa|h|4|167|Calle Maestro Serrano, 3|46120|||||4
+Banana Beach Patacona|pe||3|Avenida Mare Nostrum, 2|46120|||||4
+Hotel La Mozaira|h||||||1nu|1bi|o
+Resa Patacona|ap|2|442|Paseo Serra D'espada, 2|46120||1fc|1bi|m|4

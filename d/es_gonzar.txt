@@ -1,0 +1,4 @@
+@es_gonzar|42.7|-7.8|es|Gonzar
+Albergue de Peregrinos de Gonzar|ah||1||27188||z5|sr|o
+Casa García|ah|||3|27188||ys|su|o
+Hostería de Gonzar|mh||||||ys|tq|o

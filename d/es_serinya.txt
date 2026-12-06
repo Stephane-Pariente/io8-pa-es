@@ -1,0 +1,4 @@
+@es_serinya|0|0|es|Serinyà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Pelegrí|h|3|11|Barri Bosqueròs s/n|17852|||||3
+La Taverna de la Presó|h||4|Plaça Ricard Clavaguera 1|17852|||||3

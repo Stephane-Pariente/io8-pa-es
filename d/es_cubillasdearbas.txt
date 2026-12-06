@@ -1,0 +1,6 @@
+@es_cubillasdearbas|42.8|-6.0|es|Cubillas de Arbas
+Albergue Valle de Arbas|ah||6|Calle La Villa 25|24688||zs|1he|o
+Albergue de Peregrinos de Poladura de la Tercia|ah||3||||14g|25d|o
+Hotel Telesilla|h||||||1df|1qb|o
+Hotel Toribión de Llanos|h||||||1e9|1qv|o
+Casa Rural "El Embrujo"|ch||7||||14i|259|mo

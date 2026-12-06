@@ -1,0 +1,11 @@
+@es_camarinas|43.0|-9.3|es|Camariñas
+Hotel Playa de Camariñas|h||22|52|15123||12j|yb|o
+Hotel Devalar do Mar|h||15|Rúa Carme 16|15123||12t|xv|o
+Hotel Rústico Lugar do Cotariño|h||7||15123||14f|vi|o
+Ave del mar|h||||||zy|w2|o
+O Parranda|h||||||103|x2|o
+Puerto Arnela|h|2|||||zw|w2|o
+A Casa da Gándara|ch||||||16e|13w|mo
+Casa Reira|ch||||||1a4|ym|mo
+Casa Trasteiro|ch||||||1ah|zm|mo
+Hôtel (nom non renseigné)|h||||||105|w0|mo

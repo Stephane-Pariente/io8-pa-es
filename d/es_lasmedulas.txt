@@ -1,0 +1,3 @@
+@es_lasmedulas|42.3|-6.9|es|Las Médulas
+Hotel Rural Gonzama|h||||||17h|10j|o
+Casa Socorro|ch||||||17j|10r|mo

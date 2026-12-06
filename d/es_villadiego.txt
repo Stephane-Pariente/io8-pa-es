@@ -1,0 +1,11 @@
+@es_villadiego|42.4|-4.2|es|Villadiego
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Safari|h|3|9|Avenida Burgos 8|09120||vg|1gb|o
+Casa Rural Las de Villadiego|mh|||Calle Real 1|09129||yv|1qb|o
+Cueva De Mayla|pe|||Cl/mayor, Nº 15|09120|||||8
+El Molino de Plata|h||||||v2|1fs|o
+Las Loras Del Brulles|h|2||Avenida Reyes Católicos 2|09120|||||8
+Lasdevilladiego|h|3||Calle Real 4|09129|||||8
+San Lorenzo|h|3||Calle Mayor 20|09120||vy|1gf||8
+Villa De Brullés|h|1||Plaza Mayor 19|09120||w2|1gs||8
+Maison d'hôtes (nom non renseigné)|mh||||||vc|1g6|mo

@@ -1,0 +1,7 @@
+@es_hortiguela|41.9|-3.6|es|Hortigüela
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural El Rincón del Alfoz|mh||||||1ia|12o|o
+Hotel rural Moruga|h|||Calle el Espolón 24|09640||1au|1cl|o
+La Moruga|h|2||Calle Espolón 24|09640|||||8
+Virgen De Las Naves|h|3||Pl/san Roque, S/n|09640|||||8
+Casa rural Fuente Azul 2|ch||||||1ab|1br|mo

@@ -1,0 +1,50 @@
+@es_castelldefels|41.1|1.8|es|Castelldefels
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Sb Bcn Events|h|4|323|Ronda de Can Rabadà 22|08860|||||3
+Gran Hotel Rey Don Jaime|h|4|220|Avinguda Hotel 22|08860||1bc|18y||3
+Ciudad de Castelldefels|h|3|104|Passeig Marina 212|08860||1ak|1ab||3
+Ibis Castelldefels|h|2|74|Avinguda Ferrocarril 342|08860|||||3
+Flora Parc|h|3|68|Avinguda Constitució 44|08860||1fo|1fq||3
+Canal Olímpic|h|3|48|Carrer Ginesta 13|08860||1bg|1ge||3
+Best Western Hotel Mediterráneo|h|4|47|Passeig Marítim 294|08860|||||3
+Masd Merditerraneo|h|4|45|Passeig Maritim 50|08860|||||3
+Bel-Air|h|4|44|Passeig Marítim 169|08860||19x|1d1||3
+Donna|h|4|38|Passeig Marítim 171|08860|||||3
+Playafels|h|4|34|Lloc Ribera de Sant Pere 1-9|08860||19x|1b4||3
+Hotel 153|h|3|32|Passeig de la Marina 153|08860|||||3
+Hotel C 31|h|2|28|Avinguda de Catalunya 4-8|08860|||||3
+Hotel 170|h|2|24|Passeig del Pitort 170-172 cantonada c/ Manresa 31|08860|||||3
+Hotel Myo Castelldefels|ap|1|20|Avinguda Banys 27|08860|||||3
+Mediterráneo Plaza|h|4|20|Passeig Marina 251|08860|||||3
+Bar Hotel Tiburon|h|1|18|Passeig Marítim 120|08860|||||3
+Miño|h|1|18|Passeig Pins 11|08860|||||3
+Hotel 6 Bis|h|2|17|Carrer 6 BIS 6|08860|||||3
+Carlets|h|1|16|Avinguda Banys 11|08860|||||3
+Hotel 139|h|1|16|Passeig de la Marina 139|08860|||||3
+Arroyo|h|2|15|Passeig Marítim 114|08860|||||3
+Aparthotel Bardon|ap|1|12|Passeig DE LA TRAMONTANA 39|08860|||||3
+Hotel Hp Castelldefels|h|2|12|Carrer Cinc 41|08860|||||3
+Camarote H|h|1|10|Passeig Marítim 176|08860|||||3
+Hostal Olimpia|h||7|Carrer Doctor Ferran 34|08860|||||3
+El Colorado|h||6|Carrer Doctor Fleming 13|08860|||||3
+Aparthotel Curazao|ap|3|5|Carrer de la Dàlia 11|08860|||||3
+Aparatamentos Turísticos Marsol|h|||Autovia de Castelldefels 112-114|08860||1b9|1ew|o
+ApartHotel Centric|ap|||Carrer del Doctor Ferran 5|08860||1dk|1d5|o
+Aparthotel Solifemar|h|||Passeig Marítim 38-42|08860||1a0|1hz|o
+BCN Events|h|4||Ronda de Can Rabadà 22 - 24|08860||1ed|1gp|o
+Can Rigol - Casa de Colonies|ah||||||1rc|ux|o
+Hotel Best Western|h||||||1a4|194|o
+Hotel HP|h|2|||||1aw|1cj|o
+Hotel Luna|h||||||1aj|1c5|o
+Hotel Pitort|h||||||1bz|1fl|o
+Hotel Rodsan Suizo|h||||||1a7|1ev|o
+Hotel ibis Barcelona Castelldefels|h||||||1ef|1fn|o
+Solifemar|ap|2|44|Passeig Marítim 38-42|08860||||m|3
+Marina 54|ap|1|27|Passeig Marina 54|08860||||m|3
+Cactus Residencial|ap|2|12|Carrer Manresa 2|08860||||m|3
+Auberge de jeunesse (nom non renseigné)|ah||||||1a7|1bk|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1dt|1cv|mo
+Hôtel (nom non renseigné)|h||||||1a8|1ej|mo
+Lydia|ap||||||19y|17l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dv|1ai|mo
+Marplana 104|ap||||||19z|18h|mo

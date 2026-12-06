@@ -1,0 +1,20 @@
+@es_jaen|37.5|-4.0|es|Jaén
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Condestable Iranzo|h|4|159|Ps De La Estacion 32|23008||23z|1mr||1
+Hotel Ho - Ciudad De Jaen|h|4|122|Autovia Bailen Motril|23009||2g5|1s1||1
+Infanta Cristina|h|4|78|Av Madrid, S/n 0 Nº -|23009||266|1o0||1
+Parador De Jaén|h|4|45|Carretera Castillo Santa Catalina Nº S/n|23001|||||1
+Europa|h|3|40|Pl De Belen 1|23003|||||1
+Hostal Restaurante Estación|h|2|38|Plaza Jaen Por La Paz Nº 1|23008|||||1
+Hotel Xauen|h|3|34|Pl Dean Mazas, 3|23001||22a|1ms||1
+Hotel Juleca|h|3|18|Ctra. Bailen-motril, Km. 23,50|23639|||||1
+Pension Martin|pe||8|Calle Cuatro Torres Nº 5|23001|||||1
+Albergue Inturjoven: Spa Jaén|ah||||||23w|1kx|o
+Comercial Andaluza|ah||||||2a9|1n7|o
+Cortijo Brujuelo|h|||Carretera de Torrequebradilla|||2xc|2js|o
+Hostal Renfe|ah||||||25s|1ly|o
+Hotel-Restaruante Hacienda Juncal|h||||||251|wo|o
+La Caseria de Piedra|mo||||||1tc|1gy|o
+Parador de Turismo de Jaén|h|4|||||22f|1j4|o
+Pensión Íberos|mh|||Avenida Eduardo García Maroto 14|23006||253|1lz|o
+Hôtel (nom non renseigné)|h||||||1j5|1gm|mo

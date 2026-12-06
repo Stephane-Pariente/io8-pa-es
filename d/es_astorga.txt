@@ -1,0 +1,26 @@
+@es_astorga|41.6|-6.2|es|Astorga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Spa Vía de la Plata|h||38|Calle Padres Redentoristas 5|24700||6l6|157|o
+Hotel Astur Plaza|h|3|37|Plaza de España 2-3|24700||6lc|14s|o
+Gaudi|h|3|35|Calle EDUARDO DE CASTRO, 6|24700||6m5|13x|o
+Hotel Spa Ciudad de Astorga by PortBlue Boutique|h|4|33|Calle Los Sitios 7|24700||6m2|14a|o
+La Peseta|h|2|19|Plaza PZA. SAN BARTOLOME, 3|24700||6lb|151|o
+El Descanso De Wendy|pe||6|Calle MATADERO VIEJO 11|24700||6mc|134|o
+Albergue San Javier|ah||5|Calle Portería 6|24700||6m2|13j|o
+Albergue Camino y Vía|ah|||Ctra. León 64|24700||6le|16k|o
+Albergue Myway|ah|||Calle San Marcos 7|24700||6kv|15s|o
+Albergue de Peregrinos Siervas de Maria|ah|||Plaza de San Francisco 3|24700||6kx|15b|o
+Casa Sacerdotal|h|1||Hnos. La Salle, 6|24700|||||8
+Cuca La Vaina|h|2||Calle JARDIN SN|24718|||||8
+Delfin|h|1||Ctra. Madrid-coruña, Km. 326|24700||xh|1ygo||8
+El Caminante|h|2||Calle REAL 2|24718|||||8
+Eurostars Via De La Plata|h|4||Calle PADRES REDENTORISTAS 5|24700|||||8
+Exe Astur Plaza|h|3||Plaza ESPAÑA 2-3|24700|||||8
+Hosteria Casa Flor|h|2||Carretera SANTA COLOMBA 52|24718|||||8
+Hosteria El Rincon Maragato|pe|||Calle EL RINCON 1|24718|||||8
+Hotel Rural Via Avis|h|3||Calle EL SOL 19-21|24718|||||8
+Imprenta Musical|pe|||Calle LOPEZ PELAEZ 8|24700|||||8
+La Posada De Las Flores|pe|||Calle BAJADA DEL POSTIGO 4|24700|||||8
+La Veleta|h|3||Plaza MAYOR 1|24718|||||8
+San Narciso|h|2||Carretera CTRA. MADRID-CORUÑA, KM. 325|24700||6mt|11s||8
+U-hotel Spa Ciudad De Astorga|h|4||Calle LOS SITIOS 7|24700|||||8

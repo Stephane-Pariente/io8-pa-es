@@ -1,0 +1,35 @@
+@es_montroigdelcamp|27.9|-16.9|es|Mont-roig del Camp
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Pino Alto Sa|h|4|142|Avinguda Playa Cristal 18|43892|||||3
+Internacional|h||30|Avinguda Barcelona 139|43892||2t51|3tml||3
+Can Salvador|h|3|29|Avinguda Barcelona km 1131|43892||2t40|3tlx||3
+Hostal Florida|h||17|Avinguda Barcelona 224|43892|||||3
+Hellín|h||13|Avinguda Barcelona 242|43300|||||3
+Pardo|h||13|Avinguda Barcelona 132|43892||2t55|3tmp||3
+Plaza Miami|h|3|13|Avinguda Maria Cristina 21|43892|||||3
+Mont-roig|h|1|9|Carrer Doctor Antoni Castro 24|43300|||||3
+Mi Flow Hotel|ap|4|8|Carrer de la Baixada de la Platja Cristall 6|43892|||||3
+Mas Aguiló|h|1|4|Carrer de la Lluna 17|43892|||||3
+Casa Ortiz|mh||||||2te4|3u07|o
+Comunidad Tramuntana, Pino Alto|mh|||Carrer del Garbí 5|43892||2t1l|3tjr|o
+Cristall Beach Villa - Viva La Vida !|h|||Carrer de la Baixada de la Platja Cristall 3|43892||2t3h|3tmj|o
+Holiday Villa "Amelie"|mh|||Carrer de les Acàcies 13|43892||2t1x|3tju|o
+Holiday Villa "Hanri|mh|||Carrer del Pomer 6|43892||2t23|3tlb|o
+Holiday Villa "LEMON"|mh|||Carrer de les Acàcies 6|43892||2t25|3tju|o
+Holiday Villa "Poma"|mh|||Carrer del Pomer 9|43892||2t1z|3tl2|o
+Holiday Villa "Vista"|mh|||Carrer de l'Avellaner 3|43892||2t17|3tl3|o
+Holiday Villa Napoleon|mh|||Avinguda de la Platja Cristall 23|43892||2t1f|3tkc|o
+Hostal Hellín S.L|ah|||Carrer de Sevilla 1|||2t32|3tkl|o
+Hostal Oasis|ah|||Avinguda de California 15|43892||2t4r|3tmd|o
+Pelicanos|mh|||Carrer de Gregal b|43892||2t3j|3tmj|o
+Résidence Pierre et Vacances Cala Cristal|h|4||Passeig Marítim 9|43892||2t37|3tmi|o
+Villa Gallo|mh|||Carrer de la Magnolia 14|43892||2t1g|3tl1|o
+Villa Moreno|mh|||Carrer de Larix|||2t1o|3tka|o
+Villa Pino|mh|||Avinguda de la Platja Cristall 29|43892||2t1i|3tk6|o
+Pierre Vacances Bonavista de Bonmont|ap|3|193|Urbanització Terres Noves-Club de Golf Bonmont s/n|43300||||m|3
+Mar y Sol|ap|2|9|Passeig Marítim 130|43892||15m|1hi|m|3
+Cala Cristal|ap|4|8|Urbanització Platlja Cristal, A 9|43892||||m|3
+Crisan|ch|||Carrer de les Dàlies|43892||2taq|3tr6|mo
+Hôtel (nom non renseigné)|h||||||15w|1h8|mo
+Matenai|ch|||Gregal 16|||2t31|3thv|mo
+Spiaggia Dorata|ch|||Avinguda de les Palmeres 3|43300||2taq|3ttn|mo

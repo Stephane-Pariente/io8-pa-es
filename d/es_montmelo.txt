@@ -1,0 +1,6 @@
+@es_montmelo|41.4|2.1|es|Montmeló
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Montmeló|h|2|30|Carrer Nou 1|08160||16t|15s||3
+Hostal Serra|h||7|Carrer Major 1|08160|||||3
+Holiday Inn Express|h||||||1be|19w|o
+Ibis|h||||||1bl|19y|o

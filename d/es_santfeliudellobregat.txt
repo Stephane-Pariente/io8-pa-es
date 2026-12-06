@@ -1,0 +1,4 @@
+@es_santfeliudellobregat|0|0|es|Sant Feliu de Llobregat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Sb Win|h|4|177|Carrer de Joana Raspall 21|08980|||||3
+Centro|h|2|28|Carrer Laureà Miró 182|08980|||||3

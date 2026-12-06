@@ -1,0 +1,19 @@
+@es_escanar|38.8|1.4|es|es Canar
+FERGUS Style Punta Arabí|h|4|329|Avinguda de Punta Arabí 145;147;149|07849||1hp|1dm|o
+Atlantic|h||123|Carrer des Pou des Pujols 4|07849||1jx|1cp|o
+BLESS Ibiza Cala Nova|h|5|||||1ld|1e6|o
+Cala Llenya Resort|h||||||1on|1gx|o
+Club Cala Azul|h||||||1o9|1hj|o
+Hostal Flamingo|ah|||Carrer Font d'Atzaró|07849||1il|1d4|o
+Hostal Los Pinos|mh|||Carrer d'es Cardona 27|07849||1jb|1d6|o
+Hotel Caribe|h|||Carrer des Canyer 8|07849||1jk|1cx|o
+Hotel Ereso|h||||||1k4|1ch|o
+Leonardo Royal Hotel Es Canar|h|||Carrer Pou Roig|||1kg|1e2|o
+Paraíso Beach|h|||Avinguda de Punta Arabí 117|07849||1il|1dk|o
+Ánfora|h|||Carrer d'es Cardona 9|07849||1ja|1dc|o
+Cel Blau|ap|||Avinguda de Punta Arabí 113|07849||1ir|1dm|mo
+El Cortijo|ap|||Carrer d'es Cardona 29|07849||1jb|1d3|mo
+Es Caná|ap|||Avinguda d'es Canar 47|07849||1jv|1da|mo
+Playa Sol|ap|||Avinguda d'es Canar 136|07849||1ji|1dl|mo
+Sofia|ap|||Avinguda d'es Canar 86|07849||1ka|1cj|mo
+Zodiac|ap|||Avinguda de Punta Arabí 65|07849||1jc|1ds|mo

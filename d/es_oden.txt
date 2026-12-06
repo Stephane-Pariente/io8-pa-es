@@ -1,0 +1,4 @@
+@es_oden|0|0|es|Odèn
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ca l'agusti|h||13|Cases Ca lagusti S/N|25283|||||3
+Casanova|h||7|Carretera Coll de Jou KM 19,900|25283|||||3

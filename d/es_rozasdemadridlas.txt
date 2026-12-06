@@ -1,0 +1,11 @@
+@es_rozasdemadridlas|40.4|-4.0|es|Rozas de Madrid, Las
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+ByB HOTEL MADRID PINAR DE LAS ROZAS|h|3||CTRA De la Coruña Km. 22,5|28232|||||9
+Gran Hotel Almenar|h|4||CALLE Jaraiz 1|28290|||||9
+Gran Hotel Attica21 Las Rozas|h|4||CALLE Chile 2|28290|||||9
+Hostal El Pozarron|h|||PASEO Pinar 3|28231|||||9
+L. M. Tartesos|h|2||CALLE Pollensa 5|28290|||||9
+Los Peñascales|h|3||CALLE Apeadero 44|28290|||||9
+Monte Rozas|h|2||CALLE Carretera de las Rozas a El Escorial 5,500|28232|||||9
+Plaza Las Matas|h|4||CALLE Martín Iriarte 2|28290||15z|t2||9
+Sidorme Las Rozas|h|3||CALLE Perú 2|28290|||||9

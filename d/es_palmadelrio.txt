@@ -1,0 +1,15 @@
+@es_palmadelrio|37.5|-5.5|es|Palma Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Castillo|h|3|67|C/ Portada, Nº 47|14700||1i3|1oi||1
+Monasterio De San Francisco|h|4|35|Avda. Pio Xii, Nº 35|14700|||||1
+Hostal Restaurante Hermanos Zamora|h|2|32|P.i. El Garrotal, A, 17|14700|||||1
+Hospederia Convento De Santa Clara|h|1|16|Calle Rio Seco S/n Edificio Convento De Santa Clara|14700|||||1
+Hostal Restaurante El Garrotal|h|1|14|Polígono Industrial El Garrotal, C/ B-parcela 15|14700|||||1
+Pensión Laguna Mendoza|pe||12|POLIGONO MATACHE Nº 39 Compl.Dom. PLAZA LAGO MENDOZA|14700|||||1
+Las Palmeras|h|1|8|Feria, Nº 35|14700|||||1
+Casa De La Señora|h|2|7|Calle Jose De Mora Nº 4|14700|||||1
+Casa San Jose|pe||4|C/ Feria Nº 10 A|14700|||||1
+El Olivo|h||||||260|uk|o
+Hospedería de San Francisco|h|||Avda Pio XII 35|14700||1hu|1p2|o
+Hostal Hermanos Zamora|h||||||1kb|1vl|o
+Hotel Agredano|h||||||25f|ux|o

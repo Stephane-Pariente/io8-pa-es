@@ -1,0 +1,5 @@
+@es_valldenbasla|0|0|es|Vall d'en Bas, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Vall d'en Bas|h|4|26|Disseminat Can Trona s/n|17176|||||3
+Fonda Barris|h||8|Carretera TORELLO s/n|17176|||||3
+Carmelita|ap|2|3|Passeig General Estartús 38|17178||||m|3

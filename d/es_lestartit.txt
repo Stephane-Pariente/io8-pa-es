@@ -1,0 +1,8 @@
+@es_lestartit|41.9|3.0|es|l'Estartit
+Hostel Costa Brava|h|1|24|Carrer de l' Esglesia 12|17258||172|1j6|o
+Apartamentos La Masia|h|||Carretera de l'Estartit 129|17258||15v|1g3|o
+RV Hotels|h||||||17v|18d|o
+Apartaments Estartit Confort|ap||||||159|1hm|mo
+Brasil|ap||||||142|1hw|mo
+Chalet (nom non renseigné)|ch||||||180|185|mo
+El Falaguer|ap||||||13w|1hu|mo

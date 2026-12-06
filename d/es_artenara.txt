@@ -1,0 +1,9 @@
+@es_artenara|27.9|-15.8|es|Artenara
+Casa Cueva El Mimo|mh|||Barrio Las Arbejas 38B|35350||z7|194|o
+Casa Cueva Las Margaritas|mh|||Barrio Las Arbejas 38A|35350||z7|194|o
+Casa Cueva Mama Nieves|mh||||||x0|177|o
+El Warung Cave Hostel|ah|||Calle Párroco Domingo Báez 38|||wt|17p|o
+Hospedaje de cuevas|mh||||||148|13k|o
+Hostel Rural Juncalillo|ah||||||12h|16q|o
+Silence' s Cave Rural House|mh|||Acusa Seca 12|35350||to|xf|o
+Warung cave hostel|ah|||Párroco Domingo Báez|||ws|17o|o

@@ -1,0 +1,5 @@
+@es_canales|43.2|-5.1|es|Canales
+Casa Balbi|mh||||||xe|1j6|o
+Hostal Restaurante Alto de las Estazadas|h||||||xe|1j4|o
+Apartamentos La Huertina|ap||||||x3|1ia|mo
+Apartamentos la Senda del Casaño|ap||||||wn|1hs|mo

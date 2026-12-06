@@ -1,0 +1,7 @@
+@es_villapedre|43.4|-6.8|es|Villapedre
+Albergue Piñera|ah||||||143|yw|o
+Casa Marino|h|2|||||16f|13n|o
+El Pinar|h|3|||33710||144|16d|o
+Villa Auristela|h|2|||||14d|16b|o
+Cerro del Castán|ap||||||15q|1cr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14e|15o|mo

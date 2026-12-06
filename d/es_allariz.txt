@@ -1,0 +1,10 @@
+@es_allariz|41.9|-8.0|es|Allariz
+Torre Lombarda|h||9|Rúa de Alfredo Nan|||281|1if|o
+Albergue Salesianos|ah|||Estrada de Xunqueira|||28r|1jy|o
+Albergue de Peregrinos|ah||||||287|1k0|o
+Albergue de Peregrinos de Sandiás|ah||||||1lx|1v6|o
+Albergue de peregrinos|ah|||Rúa Serra de San Mamede 2|32630||19e|23h|o
+Antela|mo|2|||||1c2|22l|o
+Hotel Oca Vila de Allariz|h|4||Paseo do Arnado|||29n|1i8|o
+Orly|h|1|||||18x|249|o
+Maison d'hôtes (nom non renseigné)|mh||||||284|1iv|mo

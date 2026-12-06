@@ -1,0 +1,34 @@
+@es_arenasdecabrales|43.1|-5.0|es|Arenas de Cabrales
+Hotel Villa de Cabrales|h|2|23||||1kh|1ee|o
+Hotel la Rivera|h|2|16||||1kj|1ee|o
+La Casa de Juansabeli|h|2|15|Catra. General, (as-ii4 Km 32.8)|||1ix|1kx|o
+Hotel Arenas de Cabrales|h|2|9||||1jz|1fz|o
+Hotel rural El Torrejón|h|2|9||||1jx|1f0|o
+Casa Arenas|mh||6||||1kx|1f2|o
+Casa Soberón|mh||6||||1ke|1fl|o
+Casa el Teju|mh||5||||1jw|1fx|o
+Hostal la Naturaleza|mh|2|4||||1jg|1ey|o
+Monte Caoru|mh||4|Bº Coterin|33554||1kf|1ek|o
+Casa rural el Pardo Capero|mh||3||||1n5|1gy|o
+Las Tejedoras de Ríu|mh||3||||1li|1ee|o
+Casa de aldea Moradiellos|mh||2||||1k4|1dr|o
+La Casa de la Vega|mh||2||||1kc|1e3|o
+El Rabión|mh||1||||1km|1ew|o
+Casa Mestas|mh||||||1kh|1fd|o
+Casa de Jaces|mh||||||1kp|1fv|o
+Casa de aldea Florentina|mh||||||1kr|1fe|o
+El Nieru de Río|mh||||||1lh|1eb|o
+Hostal El Castañéu|mh|2|||||1kh|1es|o
+Hotel Picos de Europa|h|3|||||1k9|1ew|o
+Hotel rural Mestas|h|1|||||1kt|1f7|o
+Las Cabraliegas|mh||||||1lj|1ec|o
+Maconeru|mh||||||1kj|1fn|o
+Naranjo de Bulnes|h|2|||||1ki|1eb|o
+Pensión Casaño|mh|1|||||1k3|1e8|o
+Pensión la Covadonga|mh|1|||||1kf|1eq|o
+Torrecerredo|h|1|||||1l5|1d7|o
+Apartamento la Serna|ap||2||||1k2|1g4|mo
+Apartamentos turísticos el Caxigu|ap||||||1kf|1dx|mo
+Casa de la Tila|ap|||Calle Basilio de Mestas|||1kg|1f1|mo
+El Ardinal|ap||||||1li|1en|mo
+El Coterín|ap||||||1kj|1ec|mo

@@ -1,0 +1,16 @@
+@es_zeanuri|42.9|-2.9|es|Zeanuri
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Barazar|pe|||Altzusta Auzoa z.g.||||||11
+Eleizondo Landetxea|h||||||1l4|15q|o
+Etxegana|h|2||Ipiñaburu Auzoa, 38|48144||1ao|16x||11
+Amalur|ch||||||12q|1mr|mo
+Eguzki|ch||||||147|1mq|mo
+Elaia|ch||||||13z|1mw|mo
+Ellauri|ap|2||Altzusta Auzoa, 42|48144||||m|11
+Hontza|ch||||||135|1n6|mo
+Ilargi|ch||||||14e|1n4|mo
+Izar|ch||||||12x|1mt|mo
+Kikisai|ch||||||13y|1ms|mo
+Lasai|ch||||||15q|1ld|mo
+Oooh!|ch||||||148|1nb|mo
+Txantxangorria|ch||||48148||15w|1l3|mo

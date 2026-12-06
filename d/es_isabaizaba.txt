@@ -1,0 +1,24 @@
+@es_isabaizaba|42.7|-1.2|es|Isaba / Izaba
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Armaia Aterpe-Albergue|ah||||||10g|1yi|o
+C.R. Txabalkua|mh||||||18u|24p|o
+Casa Rural Elurkoia|h||||31417||18w|24w|o
+Casa Txarrantxulo|pe|1||Burguiberría 2|31417|||||10
+Ezkaurre|h|||Garagardoia 14|31417||192|24z||10
+Francisco Mayo|mh|||Burgiberria 41|||18h|24x|o
+Idoia|ah||||||191|250|o
+Juaningratxi|mh|||Burgiberria 21|||18i|255|o
+Lola|h|||Mendigatxa 17|31417|||||10
+Onki Xin|h|||Izarjentea 25 Bis|31417|||||10
+Ornat Etxea|mh||||||s3|1fi|o
+Oxanea aterpea|ah||||||18o|24m|o
+SNÖ Isaba|h|3|||||18b|243|o
+Txiki|pe|1||Mendigatxa 17|31417|||||10
+Ukerdi|mh|||Burgiberria 33|||18e|24y|o
+Katalingarde 2|ap||4|Bormapea 58|||18m|24j|mo
+Aiestaenea|ap|||Barrikata 53|||18p|250|mo
+Appartement touristique (nom non renseigné)|ap||||||18e|249|mo
+Isaba|ap|3||Bormapea 11|31417||||m|10
+Katalingarde 1|ap|||Bormapea 35|||18o|24o|mo
+Metsola|ap||||||18m|251|mo
+Txapatera|ap||||||18m|253|mo

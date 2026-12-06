@@ -1,0 +1,5 @@
+@es_orellan|42.3|-6.9|es|Orellán
+Casa Rural O Palleiro do Pé do Forno|h||6|C/ San Pablo 2|||19q|16s|o
+Casa Fina-Inma|ah||||||1de|1hd|o
+Casa Salva|ah||||||1dk|1hc|o
+Casa Tina|ah||||||1dk|1hb|o

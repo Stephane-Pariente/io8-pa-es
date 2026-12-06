@@ -1,0 +1,4 @@
+@es_barajas|40.3|-3.7|es|Barajas
+GettSleep Madrid|h|||Planta 1, Lado Aire, MAD Terminal 4S, después del control de seguridad (CapsuleHotel) Barajas|28042||1i6|10x|o
+Hostal Viky|h|2||Calle de las Fraguas|||1c9|yh|o
+Hostelfly|ah|||Calle de la Caldera 11|||1cm|yl|o

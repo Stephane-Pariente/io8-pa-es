@@ -1,0 +1,5 @@
+@es_betera|0|0|es|Bétera
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Calderona Wellnees|h|4|42|Calle Botxi, 2|46117|||||4
+Ad Hoc Parque|h|4|41|Calle Botxí 6-8 (urb. Torre En Conill)|46117|||||4
+Azai|pe||13|Calle Teodoro Llorente, 9|46117|||||4

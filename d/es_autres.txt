@@ -1,0 +1,25 @@
+@es_autres|38.4|-7.7|es|Espagne
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Boutique Palacio La Marquesa|h|4|57|Plaza Fray Anselmo Polanco|44001|||||7
+Hotel Boltaña|h|2|55|Avda. Ordesa, 39|22340|||||7
+Hotel Apartamento Oroel|h|4|28|Avda. Francia, 37|22700|||||7
+Hotel Domec|h|2|14|C/. El Sol, 31|22583|||||7
+Miranda 2|h||12|C/. Alto Aragon, 2|22466|||||7
+El Parque|pe|3|8|Plaza Sancho Ramirez, 14|22600|||||7
+El Villar De Mundobriga|h||8|Ctra Calatayud-nuevalos Km. 13||||||7
+Portal Del Pirineo|h||8|Ctra. Viella, Km. 48|22589|||||7
+40 De Mayo|h||4||44140|||||7
+Casa Don Pelayo|h|1|4|C/ Don Pelayo, Nº 1|44580|||||7
+Hotel Boutique Flor De Almendro|h|2|4|C/. Mayor, 30|22809|||||7
+San Agustin|pe||3||44480|||||7
+Alda Puerta del Sol|h|2|||||||o
+Asola igartza 10|h||||||||o
+Fundalucia|mh|||Barrio Alto 18|||||o
+Hostal San José|ah||||||2iq|17yz|o
+Hotel Rural El Coto de Quevedo|h||||||1dw|zw1|o
+La Pineta|h||||||||o
+La casa de Magina|mh||||||||o
+Novotel Cornella|h||||||||o
+Restaurante La Parilla|ah||||||b5l|156z|o
+Balcón del Tajo|ap||15|Carretera de N-521 a Portugal por Cedillo|||9pd|1e2|mo
+Barraca|ch||||||||mo

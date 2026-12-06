@@ -1,0 +1,4 @@
+@es_rodadeisabena|42.1|0.4|es|Roda De Isábena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hospedería "roda De Isábena"|h|3|11|Plaza Mayor, S/n|22482||1h5|zl||7
+Casa Samperón|mh|||Plaza Mayor|22482||1h7|zq|o

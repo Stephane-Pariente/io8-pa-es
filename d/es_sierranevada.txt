@@ -1,0 +1,5 @@
+@es_sierranevada|36.9|-3.6|es|Sierra Nevada
+Hotel Ziryab|h|3|147|Plaza de Andalucía 8|18196||1hx|1ja|o
+Hotel Vincci Selección Rumaykiyya|h|5|67|Urbanización Sol y Nieve|18196||1i0|1lk|o
+Meliá Sol y Nieve|h|4||Plaza de Pradollano|18196||1i7|1jq|o
+AH Trevenque|ap|3|72|Plaza de Andalucía|18196||1ho|1je|mo

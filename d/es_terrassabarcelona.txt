@@ -1,0 +1,5 @@
+@es_terrassabarcelona|41.4|1.9|es|Terrassa, Barcelona
+Eurostars Don Cándido|h|4||Rambleta del Pare Alegre 98|08224||16c|u0|o
+Familia Simón i Vernet|ah|||Carrer de Faraday 43|08224||17s|st|o
+Hotel Terrassa Park|h|3|||||163|yp|o
+Hôtel (nom non renseigné)|h||||||162|yo|mo

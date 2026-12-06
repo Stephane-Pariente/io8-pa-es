@@ -1,0 +1,6 @@
+@es_aldeadelpinar|41.7|-3.3|es|Aldea del Pinar
+Casa rural Casa Olalla|mh||||||1hq|s2|o
+Casa rural La Casa de Piedra de la Aldea|mh|||Calle de Burgos 10|09660||1b6|zv|o
+Casa rural los Robles|mh||||||1hc|sa|o
+Centro turístico Reysan Cañón del Río Lobos|h|||09660 Hontoria del Pinar,|09660||1ae|15m|o
+La Casa de Aldea del Pinar|mh||||09660||1b0|zw|o

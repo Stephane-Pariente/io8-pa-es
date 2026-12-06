@@ -1,0 +1,4 @@
+@es_elvendrell|41.0|1.4|es|el Vendrell
+Hotel La Ermita|h||||||1fd|13z|o
+Ohtels San Salvador|h|||Carrer del Llobregat 11|||1fp|12r|o
+Pensió Rovior|ap|2||Carrerada d'en Ralet 9|43880||1g5|1aa|mo

@@ -1,0 +1,4 @@
+@es_belverdecinca|40.3|-3.9|es|Belver De Cinca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Casado|pe||14|C/ San Antonio, 29|22533||v9|1j8||7
+La Vera|h||||||v8|1j8|o

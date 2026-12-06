@@ -1,0 +1,20 @@
+@es_candelario|40.1|-5.9|es|Candelario
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Artesa|h|2|9|Calle Mayor 61|37710||229|17g|o
+Hotel Rural Tía Margot|h|2|8|Calle Mayor 69|37710||22c|17d|o
+5 Castaños|h||||||217|15o|o
+CR El Botón Charro|mh||||||21t|182|o
+Cinco Castaños|h|2||Carretera CTRA. DE LA SIERRA S/N|37710|||||8
+Cinco Castaños|h|2||Carretera CTRA. DE LA SIERRA, S/N|37710|||||8
+El Jardin Del Laurel|h|4||Calle MAYOR DE FILIBERTO VILLALOBOS 57|37710|||||8
+El Pasaje|h|1||Calle LAS ERAS, S/N|37710||2fv|gyr||8
+Hotel De Montaña El Travieso|h|1||Carretera de la PLATAFORMA DE CANDELARIO S.N.|37710||1vg|18s||8
+La Casa Chacinera|h|3||Calle ENRIQUE FRAILE 48|37710||21n|18h||8
+La Fuente|h|3||Avenida HUMILLADERO 12|37710|||||8
+Posada Casa de la Sal|h|||Calle de Fuente Perales 1|||225|17p|o
+Posada Puerta Grande|h|||Plaza del Humilladero 1|||22i|177|o
+Posada de Candelario|mh|||Calle Enrique Fraile 31|||21q|18e|o
+Puerto de Tornavacas|mo||||||19i|1pg|o
+Real|h|1||Plaza HUMILLADERO, 11|37710|||||8
+Tia Margot|h|2||Calle MAYOR 69|37710|||||8
+Casa Rural Puerta del Sol|ch||||||221|171|mo

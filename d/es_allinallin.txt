@@ -1,0 +1,5 @@
+@es_allinallin|42.6|-2.2|es|Allín / Allin
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Amillano Rural Suites|h|||San Román 1|31290||x0|z5||10
+Larrión|h|||Urbasa 16|31290|||||10
+Palacio Dos Olivos|h|3||Luis Balerdi 2|31290||yk|u2||10

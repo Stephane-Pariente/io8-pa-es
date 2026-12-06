@@ -1,0 +1,13 @@
+@es_torrojadelpriorat|41.1|0.7|es|Torroja del Priorat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gran Hotel Mas d'en Bruno|h||23|Carrer Poligon 5 Parcela 71|43737|||||3
+Ora Hotel Priorat|h|2|13|Carrer MAJOR 25|43737|||||3
+Allotjament rural Mas Alsera|h|||Carretera de Torroja del Priorat|43737||v2|sh|o
+Hotel Ora|h|||Carrer Major 25|43737||vk|uo|o
+Mas d'en Bruno|h|||Pista de Torroja del Priorat a Escaladei|43737||107|tg|o
+Ca l'Alemany|ap|||Carrer de la Font 12 (10)|43737||vh|v3|mo
+Cal Batistet Ferrer|ap|||Carrer Baix de la Font 15|43737||ve|v5|mo
+Cal Compte|ap|||Carrer Major 4|43737||vi|uu|mo
+Cal Don Juan|ap|||Carrer de la Balandra 1|43737||vd|ug|mo
+Cal Paradell|ap|||Carrer de la Bassa 34|43737||vc|uf|mo
+Cal Viola|ap|||Carrer de la Font 12 (10)|43737||v9|v1|mo

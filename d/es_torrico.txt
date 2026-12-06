@@ -1,0 +1,5 @@
+@es_torrico|39.5|-5.4|es|Torrico
+Casa Rural la Pontezuela|mh||||||2bo|1s3|o
+Hostal Rural Los Pecos|h||||||2cc|1rb|o
+Hotel Valdepalacios|h||||45572||2nk|1s1|o
+La Posada del 42|ch||||||14h|1en|mo

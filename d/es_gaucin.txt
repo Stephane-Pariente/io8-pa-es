@@ -1,0 +1,7 @@
+@es_gaucin|0|0|es|Gaucin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Karma La Herriza|h|3|21|Carretera Gaucin El Colmenar Nº 6|29480|||||1
+Moncada|pe||10|Cl Luis Armiñan 0|29840|||||1
+Breña Verde|h|1|5|Ctra.ronda-algeciras.km.39,50|29480|||||1
+La Fructuosa|h|2|5|Convento, 67|29480|||||1
+Cortijo El Puerto Del Negro|pe||4|Cr Colmenar Km 1,8 0|29480|||||1

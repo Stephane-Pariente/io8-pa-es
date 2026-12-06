@@ -1,0 +1,15 @@
+@es_cuacosdeyuste|39.9|-5.9|es|Cuacos de Yuste
+Hostería Cantarranas|h||6|Calle de Francisco Pizarro 4|10430||1l6|1dd|o
+Albergue Turístico El Lago|ah||||||1e1|15k|o
+Apartamentos Casasturga|h||||||1aj|1h0|o
+Casa Rural Ginkgos|mh||||||17s|1dm|o
+Casa Rural La Vera de Yuste|h|||Calle de Teodoro Perianes 17|10430||1l8|1db|o
+Hotel Dato Vera|h|2|||||1k8|1c9|o
+Hotel Moregón|h|||Avenida de la Constitución 77|||1ld|1ct|o
+Hotel Rural Abadía de Yuste|h|||Avenida de la Constitución 73|||1lb|1cr|o
+Hotel Rural Villa Xarahiz|h||||||1ah|14m|o
+La Casona de Valfrío|h||||||1ct|1jh|o
+Aparatamentos Rurales La Oropéndola|ch||||||1dd|16w|mo
+Apartamentos Rurales Entre Fuentes|ch|4||Plaza de España 17|10430||1l1|1d4|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||17s|1dn|mo
+Hôtel (nom non renseigné)|h||||||1ne|1e8|mo

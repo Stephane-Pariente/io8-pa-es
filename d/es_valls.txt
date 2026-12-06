@@ -1,0 +1,7 @@
+@es_valls|41.1|1.0|es|Valls
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+B&B Hotels Tarragona-Valls|h|3|83|Carrer Eladi Homs 2|43800||1je|20m|o
+Class Valls|h|3|83|Carretera N-240-Pg President Tarradellas s/n|43800|||||3
+Fèlix Hotel|h|4|53|Carretera Tarragona km 17|43800||1ad|1x1||3
+Alberg Pere el Gran|ah||||||1xj|2sq|o
+Hotel Nou|h||||||18y|1c8|o

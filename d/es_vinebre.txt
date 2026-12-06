@@ -1,0 +1,4 @@
+@es_vinebre|0|0|es|Vinebre
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sant Miquel|h||34|Carrer Sant Miquel 36-38|43792|||||3
+Les Pereres|h||18|Carrer Sant Miquel 64|43792|||||3

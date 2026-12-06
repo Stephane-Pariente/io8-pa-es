@@ -1,0 +1,6 @@
+@es_madrigaldelasaltastorres|39.4|-5.4|es|Madrigal de las Altas Torres
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Madrigal|pe|||Carretera CTRA. PEÑARANDA, 10|05220||129|1on5||8
+Posada Isabel de Castilla|h|||Calle de la Capilla 33|05220||d1u|33r|o
+Casa Rural Isabel|ch|||Plaza Mayor 5|||czt|1ah|mo
+La Casona de Madrigal|ch|||Calle Costanilla 6|||d16|32x|mo

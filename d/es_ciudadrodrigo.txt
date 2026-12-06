@@ -1,0 +1,28 @@
+@es_ciudadrodrigo|40.4|-6.7|es|Ciudad Rodrigo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Arcos|h|3|37|Calle del Cardenal Pacheco 11|37500||1j5|19v|o
+Puerta Ciudad Rodrigo|h|3|36|Avenida PORTUGAL 2|37500||1kc|1am|o
+Abejal|h|4||Camino CALLEJA DE VALHONDO 1-6|37500|||||8
+Cambronero|pe|||Canal, 11|37500|||||8
+Conde Rodrigo|h|3||Plaza PZA. SAN SALVADOR, 9 7|37500|||||8
+El Blanco|h|1||Carretera BURGOS-PORTUGAL, KM. 327|37500|||||8
+HOTEL CONDE RODRIGO II by eme hoteles|h|4||Calle HUERTA DE LAS VIÑAS S/N|37500|||||8
+Hostal Castilla Plaza Mayor|h|1||Plaza MAYOR 15|37500|||||8
+Hostal Jose Mari|h|1||Avenida PORTUGAL, 14 2º|37500|||||8
+Hostal Puerta De La Catedral|h|1||Avenida ESPAÑA 17 (Entrada por c/ San Albín 22) 17|37500|||||8
+Hotel Conde Rodrigo 2|h|||Calle Huerta de las Viñas|37500||1hd|14s|o
+Hotel Los Arcos|h|3||Calle CARDENAL PACHECO 11|37500|||||8
+Hotel Yoanna|h|2||Calle REINO DE LEON 12 1º|37500|||||8
+La Bodega|h|3||Calle BADAJOZ, 15|37500|||||8
+La Llave Del Campo|h|1||Carretera SALAMANCA 141|37500|||||8
+Lima|h|2||Pº De La Estacion, 48|37500|||||8
+Mirobriga|h|1||Vicente Alexandre, 31|37500|||||8
+Palacio Antigua Audiencia|h|2||Plaza MAYOR 17|37500||1iy|1a1||8
+Parador De Turismo Enrique Ii|h|4||Plaza DEL CASTILLO 1|37500|||||8
+Parador de Ciudad Rodrigo|h|5|||||1ik|19i|o
+Paris|pe|||Calle TORO 10|37500|||||8
+Parque Florida|h|2||Calle SAN FERNANDO 24|37500||1jx|1b8||8
+Plaza|h|1||Plaza PLAZA MAYOR - C/ SANCHEZ ARJONA, 2|37500|||||8
+Puerta Del Sol|h|2||Rua RUA DEL SOL, 33|37500|||||8
+Auberge de jeunesse (nom non renseigné)|ah||||||1k5|1b0|mo
+Casa Rural La Noria|ch||||||1hh|1g3|mo

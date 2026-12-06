@@ -1,0 +1,9 @@
+@es_platjadaro|41.7|2.9|es|Platja d'Aro
+htop Caleta Palace|h|4|300|Avinguda del Cavall Bernat 122|17250||xv|1bw|o
+htop Platja Park|h|4|208|Avinguda d'Estrasburg 10|17250||w4|18q|o
+Aparthotel Comtat Sant Jordi|h||167|Travessera Ginebro 2|17250||z5|1dp|o
+Aparthotel Ciutat De Palol|h|4|147|Avinguda del Cavall Bernat 201|17250||yo|1co|o
+Apartaments Treumal Park|h|||Carrer del Pi 2|17250||yw|1da|o
+Cosmopolita Hotel-Boutique|h|||Carrer Pineda del Mar 1|17250||w7|1ap|o
+Ferienanlage Hapimag Mas Nou|h|||Carretera del Mas Nou 83|17250||10w|y8|o
+Royal House Hotel|h||||||z2|1d8|o

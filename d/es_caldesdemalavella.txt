@@ -1,0 +1,14 @@
+@es_caldesdemalavella|41.7|2.6|es|Caldes de Malavella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Camiral|h|5|145|Carretera Nacional II, Km. 701 701|17455||180|1ab||3
+Vichy Catalán|h|3|88|Avinguda Doctor Furest 32|17455||12m|1ku||3
+Balneari Prats|h|3|80|Plaça Sant Esteve 7|17455||126|1lv||3
+Lavida|h|4|50|Carrer del Suro 1|17455||178|1b6||3
+Hostal Fabrellas|h||39|Carrer Major 14|17455|||||3
+Hostal Esteba|h||28|Carrer Francesc Macià 2|17455||12b|1jv||3
+Bed and Breakfast MAS CALDES|mh||||||zp|1km|o
+Hostal els Rolls|mo||||||116|17m|o
+Mas Pla|h||||||1f3|1d9|o
+Mas Salom Turisme Rural|mh||||||10b|1i1|o
+Villa Perla - PGA Catalunya Resort|h|||Carrer de l'Arboç|||16c|1ah|o
+Can Freu Casa de Colònies|ch|||Carretera de Vilobí d'Onyar|17185||1di|yp|mo

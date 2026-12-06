@@ -1,0 +1,5 @@
+@es_montornesdelvalles|41.4|2.1|es|Montornès del Vallès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Campa|h|1|14|Carrer Onze de Setembre 51|08170||145|1a5||3
+Hotel Augusta Vallès|h|4|||08410||1a6|1eo|o
+Casa Manolo|ch||||||131|1gq|mo

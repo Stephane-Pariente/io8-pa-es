@@ -1,0 +1,9 @@
+@es_chilches|36.6|-4.4|es|Chilches
+Casa Andalucia|ah||||||z5|1bg|o
+Al-Andalus|ch|||22|29790||105|1cv|mo
+Apartamento Girasol|ch|||48|29790||101|1cp|mo
+Apartamento Monterrey|ch|||55|29790||100|1cq|mo
+Finca Buenavista|ap|||Carril Buenavista 1|29790||yk|1be|mo
+La Piriposa|ch|||36|29790||101|1d8|mo
+Las Abuelas Locas|ap||||||xw|1co|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vt|1f0|mo

@@ -1,0 +1,4 @@
+@es_alcarras|0|0|es|Alcarràs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Casa Miquel|h|1|76|Carretera Valmanya KM 2|25180|||||3
+Can Peixan|h|2|24|Avinguda Duc de Solferino s/n|25180|||||3

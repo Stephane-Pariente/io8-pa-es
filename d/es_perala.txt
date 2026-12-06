@@ -1,0 +1,5 @@
+@es_perala|41.9|2.8|es|Pera, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Can Safra|h||7|Carrer de les roques s/n|17120|||||3
+La Bruguera de Púbol|mh||6||||tb|1gh|o
+La Terrasseta|h||2|Plaça Constitució Púbol 13|17120||vu|1ep||3

@@ -1,0 +1,8 @@
+@es_lasarteoria|43.1|-2.2|es|Lasarte-Oria
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Elegant Rooms Lasarte|pe|||Ola, 14|20160|||||11
+Hotel Ibiltze|h||||||1bz|1et|o
+Txartel|h|2||Zirkuitu Ibilbidea 1|20160||18h|1es||11
+Unanue|h|||Errotazar bidea 142|||1f7|1hl|o
+lasarterooms|pe||||20160|||||11
+La Palmera Casa Rural - Landetxea|ch|||Hernani bidea 25|20160||1ci|1hc|mo

@@ -1,0 +1,4 @@
+@es_sanmartindeltesorillo|36.2|-5.5|es|San Martin Del Tesorillo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Monasterio|h|4|32|CARRETERA A 2101 Km 4 Compl.Dom. MONTENEGRAL ALTO|11340|||||1
+Sabana|h|1|8|Calle San Roque Nº 1|11340||134|1e8||1

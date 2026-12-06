@@ -1,0 +1,16 @@
+@es_hermigua|28.0|-17.3|es|Hermigua
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Apartamentos Los Telares|h|3|22|Carretera General 10|38820||164|sc|o
+Hotel Escuela Rural Casa De Los Herrera|h||8|Ctra. General Tf-711,Barrio De La Encarnación,|38820|||||2
+La Castellana|pe|1|3|La Castellana, S/N|38600|||||2
+H-R Ibo Alfaro|h||1|Finca Los Pajaritos,|38600|||||2
+Villa De Hermigua|h||1|Ctra. Gral, 117|38600||19i|s9||2
+Casa Rural Las Acacias|h||||||1bs|w2|o
+Casa Rural Vista Mar Altozano|h||||||1c2|we|o
+El Andén Apartamentos|h||||||14v|sf|o
+Finca Piñero|h||||||16u|sa|o
+Ibo Alfaro|h||||||1af|sa|o
+La Casa Creativa|h||||||1be|ub|o
+Rural Casa los Herrera|h||||||1av|te|o
+CASA ALOHA La Gomera|ap||||38820||18q|y9|mo
+Casa Llano Campo|ch||||||1bk|vn|mo

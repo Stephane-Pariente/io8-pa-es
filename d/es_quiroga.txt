@@ -1,0 +1,4 @@
+@es_quiroga|42.3|-7.4|es|Quiroga
+Albergue Quiroga|ah||20||||1ce|10y|o
+Hostal/Bar Las Vegas|ah||||||19z|v4|o
+Hotel Remansiño|h|||Ricobao|27320||1bx|wn|o

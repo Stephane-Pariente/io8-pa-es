@@ -1,0 +1,9 @@
+@es_canetdemar|42.0|3.0|es|Canet de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Rocatel|h|1|40|Passeig Maresme 1|08360|||||3
+Pensió Torrent|h||18|Carrer Cedró 21|08360||yn|10n||3
+L'Hostalet de Canet|h||12|Torrent Sant Domènec 5|08360|||||3
+Mitus|h|1|12|Torrent la Torre 20|08360|||||3
+Neri Properties S.L.|h|1|5|Carrer Caldeta 15|08360|||||3
+Hostal Podium|mh||||||z6|zw|o
+Nou Roser|h||||||yk|111|o

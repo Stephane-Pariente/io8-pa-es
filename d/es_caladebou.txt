@@ -1,0 +1,12 @@
+@es_caladebou|38.8|1.1|es|Cala de Bou
+Amàre Ibiza|h||366|Carrer de La Rioja 1;3;5;9|07829||1bz|1fh|o
+Aparthotel Rosamar|h||||||1b3|1gj|o
+Can Salia|h|||Carrer d'Es Caló 100|07829||1bb|1dd|o
+Holiday Village Seaview Ibiza (Sirenis Seaview Country Club)|h||||||1aq|1av|o
+Occidental Ibiza|h|||Carrer de València 23-27|||195|1bc|o
+Riviera|h||||||1b5|1fy|o
+Sirenis Hotel Club Aura|h||||||1ar|1bu|o
+TUI FAMILY LIFE Club Aura (Sirenis Club Aura)|h||||||1au|1br|o
+The Beach Star|h||||||1bj|1fq|o
+Hôtel (nom non renseigné)|h|||Carrer de La Rioja 2;4;6|07829||1c5|1f9|mo
+ba style apartment|ap|||Carrer de Granada 2|07829||1ba|1h7|mo

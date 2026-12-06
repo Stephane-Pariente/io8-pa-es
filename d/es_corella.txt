@@ -1,0 +1,6 @@
+@es_corella|42.0|-1.9|es|Corella
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Alda Ciudad de Corella|h|2||de Navarra 3|31591|||||10
+Caracho|h|3||Ombatillo 0|31591|||||10
+Hotel Ciudad de Corella|h|||Avda de Navarra|31591||vx|sf|o
+Hotel Restaurante Caracho|h||||31591||u9|sc|o

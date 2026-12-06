@@ -1,0 +1,5 @@
+@es_berge|40.7|-0.6|es|Berge
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Berge|h||12|C/ Mayor, 37|44556||17i|1c3||7
+San Macario|ah||||||23u|180|o
+Santa Barbara|h|2|||||249|14s|o

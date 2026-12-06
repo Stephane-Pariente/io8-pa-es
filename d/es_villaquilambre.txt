@@ -1,0 +1,5 @@
+@es_villaquilambre|42.5|-5.7|es|Villaquilambre
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Checkin Basic Leon Norte|h|3||Calle DE SANTANDER 164|24197||zp|175||8
+Santiago|h|4||Carretera ASTURIAS, KM.1,6|24193|||||8
+La Casita del Jardín|ch||||||1gr|1cq|mo

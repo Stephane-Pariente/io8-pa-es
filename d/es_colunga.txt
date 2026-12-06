@@ -1,0 +1,16 @@
+@es_colunga|43.3|-5.5|es|Colunga
+Adarme|h||||||1b8|21f|o
+Gallu Juancho|h||||||1b4|21c|o
+Hotel El Mesón|ah||||||1f8|1r3|o
+Hotel Entreviñes|h|||Calle Entreviñes|||1fx|1sf|o
+Hotel Palacio de Luces|h|5||Carretera Colunga - Venta del Pobre por Lastres|33328||1o0|1mr|o
+Hotel Villa de Colunga|h|||10|33320||1fq|1rz|o
+La Casona del Fraile|h||||||1e3|1cm|o
+La Casona del Piquero|mh||||||1n5|1rx|o
+La Labriega|h||||||1dx|212|o
+Los Caspios|h|||Carretera de La Isla|33320||1eb|20r|o
+Mar del Sueve|h|3|||||1fe|1sn|o
+Palacio de Bueño|h||||||1e1|21r|o
+Palacio de Vallados|h||||||1nn|1ru|o
+Salty Lobos|mh||||||1p0|1kd|o
+Turismo Rural El Piensu|ch||||||1rm|1ac|mo

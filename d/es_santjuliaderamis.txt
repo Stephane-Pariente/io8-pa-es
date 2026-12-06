@@ -1,0 +1,8 @@
+@es_santjuliaderamis|41.9|2.7|es|Sant Julià de Ramis
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mediñá|h|1|26|Carrer Llevant 40|17482|||||3
+Hotel Palau de Girona|h|4|18|Avinguda de França 11|17481||xy|yo|o
+Palace Girona|h|4|18|Carrer Pau Casals 1|17481|||||3
+Can Blanco|h||16|Avinguda França 13|17481|||||3
+Esperit Roca|h|4|15|Carrer MAJOR S/N|17481|||||3
+Can J. Blanco|ah||||||y3|yt|o

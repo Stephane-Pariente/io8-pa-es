@@ -1,0 +1,7 @@
+@es_puentelareina|42.5|-2.0|es|Puente la Reina
+Albergue de Peregrinos Padres Reparadores|ah||10|Calle Crucifijo 1|31100||1c6|1gp|o
+Hotel Rural El Cerco|h|1|10|Calle de Rodrigo Ximenez de Rada 36|31100||1c3|1fp|o
+Albergue Privado Santiago Apóstol|ah||5|Paraje El Real|31100||1bw|1cw|o
+Albergue Amalur|ah||2|Calle del Cerco Viejo 3|31100||1c4|1fu|o
+Albergue Jakue|ah|||Calle Irunbidea 35|31100||1cz|1hw|o
+Maison d'hôtes (nom non renseigné)|mh||||||zl|1a5|mo

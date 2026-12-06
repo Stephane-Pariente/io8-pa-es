@@ -1,0 +1,4 @@
+@es_furelos|42.8|-8.2|es|Furelos
+Casa Conde|ap||4|rua furelos|15809||u8|1jq|mo
+Casa Juanita|ap||2|rua furelos|15809||u9|1jr|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||tx|1jg|mo

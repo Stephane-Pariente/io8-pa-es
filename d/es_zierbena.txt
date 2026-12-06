@@ -1,0 +1,4 @@
+@es_zierbena|43.2|-3.3|es|Zierbena
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+ApartaHotel La Arena|h|||La Arena auzoa 20,20B,20C|48508||159|1g5|o
+Kaia|h|2||El Puerto, 19|48508|||||11

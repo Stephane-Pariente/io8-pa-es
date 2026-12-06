@@ -1,0 +1,4 @@
+@es_piedrafitadejaca|0|0|es|Piedrafita De Jaca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Piedrafita Mountain|h|2|19|C/ Única, S/n|22665|||||7
+Piedrafita Mountain Lodge|h|2|6|C/. Unica, S/n|22665|||||7

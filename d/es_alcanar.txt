@@ -1,0 +1,9 @@
+@es_alcanar|39.4|0.4|es|Alcanar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Carlos III|h|3|50|Carretera Sant Carles-Alcanar KM 4|43569|||||3
+Montecarlo|h||12|Carretera Antiga N-340 KM 157,3|43569|||||3
+Maricel|h||9|Carretera Antiga N-340 KM 155,6|43569||150|gy1||3
+Can Conill|h||8|Carretera Nacional 340, Km. 1062 s/n|43569|||||3
+Los Josepets|ah||||||8wg|z9|o
+Tancat de Codorniu|h|4||Ctra N-340 1059|43530||8pp|u9|o
+Onademar|ap||||||8wq|yo|mo

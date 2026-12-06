@@ -1,0 +1,6 @@
+@es_villalmanzo|41.9|-3.9|es|Villalmanzo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Tía Rosa|mh||||||117|1wm|o
+Casa Rural el Perfume del Almendro|mh||||||11p|1ws|o
+El Batán del Molino|mh|||Camino del Molino|09347||107|1z0|o
+Marcarola|h|1||Carretera CRTA. MADRID-IRÚN, KM. 204,3 POLIGONO INDUS.|09390||14z|16a||8

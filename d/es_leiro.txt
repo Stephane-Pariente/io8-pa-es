@@ -1,0 +1,9 @@
+@es_leiro|42.2|-8.3|es|Leiro
+Albergue de Peregrinos|ah||||||23x|2f4|o
+Apartahotel Arenteiro|h|3|||||1s9|1po|o
+Casa Rural Brués|ah||||||1wt|15p|o
+Eurostars Monumento Monasterio de San Clodio Hotel|h|4|||32420||1af|1fd|o
+Hostal Restaurante Ateneo|h||||||2f5|26a|o
+Motel Caribe Inn|mo||||||14w|29v|o
+Pazo Almuzara|h||||||1u6|19j|o
+Hôtel (nom non renseigné)|h||||||1s9|1pn|mo

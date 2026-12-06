@@ -1,0 +1,3 @@
+@es_villafria|41.7|-3.6|es|Villafría
+CR La Casa del Venancio|ch|||Calle Cava Arriba 15|||yr|w9|mo
+CTR Las Peñas|ch|||Avenida Padre Carro 23|09192||ze|vf|mo

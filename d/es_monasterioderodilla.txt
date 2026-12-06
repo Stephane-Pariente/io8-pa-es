@@ -1,0 +1,7 @@
+@es_monasterioderodilla|42.3|-3.7|es|Monasterio de Rodilla
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue|ah||||||17k|1s3|o
+Albergue|ah||||||1e3|23b|o
+Hermanos Gutierrez|h|2||Carretera LA BRÚJULA, (CTRA/N-l, MADRID-IRUN, KM, 259,500)|09292|||||8
+Picon Del Conde|mo|2||Carretera CTRA. MADRID-IRUN, KM. 263|09292||18j|1vb||8
+El Colirrojo|ch||||||1yw|1j2|mo

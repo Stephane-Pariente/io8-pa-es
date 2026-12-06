@@ -1,0 +1,28 @@
+@es_benavente|41.8|-6.0|es|Benavente
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Parador de turismo de Benavente «Rey Fernando II de León»|h||38|Paseo Ramón y Cajal|||1iz|2gm|o
+Hotel Tudanca Benavente|h||32|Carretera Madrid a A Coruña|49600||1y7|2fs|o
+Santiago|h|3|30|Avenida MARAGATOS 34|49600||1lm|2hx|o
+La Trucha|ah|1|15|Calle LA VIÑA 5|49600||1ln|2hp|o
+Covadonga|h|2|10|Avenida Federico Silva 16|49600||cu3|79y|o
+Alameda|h|2||Carretera CTRA. MADRID-CORUÑA, KM. 262|49600|||||8
+Albergue de Peregrinos|ah||||||1z3|23w|o
+Albergue de peregrinos|ah||||||1jy|2fq|o
+Albergue juvenil|ah||||||1k9|28h|o
+Avenida|h|2||Avenida El Ferial 17|49600||676|1ebo||8
+Casa Rural "Antigua Estación de Tren"|mh||||||2aj|1z1|o
+Casa Rural "Casona de Bode"|mh||||||2cc|21k|o
+Casa Rural "Vía de la Plata"|mh||||||2ca|21o|o
+El Paraíso|ah|||Calle de los Herreros 64|||1ky|2hj|o
+Hostal Avenida|h|2||Avenida El Ferial 17|||1k5|2il|o
+Hotel Argüelles|h||||||cu5|7a0|o
+Hotel Brisas del Sella|h||||||cuo|79i|o
+Hotel Puente de Vizana|h||||||2jx|1hj|o
+Jara|h|2||Carretera Madrid-Coruña 261|49600|||||8
+La Cañada|h|1||Avenida FEDERICO SILVA MUÑOZ 263|49600|||||8
+La Trapería|pe|||Calle del Agujero de San Andrés 10|49600|||||8
+Parador De Turismo Rey Fernando Ii De Leon|h|4||Paseo LA MOTA|49600|||||8
+Paraiso|h|1||Calle LOS HERREROS 64|49600|||||8
+Refugio de Peregrinos|ah|||Camino de los Taberneros|||2jz|1b5|o
+Universal|h|2||Calle Sancti Spiritus 17|49600|||||8
+Villa De Benavente|h|4||Avenida LAS AMERICAS|49600||1k4|2m6||8

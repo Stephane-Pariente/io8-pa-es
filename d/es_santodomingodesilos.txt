@@ -1,0 +1,20 @@
+@es_santodomingodesilos|41.8|-3.6|es|Santo Domingo de Silos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Guzmán|h|2|6|Plaza Mayor 9|09610||197|1em|o
+Arco De San Juan|h|2||Calle CL/PRADERA DE SAN JUAN,1|09610||18p|1eh||8
+Cruces|ah||||||193|1ef|o
+El Enebral|h|1||Calle CL/SAN ROQUE, 6|09610||10z|14x||8
+HR Posada Villa de Silos|mh|||Plaza Mayor 10|||195|1em|o
+Hospedería Convento de San Francisco|h|||Calle Las Eras|||1a2|1c7|o
+Hotel Tres Coronas|h|3||Plaza Mayor 6|||195|1ej|o
+Santo Domingo|h|1||Calle Santo Domingo, 14-16|09610|||||8
+Santo Domingo De Silos Ii|h|3||Calle Santo Domingo de Silos 18-20|09610|||||8
+Silos 2000|h|3||Calle C/ SANTO DOMINGO DE SILOS, Nº 74|09610||19a|1db||8
+Tres Coronas De Silos|h|3||Plaza PLAZA MAYOR, 6|09610|||||8
+Villa De Silos|h|1||Plaza Mayor 10|09610|||||8
+CR El Ciprés|ch||5|Paseo Romeros de Cañas 11|||193|1ep|mo
+Apartamentos Santo Domingo de Silos|ap|||Calle las Condesas 9-11-13|||19a|1e9|mo
+CR Mirador de Silos|ch|||Paseo Romeros de Cañas 33|||190|1f5|mo
+Casa Rural Las Condesas|ch||||||19g|1e8|mo
+Casa Rural Valle Del Tabladillo|ch|||Calle la Cabreriza 11|||195|1ey|mo
+Casa rural Martínez|ch|||Calle Alta 2|||12n|1id|mo

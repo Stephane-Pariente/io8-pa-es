@@ -1,0 +1,5 @@
+@es_valdemaluque|41.5|-3.2|es|Valdemaluque
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Casa De Adobe|h|4||Calle LA DEHESA 37|42318|||||8
+Posada de los Templarios|mh||||||1od|15g|o
+Valdelinares|h|3||La Iglesia, 40|42318||1hk|13p||8

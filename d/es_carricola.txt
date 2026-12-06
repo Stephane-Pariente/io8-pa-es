@@ -1,0 +1,13 @@
+@es_carricola|38.6|-0.7|es|Carrícola
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Pension Carricola|pe||7|Calle El Bot, 4|46869||1uv|1rf||4
+Albergue Casa el Clau|ah||||||1nf|1j3|o
+Albergue Don Bosco|ah||||||1nw|1gd|o
+Casa El Pansat|h||||||1v1|1gz|o
+Casa Rural Granja San Miguel|h||||||1xz|2gc|o
+Hostal Restaurante Copacabana|ah||||||1dx|202|o
+Hostal Tarifa|mo||||||1tk|1en|o
+Hotel Complejo Gasaqui|h||||||27g|ye|o
+Hotel Rural Ca les Senyoretes|h||||||1yf|1z9|o
+Vila|h||||||1ej|1y6|o
+el Mas de Xetà|ch||||||2f4|2m2|mo

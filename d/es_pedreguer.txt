@@ -1,0 +1,8 @@
+@es_pedreguer|38.6|-0.1|es|Pedreguer
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Syncrosfera|h|4|46|Avenida Marina Alta, 2|03750||1mj|126||4
+Casa la Naranja|mh||5||03750||1h8|wg|o
+Hotel Ona Las Zarzas|h||||||1lv|15y|o
+Llacer|h|1|||||1rk|190|o
+El Rincón de la Sella|ap||||||1lj|15r|mo
+La Casa Les Moreres|ch||||||1kk|14j|mo

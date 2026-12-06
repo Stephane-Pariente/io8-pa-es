@@ -1,0 +1,3 @@
+@es_montizon|0|0|es|Montizon
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cazador, El|pe||6|Cl Constitucion 10|23266|||||1

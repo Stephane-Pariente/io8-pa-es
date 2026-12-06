@@ -1,0 +1,8 @@
+@es_foz|43.4|-7.4|es|Foz
+Hotel Oca Playa de Foz|h||39|Avenida do Cantábrico 17|27780||1cf|166|o
+Acamtilado|h||||||19w|1c1|o
+Balcón de San Bartolo|h||||||1a6|1b5|o
+Hotel Villa de Foz|h|||Avenida de Viveiro 49|||1cd|11m|o
+Illa Nova|h||||||1bw|15f|o
+O Rego|h||||||1c5|15b|o
+Ría do Masma|h|1|||||19x|17l|o

@@ -1,0 +1,9 @@
+@es_calzadadevaldunciel|40.9|-5.9|es|Calzada de Valdunciel
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Casa Saso|ah||||||1vm|1k0|o
+Albergue de Peregrinos|ah|||Calle de la Cilla 21|37797||1g7|1io|o
+Castillo del Buen Amor|h||||||1ze|1rq|o
+El Pozo|h|1||Laguna,43|37797|||||8
+Hacienda Zorita Wine Hotel & Organic Farm|h|5|||||133|139|o
+Hostal Restaurante El Pozo|h|||Calle La Laguna|37797||1g0|1k2|o
+Hôtel (nom non renseigné)|h||||||2oq|2jh|mo

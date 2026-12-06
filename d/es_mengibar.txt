@@ -1,0 +1,4 @@
+@es_mengibar|0|0|es|Mengibar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Palacio De Mengibar|h|4|55|Plaza Constitucion Nº 8|23620|||||1
+Santa Beatriz De Silva|h|3|22|Ctra. De Bailen, S/n|23620|||||1

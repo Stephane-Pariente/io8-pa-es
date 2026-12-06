@@ -1,0 +1,5 @@
+@es_navas|41.7|1.5|es|Navàs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Garriga De Castelladral|h|4|20|Carretera B-423 de Súria a Castelladral 5|08670||1an|20x||3
+Alberg de Juventut de Castelladral|ah||||||1j8|25s|o
+Maison d'hôtes (nom non renseigné)|mh||||||13d|1ga|mo

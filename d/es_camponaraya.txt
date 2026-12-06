@@ -1,0 +1,10 @@
+@es_camponaraya|42.4|-6.8|es|Camponaraya
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Naraya|ah||5|Avenida de Galicia 506|24411||1cv|12s|o
+Albergue La Medina|ah||2|Avenida Camino de Santiago 87|24410||1dw|10h|o
+Acrópolis|h|3||Carretera N-VI, ENLACE A-6|24410|||||8
+Hostal Camponaraya|h|2||Avenida AVDA CAMINO DE SANTIAGO, 50|24410|||||8
+La Casita Bed & Breakfast|ah|||Plaza de la Constitución 35|24410||1e0|zk|o
+La Medina De Camponaraya|h|2||Avenida CAMINO DE SANTIAGO 85|24410|||||8
+La Senda Hostal Restaurante|h|2||Calle LA CORRADA 2|24410|||||8
+Nuevo Lugar|h|2||Carretera NACIONAL VI 395|24410|||||8

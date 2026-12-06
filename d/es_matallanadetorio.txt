@@ -1,0 +1,4 @@
+@es_matallanadetorio|42.5|-1.8|es|Matallana de Torío
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Arriero|h|1||Avenida CONSTITUCIÓN 52|24830||19y|x5||8
+El Molino De La Roperia|h|3||Calle LA ROPERIA, s/n|24836|||||8

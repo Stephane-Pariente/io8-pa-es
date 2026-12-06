@@ -1,0 +1,18 @@
+@es_bellverdecerdanya|42.2|1.6|es|Bellver de Cerdanya
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Bellavista|h|2|50|Carretera Puigcerdà 45|25720|||||3
+Bon Repòs|h|2|48|Carrer Barcelona 5|25720|||||3
+Fonda Matia|h||33|Carretera Puigcerdà s/n|25720|||||3
+Aparthotel Bellver|ap|1|13|Carrer Batllia 61-63|25720||1ba|1bz||3
+Hotel Cal Rei de Tallo|h|2|13|Camí de l' Ingla 1|25721||19a|1eb||3
+Biayna|h||8|Carrer Sant Roc 11|25720|||||3
+Els Torrents|h||7|Carrer Torrents 21|25720|||||3
+Cal Trisca|h||6|Carrer Major de Nas 14|25720|||||3
+Hostal D'éller|h|2|4|Carrer De La Font 5|25721||1o5|1hf||3
+La Calma de Bellver|h||3|Plaça Major 27 d'abril 8|25720|||||3
+Alberg laBruna|ah|||Carretera Nacional 198|||1c5|194|o
+Cal Pesolet|mh|||Nèfol|25721||142|19t|o
+Colònies Cadí - Cal Caló|ah|||Cortariu|25721||14e|16y|o
+Intrêpid|h||||||15x|192|o
+Hôtel (nom non renseigné)|h||||||1ba|1cz|mo
+Hôtel (nom non renseigné)|h||||||1c5|19g|mo

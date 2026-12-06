@@ -1,0 +1,10 @@
+@es_cantalejo|41.1|-4.1|es|Cantalejo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Enebral de Las Hoces|mh||||||1hz|1b5|o
+Casa Rural San Roque|mh||||||1im|1au|o
+Casa Rural de la Abuela Rufa|mh||||||1is|1ai|o
+Polvorin|h|2||Ctra. Segovia, 1|40320|||||8
+Romi|h|2||Calle ONESIMO REDONDO, 12|40320|||||8
+Stop|h|1||Ctra. Sepulveda, 22|40320||185|1cz||8
+Talón Romi|h|||Calle la Gacería 12|40320||189|1c1|o
+Talón Sierte El Polvorín|h|||Calle Segovia 1|40320||176|1bl|o

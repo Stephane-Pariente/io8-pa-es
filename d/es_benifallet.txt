@@ -1,0 +1,8 @@
+@es_benifallet|40.8|0.3|es|Benifallet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Pepo|h|2|9|Carrer Piscines 1|43512|||||3
+Estació Benifallet Via Verda|ah||8|Camí de la Via Verda|43512||1b4|1ii|o
+L'antiga Estació De Benifallet|h||5|Carretera C12, KM 39, CAMI DE LA VIA VERDA BAIX EBRE 39|43512|||||3
+Alberg Juvenil Ca la Jepa|mh||||||1ew|t5|o
+Estació Benifallet|ah||||||1b0|1ij|o
+Hotel Restaurant Pepo|h|||Carrer Piscines 1|||1bx|1o3|o

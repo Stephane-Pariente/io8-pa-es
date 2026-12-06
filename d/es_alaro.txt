@@ -1,0 +1,16 @@
+@es_alaro|39.5|2.6|es|Alaró
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+S´olivaret|h|5|27|Carretera ALARO-ORIENT, KM 2, S/N. 07340 ALARÓ, Mallorca|07340|||||5
+Ca´n Tiu|h|2|11|Carrer PETIT, 11 pis 1. 07340 ALARÓ, Mallorca|07340||1l8|1gp||5
+Alaró Natura|h||||||1ku|1gw|o
+Can Fressa|h||||||1le|1g9|o
+Can Sec de Tofla|h||||||1pm|1sp|o
+Can Xim|h||||||1l6|1ge|o
+Casa de Colònies s'Olivaret|ah||||||1ga|1l0|o
+Dalt Murada|h||||||1hk|1pm|o
+El Nido|h|||Carrer de Can Barbut 35-37|||1kn|1gl|o
+Petit Hotel Alaró|h||||||1le|1h8|o
+Son Penyaflor|h|||Camí des Castell|||1pb|1i8|o
+Hôtel (nom non renseigné)|h||6||||1s8|1sa|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1js|1t1|mo
+Hôtel (nom non renseigné)|h||||||1tf|1ke|mo

@@ -1,0 +1,7 @@
+@es_vilafames|40.0|-0.2|es|Vilafamés
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+L'antic Portal|h|2|11|Calle La Font, 6|12192|||||4
+El Jardin Vertical|h|1|9|Calle Nou, 15|12192||vy|14l||4
+El Rullo|h|1|6|Calle La Font, 2|12192||vo|14p||4
+Rural Rooms Magnanimus|pe||3|Calle La Font, 116|12192|||||4
+Hotel Rural L'Antic Portal|h|||Carrer de la Font 8|12192||vm|14o|o

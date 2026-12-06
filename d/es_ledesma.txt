@@ -1,0 +1,8 @@
+@es_ledesma|40.9|-6.1|es|Ledesma
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Rocal|h|4||Plaza PLAZA DEL MERCADO, S/N|37100|||||8
+La Clerecia De Ledesma|h|3||Plaza DEL CORREO 4 BJ|37100|||||8
+La Nena|pe|||Calle CARMELITAS, 19|37100|||||8
+La Venancia|pe|||Plaza DEL MERCADO 12 BAJO|37100|||||8
+Las Cadenas B.a., C.b.|h|1||Paseo De Carmelitas,18|37100|||||8
+Posada De Bleto|h|1||Plaza Fortaleza,19|37100||1gf|ru||8

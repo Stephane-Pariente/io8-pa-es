@@ -1,0 +1,9 @@
+@es_arroyodelaencomienda|41.5|-4.9|es|Arroyo de la Encomienda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Apartahotel Ribera|h||||||wy|x2|o
+El Jardín De La Abadía|h|4||Calle SAN JOSÉ, 3-5|47195||uj|sn||8
+Nana Bed &breakfast|h|2||Calle PRINCIPAL 1|47195|||||8
+Nuñez I|pe|||C/ Vista Alegre, 1|47195|||||8
+Nuñez Ii|pe|||C/ Vista Alegre, 3|47195|||||8
+Villa Augusta Spa & Garden|h|4||Calle Orellana 8|47195||wg|vz||8
+Ribera|ap|3||Calle JOSÉ LUIS LASA 114|47195||||m|8

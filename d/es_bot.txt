@@ -1,0 +1,4 @@
+@es_bot|42.3|1.0|es|Bot
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Can Josep|h|2|9|Avinguda de Catalunya 36|43785||u1|10z||3
+Hotel Rural Blai|h|1|6|Carrer de la Unió - Montserrat 23 - 34|43785|||||3

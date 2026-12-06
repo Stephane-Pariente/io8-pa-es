@@ -1,0 +1,99 @@
+@es_estepona|36.2|-5.4|es|Estepona
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sol Marbella Estepona Atalaya Park|h|4|486|Avenida De Las Golondrinas 2|29688|||||1
+Globales Hotel Playa Estepona|h|4|429|Calle Del Norte 2|29688||21a|2z7||1
+Ikos Ansalusia|h|5|425|CARRETERA Nacional 340 Cádiz-Málaga Km 164 Compl.Dom. PARTIDO GUADALMANSA|29680|||||1
+Playa Del Sol|h|3|300|Ctra.nal.340.km. 165|29680|||||1
+METT Hotel & Beach Resort Marbella, Estepona|h|5|241|Urbanizacion Urb. Costalita|0|||||1
+H10 Estepona Palace|h|4|237|Avda. Del Carmen, S/n|29680|||||1
+Elba Estepona|h|5|205|Urb. Arena Beach , Km.151|29680|||||1
+Estepona Hotel & Spa Resort|h|4|191|AUTOPISTA A 7 Km 150 Compl.Dom. ARROYO VAQUERO PLAYA|29680||1kn|1ly||1
+Trh Paraiso|h|4|171|Cr Cadiz Km. 167 Ur Paraiso 0|29680|||||1
+Senator Banus Spa Hotel|h|5|146|Urb.benamara.cn.340.km.168|29680||21x|2w7||1
+Hacienda Del Mar Member Of Meliá Collection|h|5|138|Avenida Del Mediterraneo|29680|||||1
+Bahía Estepona|h|5|134||||1tn|295|o
+Hotel Globales Paraiso Beach|h|4|97|CARRETERA NACIONAL 340 Nº 1 Compl.Dom. URBANIZACION EL PARAISO, 1|29688||217|2t1||1
+Exe Estepona Thalasso & Spa|h|4|93|Carretera Nacional 340 Km 165|29680|||||1
+Hotel Diana Park|h|3|90|Cl Finca Pernet Ctra.nal.340.km 174|29680|||||1
+Playa Del Sol Ii|h|4|85|Cn 340 Km 165|29680|||||1
+Grand Hotel Las Dunas,autograph Collection|h|5|69|Ctra Nacional 340 Km 163,5|29680|||||1
+Mare Estepona|h|3|56|Cl San Lorenzo 32|29680|||||1
+Buenavista|h|1|38|Ps Maritimo 180|29680||1q1|1y9||1
+Hostal 37|h|2|36|CALLE CARMEN CONDE Nº 2 Compl.Dom. CJTO RESIDENCIAL LAS PALMERAS|29688|||||1
+Hotel Boutique El Pilar Andalucia|h|4|36|PLAZA Las Flores Nº 12 Compl.Dom. Plaza de las Flores|29680|||||1
+Hotel Estepona Plaza|h|3|36|Ortiz Nº 8|29680|||||1
+Hotel Estepona Patio|h|3|33|Calle Caridad Nº 85|29680|||||1
+Mediterraneo|h|1|31|Av De España 68|29680|||||1
+Piedra Paloma|h|2|28|Cr N. 340-ur. Buenas Noches 42|29680|||||1
+Europa|h|2|27|Cr N.340.pk.157.4c.cial.europa 0|29680|||||1
+Selwo Lodge|h|3|25|Ctra.nal.340. Km. 162,5|29680||211|2fc||1
+Hotel Doña Matilde|h|2|22|Calle Revuelta, 10,12|29680||202|2or||1
+Hotel Naghoi|h|4|18|CALLE DEL ROMERO Nº 11 Compl.Dom. URB. BEL AIR|29688|||||1
+El Pilar|h|1|16|Cl Pza. De Las Flores, 10|29680|||||1
+Casa Veracruz|h|1|12|Calle Veracruz Nº 22|29680|||||1
+La Malagueña|h|1|12|Cl Castillo 1|29680|||||1
+The Old Town|h|1|11|Calle Caridad Nº 94|29680|||||1
+Rozarossa Family Country Club|pe||10|CALLE VIOLETA Nº 106 Compl.Dom. URBANIZACION PARAISO|29680|||||1
+Boutique Al-ana|h|2|9|Urb.villacana.c/ Tamesis, 16|29680|||||1
+La Brisa Del Mar Hotel Boutique|h|3|8|Calle Malaga Nº 78|29680|||||1
+Casa Tess|h|2|7|CALLE YERBABUENA Nº 19 Compl.Dom. URB. BEL AIR|29688|||||1
+San Miguel|h|1|7|Cl Terraza 16|29680|||||1
+Las Brisas|h|1|6|Caridad 82|29680|||||1
+V Centenario|h|1|4|Pza. Paula Medina, 22|29680|||||1
+Villa 115|mh||4||||1ev|1fw|o
+Altamarina|h|||Avenida de San Lorenzo 32|29680||1q9|1xy|o
+Autosole|h||||||205|2ov|o
+Cortijo del mar Resort|h||||29680||238|2wj|o
+Elba Estepona Gran Hotel & Thalasso Spa|h|||Urbanización Arena Beach|29680||1ly|1nh|o
+Exe Estepona Thalasso & Spa - Adults only|h|4||Camino de Brijan|29680||210|2q4|o
+Hospedería V Centenario|h|1|||||20g|2o6|o
+Hotel El Pilar Andalucia|h||||||1qn|1yp|o
+Hotel Guadalmina|h|4|||||211|328|o
+Hotel Ikos Andalusia|h||||||1y0|2md|o
+Hotel Las Dunas|h||||||1y9|2k2|o
+Hotel Mett|h|4|||||1zc|2q0|o
+Hotel The Flag Estepona|ap|4||CALLE Trajano Km 0 Calif.Nº 0 Blq. 0 Portal 0 Esc. 0 Plta/Piso 0 Pta/Letra 0 Compl.Dom. 0|28688|||||1
+La Pietra Paloma|h|||Calle del Reposo 42|||1h7|1i7|o
+Las Dunas Park|h||||||1y9|2jq|o
+Macdonald villacana resort|h||||||1zf|2op|o
+Marriott's Playa Andaluza|h||||||219|2ye|o
+Ona Club Bena Vista|h|||Calle Buenavista|29688||21y|2uo|o
+Ona Diana Park|h|3||Calle Nueva Atalaya|29688||22n|2xo|o
+Ona Valle Romano|h|||Calle Flaminio 2|29680||1rf|1lr|o
+Sol Marbella Estepona Atalya Park|h|||Avenida de las Golondrinas 1|29688||20o|2zy|o
+THE FLAG Costa del Sol|h|||C. Trajano, 16 16|29688||20a|2qf|o
+The Old Town Boutique Hotel|h|||Calle Caridad 94|||1qt|1z9|o
+Urbanización Costa Natura|mh||||||1lq|1mz|o
+Veranera Hostel|x||6|Calle Torrejon Nº 9|29680||1qv|1y6|m|1
+Apartamentos "el Camino"|ap|2||URBANIZACION ESTEBBUNA 323 Nº 323 Esc. 1 Plta/Piso 1 Pta/Letra 3|29680||||m|1
+Apartment R-FARO|ap||||||1od|1vt|mo
+Appartement touristique (nom non renseigné)|ap||||||1nv|1tx|mo
+Appartement touristique (nom non renseigné)|ap||||||1go|1i5|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Archidona|29680||21d|2jb|mo
+Appartement touristique (nom non renseigné)|ap||||||21v|2uk|mo
+Appartement touristique (nom non renseigné)|ap||||||1wu|2ef|mo
+Appartement touristique (nom non renseigné)|ap||||||1vn|2cv|mo
+Appartement touristique (nom non renseigné)|ap||||||1vy|2da|mo
+Casa Ardilla|ap||||||1sf|26n|mo
+Casa del Sol|ap||||||1f4|1gb|mo
+El Faro Urbanization|ap||||||1od|1vu|mo
+Finca Buena Ventura|ch||||||22h|2ni|mo
+Hôtel (nom non renseigné)|h||||||1my|1oj|mo
+Hôtel (nom non renseigné)|h||||||1r7|20e|mo
+Hôtel (nom non renseigné)|h||||||1ss|280|mo
+Hôtel (nom non renseigné)|h||||||1od|1uu|mo
+Hôtel (nom non renseigné)|h||||||1lj|1n3|mo
+Hôtel (nom non renseigné)|h||||||1xp|2m8|mo
+Hôtel (nom non renseigné)|h||||||1y3|2m4|mo
+Hôtel (nom non renseigné)|h||||||20v|2zk|mo
+Hôtel (nom non renseigné)|h||||||1y7|2k0|mo
+Hôtel (nom non renseigné)|h||||||1yc|2je|mo
+Hôtel (nom non renseigné)|h||||||1zr|249|mo
+Hôtel (nom non renseigné)|h||||||22k|2xp|mo
+Hôtel (nom non renseigné)|h||||||23p|2px|mo
+Maison d'hôtes (nom non renseigné)|mh||||||24e|2w3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avenida Márquez de Munis|||240|2ou|mo
+Ona Valle Romano Golf & Resort|ap|3||URBANIZACION VALLE ROMANO Nº 2 Calif.Nº J Compl.Dom. URBANIZACION VALLE ROMANO PARCELA H2|29680||||m|1
+Puerto Alto|ap|||Calle Reina Sofía|||1ok|1uk|mo
+Selwo Lodges/zulú Selwo Lodges|ap|3||CARRETERA DE CÁDIZ KM 162,5 Km 162|29680||||m|1
+Villa 1|ch||||||20f|2sh|mo

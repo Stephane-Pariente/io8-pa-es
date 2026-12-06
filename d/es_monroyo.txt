@@ -1,0 +1,5 @@
+@es_monroyo|40.6|-0.2|es|Monroyo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Posada Guadalupe|h|2|26|C/ Collado, 36|44652||1g9|19u||7
+Torre Del Marqués|h|5|18|Ctra. Fuentespalda-ráfales, Km|44652|||||7
+Consolacion|h|2|12|Ctra. Nacional 232, Km. 96|44652||1ka|17m||7

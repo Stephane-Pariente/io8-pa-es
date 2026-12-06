@@ -1,0 +1,8 @@
+@es_combarro|42.3|-8.9|es|Combarro
+Hotel Villa Covelo|h||50|Avenida do Covelo 37|36992||x6|1bx|o
+Albergue Hostel Nuestra Señora del Camino|ah||2|Travesia Casalvito 16|||11z|1je|o
+Bar-hostal Airiños|ah||||||y5|1do|o
+Hogar del Puerto|h|||Av. Francisco Regalado 26|36993||10e|1hs|o
+Hotel Chancelas|ah||||||y2|1dk|o
+Hotel Marea|h|||Rúa Peirao do Covelo 14|36992||wn|1be|o
+Xeito|h|||Avenida da Cruz (Carretera Pontevedra-Sanxenxo C-550) 35|36993||11b|1hv|o

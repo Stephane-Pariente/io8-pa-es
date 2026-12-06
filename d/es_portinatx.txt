@@ -1,0 +1,12 @@
+@es_portinatx|39.0|1.4|es|Portinatx
+Nômade Temple Ibiza|h|5|243|Carrer de Camí de sa Torre 74|07810||uk|uq|o
+Apartamentos del Rey|h|||Carrer de s'Arenal Gros 2|07810||uo|x1|o
+Barceló Portinatx|h|||Carretera de Portinatx 62|07810||vg|xl|o
+Grupotel Ibiza Beach Resort|h||||||u2|vp|o
+Hostal La Cigüeña|h||||||u5|w3|o
+Los Enamorados|h|||Carretera de Portinatx 51|07810||vk|xa|o
+Apartamentos Grop Playa|ap|||20|07820||u1|wc|mo
+Apartamentos Portinatx|ap|||Carretera de Portinatx 34|||uu|wm|mo
+Hôtel (nom non renseigné)|h||||||u7|wr|mo
+Nort|ap||||||vf|x3|mo
+S'Arenal|ap|||Carrer de sa Descuberta 42|07810||uc|we|mo

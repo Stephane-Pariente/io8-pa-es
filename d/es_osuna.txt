@@ -1,0 +1,12 @@
+@es_osuna|37.1|-5.3|es|Osuna
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Esmeralda|h|2|29|Cl Tesorero 7|41640||11l|1ix||1
+Hotel Villa Ducal|h|2|23|Avenida Malaga Nº 7|41640|||||1
+Hotel Palacio Marques De La Gomera|h|4|20|Calle San Pedro Nº 20|41640||12p|1hq||1
+La Casona De Calderón Gastronomic & Boutique Hotel|h|4|18|Plaza Cervantes, Nº 16|41640|||||1
+El Molino|h|2|17|Avda. De La Constitución, 56|41640|||||1
+Rio Blanco|pe||17|Cr Sevilla-malaga, Km 96|41640||15d|28u||1
+Las Casas Del Duque|h|3|16|C/ Granada, Nº 49.|41640||12z|1in||1
+Hostal Five Gates|h|1|14|Calle Carrera Nº 79|41640|||||1
+Hostal Caballo Blanco|h|2|13|Cl Granada 1|41640|||||1
+Hospederia Del Monasterio|h|2|10|Plaza Encarnación, Nº 3|41640|||||1

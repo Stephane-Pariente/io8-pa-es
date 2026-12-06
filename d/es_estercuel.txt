@@ -1,0 +1,5 @@
+@es_estercuel|40.7|-0.9|es|Estercuel
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Monasterio El Olivar|h||38|Monasterio, S/n.|44558|||||7
+Villa De Estercuel|h|3|16|C/ Santo Toribio, S/n|44558||16q|21s||7
+Albergue: La Marisica|h||||||1lg|1e1|o

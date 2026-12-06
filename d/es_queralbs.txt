@@ -1,0 +1,11 @@
+@es_queralbs|42.2|2.0|es|Queralbs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vall de Núria|h|3|95|Carrer Estació de Muntanya Vall de Núria s/n|17534||1ip|16i||3
+Rialb|h|1|28|Carretera Ribes-Queralbs KM 3|17534|||||3
+Les Roquetes|h||8|Carretera Ribes 5|17534||15x|19p||3
+L'ortiga Blanca|h|1|7|Carrer del Pla 14|17534|||||3
+L'Avet|h||6|Carrer Pla 21|17534|||||3
+Alberg del Pic de l'Àliga|ah||||||1hd|18g|o
+Cal Janet|ch||||||13h|1ey|mo
+Can Bonada|ch||||||13i|1f2|mo
+La Cabanya de Cal Forn|ch||||||13j|1ey|mo

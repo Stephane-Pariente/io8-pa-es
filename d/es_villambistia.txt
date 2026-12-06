@@ -1,0 +1,4 @@
+@es_villambistia|42.3|-3.4|es|Villambistia
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Municipal de San Roque|ah||1|Calle Mayor 13|09258||ti|12d|o
+Hotel Rural Casa De Los Deseos|h|2||Calle Las Eras 16|09258|||||8

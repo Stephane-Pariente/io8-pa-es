@@ -1,0 +1,4 @@
+@es_tiedra|41.5|-5.5|es|Tiedra
+Abba Las Viñas Tiedra|h|5|16|Calle CTRA. TIEDRA-SAN CEBRIAN KM 1|47870||18u|1wm|o
+Albergue de Peregrinos|ah||||||10x|2hr|o
+Albergue de Peregrinos|ah||||||1t7|1c8|o

@@ -1,0 +1,16 @@
+@es_guadix|37.1|-3.3|es|Guadix
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Abades Reina Maria|h|4|44|AUTOVIA A-92 Km 292|18500|||||1
+Hotel Palacio De Oñate|h|4|41|Cl Mira De Amezcua 3|18500||1jj|1a7||1
+Mulhacen|h|2|41|Av Buenos Aires 41|18500||1lb|1ae||1
+Mari Carmen|h|3|34|Av Mariana Pineda 61|18500|||||1
+Abentofail|h|4|18|Santa Luparia Cl Santisteban, S/n|18500|||||1
+Cueva Alegría|ah|||Calle Fuente Mejías 115|18500||1hk|17n|o
+Cuevas Hammam Abuelo José|mh||||||1sl|ye|o
+Cuevas la Granja|h|||Camino de La Granja|18510||1zv|10v|o
+Hostel El Retiro|ah||||||1kw|17l|o
+Hotel Carmen|h||||||1l7|172|o
+Hotel Reina Maria|h|4||Autovía de Andalucía 292|18500||1p1|13n|o
+Hotel YIT Abentofail|h|||Calle Abentofail 8|18500||1jj|19p|o
+La Casona de la Luz|mh||||||1j0|1ac|o
+Casa Cueva Guadix - Two-Bedroom House|ap|||Calle Fuente Mejías 109|18500||1ho|17q|mo

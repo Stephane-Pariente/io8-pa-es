@@ -1,0 +1,4 @@
+@es_ejulve|0|0|es|Ejulve
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Masia Los Barrancos|h|3|10|Masia Los Barrancos, S/n|44559|||||7
+El Portal|pe||6|C/ El Portal, 5|44559|||||7

@@ -1,0 +1,9 @@
+@es_olvera|36.8|-5.4|es|Olvera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sierra Y Cal|h|3|34|Avenida Ntra. Señora De Los Remedios Nº 2|11690||115|146||1
+Fuente Del Pino|h|2|30|Cr Jerez-cartagena Km 102 0|11690|||||1
+Medina|pe||9|Cl Sepulveda, 6|11690|||||1
+Estacion Via Verde De Olvera|h|2|7|Antigua Estacion Ffcc De Olvera|11690|||||1
+Hotel Meson Fuente del Pino|h|2||Carretera Jerez -Antequera / Km 103|11690||117|18c|o
+No 31|mh||||||11a|10x|o
+Hôtel (nom non renseigné)|h||||||113|18a|mo

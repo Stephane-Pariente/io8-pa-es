@@ -1,0 +1,11 @@
+@es_barreiros|43.4|-7.4|es|Barreiros
+Apartmentos As Pedreiras 2D|mh|||Estrada á Praia de Arealonga|27790||174|1pr|o
+Apartmentos As Pedreiras A|mh|||Estrada á Praia de Arealonga|27790||175|1pp|o
+Balea House|mh|||Suigrexa 114|27792||17s|1j3|o
+Casa Elena|mh||||||13l|1rk|o
+Casa do Merlo|h||||||174|1n0|o
+Hotel Playa Catedrales|h|2|||||16h|1ru|o
+Hotel Restaurante Rías Altas|h||||||143|1eq|o
+MSuites Catedrales|h|||O Foro|||13n|1p6|o
+O Castro|h|||Estrada da Costa 27|||190|1i9|o
+O Vendaval Hostal Restaurante|mo|2|||||14a|1l0|o

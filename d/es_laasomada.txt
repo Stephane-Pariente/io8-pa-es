@@ -1,0 +1,5 @@
+@es_laasomada|28.8|-13.8|es|La Asomada
+Albergue Tegoyo|ah||||||17z|xi|o
+Appartement touristique (nom non renseigné)|ap||||||1bi|100|mo
+El Rincon del Oceano|ap|||Camino La Caldereta 42b|35571||18p|sw|mo
+Villa Bene La Asomada|ch|||Camino del Callao III 18|35571||18q|uo|mo

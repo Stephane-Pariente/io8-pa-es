@@ -1,0 +1,3 @@
+@es_borgeel|0|0|es|Borge, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada Del Bandolero|h|1|6|C/ Cristo, 1|29718|||||1

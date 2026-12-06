@@ -1,0 +1,6 @@
+@es_villena|0|0|es|Villena
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Salvadora|h|1|38|Avenida Constitucion, 96|03400|||||4
+Jaberma|h|3|14|Carretera De Yecla, S/n|03400|||||4
+La Morenica|h||8|Avenida Constitución, 224|03400|||||4
+Los Aromas|h||7|Calle Arco, 1|03400|||||4

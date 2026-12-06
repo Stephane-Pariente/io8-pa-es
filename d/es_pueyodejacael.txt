@@ -1,0 +1,4 @@
+@es_pueyodejacael|0|0|es|Pueyo De Jaca (el)
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Bubal|h|4|24|Ctra. A-136, Km 11|22662|||||7
+Peña Telera|h|3||C/ La Liena|22662|||||7

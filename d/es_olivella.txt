@@ -1,0 +1,4 @@
+@es_olivella|0|0|es|Olivella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Masia Sport Residence|h||21|Avinguda Mas Milà 6|08818|||||3
+Villa Margallo|h||4|Ronda Sud 11|08818|||||3

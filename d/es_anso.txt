@@ -1,0 +1,7 @@
+@es_anso|42.6|-1.0|es|Ansó
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hostal Bar Aísa|h||16|Plaza de Domingo Miral 2|22728||177|1bl|o
+Aisa|h||15|Pza. Domingo Miral,2|22728|||||7
+Kimboa|h||11|Paseo Chapitel, 24|22728||17u|1bs||7
+El Bosque De Gamueta|h||4|Paseo Chapitel, 27|22728|||||7
+Casa Turreta|ch||||||17w|1d8|mo

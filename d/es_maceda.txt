@@ -1,0 +1,3 @@
+@es_maceda|42.1|-7.8|es|Maceda
+Pazo de Chaioso|mh||3|9|32700||1ao|12j|o
+Castelo de Maceda|h||||||1bd|136|o

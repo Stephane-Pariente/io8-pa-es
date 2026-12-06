@@ -1,0 +1,15 @@
+@es_guiaisora|28.0|-17.0|es|Guia Isora
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Gran Melia Palacio De Isora|h|5|609|Avda. Los Oceanos (Plan Parcial La Jaquita), 1|38686|||||2
+Ritz Carlton Abama|h|5|462|Ctra. General Tf-47 Km.9 (Urb. Club De Campo Abama),|38687||1bh|1j8||2
+Sholeo Lodges Los Gigantes|h|3|143|Avda. La Gaviota (Urb. Varadero)|38686||1r0|18x||2
+Alcala|pe|1|22|Marruecos, 2, 2|38686||1ka|1b4||2
+Nieves, Las|h|1|21|El Campo, 18, 18|38680|||||2
+Finca El Navio|h||8|Prolongación Avda. Los Pescadores, S/N, S/N|38686|||||2
+Palmero|pe|1|8|Isla Bonita, 11, 11|38008|||||2
+Vista, La|h|2|3|C/. El Culantrillo, 13|38000|||||2
+Allegro Isora|h|4|||||1qn|194|o
+Gran Meliá Palacio de Isora (TUI Sensatori Tenerife)|h|5|||||1ku|1ak|o
+Aptos Punta Negra|ch|3|||||1r2|189|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle el Drago 56|38683||1r4|18f|mo
+Mi CASA|ch|||Calle Pitera 8|38687||1dz|1iz|mo

@@ -1,0 +1,14 @@
+@es_torla|42.5|-0.3|es|Torla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Silken Ordesa|h|4|59|Ctra. De Ordesa, S/n|22376|||||7
+Edelweiss|h|2|41|Ctra. Ordesa, 1|22376||zp|1gd||7
+Villa De Torla|h|2|37|Plaza Aragón|22376||z8|1g5||7
+Ballarín|h|1|27|C/ Capuvita, 11|22376||zg|1g0||7
+Bujaruelo|h|2|25|Avda. De Ordesa, 5|22376||zt|1gb||7
+Abetos|h|3|22|Carretera Ordesa-torla|22376||115|1gd||7
+Altoaragón|h||18|C/ Capuvita, S/n|22376||zg|1g2||7
+Villa Russell|h|3|17|C/ Francia, S/n|22376||zn|1g4||7
+Bellavista Ordesa|h|1|9|Avda. De Ordesa, 10|22376|||||7
+Casa Lordan|h|1|6|A Ruata, 47|22376||zz|1g2||7
+Hotel Bellavista|h|1||Avenida de Ordesa|22376||zv|1ge|o
+Hôtel (nom non renseigné)|h||||||z7|1g5|mo

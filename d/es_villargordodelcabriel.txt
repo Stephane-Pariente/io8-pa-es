@@ -1,0 +1,5 @@
+@es_villargordodelcabriel|39.4|-1.6|es|Villargordo Del Cabriel
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Origen|pe||9|Calle Serrano Larrey, 88|46317|||||4
+Raimblanc|h|2|9|Calle Los Bolos, 10|46317||122|18c||4
+Via Caprasia|ap|1|8|Calle Serrano Larrey, 43|46317||||m|4

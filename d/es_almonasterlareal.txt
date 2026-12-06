@@ -1,0 +1,7 @@
+@es_almonasterlareal|37.7|-6.9|es|Almonaster La Real
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Casa Garcia|h|1|15|Avenida San Martin Nº 7|21350|||||1
+Posada El Camino|pe||10|Ctrª. Cortegana- Aracena, Km. 6,8|21350|||||1
+Hotel Luz Almonaster|h|2|9|CALLE IGLESIA Nº 3 Compl.Dom. ALMONASTER LA REAL (HUELVA)|21350||1c3|vl||1
+Apartamento Rural|mh||||||1c8|w4|o
+El Camino|h||||||1b1|wz|o

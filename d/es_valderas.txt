@@ -1,0 +1,5 @@
+@es_valderas|0|0|es|Valderas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Castillo De Los Osorio|pe|||Urbanización LOS CASTILLOS 1 bis|24220|||||8
+La Maravillosa|h|2||Avenida PANDURO Y VILLAFAÑE, 14|24220|||||8
+Valderas|h|1||Calle SANTA TERESA 2|24220|||||8

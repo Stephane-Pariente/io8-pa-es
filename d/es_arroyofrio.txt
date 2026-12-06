@@ -1,0 +1,5 @@
+@es_arroyofrio|37.7|-3.1|es|Arroyo Frío
+Dulce Posada Nava de San Pedro|ah||||||1g3|1oo|o
+Hotel Coto del Valle de Cazorla|h|||Carretera del Tranco|||1rk|1a9|o
+Hotel Montaña|h|4||Avenida del Campillo 45|23478||1x2|1do|o
+Parque de Cazorla|h|4||Calle Félix Rodríguez de la Fuente|23478||1wf|1de|o

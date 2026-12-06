@@ -1,0 +1,7 @@
+@es_villafrancamontesdeoca|42.2|-3.5|es|Villafranca Montes de Oca
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Pájaro|h||7|Carretera Castil de Peones 1|09257||1gu|1hb|o
+Bar Pension Ivis|pe|||Plaza MAYOR 52|09257|||||8
+Casa Rural La Alpargatería|mh|||Calle Mayor 2|09257||1gt|1ha|o
+Casa rural San Bartolomé|mh||||||t9|1kg|o
+San Anton Abad|h|3||Calle HOSPITAL, 4|09257||1gc|1gw||8

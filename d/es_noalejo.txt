@@ -1,0 +1,3 @@
+@es_noalejo|0|0|es|Noalejo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rincon De Pepe|h|2|11|Ctra. Bailen-motril, Km. 77|23140|||||1

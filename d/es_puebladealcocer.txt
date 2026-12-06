@@ -1,0 +1,11 @@
+@es_puebladealcocer|38.8|-5.4|es|Puebla de Alcocer
+Albergue Municipal|ah||||||1fd|12a|o
+Albergue Municipal "El Hospital"|ah||||||1uu|1a6|o
+Apartamentos Rurales "Casas de los Maestros"|ah||||||1tk|19h|o
+Casa Rural "La Botica"|ah||||||1fk|13c|o
+Casa Rural "La Casa de los Templarios"|ah||||||1fp|14a|o
+Casa Rural "La Pajarona"|ah||||||1cu|2ou|o
+Hostal "Núñez"|h||||||1v0|1a0|o
+Hostal-Restaurante "Los Amigos"|ah||||||1d9|2qj|o
+Hotel Restaurante La Codorniz|h|||Calle Laguna 0|06630||1hq|14d|o
+Hotеl Plaza Talarrubias|h|||Calle Perulera 12|||1un|19v|o

@@ -1,0 +1,9 @@
+@es_galar|42.6|-1.8|es|Galar
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Agorreta|h|3||Ziriota 3|31191||16c|15o||10
+Bed4U Pamplona|h|3||D, PG Ind. Cordovilla 7|31191||1gs|18i||10
+Holiday Inn Express|h||||||1ex|1bs|o
+Hotel Zenit|h|4|||||1g1|1ap|o
+Husa Noain Pamplona|h||||||19t|1a7|o
+Txomorgain|pe|2||Dorrondo 10|31191|||||10
+Zenit Pamplona|h|4||X Parque ComercialGalaria 1|31191|||||10

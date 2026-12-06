@@ -1,0 +1,3 @@
+@es_musser|42.2|1.5|es|Músser
+Ca l'Isidró|mh|||Carrer de la Castellina 3|25726||1e3|19x|o
+Fonda Campí|h||||25726||1e6|1a5|o

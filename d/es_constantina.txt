@@ -1,0 +1,5 @@
+@es_constantina|0|0|es|Constantina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel San Blas|h|2|15|Calle Miraflores Nº 4|41450|||||1
+Hospedajes La Casa|pe||7|Jose De La Bastida, 25|41450|||||1
+La Sierra|x||12|Carretera De La Ermita S/n|41450||||m|1

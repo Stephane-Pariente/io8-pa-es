@@ -1,0 +1,9 @@
+@es_rueda|41.3|-5.1|es|Rueda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arenal|h|2||Calle REAL 4|47490|||||8
+Bodegas Félix Sanz|h|4||Calle SANTÍSIMO CRISTO 28|47490|||||8
+Bodegas Rodriguez Y Sanzo|h|4||Avenida TORDESILLAS 5|47490|||||8
+La Loba|pe|||Carretera NACIONAL VI, KM. 175|47490|||||8
+La Viña De Rueda|h|2||Carretera CTRA. MADRID-CORUÑA, KM. 171|47490||tn|12o||8
+Selectos Casa Lola|h|3||C/ Santísimo Cristo, Nº 128|47490|||||8
+Villa Calera|ch|||Calle del Santísimo Cristo 13|47490||v6|12z|mo

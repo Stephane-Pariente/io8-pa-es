@@ -1,0 +1,8 @@
+@es_adamuz|37.8|-4.7|es|Adamuz
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+San Andres|h|2|21|Concejo, Nº 4 Y 6|14430||1qy|1cf||1
+Albergue Rural Fuente Agria|ah||||||1ed|15s|o
+Casa Rural RATOSILLAS|mh||||||2tf|109|o
+Casa Rural Los Conventos|ch|||Carretera del Pantano de Guadalmellato|14360||1qt|sk|mo
+Chalet (nom non renseigné)|ch||||||2ra|yu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2te|10c|mo

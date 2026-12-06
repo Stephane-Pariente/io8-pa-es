@@ -1,0 +1,4 @@
+@es_flix|0|0|es|Flix
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Castro|h||20|Plaça Espanya 5|43750|||||3
+Vilar Riu de Baix|h|4|20|Camí Illes-pol 1 s/n|43750|||||3

@@ -1,0 +1,3 @@
+@es_guiametsels|0|0|es|Guiamets, els
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Torner|h|3|7|Carrer Raval 4|43777|||||3

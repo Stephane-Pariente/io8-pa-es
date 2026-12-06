@@ -1,0 +1,80 @@
+@es_avila|40.4|-7.8|es|Ávila
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Las Moradas|h|3|53|Calle C/ DON GERÓNIMO, Nº 3/ALEMANIA, 5|05001||1yv|nxm|o
+Residencia Juvenil Profesor Arturo Duperier|ah||30|Avenida de los Derechos Humanos 35|05003||1vo|o0w|o
+Ciudad De Avila|h|3|21|Avenida JUAN CARLOS I 33|05004||21c|o5n|o
+Casa da Vila|mh||6|3|27430||gim|1bl|o
+Albergue|ah||||||2bj|145q|o
+Albergue de Peregrinos "Las Tenerías"|ah||||||1zl|nux|o
+Alcantara|h|2||Calle ESTEBAN DOMINGO, 11|05001||1zh|nxf||8
+Alvalacan Puerta Del Alcazar|h|2||Calle SAN SEGUNDO 38 BJ A|05001|||||8
+Antika Snoga|h|2||Calle REYES CATOLICOS 22|05001||1yz|nxg||8
+Arco San Vicente|h|2||Lopez Nuñez, 6|05001|||||8
+Bellas|h|2||Calle CABALLEROS, 19|05001|||||8
+Brihuega Princesa Elima|h||||||2s8|122b|o
+Bw Premier Sofraga Palacio|h|4||Calle LOPEZ NUÑEZ 1|05001|||||8
+Casa El Majuelo|mh||||||1s6|n70|o
+Casa Felipe|h|2||Plaza DEL MERCADO CHICO 12|05001|||||8
+Casa Rural el Canónigo|mh||||||1oq|13n0|o
+Casa o alojamiento rural|h||||||2zz|12h2|o
+Caserío Fuentesclaras|h|1||Parcela DEHESA FUENTES CLARAS DE ARRIBA, POLÍGONO 27, PARCELA 7|05005|||||8
+Castilla Termal Brihuega|h|5|||||2s0|1224|o
+Cuatro Postes|h|4||Carretera DE SALAMANCA 23|05002||20r|ntr||8
+Diró Ávila|h|||Plaza del Rosario 3|05194||269|og0|o
+Don Carmelo|h|3||Paseo PASEO DE DON CARMELO, 30|05001||1zn|o1i||8
+Don Diego|h|2||Calle MARQUES DE CANALES Y CHOZAS, 5|05000|||||8
+Doña Juana|h|1||Calle C/ SAN MILLAN, 3|05001||b7z|19bh||8
+El Cahorzo|mh||||||2lx|njc|o
+El Pinar De Avila|h|1||Polígono LAS HERVENCIAS - CALLE JORGE RUIZ DE SANTAYANA, 34|05004|||||8
+El Portico|h|2||Avenida AVDA. JUAN CARLOS I, Nº 27|05004||3v8|k20||8
+El Rastro|h|2||Plaza PLAZA DEL RASTRO, 1|05001|||||8
+El Rastro|h|3||Plaza PLAZA CORRAL DE LAS CAMPANAS|05001|||||8
+El Rincon|h|2||Plaza PLAZA DE ZURRAQUIN, 3-4-5|05001||1zb|nx8||8
+Estacion|h|1||Avenida AVDA. ESTACIÓN (ESTACION RENFE)|05001|||||8
+Estudios Ajates 50|pe|||Calle AJATES 50 BJ|05005|||||8
+Exe Reina Isabel|h|4||Paseo DE LA ESTACION 17|05001||1zg|o14||8
+Fontecruz Ávila|h|4|||||1sd|ob6|o
+Gran Hostal San Segundo|h|||Calle San Segundo 28|05001||1z3|ny4|o
+H2 Ávila|h|3||Calle CRISTO DE LAS MURALLAS 8|05004||219|o2r||8
+Hostal San Roque|ah||||||2ys|13x0|o
+Hotel Avila Centro|h|1||Plaza JOSE TOME 1|05001|||||8
+Hotel Boutique Maria Pacheco|h|4||Calle TOMÁS LUIS DE VICTORIA 7|05001|||||8
+Hotel Diró|h|3||Plaza DEL ROSARIO 2|05194|||||8
+Hotel ELE Mirador de Santa Ana|h|||Paseo de la Estación 2|05001||1z3|o06|o
+Hotel Real Balneario Carlos III|h||||||2a3|14aa|o
+Hotel Rey Niño|h|2||Plaza José Tomé 1|05001||1yw|nxi|o
+Hotel Ávila Golf|h|4||Carretera Antigua de Cebreros 3|05196|||||8
+Ii Castillas|h|4||Avenida JUAN CARLOS I, S/N|05004|||||8
+La Almazara de Mantiel|mh||||||1p1|13nm|o
+La Casa del Presidente|h|||Calle de los Telares 1|||1yy|nw1|o
+La Colmena|h|1||Calle C/ CANTO GORDO, 5|05194|||||8
+La Colmena Ii|h|1||C/ Generalisimo, 4|05194|||||8
+La Granja|mh||||||3vf|k1s|o
+Las Cancelas|h|2||Calle CRUZ VIEJA 6|05001||1yu|nxs||8
+Las Leyendas|h|3||Calle FRANCISCO GALLEGO 3|05001|||||8
+Las Murallas|h|2||Calle RONDA VIEJA S/N|05001||2sa|1211||8
+Las Paneras|h|2||Finca EL FRESNILLO, CTRA. ANTIGUA DE CEBREROS, KM. 3|05003|||||8
+Las Secuoyas|ah||||||2z0|13yb|o
+Le Vintage|h|2||Comuneros De Castilla Nº 3|05001|||||8
+MariCarmen|h|2|||||b49|18f4|o
+Mesón El Sol y Hotel Santa Teresa SL|h|||Calle de los Hornos Caleros 25|05003||1yd|o1u|o
+Mirador De Santa Ana|h|3||Paseo DE LA ESTACION 2|05001|||||8
+Mirador De Ávila|h|2||Carretera DE SALAMANCA 19|05002||1zt|ntv||8
+Mirador del Moncayo|h||||||ane|18vc|o
+Mistic Hostel|ah||||||1zq|nvx|o
+Palacio De Los Velada|h|4||Plaza DE LA CATEDRAL 10|05001||1za|nxo||8
+Palacio De Monjaraz|h|2||Bracamonte, 6|05001|||||8
+Palacio De Valderrabanos|h|4||Plaza DE LA CATEDRAL 9|05001||1yz|nxn||8
+Parador Nacional Raimundo de Borgoña|h||||||1zq|nwn|o
+Parador Raimundo De Borgoña|h|4||Calle MARQUES DE CANALES Y CHOZAS Nº 2|05001|||||8
+Puerta De La Santa|h|2||Calle C/EMPEDRADA c/v BEATA JESUS JORNET, 1|05001|||||8
+San Antonio|h|2||Paseo De La Estacion, 23|05001|||||8
+San Segundo|h|2||C/ San Segundo, 28|05001|||||8
+Santa Teresa|h|3||Avenida HORNOS CALEROS 25|05001|||||8
+Vettonia|h|2||Finca EL FRESNILLO, CTRA. ANTIGUA DE CEBREROS, KM. 3|05003|||||8
+Hôtel (nom non renseigné)|h|3|15||||1sa|obu|mo
+Casa Rural El Corral|ch||||||14m|n9f|mo
+Casa Rural La Fortaleza|ch||||||153|nbs|mo
+Casa Rural Las Eras de Riofrío|ch||||||15h|nc9|mo
+Chalet (nom non renseigné)|ch||||||29c|1491|mo
+Motel (nom non renseigné)|mo||||||2zx|12h3|mo

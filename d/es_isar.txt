@@ -1,0 +1,4 @@
+@es_isar|42.2|-4.1|es|Isar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Consulta De Isar|h|3||Calle Real 27|09653||193|1b4||8
+Linares|ah||||||1eo|1a4|o

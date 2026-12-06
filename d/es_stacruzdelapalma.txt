@@ -1,0 +1,6 @@
+@es_stacruzdelapalma|28.5|-17.9|es|Sta. Cruz de La Palma
+Aparthotel Castillete|h||||||1g2|12x|o
+Banana Garden|h||||||1fb|11x|o
+Holiday Time Calle Real|h||||||1f8|11v|o
+La Haciendita del Carmen|mh||||||1jl|z5|o
+Apartamentos La Fuente|ap|||Calle Anselmo Pérez de Brito 49|38700||1fl|126|mo

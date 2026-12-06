@@ -1,0 +1,3 @@
+@es_cadizzaharadelosatunes|36.0|-6.0|es|Cádiz - Zahara de los Atunes
+Hotel Atlántico|h||||||un|1d6|o
+Melia Zahara Resort & Villas|h|4||Bahía de la Plata|11160||ui|1cu|o

@@ -1,0 +1,11 @@
+@es_banyeresdelpenedes|40.9|1.0|es|Banyeres del Penedès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Bosc|h|2|8|Avinguda Marta Mata 77|43711||2v6|4e7||3
+Hostal Del Priorat|h||6|Avinguda Marquesa de Griny 27|43712||1bz|16h||3
+Apartamentos Sant Jordi|h||||||1bu|16k|o
+Arquus Park|h||||||1bi|16f|o
+Calypso|h|3|||||1bs|16y|o
+Casa Colonies Cal Mata|ah||||||2t8|48w|o
+Hostal Priorat de Banyeres|h||||||2w8|48b|o
+Marinada|h|3|||||1bq|16l|o
+Marinada Apartaments|h||||||1bm|16n|o

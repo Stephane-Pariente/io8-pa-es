@@ -1,0 +1,32 @@
+@es_pontevedra|42.2|-8.8|es|Pontevedra
+Hotel Rías Bajas|h|3|100|Rúa de Castelao 3|36001||1rw|17l|o
+Hotel Galicia Palace|h|4|85|Avenida de Vigo 3|36003||1r4|187|o
+Parador Nacional Casa do Barón|h|4|47|Rúa do Barón 19|36002||1t1|16r|o
+Hotel Room|h||34|Rúa Profesor Filgueira Valverde 10|36004||1qz|192|o
+Hotel Madrid|h||28|Rúa Andrés Mellado 5|36001||1rj|17h|o
+Hotel HHB Confort Pontevedra|h||25|Rúa Doutor Loureiro Crespo 81|36004||1ri|1b8|o
+Rúas|h||22|Rúa Sarmiento 20|36002||1so|17i|o
+Acola Rooms|ah||8|Rúa dos Ferreiros 22|36002||1sm|15z|o
+Acolá Hostel|ah||1|Rúa Arcebispo Malvar 15|36002||1t0|166|o
+Acolá Hostel Sport|h|||Rúa Arcebispo Malvar 15|36002||1su|167|o
+Albergue Nacama|ah|||Rúa das Lavandeiras 1|||1qy|18q|o
+Albergue de Peregrinos de Pontevedra|ah|||Rúa Ramón Otero Pedrayo|36004||1oz|19h|o
+Alda Estación|h|||Avenida de Eduardo Pondal 76|36002||1pz|19e|o
+Aloxa albergue|ah|||Rúa do Gorgullón 68|36003||1pv|19c|o
+Aparthotel Dabarca|h|3||Rúa dos Palamios 2|||1rq|15t|o
+Boa Vila|h|||Rúa Real 4-6|36002||1sl|172|o
+Casa Alicia|mh|||Avenida de Santa María 5|||1sl|16e|o
+Casa Maruja|mh||||||1sm|16g|o
+Cityexpress Hotel Restaurant Comercio|h|||Rúa de Augusto González Besada 5|36001||1rm|16w|o
+GBC Hostel|ah|||Rúa do Gorgullón 72|36003||1pp|19a|o
+Hotel Antolin|h|||Paseo da Praia 56|36693||tx|1e4|o
+Hotel Virgen del Camino|h|3||Rúa Virxe do Camiño 53-55|36001||1r7|18i|o
+Hotel con encanto|h|||Estrada O Marco-Tomeza-Figueirido 32|36140||1dl|1be|o
+La Fonda|mh|||Rúa de Isabel II 6|||1sv|16x|o
+Pensión Santa Clara|ah|||Rúa de Santa Clara 31|||1sj|18m|o
+Peregrino|ah||||||1p2|19d|o
+Rectoral de Cobres|h||||||ty|12o|o
+Slow City Hostel|ah|||Rúa da Amargura 5|36002||1sv|16h|o
+Turoqua Hostel|ah|||Rúa Sarmiento 2|||1st|174|o
+Casa Rural e Adega Os Areeiros|ch||||||11y|143|mo
+Hôtel (nom non renseigné)|h||||||1rp|16w|mo

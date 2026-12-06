@@ -1,0 +1,5 @@
+@es_buitragodelozoya|40.8|-3.8|es|Buitrago de Lozoya
+El Andarrío|h|||Plaza Huerta de las Flores 1|28730||1iw|190|o
+Casa rural La Cárcava|ch||7||||1rv|1cb|mo
+La posada del Arroyo y Nogal|ch||4||||1sb|1ce|mo
+Alojamiento El Nogal|ch||||||1sd|1ch|mo

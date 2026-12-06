@@ -1,0 +1,6 @@
+@es_llerena|38.1|-6.2|es|Llerena
+Albergue Municipal|ah||||||1hs|vk|o
+Gallego|h||||||16i|1bn|o
+Hospedería Mirador de Llerena|h|4||Calle Aurora 7|06900||12i|1fk|o
+Hotel Rural La Fábrica|h||||||120|1hk|o
+Posada de Llerena|ap||6|Calle Cristo de la Palma 4|06900||122|1fe|mo

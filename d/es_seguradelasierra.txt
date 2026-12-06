@@ -1,0 +1,17 @@
+@es_seguradelasierra|38.1|-2.8|es|Segura de la Sierra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pinos, Los|pe||8|Ctra. Del Ojuelo, 1|23293|||||1
+Hospederia De Montaña Rio Madera|h|1|6|Cr Paraje Rio Madera 0|23379|||||1
+Hotel Casa Del Poeta|h|2|6|Calle Ordenanzas Del Comun Nº 1|23379|||||1
+Casa Rural Fabricia de Emociones|mh||||||ye|1oj|o
+El Mirador de Messía de Leiva|mh||||||1j9|159|o
+Hostal Rio Madera|h||||||14e|1du|o
+Hotel Poeta Jorge Manrique|h|||Calle Ordenanzas del Común 1|23379||1j8|157|o
+La Casa del Maestro|mh||||||1ip|15e|o
+La Mesa Segureña Alojamientos Rurales|mh||||||1iz|15d|o
+Las Casas de la Muralla|mh||||||1j3|14y|o
+Los Huertos de Segura|mh||||||1j6|15c|o
+Saqura|mh||||||1jd|15c|o
+El Contadero|x||20|CARRETERA Carretera de Beas de Segura, s/n Km 1|23293||||m|1
+Albergue-hospederia Montaña "morciguillinas"|x||17|Cr Morciguillinas(cortijos Nuev 0|23293||||m|1
+Apartamentos Rurales Peralta|ap|||Calle San Vicente 12|23379||1is|15f|mo

@@ -1,0 +1,16 @@
+@es_lesaka|43.1|-1.9|es|Lesaka
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Alan-Zahar|ah||||||15t|1po|o
+Atxaspi|h|2||Bittiria 16|31770|||||10
+Atxaspi Ostatua|h||||||14u|1hm|o
+Bereau|h|2||Bereau Auzoa 2|31770||16v|1om||10
+Casa Otxotenea|pe|1||Albistur 36|31770|||||10
+Ekaitza|h|||Berria 13|31770||14x|1i4||10
+Hostal Juangosenea|h||||||150|1hi|o
+Larraenea landetxea|mh||||||14d|1il|o
+Matxinbeltzenea|ah||||||14i|1it|o
+Onbordi|h|||Frain 52|31770||12q|1qg||10
+Pikukoborda landetxea|mh||||||13j|1jr|o
+Tolareta|pe|1||Berría 2 3º|31770|||||10
+Txakainlo Aterpea|ah||||||14k|1dl|o
+Gure Idorpea nekazal apartamentuak|ap||||||14u|1iz|mo

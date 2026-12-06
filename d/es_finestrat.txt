@@ -1,0 +1,15 @@
+@es_finestrat|38.4|-0.4|es|Finestrat
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Alone|h|3|112|Avenida Marina Baixa, 4|03509|||||4
+Tropic|h|3|98|Calle Relleu, 11|03509||10b|1s9||4
+B&b Benidorm Finestrat|h|2|90|Calle Rei Jaume I, 5 B|03509|||||4
+La Cala|h|3|40|Avenida Marina Baixa - La Cala De Finestrat, 10|03509|||||4
+Nature Suites Puig Campana|h|3|15|Partida De La Alhambra, Sector, 16|03509|||||4
+Events Hotel La Plantacion|h|4|7|Partida Arenetes, 14|03509|||||4
+Finca Blanca|h|1|6|Partida La Tapiada Umbria, 70|03509|||||4
+Villa Morena Nature & Events|h|2|5|Partida Raval, 5|03509|||||4
+B&B hotels|h||||||11j|1qx|o
+residencial aguaviva 4|mo||||||zv|1rn|o
+Alegria Village Benidorm Resort|ap|||Calle Segovia|||151|1l4|mo
+Appartement touristique (nom non renseigné)|ap||||||163|1jg|mo
+Hôtel (nom non renseigné)|h||||||zv|1sn|mo

@@ -1,0 +1,5 @@
+@es_durcal|0|0|es|Durcal
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Fonda|pe||10|Cl San Jose, 44|18650|||||1
+" Zahor, El "|pe||9|Cl Barriada Marchena S/ 0|18650|||||1
+Granja Escuela Molino De Lecrin|x||13|Cl Cuesta De Cozvijar, S/n|18650||||m|1

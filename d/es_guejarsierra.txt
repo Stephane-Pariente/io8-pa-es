@@ -1,0 +1,14 @@
+@es_guejarsierra|37.0|-3.6|es|Güejar Sierra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo De La Argumosa|pe||70|Paraje De La Argumosa, S/n|18160|||||1
+Santa Cruz|h|3|66|CARRETERA SIERRA NEVADA Km 22|18160|||||1
+Hacienda La Argumosa|pe||62|CAMINO Güejar Sierra-Quéntar, desvío Fuente de la Teja Km 4|18160|||||1
+El Guerra|h|2|52|Cr Sierra Nevada Km. 21|18160||10r|15p||1
+Mirasierra|h|3|35|Paseo Mirasierra, 1|18160|||||1
+Sulayr|h|2|25|CARRETERA SIERRA NEVADA Km 22|18160||110|18m||1
+Juan Francisco|h|2|24|CL MOLINOS Nº 7 Compl.Dom. HOTEL JUAN FRANCISCO|18160|||||1
+La Higuera|h|2|12|Cr Sierra Nevada Km. 16|18160|||||1
+Los Puentes De Sierra Nevada|h|2|10|Cr Sierra Nevada Km. 17|18160|||||1
+" Desvio, El "|pe||8|Cr Sierra Nevada Km. 23|18160|||||1
+Casa Rural Fuente la Teja, B&B, hotel rural|mh|||Carretera de Acceso a Fuente de la Teja 1|18160||1e5|1am|o
+Villa Telecabina las Catifas|h||||||121|1e6|o

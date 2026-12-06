@@ -1,0 +1,5 @@
+@es_gargantalaolla|39.9|-6.0|es|Garganta la Olla
+Parada Real|h||6|Calle del Chorrillo 28|10412||1mj|1pw|o
+La Casa del Rollo|h||||||167|1du|o
+Casa Rural La Leyenda de la Vera|ch|||Calle Trasera Nogales 12|10412||1mi|1qc|mo
+La Serrana de la Vera|ch|||Calle Oscura 5|10412||1mx|1q2|mo

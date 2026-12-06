@@ -1,0 +1,4 @@
+@es_navalmoral|0|0|es|Navalmoral
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arpa|h|2||Avenida PARAMERA 15|05120|||||8
+La Paramera|h|2||Avda. Gredos, 60|05112|||||8

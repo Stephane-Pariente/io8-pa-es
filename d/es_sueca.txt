@@ -1,0 +1,7 @@
+@es_sueca|0|0|es|Sueca
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ciudad De Sueca|h|2|23|Calle La Punta, 112|46410|||||4
+La Alqueria De Vilches|h||12|Carretera Nazaret-oliva Km 27,2, S/n|46419|||||4
+El Teular|h|2|9|Partida Bassals Pol. 32, Parc. 52, S/n|46410|||||4
+Paula|pe||8|Calle Ronda España, 2|46410|||||4
+El Perello|h||6|Calle Sant Pascual, 3|46420|||||4

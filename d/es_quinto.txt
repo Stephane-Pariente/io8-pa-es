@@ -1,0 +1,4 @@
+@es_quinto|42.9|-9.3|es|Quinto
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Rioja|pe||20|San Jorge, S/n|50770|||||7
+Plaza|pe||6|Pza. España, 7|50770||1ey|15a||7

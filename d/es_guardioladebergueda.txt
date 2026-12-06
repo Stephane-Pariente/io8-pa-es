@@ -1,0 +1,9 @@
+@es_guardioladebergueda|42.0|1.7|es|Guardiola de Berguedà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Jou|h|3|21|Lloc El Jou s/n|08694||1i5|17z||3
+Casa Duaner|h|1|13|Plaça Farga 10|08694||1t6|1dc||3
+Allotjament rural Cal Arderiu|mh||||||1q1|1hh|o
+Hotel Santa Bàrbara|h||||||1f4|16n|o
+Cal Ponç de Belians|ch||||||1in|wg|mo
+Cal Xotis|ch||||||1ke|uw|mo
+el Pla|ch||||||1j4|vr|mo

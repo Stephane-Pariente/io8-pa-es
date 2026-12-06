@@ -1,0 +1,10 @@
+@es_cantalojas|41.1|-3.4|es|Cantalojas
+El Hayedo|ah||||||10q|16b|o
+Hotel Rural Molino de la Malecilla|h||||||vw|1dj|o
+La Piedra del Molino|h||||||zc|1gk|o
+Molino|mh||||||10l|1i0|o
+Alojamientos Rurales El Casarejo|ch|||Calle Cañuelo 19|||11b|16b|mo
+Casa Rural Castillo de Diempures|ch|||Plaza Mayor 4|19274||11d|16q|mo
+Casa Rural El Henar|ch||||||11a|16h|mo
+Casa Rural Valdicimbrio|ch|||Calle Sol Baja|||11m|16v|mo
+La Ventana de Tejera Negra|ap||||||10s|16c|mo

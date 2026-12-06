@@ -1,0 +1,5 @@
+@es_torreviejalamata|37.9|-0.8|es|Torrevieja - La Mata
+Casa Verbist|ap||2|Calle del Puerto Romano 3|03188||105|14q|mo
+Apartment ISA|ap||||||105|14g|mo
+Bees apartments|ap||||||108|14i|mo
+La Mata Piñada beach|ap|||Calle del Puerto Romano 3|03188||104|14r|mo

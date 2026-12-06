@@ -1,0 +1,16 @@
+@es_igantzi|43.0|-1.9|es|Igantzi
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Arantza Hotela|h||||||1gr|17f|o
+Arantzako aterpea|ah||||||1hx|1ce|o
+Bidalenea landetxea|mh||||||1qb|1jk|o
+Burdingurutz I, II eta III|mh||||||1ey|17f|o
+Haizegu landetxea|mh||||||1f6|1b9|o
+Martineko Borda landetxea|mh||||||1iz|1hf|o
+Non Stop Inn|ah||||||1l0|1j0|o
+Palacio de Yrisarri|h|3||Irisarri 1|31790||1ke|1jb||10
+Simonenborda landetxea|mh||||||1ib|1cj|o
+Telleri landetxea|mh||||||1ej|1a8|o
+Tolareta landetxea|mh||||||1ii|1c8|o
+Xenborda landetxea|mh||||||1e3|1az|o
+Ximonen borda|mh||||||1iy|1ic|o
+Hôtel (nom non renseigné)|h||||||1jx|1jl|mo

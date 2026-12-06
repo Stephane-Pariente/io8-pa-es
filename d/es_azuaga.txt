@@ -1,0 +1,8 @@
+@es_azuaga|38.1|-5.8|es|Azuaga
+Casa Spinola|h|5|5|Calle Juan Ortiz 27|06920||17x|z8|o
+Albergue Municipal|ah||||||1ax|vk|o
+Casa Rural La Granja de Torrehermosa|mh||||||1mj|1j4|o
+Hostal Jiménez|h|||Calle Muñoz Torrero 80|06920||18s|xy|o
+Hostal San Francisco|h||||||1mb|1kg|o
+Hotel Apartamento Rural de Azuaga|h||||||18e|xj|o
+Hôtel (nom non renseigné)|h||||||18x|xv|mo

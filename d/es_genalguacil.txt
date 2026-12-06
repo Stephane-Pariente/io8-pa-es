@@ -1,0 +1,3 @@
+@es_genalguacil|36.4|-5.4|es|Genalguacil
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Posada Del Recovero|pe||6|Estación 4|29492||147|19j||1

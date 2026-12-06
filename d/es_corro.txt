@@ -1,0 +1,4 @@
+@es_corro|42.7|-3.3|es|Corro
+Habitaciones|mh||||||1h3|1tm|o
+Los Canónigos|mh|||Calle la Fuente 1|||1a3|1cv|o
+Molino Solapeña|mh|||Carretera de Bóveda 7|01427||1c9|yx|o

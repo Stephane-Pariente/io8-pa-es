@@ -1,0 +1,19 @@
+@es_alp|42.1|1.7|es|Alp
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Alp Hotel|h|3|148|Avinguda Peu de Pistes s/n|17538|||||3
+Alp Hotel Masella|h|3|148||||1xw|1kd|o
+Guitart La Molina AparthotelSpa|ap|4|112|Plaça Pista LLarga 7|17538|||||3
+Supermolina|h|3|42|Avinguda Supermolina 11|17537||1vl|1xi||3
+Adserà|h|3|41|Carrer Pere Adsera s/n|17537||1um|1xn||3
+Solineu|h|3|41|Avinguda Supermolina 7|17537||1tx|1ti||3
+Aero-Hotel Cerdanya|h|1|28|Passeig Agnès Fabra 4|17538|||||3
+Hotel Ca l'Eudald|h||28|Passeig d'Agnés Fabra 4|17537||24g|1gr|o
+Roc Blanc|h|3|22|Plaça Pepeta Planas 1|17537||1tk|1zb||3
+Roca|h|2|19|Travessia Font 2|17538|||||3
+Amoretes Hotel|h|3|14|Avinguda SUPERMOLINA 41|17537||1tz|1td||3
+Jaume|h|3|13|Carrer Central 30|17538|||||3
+Guitart La Molina|h|||Plaza Pista Llarga|17537||1u3|1vk|o
+Minds & Moutains Eco Lodge|h||||||1vm|1wc|o
+HG La Molina|ap|4|73|Plaça Pista Llarga s/n|17538||1tv|1vg|m|3
+Auberge de jeunesse (nom non renseigné)|ah||||||1ho|1l7|mo
+el Bosquet|ap|||carrer del Migdia 24|||23g|1gc|mo

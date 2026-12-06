@@ -1,0 +1,11 @@
+@es_vallsdevalirales|42.2|1.3|es|Valls de Valira, les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Os de Civís|h|3|50|Carrer La Plana Bordoll 1|25798||2e9|10c||3
+Hostal La Font|h||36|Carrer Major s/n|25798|||||3
+Hotel Valls Valira|h|2|15|Carrer Sant Julià 6|25788|||||3
+Masia d'en Valentí|h|1|8|Carretera N-145 KM 4|25798||1is|18n||3
+Cal Miquel|h|1|6|Cases Cal Miquel 8|25798|||||3
+Saó|h|3|5|Carretera Bescaran s/n|25799|||||3
+Cal Pintor|h||4|Carrer Nou 10|25799|||||3
+Cal Pauet|mh||||||1s8|xy|o
+L'era de cal Tonico|mh||||||1dk|1ae|o

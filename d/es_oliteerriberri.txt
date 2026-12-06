@@ -1,0 +1,11 @@
+@es_oliteerriberri|42.3|-1.8|es|Olite / Erriberri
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+18 de Abril|h|||Rúa Mirapiés 11|31390|||||10
+Alda Castillo de Olite|h|4||Rua de Medios 23|31390|||||10
+Ducay|h|2||Rua de Medios 1|31390||1ec|15d||10
+El Juglar|h|3||Rúa Romana 39|31390||1fj|144||10
+Garcia Ramirez|h||||||1eb|15d|o
+La Atalaya|pe|2||Rua San Francisco 9|31390|||||10
+Merindad de Olite|h|2||Rua de la Judería 11|31390||1es|15e||10
+P.N. Príncipe de Viana|h|3||De los Teobaldos 2|31390|||||10
+Villa Vieja|h|||Villavieja 11|31390|||||10

@@ -1,0 +1,4 @@
+@es_letux|41.1|-1.0|es|Letux
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Marques De Lazan|h||12|C/ La Hipica, S/n|50136||182|1ji||7
+Casa Rural "El Corralaz"|mh|||Calle Fueros de Aragón 11|50136||174|1ip|o

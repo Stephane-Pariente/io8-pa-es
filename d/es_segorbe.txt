@@ -1,0 +1,13 @@
+@es_segorbe|39.6|-8.9|es|Segorbe
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+María De Luna|h|3|44|Calle Comunidad Valenciana, 2|12400||1x7|1svm||4
+Hotel Martín El Humano|h|4|36|Calle Fray Bonifacio Ferrer, 7|12400||1xc|1svb||4
+Millan|h|2|26|Carretera Autovía Levante Aragón Salida Nº 23 (antes N-234)|12400||pjl|1az||4
+El Salto De La Novia|h||||||24a|1src|o
+Hostal Victoria|h||||||1ww|1sox|o
+Masía De Matuta|mh||||||27g|1t4y|o
+Rosaleda Doncel|h||||||2fk|1s9g|o
+Segóbriga Rural|h|||Calle del Romano 36|12400||1xx|1svp|o
+Apartamentos Rurales La Belluga|ap|||Plaza de Belluga 1|||1yb|1swt|mo
+Appartement touristique (nom non renseigné)|ap||||||2oq|1sab|mo
+Les Eres de Gátova|ch||||||1ax|1soa|mo

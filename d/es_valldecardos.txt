@@ -1,0 +1,9 @@
+@es_valldecardos|42.4|1.1|es|Vall de Cardós
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cardós|h|2|47|Avinguda Hug Roger III 1|25570||199|z7||3
+Puitavaca|h|1|24|Carretera Tavascan 16|25571||1eq|11t||3
+Sol i Neu|h|1|22|Carretera Tavascan s/n|25570||18j|zn||3
+Samarra|h||8|Carretera Tavascan 61|25571|||||3
+La Ribera|h|3|7|Avinguda Hug Roger III 16|25570|||||3
+Casa Mora|mh|||Carretera de Ginestarre|||1hj|154|o
+Hotel Pensió Samarra|h||||||1eo|11m|o

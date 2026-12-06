@@ -1,0 +1,4 @@
+@es_espejadesanmarcelino|41.6|-3.4|es|Espeja de San Marcelino
+Casas Rurales La Chimenea de Soria I y II|h|||Calle Real 51|42142||1kg|1d9|o
+La Dehesa de Santa Úrsula|mh||||||1gs|1go|o
+El Rincon Del Sosiego|ch||||||186|1a3|mo

@@ -1,0 +1,5 @@
+@es_albox|37.4|-2.3|es|Albox
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Parrilla|h|1|18|Plaza Mayor, 4|04800|||||1
+Hospederia Virgen Del Saliente|pe||13|Paraje Monterroel, S/n.|04800||yv|10y||1
+Cortijo de Moreno|ah||||||x4|1kt|o

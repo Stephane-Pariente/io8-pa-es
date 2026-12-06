@@ -1,0 +1,7 @@
+@es_hoyos|40.0|-6.9|es|Hoyos
+Campus Phi|h||||||1f0|1d0|o
+Casa Rural El Capazo|h||||||1be|1e4|o
+Dormir en los árboles|ah||||||18g|228|o
+El Redoble|h||||10850||1bq|1e3|o
+Hotel Rural La Fatela|h||||||1f7|1qg|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1dj|23z|mo

@@ -1,0 +1,6 @@
+@es_sena|41.6|-3.6|es|Sena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mapa Xxi|h|2|7|Carretera Huesca, 57|22230||vq|rdp||7
+El Nozal Posada|h||||||ds3|1gg|o
+Posada de Seña|h||||||drw|1g7|o
+Auberge de jeunesse (nom non renseigné)|ah||||||wx|sos|mo

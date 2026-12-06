@@ -1,0 +1,6 @@
+@es_rodellar|42.1|-0.2|es|Rodellar
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Valle De Rodellar|h|3|88|Ctra. Bierge, S/n|22144|||||7
+Apartahotel Valle de Rodellar|h||30|Carretera de Rodellar a Bierge|22144||1dx|yd|o
+Casa Arilla|pe||9|C/ La Fuente, 5|22144|||||7
+Kalandraka|ch||||||1eg|wp|mo

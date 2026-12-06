@@ -1,0 +1,21 @@
+@es_sanlorenzodeelescorial|40.4|-4.3|es|San Lorenzo de El Escorial
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Victoria Palace|h|4|81||||1h0|17c|o
+Albergue Fuentenueva. Centro de Recursos Naturales|ah||||||1nm|1ee|o
+Albergue Juvenil Residencia El Escorial|ah|||Calle Residencia 14|28200||1ik|172|o
+Albergue Santa María del Buen Aire|ah||||||1dw|16k|o
+B&B Yeguada La Parrilla|mh||||||1h4|1cq|o
+Best Western Hotel Florida|h|3||CALLE Floridablanca 12|28200|||||9
+Cristina|h|||CALLE Juan de Toledo 6|28200|||||9
+De Martin|h|2||CALLE Gobernador 1|28200|||||9
+El Duque|h|3|||||12r|120|o
+Exe Victoria Palace|h|4||CALLE Juan de Toledo 4|28200|||||9
+Florida|h|3|||||1gz|16p|o
+Los Lanceros|h|4||CALLE Calvario 47|28200||1h4|17e||9
+Miranda Suizo|h|3||CALLE Floridablanca 18|28200||1h0|16j||9
+Posada Don Jaime|h|2||CALLE San Antón 24|28200||1hh|16n||9
+Refugio Juvenil Villa Paz Unciti|ah||||||1gi|13g|o
+San Lorenzo Suites|h|2||CALLE Duque de Alba 11|28200|||||9
+Tres Arcos|h|1||CALLE Juan de Toledo 42|28200||1i9|18d||9
+Vasco|h|||PLAZA Santiago 11|28200|||||9
+El Mirador Real|ch|||Juan de Toledo|28200||1j6|1am|mo

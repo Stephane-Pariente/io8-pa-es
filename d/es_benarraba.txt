@@ -1,0 +1,4 @@
+@es_benarraba|0|0|es|Benarraba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Bannu Rabbah|h|2|12|Calle Sierra Bermeja|29490|||||1
+Benarrabá Hostel|x||15|Plaza Veracruz Nº 1|29490||||m|1

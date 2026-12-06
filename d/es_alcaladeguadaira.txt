@@ -1,0 +1,10 @@
+@es_alcaladeguadaira|37.2|-6.0|es|Alcala De Guadaira
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hacienda La Boticaria|h|5|130|Ctra. Alcala-utrera, Km 2,5|41500|||||1
+Al-kalat|h|4|41|Autovia A-376, Km. 11.210|41500|||||1
+Nueva Andalucia|h|1|40|Cr Alcala-utrera, Km 9|41500|||||1
+Oromana|h|3|30|Av De Portugal,s/n 0|41500||zg|177||1
+El Castillo|pe||23|Orense, S/n|41500|||||1
+Albergue de Peregrinos y Transeúntes|ah||||||108|12g|o
+Hotel Green Suites|ap|4||Calle Albatros Nº 2|41500|||||1
+Hôtel (nom non renseigné)|h|3|60|Cl Silos, S/n|41500||||m|1

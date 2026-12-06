@@ -1,0 +1,5 @@
+@es_manzanera|0|0|es|Manzanera
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Balneario De Manzanera El Paraiso|h|3|68|Ctra. Abejuela, Km. 2|44420|||||7
+Los Cerezos|h|1|15|Ctra. Balneario, S/n|44420|||||7
+Duque De Calabria|h|3|11|Camino Rascaña, 5|44420|||||7

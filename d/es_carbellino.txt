@@ -1,0 +1,8 @@
+@es_carbellino|37.3|-4.0|es|Carbellino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Ardales|h||||||1e3|17t|o
+Casa Encarna|h|3||Carretera Almeida s/n|49211||18m|to||8
+El Abuelo|pe|||Calle Barco 2|49211|||||8
+Complejo Apartamentos Rurales Molino de Abajo|ap||||||14k|18i|mo
+El Asno Azul|ap||||||15j|19i|mo
+Vivienda rural La Ribera|ap||||||14n|18c|mo

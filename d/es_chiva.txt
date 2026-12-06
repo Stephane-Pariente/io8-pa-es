@@ -1,0 +1,15 @@
+@es_chiva|39.4|-2.5|es|Chiva
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Carreta, La|h|3|80|Carretera Nacional Iii, Km334|46370|||||4
+Ignacio|h|3|30|Carretera Madrid-valencia, Km.311|46370|||||4
+La Orza|h|1|22|Avenida Dr. Corachan, S/n|46370|||||4
+Alarcon|pe||16|Avenida Antiguo Reino De Valencia, 4|46370||14n|37h||4
+Don Juan|ah||||||14t|36d|o
+Hotel Marino|h|3|||||1ii|1ox|o
+Hotel Paqui|mo||||||2h5|24u|o
+Hotel Restaurante Moya|h|3|||||1kg|1p5|o
+La Sima|mo||||||1y0|154|o
+Apartamentos Rurales La Noguerra|ap||||||2ga|25b|mo
+Casa Rural La Granja de Gil|ch||||||2id|25i|mo
+El Balcon de San Roque|ch||||||2d2|23f|mo
+Gran Casona Rural de los Fer|ch||||||2ex|26b|mo

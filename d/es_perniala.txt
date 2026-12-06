@@ -1,0 +1,6 @@
+@es_perniala|42.8|-4.6|es|Pernía (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal La Taba|h|1||Calle MAYOR S/N|34847|||||8
+La Viuda|pe|||Venta Campa, S/n.|34847|||||8
+Las Encinas|h|2||Calle MAYOR 12|34849|||||8
+Venta Morena|h|2||Carretera CTRA. BURGOS-POTES|34847||14z|u8||8

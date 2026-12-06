@@ -1,0 +1,8 @@
+@es_moncada|39.4|-0.5|es|Moncada
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Sh Campus Lyceum|h|4|73|Calle Almansa, 15|46113|||||4
+El Convent De Moncada|pe||14|Calle Salvador Giner, 1|46113|||||4
+Tradere|h|3|12|Calle Corbella, 24-26|46113|||||4
+La Casa del Comandante|h|||Carrer de Toledo 18|46113||15i|ue|o
+Residencia San Luis|mh||||||16l|th|o
+Auberge de jeunesse (nom non renseigné)|ah||||||13w|th|mo

@@ -1,0 +1,5 @@
+@es_benissanet|40.9|0.5|es|Benissanet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Monrural Aparhotel|ap|4|17|Plaça Espanya 3-4|43747|||||3
+Mas Taniet|h|1|8|Camí Les Sénies s/n|43747||19f|14l||3
+Mas de l'illa|h||||||15t|17q|o

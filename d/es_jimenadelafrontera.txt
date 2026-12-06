@@ -1,0 +1,7 @@
+@es_jimenadelafrontera|36.2|-5.6|es|Jimena De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Arcos (los)|h|1|22|Reina De Los Angeles, Nº 8|11330|||||1
+Casa Henrietta|h|2|13|Sevilla, 44|11330||1su|14w||1
+Rancho Los Lobos|pe||6|Cl Rancho Los Lobos 0|11330||1nn|17h||1
+Hacienda De Don Luis (la)|ap|2||Blas Infante 9, 11, 13 Y 15|11339||||m|1
+Hacienda Sambana|ch||||||1hu|1r4|mo

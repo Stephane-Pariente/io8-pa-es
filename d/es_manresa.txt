@@ -1,0 +1,16 @@
+@es_manresa|41.5|1.7|es|Manresa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Els Noguers I|h|2|30|Avinguda Països Catalans 167|08243|||||3
+Els Noguers|h||12|Avinguda Països Catalans 167|08243||1py|15b||3
+Manila|h||12|Carrer Sant Andreu 9|08240|||||3
+1948 Manresa|h|3|8|Carretera Santpedor 54-58|08243|||||3
+Hotel 1948|h|3|8|Carretera de Santpedor 54-58|08243||1sh|10m|o
+La Masia|h||8|Carrer Baixada dels drets 3|08241|||||3
+L'hotelet - Casa Padró 1914|h|2|7|Passeig PERE III 38|08242|||||3
+La Masia|h||6|Carrer de la Baixada dels Drets 3|08241|||||3
+Turó de la Torre|h||4|Polígon Els Dolors- Sallent s/n|08243||1ua|13a||3
+Alberg de la Joventut del Carme i Residència d'estudiants|ah||||||1qd|z1|o
+Cabanes de l'Oller del Mas|h||||||1ky|s0|o
+Refugi de pelegrins Mas del Pla|ah||||08297||1by|13w|o
+l'Hotelet|h||||||1rb|ye|o
+Urbi Apartaments|ap|||Carrer Codinella 9|||1py|zj|mo

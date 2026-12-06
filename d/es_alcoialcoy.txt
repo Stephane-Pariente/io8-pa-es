@@ -1,0 +1,10 @@
+@es_alcoialcoy|38.5|-0.7|es|Alcoi/alcoy
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Reconquista|h|3|98|Avenida Pont De Sant Jordi, 1|03800|||||4
+Sercotel Ciutat D'alcoi|h|4|84|Calle Colón, 1|03802||1j0|1p1||4
+Savoy|h|1|28|Calle Casablanca, 9|03800||1is|1rg||4
+Masía La Mota|h|2|12|Carretera Font Roja, Km. 5|03801||1cj|1h9||4
+Casa Rural Bons Aires|ah||||||1df|1b9|o
+Hotel Anna|h||||||1wl|20b|o
+Masia la Safranera|mh||||||1cb|15l|o
+Venta de Sant Jordi|h||||||1cj|1v1|o

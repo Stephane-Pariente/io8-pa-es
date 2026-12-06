@@ -1,0 +1,3 @@
+@es_corraleslos|37.0|-5.1|es|Corrales, Los
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Villa Cabreros|h|1|5|C/ Gutierrez Mellado, 33.|41657||s4|y8||1

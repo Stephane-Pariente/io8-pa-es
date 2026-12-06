@@ -1,0 +1,5 @@
+@es_organya|0|0|es|Organyà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Dom|h|3|9|Carretera Lleida 56|25794|||||3
+La Cabana|h||9|Avinguda Doctor Montanya 2|25794|||||3
+Cal Tonarro|h|4|4|Plaça Homilíes 8|25794|||||3

@@ -1,0 +1,4 @@
+@es_algamitas|36.9|-5.3|es|Algamitas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cueva De Los Fraile|h|1|7|Calle Pilar 33, Urbanización Las Fábrica Nº 12|41661|||||1
+Cortijo Rosario|mh||||41661||z4|14h|o

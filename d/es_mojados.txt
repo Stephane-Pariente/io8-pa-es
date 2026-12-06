@@ -1,0 +1,4 @@
+@es_mojados|0|0|es|Mojados
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alpe|h|2||Ctra. Madrid, Km. 165|47250|||||8
+El Gallego|pe|||Carretera De Madrid, 28|47250|||||8

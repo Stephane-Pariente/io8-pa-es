@@ -1,0 +1,131 @@
+@es_tarifa|35.9|-7.2|es|Tarifa
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Melia Zahara Atlanterra|h|4|283|CALLE BAHIA DE LA PLATA Nº S/N Compl.Dom. URB. ATLANTERRA F 26|11393|||||1
+Zahara Beach|h|5|186|Avenida Atlanterra Nº 5|11393|||||1
+Tarifa Lances|h|4|105|Calle Mar Adriatico Nº 38|11380||yl|c93||1
+Hotel El Cortijo De Zahara|h|4|78|Avenida Cabo De Plata Nº 6|11380||1lu|amp||1
+Tarifa|h|2|76|C/batalla Del Salado 40|11380|||||1
+Spa La Residencia Puerto|h|4|55|Calle Alcalde Juan Nuñez Nº 8|11380||uo|car||1
+Hotel Event Tarifa|h|4|42|Calle Mar Adriático Nº 40|11380||yr|c93||1
+Dos Mares|h|3|40|Crtra. Nacional 340, Km 79.5|11380|||||1
+Meson De Sancho|h|3|40|Crtra. Nacional 340, Km. 94|11380||1ap|cvr||1
+Punta Sur|h|3|40|Crtra. Cádiz-malaga, Km. 78|11380||187|bu6||1
+Antonio Ii|h|4|38|URBANIZACION ATLANTERRA Km 1|11393||3dl|8jm||1
+Codorniz (la)|h|3|35|Crtra. Cadiz-malaga, Km. 79|11380||1dxf|grm||1
+Venta La Codorniz|h|3|35||||16x|bzg|o
+Hurricane|h|4|34|CARRETERA NACIONAL 340 Km 78|11380||17b|bwq||1
+Dulce Nombre|h|3|32|Crtra. Cadiz-malaga, Km. 76|11380||19y|bs5||1
+Facundo I|pe||28|Cl Callao, 2|11380|||||1
+Wawa Tarifa|pe||27|CR C.N. 340 Km 75|11380||19j|bsc||1
+La Mirada|h|1|25|Calle San Sebastian Nº 41|11380|||||1
+100% Fun|h|2|24|CARRETERA NACIONAL 340, Km 76|11380|||||1
+Tres Mares|h|2|24|CARRETERA NACIONAL 340, Km 76|11380||1ad|bqz||1
+Atlantico|h|4|23|Urbanizacion Atlanterra, Parcela F26 3|11393|||||1
+Jerezanos (los)|pe||22|Cl El Lentiscal 5|11380|||||1
+Margaritas (las)|h|1|22|C/. Antonio Maura, Nº 13|11380|||||1
+Las Margaritas|ah||21|Calle Antonio Maura 13|11380||w7|cb4|o
+Rios|pe||21|Cl El Lentiscal 8|11391|||||1
+Copacabana Beach Tarifa|h|1|19|CARRETERA CARRETERA NACIONAL 340 Km 75|11380|||||1
+Antonio|h|2|18|Urbanizacion Quebranta Micho Nº S/n|11393|||||1
+Apolo Xi|h|1|18|CARRETERA NAL. 340 Km 60|11392|||||1
+Peña (la)|h|1|18|Crtra. Nacional 340, Km. 78|11380|||||1
+Villanueva|pe||18|Avda. De Andalucia, Nº 11|11380|||||1
+Bolonia Paraiso|h|1|17|Cl Bolonia-lentiscal, S/n|11391|||||1
+Hormiga Voladora (la)|h|1|17|Po El Lentiscal, 15-16 0|11380|||||1
+San Jose Del Valle|h|1|17|CARRETERA NACIONAL 340 Km 70,2 Compl.Dom. CRUCE BOLONIA|11391|||||1
+Tarik|h|1|17|CL SAN SEBASTIAN Nº - Calif.Nº 34|11380|||||1
+Alameda Ii|h|1|16|Paseo Alameda Nº 8|11380|||||1
+Aristoy|h|2|16|Plaza Calderon De La Barca Nº 3|11380||vi|cbi||1
+Medina|h|1|16|Algeciras, 36|11380|||||1
+Posada De Lola (la)|pe||15|Barrio El Lentiscal Nº 26|11391||1fm|b2u||1
+Bellavista|pe||14|Calle Hostal Bellavista Nº 21|11391|||||1
+Kook|h|2|14||||vv|cbm|o
+Kook Hotel Tarifa|h|2|14|Calle Cilla Nº 4|11380|||||1
+Arte-vida|h|1|13|Cr Cn 340, Km 79,300 0|11380||168|bz3||1
+Hospederia Almundo|h|1|13|Calle Pedro Lobo Nº S/n|11380||wx|cbu||1
+Levante (el)|h|1|13|Crtra. Nacional 340, Km. 81.6|11380|||||1
+Medina|h|1|13|Cl Algeciras, 26|11380|||||1
+Gravina|h|1|12|Calle Sancho Iv El Bravo Nº 3|11380|||||1
+Misiana|h|1|12|CALLE C/. SANCHO IV EL BRAVO, Nº - Calif.Nº 16|11380||vf|cbl||1
+Alameda|h|1|11|Cl Santisima Trinidad, 7|11380|||||1
+Posada Vagamundos|pe||11|C/. San Francisco, Nº 18|11380||vb|cbd||1
+Tortuga Rooms (la)|pe||11|Calle San Sebastian Nº 48|11380|||||1
+Convento Tarifa|h|1|10|C/. Batalla Del Salado, Nº 14|11380||vz|cb1||1
+Posada La Sacristia|pe|3|10|San Donato Esqu. Azogue|11380||vd|cbq||1
+The Riad|pe||10|Calle Comendador Nº 10|11380|||||1
+Dori|h|1|9|Cl Batalla Del Salado, 55|11380|||||1
+Estrella De Tarifa (la)|pe|1|9|San Rosendo, 2|11380|||||1
+Benali Guesthouse|h|1|8|C/guzman El Bueno, 5|11380|||||1
+Calzada La|h|1|8|Cl Justino Pertiñez, Nº 7|11380||1e9i|1ag||1
+Eole Luxury Rooms|pe||8|CALLE SAN ROSENDO Nº 9 Y 11 Plta/Piso 1|11380||vp|cbi||1
+Escondite Del Viento (el)|pe||8|C/. Comendador, Nº 1|11380|||||1
+Huerta De La Torre|pe||8|Playa Valdevaqueros|11380|||||1
+The Eight Rooms House|h|1|8|Calle Otumbra Nº 10|11380|||||1
+Torre (la)|h|2|8|El Torrejon, Nº 6. C.n. 340.|11380|||||1
+Africa|pe||7|Cl Maria Antonia Toledo 12|11380|||||1
+Asturiano (el)|pe||7|Cl Amador De Los Rios 8|11380|||||1
+Boutique Tarifa|pe||7|CALLE SAN SEBASTINA, ESQIUINA C/CALLAO Plta/Piso BAJO Pta/Letra J Y K Compl.Dom. EDIFICIO PARQUE FERIA|11380|||||1
+Casa Blanco|mh|1|7||||vg|cbm|o
+Casablanco|pe||7|NTRA. SRA. DE LA LUZ Nº - Calif.Nº 2|11380|||||1
+Hotel Varadero|h|2|7|Urbanizacion Atlanterra F 9|11393|||||1
+Room Tarifa|h|1|7|C/. Silos Nº 26|11380||vu|cbn||1
+Banti|h|1|6|Crtra. Nacional 340, Km. 82.7|11380|||||1
+DAR Cilla|mh||6|Calle Amador de los Ríos 16b|11380||vw|cbj|o
+Correo|pe||5|Cl Coronel Moscardo 8|11380||ve|cbx||1
+Diez Y Seis|pe||5|C/. Santisima Trinidad, Nº 16|11380|||||1
+Joyita De Tarifa (la)|pe||5|Calle Asedio Nº 5 Y 7|11380|||||1
+Silos 19|h|1|5|Calle Silos Nº 19|11380|||||1
+Albergue Municipal de Vilamartín de Valdeorras|ah||2||||1e8f|12g|o
+A Lastra|h||||||1e88|15c|o
+Albergue Hostal Sahagún|ah|||Calle el Arco 66|||1dxh|grk|o
+Apartahotel Siglo XIX|ap|2|||||ve|cbq|o
+Apartamentos Ana|h||||||1fa|b37|o
+Apartamentos Iceberg|h|||Calle San José 40|11380||w8|cak|o
+Apartamentos Isabel|h||||||1eu|b37|o
+Apartamentos Trujillo|mh|||Calle Sancho IV El Bravo 13|11380||vd|cbn|o
+Benali Tarifa Guesthouse|mh|1|||||v8|cbw|o
+Colectivo Ornitologico Cigena Negra COCN|ah|||km 78,4|||17j|bxc|o
+Copacabana|h||||||1ak|bqo|o
+DyS Hospedería|mh||||||v8|cb9|o
+El Jardin|ah||||||1ek|d38|o
+El Palacio del Viento|mh||||||vm|cbc|o
+Eole Tarifa|h||||||vo|cbl|o
+Finca|mh||||||zq|cjs|o
+Hospedaje Villanueva|mh|||Avenida de Andalucía 11|||vm|cb3|o
+Hostal Hormiga Valadora|h||||||1f8|b2i|o
+Hostal Los Jerezanos|h||||||1es|b39|o
+Hostal Marbella|h||||||1e9i|12o|o
+Hostal San Juan|mh|2|||||1dxc|gru|o
+Hostel South|ah||||||yy|c9b|o
+Hotel 100% Fun Tarifa|h|||N-340|11380||19v|brm|o
+La Cocotera Hostel & Coworking|mh||||||vp|cbm|o
+LagArto d'Irene Bach|ah||||||1b5|cyg|o
+Molino El Mastral|h||||||17l|c1u|o
+Paladium|h||||||1e80|185|o
+Silos 19 Suites|h||||||vv|cbl|o
+Sulok Tarifa Hostel|ah|||Calle Sancho IV El Bravo 23|11380||v6|cbm|o
+Wild House Tarifa|ah||||||17t|bv6|o
+South Hostel Tarifa|x||15|C/. La Linea De La Concepcion. Poligono Industrial La Vega|11380||||m|1
+Cocotera (la)|x||7|Calle San Rosendo Nº 12|11380||||m|1
+Tarifa Kite Hostel|x||7|C/amador De Los Rios, 9|11380||vz|cbg|m|1
+Melting Pot|x||6|Calle Turriano Gracil Nº 5|11380||vc|cau|m|1
+Wake Up In Tarifa|x||6|Plaza San Hiscio Nº 3|11380||ve|cbe|m|1
+Casa Florinda|ap||4||||vi|cbr|mo
+Ohana Tarifa Hostel|x||3|Calle Trafalgar Nº 4|11380||vq|cag|m|1
+Rebels Tarifa Hostel|x||3|CALLE CORONEL FRANCISCO VALDES Nº - Calif.Nº 4|11380||vr|cba|m|1
+Aires de Tarifa|ap||||||vk|cbb|mo
+Apartamento playa en Costa Zahara|ap|||Urbanización Atlanterra F, 12A|||1lj|alz|mo
+Casa Yuka|ap||||||xa|c8t|mo
+Cortijo Las Piñas|ap|2||Crtra. Nacional 340, Km 74.3|11380||||m|1
+El Beaterio|ap||||||vc|cb9|mo
+El Erizo Apartamentos|ap||||||vf|cc2|mo
+Hôtel (nom non renseigné)|h||||||171|bwz|mo
+Koala Tarifa|ap|1|||||vm|cbr|mo
+L'Boutique|ap||||||w8|ca9|mo
+La Casa de la Favorita|ap|2|||||vf|cbe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vi|cbi|mo
+Ortega|ap||||||w8|cac|mo
+Playa De La Plata|ap|4||CARRETERA ATLANTERRA LA TAHONA Km 1|11393||1s8|aht|m|1
+Tangana Bungalows|ch||||||1ag|bp2|mo
+Tarifa Suites|ap||||||ww|cbi|mo
+Tarifa Surfers Residence|ap|1|||||v9|cc3|mo

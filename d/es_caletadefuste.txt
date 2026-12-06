@@ -1,0 +1,6 @@
+@es_caletadefuste|28.2|-14.0|es|Caleta de Fuste
+Aparthotel Caleta Garden|h||||||1ji|139|o
+Las Arenas|h||||||1jl|140|o
+Puerta del Sol|h||||||1jq|13e|o
+Smy Tahona|h|||Avenida Alcalde Marcial Sánchez Velázquez 17|35610||1jn|13r|o
+Villa Florida|h|||Calle de Juan Ramón Soto Morales 17|35630||1jf|13j|o

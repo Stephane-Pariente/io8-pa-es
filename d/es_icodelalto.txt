@@ -1,0 +1,5 @@
+@es_icodelalto|28.2|-16.8|es|Icod el Alto
+Hacienda el Terrero|h||||||1hx|1fn|o
+Hotel Rural Casablanca|h|||Cam. Real, 146|38414||1ej|1e8|o
+Chalet (nom non renseigné)|ch||||||1gw|1gv|mo
+Finca Los Caballos|ch||||||1i5|1dw|mo

@@ -1,0 +1,5 @@
+@es_elparral|40.6|-5.2|es|El Parral
+Casa Rural El Encinar|mh|||Bajada de la Ermita 1|05146||1j3|1lf|o
+Espacio San Juan de la Cruz|h||||||2jd|1th|o
+Casa Rural Villalta|ch||||||27e|128|mo
+El Antiguo Almacén|ch||||||23g|1rw|mo

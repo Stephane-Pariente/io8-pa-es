@@ -1,0 +1,40 @@
+@es_sanmigueldeabona|27.9|-16.8|es|San Miguel de Abona
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Bahia Principe Fantasia|h|5|372|Avda. J.M. Galvan Bello, S/N. (Parcela C.C.V. Urb. Golf Del Sur),|38620|||||2
+Fantasia Bahia Principe Tenerife|h|5|372|Avenida José Miguel Galván Bello|38639||yx|1hy|o
+Barcelo Tenerife|h|5|331|C/. Greñamora, S/N (Parcela H1 Del P.P. San Blas),|38629||108|1jy||2
+Santa Barbara Golf Resort & Ocean Club|h|3|279|Avda. Del Atlantico, S/N. (Urb. Golf Del Sur),|38630|||||2
+Alua Atlantico Golf Resort|h|4|234|Avda. Del Atlantico (Urb. Golf Del Sur), 3|38620||yk|1gi||2
+Gran Muthu Golf Plaza|h|5|174|Avda. J.M. Galvan Bello, S/N.,|38639|||||2
+Hotel Tenerife Golf & Sea View|h|4|129|Golf Del Sur Urb., S/N|38620|||||2
+San Miguel|h||16|C/ Las Morales, 2, 2-4|38620|||||2
+Cuatro Esquinas|h||7|C/ La Iglesia, 11,|38620||31rs|3ctd||2
+11 Holiday Homes Tenerife|h|||Calle San Miguel|38639||z8|1je|o
+4 Esquinas|mh|||Calle de la Iglesia 11|38620||1j0|1en|o
+Apartementos Aquamarina Golf|h||||||yf|1gr|o
+Casa Juan Vera|mh||||||1mk|1lj|o
+Casas Alberto|h|||Calle de Fermín Pérez 88|38629||1n9|1fv|o
+Casas de Piedra|mh||||||12w|19u|o
+El Náutico Suites|h||||||yx|1ij|o
+Fat Hill Finca|mh||||||1gs|1mo|o
+Hotel Vincci Tenerife Golf|h||||||zh|1jm|o
+La Bodega Casa Rural|h|||Calle Juan Bethencourt Alfonso 4|38620||1is|1ei|o
+Ocean Golf|h||||||zf|1hd|o
+Santa Barbara|h||||||yj|1hh|o
+Apartment Laura|ap||3|Av. Maria Los Angeles Ascanio Cullen 26|38639||yg|1eo|mo
+Appartement touristique (nom non renseigné)|ap||3|Av. Maria Los Angeles Ascanio Cullen 26|38639||ye|1eo|mo
+Penthouse Suite Daniela|ap||3|Av. Maria Los Angeles Ascanio Cullen 26|38639||yj|1el|mo
+Penthouse Suite Raphaela|ap||3|Av. Maria Los Angeles Ascanio Cullen 26|38639||yj|1ep|mo
+Penthouse Suite Santiago|ap||3|Av. Maria Los Angeles Ascanio Cullen 26|38639||yj|1em|mo
+Apartment Tobias|ap||2|Av. Maria Los Angeles Ascanio Cullen 26|38639||yh|1ek|mo
+Apertment Ella|ap||2|Av. Maria Los Angeles Ascanio Cullen 26|38639||yi|1eu|mo
+Penthouse Suite Tina|ap||2|Av. Maria Los Angeles Ascanio Cullen 26|38639||yj|1eu|mo
+Studio Sophie|ap||1|Av. Maria Los Angeles Ascanio Cullen 26|38639||yf|1ej|mo
+Casa San Luis|ap|||Calle San Luis 18|38595||1mi|1ld|mo
+Chalet (nom non renseigné)|ch||||||1n9|1fw|mo
+Eco Finca Vista Bonita|ch|||Calle Portillo 22|38620||1l2|1fd|mo
+Hôtel (nom non renseigné)|h||||||1j3|1ff|mo
+Hôtel (nom non renseigné)|h|||Calle Alfonso Mejías 2|38620||1ln|1e9|mo
+Paradise Gardens|ap||||||z3|1gl|mo
+Pueblo primavera|ap||||||yv|1he|mo
+Tere|ap||||||1k9|1n2|mo

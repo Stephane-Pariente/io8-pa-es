@@ -1,0 +1,7 @@
+@es_santmartidempuries|42.0|3.0|es|Sant Martí d'Empúries
+Hotel Rio Mar|h|||Carrer del Riuet|17130||142|w0|o
+Chalet (nom non renseigné)|ch||||||16c|vl|mo
+Chalet (nom non renseigné)|ch||||||15x|va|mo
+Chalet (nom non renseigné)|ch||||||15o|vo|mo
+Chalet (nom non renseigné)|ch||||||15m|ux|mo
+Chalet (nom non renseigné)|ch||||||15c|va|mo

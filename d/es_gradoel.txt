@@ -1,0 +1,4 @@
+@es_gradoel|42.0|0.1|es|Grado El
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Tres Caminos|h|2|18|Ctra. Barbastro, Km. 18|22390|||||7
+Meson Del Cinca|h||10|Avda. Del Cinca, 55|22390||14d|yz||7

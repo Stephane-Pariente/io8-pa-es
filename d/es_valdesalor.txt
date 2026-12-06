@@ -1,0 +1,6 @@
+@es_valdesalor|39.2|-6.5|es|Valdesalor
+Albergue de peregrinos de Valdesalor|ah||||||1cv|16k|o
+El Miajón de los Catúos|h|||Calle Pedro de Valdivia 12|10164||1d5|16d|o
+Hostal Posada de la Plata|h|||Calle Fernando de Magallanes|10164||1du|16a|o
+Hotel Ceres Golf|h|4|||||1pk|yd|o
+Casa Rural Castillo de Cáceres|ap||5||||14m|1ac|mo

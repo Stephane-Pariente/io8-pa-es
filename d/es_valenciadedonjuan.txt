@@ -1,0 +1,13 @@
+@es_valenciadedonjuan|42.1|-6.7|es|Valencia de Don Juan
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Astura|h|2||Calle LUIS ALONSO 17|24200||1i7|950||8
+Casa Paco|pe|||Calle VERGEL, 9|24200|||||8
+El Palacio|h|2||Calle PALACIO 3|24200||3dm|1ea||8
+La Asturiana|h|2||San Lazaro, 8|24200|||||8
+Patricia|h|2||Plaza PL. ELISEO ORTIZ, 3|24200|||||8
+Roal Rooms|pe|||Calle CIUDAD DE OVIEDO 2|24200|||||8
+Samoa|h|1||Calle ALTO DE LEON, 1|24200|||||8
+Valjunco|h|3||Calle URBANIZACION VALJUNCO, S/N|24200||1lv|94p||8
+Villegas I|h|3||Calle GUILLERMO DONCEL 1|24200|||||8
+Villegas Ii|h|1||Calle PALACIO 10|24200|||||8
+Hôtel (nom non renseigné)|h||||||1nb|8pi|mo

@@ -1,0 +1,74 @@
+@es_toledo|39.6|-4.2|es|Toledo
+Zentral Mayoral|h||110|Avenida de Castilla-La Mancha 3|45003||21n|1dr|o
+Hotel Carlos V|h|3|67|Plaza Horno de La Magdalena 4|45001||1zo|1di|o
+AC Hotel by Marriott Ciudad de Toledo|h|||Carretera Circunvalación|||1xh|19s|o
+Alhambra Hostal Bar Restaurante|mh||||||2lv|26h|o
+Antidoto Rooms|h|||Calle Recoletos 2|45001||20c|1dj|o
+Apartahotel Las Nieves|h||||||1si|1rz|o
+Apartamentos Turísticos Abad|h|||Calle Cristo de la Luz 21|45003||20i|1cn|o
+Casa de los Mozárabes Apartamentos Turísticos|h|||Callejón Menores 10|45001||203|1cx|o
+Castillo de San Servando|ah||||||20c|1f8|o
+Cigarral Del Pintor|h||||||1ro|1cm|o
+Cigarral de la Perelada|h|||Carretera de Peraleda 7|45004||24b|166|o
+Cigarral de las Mercedes|h|4||Carretera Piedrabuena 72|||1wp|15v|o
+Eco Hotel Toledo|h|||Plaza de la Retama 4|45002||1y6|1dh|o
+Eurostars Palacio Buenavista|h|5||Concilios de Toledo 1|45005||24x|17i|o
+Eurostars Toledo|h|||Paseo de San Eugenio|45003||23p|1cv|o
+Fontecruz Toledo|h|5||Plaza Juego de Pelota 7|45002||1z0|1cb|o
+Hospedería Casa de Cisneros|ah||||||1zb|1d3|o
+Hospedería de los Reyes|h|||Calle Perala 37|45003||21b|1db|o
+Hostal Alcázar|ah||||||1zo|1dj|o
+Hostal Alfonso XII|h|||Calle Alfonso XII 18|45002||1zh|1c1|o
+Hostal Boxes|h|||Calle de Covarrubias 4|45003||22g|1da|o
+Hostal Centro|mh|||Calle Nueva 13|45001||203|1de|o
+Hostal El Bosque Encantado Toledo|mh||||||22g|1dc|o
+Hostal Esperanza|h|||Calle Marqués de Mendigorría 5|45003||22f|1dd|o
+Hostal Gavilanes II|h|||Calle Marqués de Mendigorría 14|45003||228|1de|o
+Hostal Infantes|ah||||||1z8|1d9|o
+Hostal Madrid|h|||Calle Marqués de Mendigorría 7|45003||22g|1dd|o
+Hostal Maravilla|mh|||Plaza de Barrio Rey 5|45001||1zy|1dk|o
+Hostal Palacios|mh|2||Calle Navarro Ledesma 4|45001||1zw|1cg|o
+Hostal Posada de Zocodover|mh||||||1zu|1d4|o
+Hostal Puerta de Bisagra|mh|2||Callejón del Potro 5|45003||20u|1cn|o
+Hostal Toledo|mo|||Avenida de Castilla La Mancha 32|45003||23a|1e7|o
+Hostel Sol|ah||||||20m|1cy|o
+Hotel Abaceria|h|||Camino de la Pozuela 8|45004||1wh|1al|o
+Hotel Abad|h|3||Calle Real del Arrabal 1|45003||20i|1cq|o
+Hotel Alfonso VI|h|4||Cuesta de los Capuchinos 2|45001||1zg|1dq|o
+Hotel BESTPRICE Toledo|h|||Calle de las Armas 7|45001||209|1dp|o
+Hotel Beatriz|h||||||254|183|o
+Hotel Casona de la Reina|h|3||Calle Carreras de San Sebastián 26|45002||1yc|1bx|o
+Hotel Cigarral Santamaría|h|4|||||1we|1cf|o
+Hotel Cigarral de Caravantes|h|||Carretera Circunvalación 4|45004||1y1|19d|o
+Hotel Cigarral del Bosque|h||||||204|17o|o
+Hotel El Greco|h|4||Calle Alamillos del Tránsito 13|||1z2|1bq|o
+Hotel Entre dos aguas|h||||||206|1bs|o
+Hotel Eurico|h|3||Calle Santa Isabel 3|45001||1z5|1cp|o
+Hotel Godofredo|mo|||Avenida de Castilla La Mancha 30|45003||23b|1e8|o
+Hotel Hacienda del Cardenal|h||||||20p|1c5|o
+Hotel Las Conchas|h|3|||||1zo|1dj|o
+Hotel Los Cigarrales|h|||Carretera Circunvalación 32|45004||1x6|1a6|o
+Hotel Maria Cristina|h|||Calle del Marqués de Mendigorria 1|45003||21z|1d5|o
+Hotel Medina de Toledo|h|3||Bajada de los Desamparados 2|45002||20p|1dh|o
+Hotel Real de Toledo|h|3||Calle Real del Arrabal 4|45003||20l|1cn|o
+Hotel Restaurante Don Pedro|h||||||23l|1ds|o
+Hotel Santa Isabel|h|2|||||1yz|1cm|o
+Martín|h|2|||||21g|1da|o
+Mi lala|ah||||||262|1r8|o
+Oasis Hostels|ah|||Calle Las Cadenas 5|45001||204|1d6|o
+Parador de Toledo|h|4|||||1x4|1d6|o
+Pensión Arrabal|mh|||Calle de Alfonso VI 1|45003||20o|1ci|o
+Pensión Reina Isabel|mh|2||Calle del Nuncio Viejo 19|45002||1zs|1cl|o
+Pintor el Greco|h|||calle de los Alamillos  13|||1va|1xz|o
+Posada del Peregrino|ah|||Calle de la Posada de Peregrinos|45003||20x|1cp|o
+Sercotel San Juan de los Reyes|h|4||Calle Reyes Católicos 5|45002||1z6|1b2|o
+Sercotel Toledo Renacimiento|h|||Calle Marqués de Mendigorría 8-12|45003||224|1de|o
+Toledo Imperial|h||||||1zk|1dl|o
+Wonder Hostel|ah|||Calle del Duque de Lerma 1|||21m|1cd|o
+YIT Conquista de Toledo|h||||||1zn|1dj|o
+sercotel pintor el greco|h|||Calle Alamillos del Tránsito 13|||1z4|1bu|o
+Alojamientos Toletvm|ap|||Calle de Barrio Rey 1|45001||1zy|1dj|mo
+Appartement touristique (nom non renseigné)|ap||||||20a|1bp|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1x5|1dc|mo
+Castilla - La Mancha 6D|ap|||Ronda de Buenavista 22|||25f|1aj|mo
+Chalet (nom non renseigné)|ch|||Avenida de Bélgica 57|45122||1j1|14q|mo

@@ -1,0 +1,6 @@
+@es_ulldecona|40.4|0.3|es|Ulldecona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Bon Lloc|h|1|12|Carretera Vinaròs s/n|43559||1h6|13v||3
+Cal Naudí|h|4|7|Polígon 61-parc 482|43650||1bl|1h3||3
+Lloc d'Omm|h|2|4|Urbanització Moli d'Om-Traiguera s/n|43550|||||3
+Alberg Ermita de la Pietat|ah||||||1sq|1bb|o

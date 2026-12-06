@@ -1,0 +1,10 @@
+@es_nuevalos|41.0|-2.0|es|Nuevalos
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Las Truchas|h|2|42|Crta. Monasterio De Piedra,s/n|50210|||||7
+Rio Piedra|h|3|32|Cº Monasterio, Km 25|50210||1mx|1ml||7
+Las Rumbas|h||25|Ctra. Monasterio, S/n|50210|||||7
+El Cazador|h||14|Construcc Miguel Solanas, S.l.|50210|||||7
+Baños de Serón|h||||||1g9|wv|o
+Casa Rual Los Pedregales|ah||||||24y|1jr|o
+Casa Rural Hoces del Mesa|mh||||||1h4|w9|o
+Parajes de Piedra|mh|||Calle Rua 10|||1oh|1ah|o

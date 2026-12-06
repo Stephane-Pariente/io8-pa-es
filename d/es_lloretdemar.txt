@@ -1,0 +1,193 @@
+@es_lloretdemar|36.0|-8.7|es|Lloret de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gran Hotel Don Juan Resort|h|4|820|Carrer Riera 77|17310|||||3
+Don Juan Affiliated by FERGUS|h|4|794|Carrer de la Riera 77|17310||17z6|2h1i|o
+Guitart Central Park Resort&Spa|h|4|475|Carrer de Constantí Ribalaiga 7|17310||17yz|2h17|o
+Hotel Oasis Park|h|4|457|Carrer Pere Codina Mont 23|17310||17z3|2gzh||3
+BLUESEA Montevista Hawai|h|3|420|Avinguda Roca Grossa 5|17310||180m|2h5q|o
+Bluesea Hawai|h|3|420|Avinguda Roca Grossa 5|17310||180l|2h5r|o
+Hotel L'azure 4*s|h|4|411|Carrer DELS ESPORTS 1|17310|||||3
+L'Azure Hotel / Lloret de Mar|h||411|Carrer dels Esports 1-7|17310||17zt|2h25|o
+H Top Royal Star|h|4|397|Carretera Blanes 78|17310|||||3
+htop Royal Star|h|4|397|Avinguda de la Vila de Blanes 70|17310||17zn|2h07|o
+htop Amatista|h|4|373|Avinguda d'Amèrica 15|17310||17ya|2gze|o
+H Top Royal Beach|h|4|368|Avinguda d' Amèrica 15|17310|||||3
+Hotel Clipper|h|2|367|Avinguda Vila de Tossa 42-46|17310|||||3
+Olympic Park|h|4|349|Carrer Senyora de Rossell 35|17310|||||3
+Rosamar Garden Resort|h|4|306|Avinguda Magnòlia 24-26|17310||1801|2h6c||3
+Gran Hotel Flamingo|h|4|282|Carrer Just Marlés 25|17310|||||3
+Hotel Costa Encantada|h|4|282|Camí SANTA CRISTINA - LES ALEGRIES S/N|17310||17zi|2gyp||3
+Gran Garbí|h|4|268|Carrer Potosí 7|17310||17yu|2h25||3
+Guitart Park I Gold|h|4|265|Carrer Constantí Ribalaigua 7|17310|||||3
+Maria del Mar II|h|4|265|Carrer Ponent 11-13|17310||17zb|2h22||3
+Hotel Samba|ap|3|263|Carrer de Francesc Cambó 10|17310|||||3
+RosamarSpa|h|4|261|Avinguda Pau Casals 8-10|17310|||||3
+Hotel Tent Lloret De Mar|h|2|255|Carrer Torrentó 5-9|17310||17zl|2h33||3
+Garbí-Park|h|4|250|Carrer Santa Marta 3|17310||17z6|2h2b||3
+Montevista|h|3|247|Avinguda Roca Grossa 15|17310|||||3
+Anabel|h|4|246|Carrer Poeta Felicià Serra Mont 10|17310|||||3
+Aquarium|h|4|240|Carrer Pere Codina i Mont 23|17310||17z4|2gzp||3
+Hotel Suneo Club Costa Brava|h|4|237|Avinguda VILA DE TOSSA 51|17310|||||3
+Helios|h|4|228|Carrer Just Marlés 29|17310|||||3
+Helios Lloret|h|4|228|Avinguda de Just Marles 29|17310||17z4|2h2h|o
+Hotel Delamar|h|4|217|Avinguda JUST MARLES 21-23|17310||17z0|2h2o||3
+Surf-Mar|h|4|216|Carrer Ramon Casas 9|17310||17y9|2h07||3
+Meliá Lloret de Mar|h|5|200|Avinguda Vila de Tossa 27|17310||180p|2h42||3
+Hotel Acapulco|h|4|198|Carrer Josep de Togores 21|17310||17z4|2h1p||3
+Guitart Park II|h|4|191|Carrer Potosí s/n|17310|||||3
+Xaine Park|h|4|187|Avinguda Just Marlés 41|17310||17zb|2h2d||3
+Hawai|h|3|186|Avinguda Roca Grossa 5|17310|||||3
+Alba Seleqtta|h|4|183|Carrer Sénia del Barral 46|17310||17zt|2h4p||3
+Festa Brava|h|3|172|Carretera Blanes 21-23|17310||17zs|2h2h||3
+ALEGRIA Sun Village|h|4|168|Carrer del Turó de l'Estelat 5|||1801|2h5l|o
+Sun Village|h|4|168|Carrer del Turó de l'Estelat 26|17310|||||3
+Evenia Olympic Palace|h|4|167|Avinguda Rieral 55|17310|||||3
+Alegria Fenals Mar|h|3|164|Lloc Fenals-Domènec Carles s/n|17310|||||3
+BLUESEA Copacabana|h|3|162|Avinguda de Frederic Mistral 40-48|17310||180d|2h4m|o
+Copacabana|h|3|162|Avinguda Frederic Mistral 40-48|17310|||||3
+Evenia Olympic Suites|h|4|162|Carrer Senyora de Rossell s/n|17310|||||3
+Augusta Club|h|4|160|Carrer Mestres 6|17310|||||3
+Hotel Garbi|h|3|160|Carrer del Pla de Carbonell 1|17310|||||3
+H Top Palm Beach|h|3|153|Lloc Fenals-Aribau 3|17310|||||3
+htop Palm Beach|h|3|153|Carrer d'Aribau 3|17310||17zf|2gzg|o
+Alegria Plaza Paris|h|4|152|Plaça Vila de París 5|17310|||||3
+Guitart Rosa|h|3|149|Carrer Sant Pere 67|17310|||||3
+Aqua Hotel Bertran Park|h|4|147|Carrer Sant Josep 49|17310||17zz|2h38||3
+Guitart Park I|h|3|135|Carrer Constantí Ribalaigua s/n|17310|||||3
+Fenals Garden|h|4|132|Lloc de Fenals-Av. Amèrica 41|17310||17z5|2gz7||3
+Hotel Santa Rosa Lloret De Mar|h|4|129|Carrer Senia del barral 39|17310|||||3
+Olympic Garden|h|4|122|Carrer Senyora de Rossell 25-35|17310|||||3
+Astoria Park|h|4|121|Plaça Pere Torrent s/n|17310||17zh|2h2n||3
+Hotel La Palmera & Spa|h|4|121|Carrer del Carme 31|17310||17zs|2h3p||3
+Rosamar Es Blau|h|4|118|Passeig DE LES ACÀCIES 5|17310||17zu|2h5x||3
+Marsol|h|4|115|Passeig Jacint Verdaguer 7|17310||17z3|2h3t||3
+Golden Sand|h|3|111|Carrer Vicenç Bou 7|17310|||||3
+Hotel Mariner|h|4|108|Avinguda Pau Casals 5-13|17310|||||3
+H Top Alexis|h|3|106|Carrer Marina 59|17310|||||3
+Rigat-Park|h|5|105|Lloc Fenals- Av. Amèrica 1|17310||17xx|2gzh||3
+The 15th Boutique Hotel|h|4|105|Carrer VICENS BOU 15|17310||17zq|2h2n||3
+Lloret Vibe Affiliated by FERGUS|h|4|101|Avinguda de la Roca Grossa 2|17310||180r|2h5v||3
+Roger de Flor|h|4|93|Passatge del Turó de l'Estelat 7|17310|||||3
+Rosamar Marítim|h|4|90|Avinguda Pau Casals 1|17310||17zo|2h5s||3
+Hotel Mercedes|h|3|88|Avinguda Frederic Mistral 32|17310|||||3
+Cleopatra Spa Hotel|h|4|84|Carrer Narcís Fors 22|17310||17zs|2h3l||3
+Metropol|h|4|80|Plaça Torre 2|17310||17z1|2h3m||3
+Gran Garbí Mar|h|4|77|Carrer Josep Irla s/n|17310||17yo|2h29||3
+Guitart Park III|h|3|75|Carrer Potosi 25|17310|||||3
+San Juan Park|h|2|75|Plaça Milenari 7|17310|||||3
+Santa Marta|h|5|74|Lloc Santa Cristina s/n|17310||17wf|2gvg||3
+Castella|h|1|73|Camí Cabres 17|17310||1802|2h4h||3
+Hotel Miratge|h|4|72|Passeig DE CAMPRODON I ARRIETA 38|17310||17zm|2h5o||3
+Goya|h||68|Avinguda Puig de Castellet 45|17310|||||3
+Hotel Moremar|h|3|68|Carrer de Pegueres 20|17310|||||3
+Hotel la Carolina|h|4|67|Carrer Sénia del Barral 72|17310||1kl8|swx||3
+Montañamar|h|3|67|Carretera Tossa s/n|17310||180n|2h6y||3
+Ninays|h|1|66|Carrer Sant Bonaventura 24|17310|||||3
+Hotel Rosamar Maxim|h|4|64|Passeig SA CALETA 21|17310||17zg|2h6a||3
+Residència Gran Garbí|h|3|60|Carrer Potosí s/n|17310||17yu|2h25||3
+César|h|2|59|Carrer Sénia del Ràbic 9|17310|||||3
+Guitart Club Goya|h|1|57|Carretera Tossa s/n|17310|||||3
+Ridomar|h|4|56|Avinguda Catalunya 49-51|17310|||||3
+Maria del Mar|h|4|55|Carrer Ponent 10-12|17310|||||3
+Miramar|h|4|54|Passeig Jacint Verdaguer 6|17310||17z3|2h3s||3
+Hotel Armonia|h|1|53|Carrer Sant Pere 60|17310||14o|n4j||3
+Mefolinkel|h|1|50|Carrer del Rector Felip i Gibert 1|17310|||||3
+Proa-astor|h|1|50|Carrer de la Vall de Venècia 51|17310|||||3
+Rosamar Garden Resort Aparthotel|ap|4|50|Avinguda Magnòlia s/n|17310|||||3
+Hotel Caleta|h|1|48|Carrer de Venècia 35|17310|||||3
+Santa Ana|h||47|Carrer Sénia del Ràbic 26|17310|||||3
+Hotel Excelsior|h|3|45|Passeig Jacint Verdaguer 16|17310|||||3
+Athene Neos|h|3|44|Carrer Joan Llaverias 55-57|17310||17zq|2h5p||3
+Hotel Planas|h|1|44|Carrer Hospital Vell 6|17310||135z|23v0||3
+Acacias|h|4|43|Avinguda Acàcies 19|17310||xz3|12jr||3
+Hotel Lm|h|1|42|Carrer Carme 54|17310|||||3
+Villa San Carlos|h||42|Carrer Josep Lluhí 21|17310||1h14|173||3
+Hotel Norai|h|2|41|Carrer de Sant Pere 81|17310|||||3
+Mas Center|h|1|40|Carrer Sant Pere 50|17310|||||3
+Hostal Blanc Lloret|h||39|Rambla Romà Barnés 21|17310|||||3
+Hotel Victoria|h|3|37|Carrer LARENY 15|17310|||||3
+Sancomagnolia|h||36|Carrer Sant Jaume 8|17310|||||3
+Vila del Mar|h||36|Carrer Vila 55|17310||133t|23af||3
+Maeva|h|1|32|Carrer Sant Bartomeu 2-4|17310|||||3
+Hotel Mireia|h|1|26|Avinguda Mistral 24-26|17310||1807|2h4g||3
+El Amigo|h||24|Carrer Vall de Venècia 42|17310|||||3
+Hotel Bon Sol|h|2|24|Avinguda Vila de Tossa s/n|17310||rbd|2f4r||3
+Los Pinares|h||24|Carretera C-63 KM 2,1|17310|||||3
+Hotel Maremagnum|h|1|23|Carrer de l Areny 29|17310||17zn|2h49||3
+Mestral|h||23|Carrer Sant Carles 12|17310|||||3
+Casa Coco|h|4|22|Avinguda DE LA ROCA GROSSA 22|17310|||||3
+Loft Hostal|h||22|Carrer JOSEP LLUHI 11|17310|||||3
+Sweet Lloret Suites|h||22|Carrer de la Sénia del Barral 60|17310|||||3
+Hostal Ribas|h||21|Carrer de la Sénia del Barral 26|17310|||||3
+Hotel Julimar|h|3|21|Avinguda DE LES ALEGRIES 85-87|17310|||||3
+Joan Ramón|h||21|Avinguda Mistral 21|17310|||||3
+Hostal Molí de Mar|h||20|Carrer de la Riera 20|17310|||||3
+Julieta|h||20|Carrer GIRONA 47|17310|||||3
+Mary|h||20|Carrer Oliva 37-39|17310|||||3
+El Ciervo|h||19|Avinguda FREDERIC MISTRAL 10|17310|||||3
+Hotel Sant Pere Del Bosc|h|5|19|Lloc de Sant Pere del Bosc s/n|17310|||||3
+Ancora|h||18|Carrer Santa Anna 3|17310|||||3
+Solesperit|h||18|Carrer UNIÓ 19|17310|||||3
+Playa Sol Costa Brava|h||17|Carrer Sénia del Barral 53|17310|||||3
+Bella Dolores|h|2|16|Plaça Espanya 5|17310|||||3
+Onclet|h||16|Carrer Riera 16|17310|||||3
+Belladora Hb|h|1|10|Carrer SANT NARCIS 5-7|17310|||||3
+Rosi|h||3|Travessia Amics 6|17310|||||3
+ALEGRIA Mariner|h|4|||||17zs|2h5t|o
+Alojamiento Rural de Tahivilla|mh||||||1eu|mpj|o
+Alva-Park Resort & Spa|h||||||17y6|2gzx|o
+Apartaments Condado|h|||Carrer Nicolau Font i Maig 2|17310||17ze|2gz9|o
+Apartaments Rosa Clara|mh|||Passatge del Puig 2|||17zp|2h3u|o
+Aparthotel Las Mariposas|ap|||Camí de Santa Cristina - les Alegries 1|17310||17zb|2gyd|o
+Bellavista|mh||||||17zk|2h3s|o
+Best Lloret Splash|h|4||Avinguda de la Vila de Tossa 51|17310||180i|2h54|o
+Bolero Park|h||||||17z1|2h0l|o
+Bonanza Park|h||||||rbq|2f4w|o
+Evenia Olympic Garden|h||||||180k|2h0u|o
+Excelsior Lloret|h|3||Passeig de Jacint Verdaguer 16|17310||17z5|2h44|o
+Flamingo|h|4||Avinguda de Just Marles 25|17310||17z1|2h2i|o
+Guitart Fenals|h||||||17yr|2h05|o
+Guitart Hotels|h||||||17yx|2h1j|o
+Guitart IV|h|||Carrer de Josep Maria Sert 16-18|17310||17yv|2h10|o
+Hotel ESSER|h|||Av. Alegries 87|17310||182x|2gz4|o
+Hotel Olympic Resort|h||||||180h|2h0x|o
+Hotel Roger de Flor Palace|h|||Carrer del Turo de l'Estelat 9|17310||17zt|2h5b|o
+La Casa de Curro|mh||||||1f6|mph|o
+Lloret de Mar|h||||||181k|2h8e|o
+Mar i Vela|h||||||17yu|2h2s|o
+SelvaPark|h|||Carrer Marina 28|17310||1805|2h55|o
+Sun Beach|h|||Carrer del Grau|||17z4|2h2y|o
+Xcash apart|mh|||Carrer del Grau 9|17310||17z4|2h32|o
+Las Mariposas|ap|1|44|Camí Santa Cristina-Les Alegries s/n|17310||||m|3
+Blavamar|ap|2|15|Carrer Joan Llaverias 13|17310||||m|3
+Remo Apartment Lloret de Mar|ap||1|Avinguda del Doctor Fleming 66|17310||181f|2h5y|mo
+Al Ladito|ch||||||143|n59|mo
+Al sur del sur|ch||||||14s|n4k|mo
+Albamar Apartements|ap||||17310||17x0|2gvz|mo
+Alojamiento Luz|ch||||||14w|n4i|mo
+Apartaments Salero|ap|||carrer de la Costa d'en Josep Macià i Roca 1|17310||17zq|2h67|mo
+Appartement touristique (nom non renseigné)|ap||||||180x|2hc5|mo
+Ard|ap||||||xz0|12k0|mo
+Casa Iris|ch||||||13m|n5r|mo
+Casa La Soleá|ch||||||13g|n67|mo
+Casita Poniente|ch||||||13g|n66|mo
+El Duende de Tarifa|ch||||||14i|n4p|mo
+El Nido|ch||||||14n|n4m|mo
+Facinas Houses|ch||||||137|n5q|mo
+Finca La Tranquila|ch||||||13p|n51|mo
+Fuente Lebana Labradores|ch||||||14j|n4s|mo
+Hacienda Rural|ch||||||15f|n3r|mo
+Hôtel (nom non renseigné)|h||||||135q|237t|mo
+Hôtel (nom non renseigné)|h||||||134q|2396|mo
+Hôtel (nom non renseigné)|h||||||180f|2h42|mo
+La Buena Estrella|ch||||||148|n4z|mo
+La Buganvilla|ch||||||140|n5b|mo
+La Casita de Hugo|ch||||||14t|n3z|mo
+La Casita de Sofi|ch||||||14v|n3y|mo
+La Mesta|ch||||||142|n57|mo
+La Motilla|ch||||||140|n59|mo
+Lebaza|ch||||||14y|n4d|mo
+Living Tarifa|ch||||||13s|n5k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||185q|2hap|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17zd|2h2b|mo
+Port Cambrils|ap|||Sant Anton 1|||1331|23av|mo

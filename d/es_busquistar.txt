@@ -1,0 +1,3 @@
+@es_busquistar|0|0|es|Busquistar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Alcazaba De Busquistar|ap|4||Cr Ctra. Orgiva-laujar, Km. 37|18416||||m|1

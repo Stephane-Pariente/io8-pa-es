@@ -1,0 +1,138 @@
+@es_adeje|27.6|-16.9|es|Adeje
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Oasis Paraiso|h|5|624|Avda. Adeje 300, 2|38678|||||2
+Jacaranda|h|4|563|C/. Bruselas (Urb. Fañabe), 4-6|38670||2fyb|3yl7||2
+Guayarmina Princess|h|4|514|C/. Londres (Playa De Fañabe), 1|38670||3qm|19v||2
+Bahia Principe Sunlight Costa Adeje|h|4|510|Calle Idafe|38760||400|zh|o
+Riu Buenavista|h|4|509|C/. Horno, S/N. (Urb. Playa Paraiso),|38660||41d|xx||2
+Bahia Principe Costa Adeje|h|4|505|C/. Idafe, 5 (Plan Parcial Playa Paraiso, Parcela 18, Sector Iii),|38670|||||2
+Bouganville Playa|h|4|481|Avda. Ernesto Sarti, 5|38660|||||2
+Iberostar Sabila|h|5|472|Avda. Ernesto Sarti, 5|38670|||||2
+Iberostar Selection Sábila|h|5|472|Avenida Ernesto Sarti 8|38679||3qk|1a6|o
+Costa Adeje Palace|h|4|467|Playa De La Enramada S/N, La Caleta,|38670|||||2
+Gf Gran Costa Adeje|h|5|458|Avda. Bruselas, 16|38660|||||2
+Hovima Suites Costa Adeje|h|4|439|Avda. Bruselas (Playa De Fañabe), 8|38670||3rw|1a2||2
+Gf Fañabe|h|4|413|Avda. Bruselas (Urb. Fañabe), 13|38660||3s8|19q||2
+Iberostar Waves Las Dalias|h|4|404|Calle Gran Bretaña 1|38660||3ob|1ay|o
+Las Dalias|h|4|404|C/Gran Bretaña, 1, Urb. San Eugenio,|38660|||||2
+Santa Maria|h|3|402|Avda. Ernesto Sarti, S/N ,|38660|||||2
+Iberostar Grand Hotel Anthelia|h|5|391|C/. Londres (Urb.Playa Del Duque) , 15|38660|||||2
+Isabel|h|4|384|Avda. Moscu, 2|38660|||||2
+Hyatt Ziva Jardin Tropical|h|4|376|C/. Gran Bretaña, S/N,|38670|||||2
+Riu Arecas|h|4|371|La Herradura Parcela I Urb.,|38670||3tk|16r||2
+Gran Tinerfe|h|4|365|Avda. Rafael Puig Lluvina, 13|38660|||||2
+Gran Hotel Bahia Del Duque|h|5|362|Avda. Alcalde Walter Paetzman, S/N.,|38660||3st|17u||2
+Troya|h|4|354|Avda. Rafael Puig Lluvina, 2|38670|||||2
+Palm-Beach|h|2|318|Avda. V Centenario, 11, 11|38660||126|a2d||2
+Hovima Costa Adeje|h|4|313|Avda. Ernesto Sarti (Urb. Torviscas), 8|38660||3q9|1a9||2
+Meliá Jardines Del Teide|h|5|300|Avda. Agando, S/N. (Urb. Mirador Del Duque),|38670||3tt|18u||2
+Hibiscos, Los|h|3|296|San Eugenio Urb.,|38660|||||2
+Riu Palace Tenerife|h|4|296|La Herradura Parcela I Urb. La Caleta,|38679||3tg|16e||2
+H10 Atlantic Sunset|h|5|291|Avda. Adeje 300, 15,|38678||409|yv||2
+Roca Nivaria|h|5|289|Avda. De Adeje, 300, 300|38000|||||2
+Tivoli La Caleta, Costa Adeje, Tenerife Resort|h|5|284|C/. La Enramada, 9|38779|||||2
+Jardines De Nivaria|h|5|271|C/. Paris, S/N. (Urb. Playa De Fañabe) ,|38660||3rs|19h||2
+Princess Inspire Tenerife|h|4|266|Parcela 3b Plan Parcial Fañabe,|38660||3qu|1aa||2
+Club Atlantis|h|4|255|Avda. Colon (Urb. San Eugenio), 3|38670||3oo|1a1||2
+Gran Tacande|h|5|250|Avda. Alcalde Walter Paetzmann, S/N. (Playa Del Duque),|38670||3sm|189||2
+Bahia Principe Tenerife|h|4|244|C/. Idafe, 5,|38670|||||2
+Jardin Caleta|h|3|244|C/. La Caleta, 34 ,|38670|||||2
+Victoria Suite Hotel|h|5|242|Playa Del Duque, S/N.,|38670|||||2
+Sunwing Resort Fañabe|h|4|241|C/. Londres, 4 (Urb. Playa De Fañabe), 4|38000|||||2
+Royal Hideaway Corales Resort|h|5|235|Avda. Virgen De Guadalupe (Playa De La Enramada), 21|38670|||||2
+La Pinta|h|4|229|Avda. De España (Urb. San Eugenio), 5|38670|||||2
+Aluasoul Costa Adeje|h|4|226|Avda. De España, 26 (San Eugenio),|38660||3po|1a5||2
+Duque, El|h|3|210|Avda. Bruselas, 14|38660|||||2
+Villa Tagoro|h|4|205|C/. Galicia, 3|38679|||||2
+Ole Tropical Tenerife|h|4|189|C/. Bolivia, S/N. (Playa De Las Américas),|38660||3lp|1c2||2
+Ponderosa|h|3|175|Las Americas Pya.,|38660|||||2
+Panorama|h|3|174|C/. Gran Bretaña,|38660|||||2
+Hotel Vincci Selección La Plantación del Sur|h|5|165|Calle Roque Nublo 1|38660||3tc|17o|o
+Mynd Adeje|h|4|165|C/. El Jable (Callao Salvaje)|38670||43f|x1||2
+La Plantacion Del Sur|h|5|164|Calle Roque Nublo, 1|38679|||||2
+Malibu Park I|h|3|161|C/. Italia (Urb. San Eugenio Alto), 4|38670|||||2
+Tropical Park|h|4|160|C/. El Jable, 41|3867||43e|xa||2
+Colon Guanahani|h|4|154|C/. Bruselas (Urb. Playa Fañabe) ,|38670||3rr|19r||2
+Club Bonanza|h|4|143|Avda. Venezuela, 10|38670|||||2
+Royal Hideaway Corales Villas|h|5|139|Avda. Virgen De Guadalupe|_U|||||2
+Iberostar Grand Hotel El Mirador|h|5|127|Avda. Bruselas, S/N. (Playa Del Duque),|38660|||||2
+JOIA El Mirador by Iberostar|h|5|124|Avenida Bruselas|38660||3sx|17a|o
+Villa De Adeje Beach|h|3|120|Avda. Los Pueblos, 41, Las Americas,|38660||3pk|1ay||2
+Flamingo Beachmate|h|3|107|Avda. España (Urb. San Eugenio)|38670|||||2
+Chatur Playa Real|h|4|102|Avda. Moscu (Urb. Jardines Del Duque)|38000||3sj|1au||2
+Atlantic Holiday Center|h|4|94|C/. La Lava, 10|38678||42h|wg||2
+Udalla Park|h|3|93|Avda. Antonio Dominguez, 16|38640||3is|1cr||2
+Gran Hotel Callao Sport|h|4|92|C/. El Canto, S/N. (Urb. El Jable) ,|38670|||||2
+Suite Villa Maria|h|5|78|Avda. De Los Acantilados, S/N. ,|38670|||||2
+Wyndham Residences Costa Adeje|h|1|63|C/. Finlandia (San Eugenio Alto), 8-10|38660||3o7|1cr||2
+Royal Garden River|h|5|50|Parcela Rt-9a, Sector Barranco Las Torres,|38660|||||2
+Altos Del Duque|h|5|40|Parcela 3b Plan Parcial Playas Del Duque,|38660|||||2
+Jardin Tropical|h|3|37|Gran Bretaña ,|38670|||||2
+Royal Garden Villas|h|5|28|C/. Alcojora (Parcela Rt-4) Campo De Golf De Adeje,|38670|||||2
+Wyndham Residences Costa Adeje|h|1|25|C/. Finlandia (Urb. San Eugenio Alto) , 8-10|38670||3o7|1cr||2
+Flamingo Suites|h|4|18|Avda. De España S/N,|38670||3pd|1ab||2
+Fonda Central|h||11|Grande, 26, 6|38670|||||2
+Rochil|pe|1|11|Corpus Christi, 29, 29|38670|||||2
+Finquita, La|pe|1|10|Subida De Taucho, Los Menores,|38670|||||2
+Rambla|pe|1|9|Grande, 7, 8|38670|||||2
+Suncanarias Hotel Adeje Plaza|h|1|9|C/ Grande|38670|||||2
+Allsun Hotel Los Hibiscos|h||||||3o8|1an|o
+Aparthotel El Duque|h|3|||||3su|19w|o
+Apartmenthotel Altamira|h||||||3tb|172|o
+Aptos. Caribe|h||||||3lv|1c1|o
+Bahia Principe Sunlight Tenerife|h|4|||||407|107|o
+Best Jacaranda|h|4||Calla Bruselas 4|38670||3rm|1al|o
+CLC Monterey|h||||||3o6|1cr|o
+Compostela Club|h|||Calle Arenales 16|||3jk|1dx|o
+Corales Suite Hotel|h||||||3uz|151|o
+Corales Suite Hotel|h||||||3va|14q|o
+Duque Nest Hostel|ah||||||3sp|1a7|o
+El Beril|h||||38679||3t3|16x|o
+Flamingo Beach Mate|h||||||3p4|1a3|o
+H10 Costa Adeje Palace|h|4|||||3u2|15t|o
+HOVIMA La Pinta Beachfront Family Hotel|h|4|||||3pi|19y|o
+Happy Apartments Tenerife|h||||||3pm|1ch|o
+Hard Rock Hotel Tenerife|h||||||40f|yo|o
+Hotel Adeje Plaza|h|||Calle Grande 34|38670||40x|1co|o
+Hotel Isabel Family|h|4|||||3s8|1ad|o
+Hovima Hotels Jardin Caleta|h||||||3un|14o|o
+Hovima Santa Maria|h|3|||||3pr|1al|o
+Island Village Heights|h||||||3p7|1ci|o
+La Paloma|h|2||C/. La Paloma,|_U|||||2
+Laguna Park 1|h||||||3pa|1b4|o
+Las Algas|h||||||3pb|1as|o
+Las Carabelas|h||||||3pk|1ai|o
+Las Terrazas|h||||||3lv|1c6|o
+Malibu Park Hotel|h|3|||||3oy|1cc|o
+Marina Primavera|h||||||3pe|1aq|o
+Oasis Dakota|h|||Calle Helsinki 19|||3sm|1b5|o
+Palo Blanco|h||||||3p1|1ai|o
+Parque La Duquesa|h||||||3sc|18c|o
+Parque San Eugenio|h||||||3p5|1an|o
+Parque del Sol|h||||||3s1|19k|o
+Pearly Grey Ocean Club|h||||||432|w9|o
+Puerto Colón club|h|4|||||3om|19l|o
+Royal Garden River|h|5||C/. Alcojora, S/N. (Barranco Las Torres)|_U|||||2
+Royal Garden River|h|5||C/. Alcojora, S/N. (Barranco Las Torres)|_U|||||2
+Royal Garden Villas Luxury Hotel & Spa|h|||Calle Alcojora|||3ye|167|o
+Sheraton La Caleta|h||||||3tu|15u|o
+Sunset Harbour|h||||||3q2|1a6|o
+Sunset Harbour Club / Pueblo Torviscas|h||||||3px|1a3|o
+Sunwing Resort|h||||||3qz|1a2|o
+aparthotel Cordial Golf Plaza|h|||avenida José Miguel Galván Bello|||3ll|1by|o
+el camison|mh||||||3ix|1ci|o
+2 bedroom apartment for 4 people in Tenerife|ap|||Calle el Beril 30|||3t4|170|mo
+Apartamentos Marola-Portosin|ap|||Avenida Antonio Dominguez 20|||3iy|1d2|mo
+Apartamentos MarolaPark|ap||||||3iw|1cy|mo
+Apartamentos Oasis|ap||||||3pv|1cb|mo
+Apartamentos Tinerfe Garden|ap||||||3p0|1ax|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida Adeje 300 19|38678||41k|112|mo
+Appartement touristique (nom non renseigné)|ap||||||3p9|1ch|mo
+Barranco del Infierno|ap||||||41z|1ct|mo
+Haciendas IV|ap||||||3pf|1co|mo
+Hôtel (nom non renseigné)|h||||||3pr|1al|mo
+Hôtel (nom non renseigné)|h||||||3pd|1ab|mo
+Maluca Apartamento|ap||||||3r6|1av|mo
+Mirador del sur|ap||||||3p3|1d2|mo
+Oasis Apartments - Tenerife - Spain|ch||||||3pp|1ca|mo
+Residencial Guarojonay|ap|||Avenida de los Pueblos 14|38660||3nv|1b8|mo

@@ -1,0 +1,3 @@
+@es_laserratella|40.2|-0.1|es|La Serratella
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Abadia Del Maestrat|h|3|12|Plaza De Sant Miquel, 2|12184||va|10i||4

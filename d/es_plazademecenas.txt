@@ -1,0 +1,6 @@
+@es_plazademecenas|41.0|-3.1|es|Plaza de Mecenas
+Hostal Santo Cristo|h||20|Carretera de Berlanga|||1ia|1ry|o
+Hostal El Mirador de Atienza|h||11|Calle Barruelo|||1is|1rn|o
+Hotel Convento de Santa Ana|h|3||Carretera de Berlanga 4|||1iu|1s5|o
+Apartamentos Rurales Leonor de Aquitainia|ap|||5|||1j6|1rv|mo
+Casa Rural El Molino del Serio|ch|||Paraje Molino del Serio|||1r5|148|mo

@@ -1,0 +1,6 @@
+@es_becerrea|42.7|-7.4|es|Becerreá
+Casa Poy|h|2||Rúa do Instituto|27640||182|1sy|o
+Hostal A Fonte da Saúde II|mh||||||1qp|1gm|o
+Hostal O Muíño|mh||||||uk|28a|o
+Palacio de Cantiz|mh||||||1jm|283|o
+Pensión Belón|ah||||||1bw|2lq|o

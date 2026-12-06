@@ -1,0 +1,10 @@
+@es_reliegos|42.3|-5.5|es|Reliegos
+Albergue Piedras Blancas II|ah||10|Calle Cantas|24339||1bo|15i|o
+Vive Tu Camino|ah||2|Calle Real 56|24339||1bx|14s|o
+Albergue Gil|ah|||Calle Cantas 30|24339||1cb|14o|o
+Albergue Municipal de Reliegos|ah|||Calle Escuela|24339||1cj|14n|o
+Albergue de Peregrinos La Parada|ah|||Calle Escuela 7|24339||1cm|14m|o
+Albergue de peregrinos de Gradefes|ah|||Calle San Bernardo|||2hb|22q|o
+El Prado|mo||||||242|1sv|o
+Hotel la Alegría|h||||||2g8|26u|o
+Las Hadas Albergue|ah|||Calle Real 42|24339||1c2|14i|o

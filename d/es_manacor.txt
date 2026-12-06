@@ -1,0 +1,70 @@
+@es_manacor|39.3|-3.1|es|Manacor
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Iberostar Waves Cala Domingos|h|4|385|Carrer CALA ES DOMINGOS, S/N. 07688 Cala Murada, MANACOR, Mallorca|07688||17m|1d70||5
+America|h|4|372|FORMENTOR, 174. 07689 Cales De Mallorca, MANACOR, Mallorca|07689|||||5
+AluaSun Cala Antena|h|3|334|CALA ANTENA, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||19v|1d86||5
+Samoa|h|3|331|Carrer FORMENTOR, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689|||||5
+Canarios Park|h|3|323|Antena, 23||||||5
+Palia Hotel Maria Eugenia|h|4|293|CALA ROMAGUERA S/N, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689|||||5
+Castell Dels Hams|h|4|277|Carretera PORTOCRISTO-MANACOR, KM 10. 07680 Portocristo, MANACOR, Mallorca|07680||1xi|1di1||5
+Cala Romántica|h|3|267|PLATJA DE CALA ESTANY S/N, S´ESTANY D´EN MAS, S/N. 07680 Estany D´En Mas (L´), MANACOR, Mallorca|07680|||||5
+Alua Calas de Mallorca|h|4|249|CALA ANTENA S/N, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||19q|1d8o||5
+Alua Calas de Mallorca Resort|h|4|229|Carrer CALA ANTENA, s/n. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||19q|1d8o||5
+Club Marmara Del Mar|h|3|227|Avinguda VIOLETES, 101. 07680 Estany D´En Mas (L´), MANACOR, Mallorca|07680||1or|1ddq||5
+Perla De S´illot|h|4|174|Carrer MURTERA, 2. 07687 L´Illot-Cala Morlanda, MANACOR, Mallorca|07687|||||5
+07 Colombo|h|3|148|Carrer LLUÇ, S/N. 07687 L´Illot-Cala Morlanda, MANACOR, Mallorca|07687|||||5
+Hotel Ankaa|h|4|127|Carrer DE LES COVES S/N, sn. 07680 Portocristo, MANACOR, Mallorca|07680|||||5
+Thb Felip|h|4|96|BURDILS, 41. 07680 Portocristo, MANACOR, Mallorca|07680||1v3|1dne||5
+Cala Murada|h|3|83|EUROPA, 27. 07688 Cala Murada, MANACOR, Mallorca|07688||16q|1d5p||5
+Pinomar|h|1|63|Carrer PAGELL, 13. 07687 L´Illot-Cala Morlanda, MANACOR, Mallorca|07687|||||5
+Club S´illot|h|3|55|Carrer CARDS, 2. 07687 L´Illot-Cala Morlanda, MANACOR, Mallorca|07687||21t|1dxx||5
+Hotel Valparaiso By Petit Palace|h|4|52|Carrer ARAGO, 28. 07688 Cala Murada, MANACOR, Mallorca|07688|||||5
+La Rotana|h||24|Camí DE BENDRIS KM.3 PO BOX 69, S/N. 07500 MANACOR, Mallorca|07500|||||5
+Sol Y Vida|h|2|22|Carrer JOAN SERVERA I CAMPS, 11. 07680 Portocristo, MANACOR, Mallorca|07680||1jp|1afy||5
+Son Mas|h|4|19|Polígon 32 Parcel·la 7. 07500 MANACOR, Mallorca|07500|||||5
+Son Amoixa Vell|h||15|MANACOR - CALES DE MALLORCA, KM 3.4.(PARCEL·LA 53-A, POLIGON 33 - FINCA.SON AMOIXA), S/N. 07500 MANACOR, Mallorca|07500|||||5
+Hotel Bini|h|3|8|Carrer D´EN SUREDA, 27. 07680 Portocristo, MANACOR, Mallorca|07680|||||5
+Agroturisme Son Estrany|h||||||1aj|1alk|o
+Blau Cala Mandia|h|3||carrer de la Punta Reina 58|07680||1oz|1dhg|o
+Club Cala Domingos|h||||||18b|1d6n|o
+Finca Son Guardiola|mh||||||1a1|1a93|o
+Hotel apartamentos Marina Drach|ap|4||Carrer Currica, 16. 07500 Portocristo, MANACOR, Mallorca|07500|||||5
+Icon Valparaíso by Petit Palace|h|4||carrer d'Aragó 28|07688||17a|1d7t|o
+Monteverde|h||||||1tr|1dlt|o
+Playa Moreia|h||||||220|1dxo|o
+Porto Drac|h||||||1u4|1dmh|o
+Resort Ollymar|h|3||camí de Sa Clova|07680||22c|1dhx|o
+Saboga|mh||||||1us|1dmj|o
+So na Moixa Vell|h||||||1se|1d15|o
+Son Sampolí|h||||||1ka|1ag4|o
+Son Samà|h||||||1gz|1alz|o
+Vista Alegre|h||||||1pz|1di7|o
+My Rooms Manacor Centre|x||22|Carrer GERRERS, 15. 07500 MANACOR, Mallorca|07500||||m|5
+El Quijote|x||8|Via COMUNITAT VALENCIANA, 300 lletra B. 07688 Cala Murada, MANACOR, Mallorca|07688||1ne|to|m|5
+Alegría|ch||||||1jr|1agf|mo
+Appartement touristique (nom non renseigné)|ap||||||18b|1d5a|mo
+Blau Cala Mendia|ap|3||URB.CALA MANDIA,SL.58B,59 APTDO C. 1, S/N. 07689 Cala Anguila-Cala Mendia, MANACOR, Mallorca|07689||||m|5
+Blau Punta Reina Club|ap|4||URB.PUNTA REINA,S/N, S/N. 07689 Cala Anguila-Cala Mendia, MANACOR, Mallorca|07689||||m|5
+Cala Domingos|ap|3||CALA DOMINGOS S/N, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||||m|5
+Calas Park|ap|3||CALA ROMAGUERA, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||||m|5
+Cals Titos|ch||||||1fm|1acb|mo
+Cas Rellotger|ch||||||1j3|1aqa|mo
+Casita Sampolí|ch||||||1kc|1agf|mo
+Chalet (nom non renseigné)|ch||||||1eo|1aap|mo
+Club Cala Romani|ap|3||Carrer SA MOLA, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||||m|5
+Finca Lailani|ch|||Camí Vell de Cala Pi 37|07620||1e8|1a6v|mo
+Hyb Eurocalas|ap|4||Carrer CALA ANTENA, S/N, S/N. 07689 Cales De Mallorca, MANACOR, Mallorca|07689||1an|1d6w|m|5
+Hôtel (nom non renseigné)|h||||||1uq|1dmu|mo
+Hôtel (nom non renseigné)|h||||||1rc|1d83|mo
+Hôtel (nom non renseigné)|h||||||1ss|1d5d|mo
+Hôtel (nom non renseigné)|h||||||1tf|1dgs|mo
+Hôtel (nom non renseigné)|h||||||1tq|1cv0|mo
+Insotel Cala Mandia Resort & Spa|ap|4||Carrer FEDERICO GARCIA LORCA, S/N, S/N. 07680 Cala Anguila-Cala Mendia, MANACOR, Mallorca|07680||1pr|1dgv|m|5
+Julia|ch||||||1du|1aaq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m7|1acq|mo
+Porto Drach|ap|4||Avinguda DE LES COVES, 31. 07680 Portocristo, MANACOR, Mallorca|07680||||m|5
+Pérola|ch||||||1ji|1aqq|mo
+Villa Sampolí|ch||||||1kc|1agi|mo
+Viwo Eda Suites|ap|4||COVES DRACH, S/N. 07680 Portocristo, MANACOR, Mallorca|07680||||m|5
+s'Aigo|ch||||||1a6|1cza|mo
+sa Vaquería|ch||||||1yp|1dij|mo

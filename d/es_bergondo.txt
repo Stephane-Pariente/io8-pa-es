@@ -1,0 +1,10 @@
+@es_bergondo|43.2|-8.4|es|Bergondo
+Os Olivos|h|3|34|O Vilar 71|15165||t3|yp|o
+Albergue Xuvenil Mariña Española|ah|||A Lagoa 40|15167||14w|174|o
+As Rodas|h|||Carretera de A Coruña|||w2|u6|o
+Complexo Xuvenil As Mariñas - Albergue Xuvenil de Gandarío|ah||||||136|19a|o
+Hotel Flor|h||||||v7|uo|o
+Hotel Torques|h|2||B-48|15165||tz|11r|o
+Motel Venus|h||||||v7|wk|o
+Pensión Bos|h|||O Vilar 68|15165||t8|yu|o
+Appartement touristique (nom non renseigné)|ap|||Avenida Xoán Vicente Viqueira 22-24|||14g|158|mo

@@ -1,0 +1,3 @@
+@es_carranque|40.0|-4.0|es|Carranque
+Hotel Comendador|h|4|44|Calle Serranillos|||1cp|u2|o
+Casa Rural El Quijote|ah||||||14h|wz|o

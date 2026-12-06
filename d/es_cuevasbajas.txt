@@ -1,0 +1,8 @@
+@es_cuevasbajas|37.0|-4.7|es|Cuevas Bajas
+Albergue de Peregrinos|ah|||Calle de la Cruz 9|||1tj|1mv|o
+Albergue de Peregrinos|ah||||||1fn|1xk|o
+Albergue de Peregrinos Municipal|ah|||Calle de Granada 44|||1fi|1xj|o
+Casa Valle de Oro|mh||||||1ie|2bi|o
+Puerta del Sol Habitaciones|mh||||||22e|18u|o
+Auberge de jeunesse (nom non renseigné)|ah||||||23z|1lo|mo
+La Casa de Maita|ap||||||23x|1n9|mo

@@ -1,0 +1,5 @@
+@es_fresnedoso|40.3|-5.8|es|Fresnedoso
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural María Saula|mh||||||141|xs|o
+El Rubio|pe|||Calle VENTORRO DE FRESNEDOSO, S/N|37775||10y|st||8
+Maison d'hôtes (nom non renseigné)|mh||||||u3|123|mo

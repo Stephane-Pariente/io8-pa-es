@@ -1,0 +1,4 @@
+@es_blanca|0|0|es|Blanca
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Hostería Conde De La Vallesa|h|||Generalísimo, 54|30540|||||12
+San Remo|h|||Estación de Ferrocarril|3040|||||12

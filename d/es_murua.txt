@@ -1,0 +1,4 @@
+@es_murua|42.8|-2.9|es|Murua
+Casa Gorbeia|ch|||Dominizubi kalea 9|01138||1ca|18s|mo
+Guikuri Casa Rural|ch|||Goikuri kalea 1|01138||1cf|18i|mo
+Quopiki|ch||||||190|1bh|mo

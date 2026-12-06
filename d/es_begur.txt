@@ -1,0 +1,40 @@
+@es_begur|38.9|-0.3|es|Begur
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Talaia Plaza EcoResort|h||105|Carretera de sa Riera 18|17255||no4|r3c|o
+Aiguablava|h|4|86|Lloc Fornells s/n|17255||xf|yi||3
+Parador de Turisme d'Aiguablava|h|4|83|Lloc d'Aiguablava s/n|17255|||||3
+Parador Nacional de Turisme d'Aiguablava|h|4|78||||net|r5b|o
+Hotel Melia Aiguablava|h|4|47|Carrer de Francesc Sabater Xiquet 7|17255|||||3
+Sa Riera|h|3|47|Lloc Sa Riera s/n|17255|||||3
+Finca Victoria|h|5|38|Carrer del Mar 4|17255|||||3
+Hotel Sa Punta|h|4|34|Carrer de sa Punta des Forn 37|17255|||||3
+Mas Ses Vinyes|h|4|25|Carretera GIP 6531 Palafrugell-Begur KM 1,2|17255||ncd|qvo||3
+hotel el convent de Begur|h|4|25|Carretera de la Platja del Racó 2|17255|||||3
+Hostal Ses Negres|h|1|22|Carrer MAR 8|17225||npb|r3c||3
+Alta House Hotel|h|3|21|Carrer FRANCESC FORGAS 13|17255|||||3
+Rosa|h|3|21|Carrer Pi i Ralló 19|17255|||||3
+Galena Mas Comangau|h|4|20|Carrer Ramon Llull 1|17255|||||3
+Cluc Hotel Begur|h|2|12|Carrer METGE PI 8|17255|||||3
+Sa Calma|h|4|12|Carrer Sant Miquel 1|17255||nkk|r1z||3
+Spa Classic Begur|h|4|12|Carrer Pi i Rallo 5|17255||nkk|r2c||3
+Petit Convent|h|3|11|Carrer Sant Josep 3|17255|||||3
+Aiguaclara|h|3|10|Carrer Sant Miquel 2|17255||nkn|r20||3
+Cap Sa Sal Luxury|h|4|10|Carretera CAP SA SAL 28|17255|||||3
+Es Cel de Begur|h|4|8|Carrer Sa Riera 4|17255|||||3
+La Bionda - Hotel Begur|h|4|8|Carrer FRANCESC FORGAS 1|17255|||||3
+Ondina|h|1|8|Carretera Aiguablava 3|17255||nfw|r2v||3
+Hotel Hanoi|h||7|Carrer de Santa Reparada 26|17255||nkv|r22|o
+Hotel Hanoi Begur|h|1|7|Carrer de Santa Reparada 26|17255|||||3
+La Indiana De Begur|h|3|6|Carrer de Forgas i Elias 8|17255|||||3
+Hostalet de Begur|h|2|5|Carrer RAVAL 1|17255|||||3
+Sa Rascassa|h|2|5|Carrer Cala daiguafreda 3|17255|||||3
+Sa Tuna|h|3|5|Passeig Àncora 6|17255||nm0|r8e||3
+L'Aixart|h|3|4|Carrer Can Ferran 2|17255|||||3
+Sa Barraca|h||4|Carretera Fornells s/n|17255||nhf|r1q||3
+L'hostalet Dels Indians|h||2|Carrer Concepció Pi Tato 10|17255|||||3
+Apartamentos Presidente|h|||Carrer del Cap de la Nau 1|46730||x9|ys|o
+Cap Sa Sal|h||||||nnl|r8d|o
+Cap sa Sal|h|||Cap sa Sal 188|17255||nnw|r8p|o
+Domus Ville|mh||||||nnm|r6u|o
+Hotel Aigua Blava|h|4|||17255||ng1|r4m|o
+Villas Begur|mh|||Carrer Juli Garreta 28|||nnh|r0l|o

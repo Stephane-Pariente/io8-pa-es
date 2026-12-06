@@ -1,0 +1,7 @@
+@es_montalban|40.7|-1.0|es|Montalban
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Don Cosme|h|3|12|Carretera A-222, Km. 0'170|44700||11w|1a0||7
+Camping Montalbán|ah||||||108|1fu|o
+Cibertel|mh|1||Plaza Carlos Castel 5|44700||10u|1jt|o
+La Casa de la Abuela|mh||||||13x|sn|o
+Hôtel (nom non renseigné)|h||||||11w|1a0|mo

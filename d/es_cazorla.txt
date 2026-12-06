@@ -1,0 +1,48 @@
+@es_cazorla|37.7|-3.3|es|Cazorla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ciudad De Cazorla|h|3|35|Plaza De La Corredera, 9|23470||1mo|2ao||1
+Parador De Turismo De Cazorla|h|4|34|Zona Sierra De Cazorla Nº S/n|23470|||||1
+Hotel Coto Del Valle De Cazorla, S.l.|h|4|31|CARRETERA DEL TRANCO (A-319) Km 34|23470|||||1
+Puerta De Cazorla|h|3|30|CALLE HUERTA DEL REGISTRADOR Nº - Calif.Nº 3|23470||1nv|29k||1
+Hotel Balcon De Cazorla|h|3|29|Calle Ingeniero Enrique Mackay Nº 26|23470|||||1
+Hotel Limas|h|2|25|Cl Hilario Marco, 175|23470|||||1
+Beneste Cazorla Hotel|h|3|22|Ctra. De Cazorla. Km. 4|23470|||||1
+Hotel Rural Ibipozo|h|3|22|Pago Los Almizaranes|23470|||||1
+Hotel Rural Posada del Cordobés|h|3|22|Carretera de Cazorla|23470||1np|1n0|o
+Hotel Tharsis|h|3|20|Hilario Marco, 81-83|23470||1np|2a1||1
+Serdama Cazorla|h|2|20|Cr Santo Tome, 1|23470|||||1
+Cazorla Estelar|pe||17|Poligono 12, Parcela 22 Nº 12|23470|||||1
+Hostal Cazorla Bakery|h|1|13|Plaza Constitucion Nº 4|23470|||||1
+Guadalquivir|h|2|12|Cl Nueva 6|23470||1mq|2ah||1
+Hotel Andalucia|h|1|11|CALLE MARTINEZ FALERO Nº 42 Calif.Nº A|23470|||||1
+Refugio Puente De Las Herrerias|pe||10|Cr Sierra De Cazorla|23470|||||1
+Riogazas Hostería De Montaña|pe||10|CARRETERA CARRETERA DE LA IRUELA AL CHORRO Km 4,5|23470|||||1
+Parque|h|2|8|Cl Hilario Marcos, 62|23470|||||1
+Al-Andalus|h||||||1ni|1dh|o
+Albergue Inturjoven Cazorla|ah||||||1n0|2b3|o
+Alojamiento Rural "Casa Rufino"|h||||||1oj|2av|o
+Alojamiento rural Valle del Almicerán|ah|||El Almicerán|23485||t0|3bd|o
+Hostal Betis|mh|1||Plaza de la Corredera|23470||1mo|2ak|o
+Hotel Cazorla Pueblo Slu|h||||||1n9|29b|o
+Hotel Don Carlos|h|3|||||1nj|29a|o
+Hotel Peña de los Halcones|h||||||1nd|2bh|o
+Hotel Riogazas|h||||||1hq|2cp|o
+Hotel Rural El Moral|ah|||Paraje El Almicerán|23485||t6|3av|o
+Juanito|h||||||1mx|1dd|o
+La Casa De Las Bicicletas|mh|||calle Negrillo 3|23470||1o4|2ad|o
+La Fabrica del Nacelrio|ah||||||1jl|2cr|o
+Pensión Taxi|mh||||||1na|2ao|o
+Aula De La Naturaleza Cazorla (albergue Y Aula)|x||5|Camino San Isicio Nº S/n|23470||||m|1
+Alojamiento Bello|ap|||Calle Huerta del Registrador 1|23470||1o8|29y|mo
+Alojamiento Peña del Rey|ch||||||1m4|2bg|mo
+Apartamentos Corona|ap||||||1ox|2b6|mo
+Apartamentos Entre Ríos|ap||||||1oz|2b7|mo
+Casa Mama loli|ch||||||1me|2bb|mo
+Casa River View|ch|||Calle del Solarillo 11|23470||1m6|2aq|mo
+Casa Rural La Cumbre de Cazorla|ch||||||1m8|2bx|mo
+Casa de la Alberca|ch||||||1ms|2bi|mo
+Casita Cazorla|ch|||Calle Llera 35|23470||1m8|2bb|mo
+Santa María|ch||||||1m5|2ba|mo
+Sigue a... Calabaza y nueces|ch||||||1me|2bm|mo
+Villa Fabrega|ch||||||1md|2be|mo
+Villa Turistica De Cazorla|ap|3||CALLE RIO CEREZUELO Nº - Calif.Nº 20|23470||1lz|29p|m|1

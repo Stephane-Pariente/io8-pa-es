@@ -1,0 +1,9 @@
+@es_canalejasdepenafiel|41.3|-6.5|es|Canalejas de Peñafiel
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Aurelio|pe|||Plaza Mayor, 6|47311||g5v|19e||8
+Pepe|h||||||1ha|hsq|o
+Casa Rural El Lagar|ch|||Calle del Calvario 4|47311||1qq|ie5|mo
+Casa Rural El Olmar|ch|||Calle de Alcalá 16|47311||1q6|ied|mo
+Casa Rural El Pico|ch|||Calle Derecha 24|47311||1r3|ie7|mo
+Casa Rural La Herrería|ch|||Calle de Cantarranas 1|47311||1qt|ie9|mo
+Casa Rural Las Espigas|ch|||Calle Real de Segovia 56|47311||1ps|ie1|mo

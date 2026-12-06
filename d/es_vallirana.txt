@@ -1,0 +1,3 @@
+@es_vallirana|0|0|es|Vallirana
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Rosa|h||5|Carrer Major 470-472|08759|||||3

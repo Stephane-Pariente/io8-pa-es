@@ -1,0 +1,64 @@
+@es_mojacar|36.4|-4.8|es|Mojacar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Oasis Tropical|h|4|399|Av. Del Mar, 1- Marina De La Torre|04638|||||1
+Hotel Marina Mar|h|4|389|Av Del Mar, Nº 7|04638||vw|19z||1
+Best Mojacar|h|4|382|Av. Costa Levante, S/n|04638||5ul|my4||1
+Marina Playa|h|4|334|Av Del Mar, Nº 3|04638|||||1
+Best Indalo|h|4|303|Paseo Mediterráneo Nº 1|04638||5ep|mrx||1
+(ThePlace) Palacio Mojacar|h|4|154|AVENIDA DEL PALACIO Nº 1 Compl.Dom. URBANIZACION MARINA DE LA TORRE|04638|||||1
+El Moresco|h||147|Avenida de Encamp 15|04638||5q5|mrh|o
+Parador De Turismo De Mojácar|h|4|99|Paseo Del Mediterráneo (playa De Mojácar) Nº 339|04638|||||1
+Punta Del Cantal|h|4|64|Calle Lomos Del Cantal Nº 1|04638|||||1
+El Puntazo Ii|h|4|61|Paseo Del Mediterráneo, 257|04638|||||1
+Hotel Playa Bocaina|h|3|40|Paseo Mediterraneo Nº 245|04638||5jt|mvm||1
+Continental|h|3|30|Paseo Del Mediterraneo, 78|04638||5qy|my3||1
+Mojacar Playa|h|3|30|Cl El Cantal, S/n|04638||5mo|mwl||1
+Flamenco|pe||25|Playa El Cantal|04638|||||1
+El Puntazo|h|1|24|Paseo Mediterraneo|04638||5k0|mvp||1
+Hostal El Palmeral|h|1|23|Calle Relente, 3|04638|||||1
+Provenzal|pe||22|Paseo Del Mediterráneo, Nº 393 - Playa Del Descargador|04638||5py|mxd||1
+Hotel Botaniq|h|1|18|Playa Mojacar|04638||5st|myf||1
+Casaflor|pe||16|Paseo Mediterraneo 295|04638||5l3|mw5||1
+Simon|h|1|16|Cl La Fuente, 38|04638||5pk|ms7||1
+Arena Mojacar|h|1|15|Camino Del Palmeral Nº 3|04638|||||1
+Rincon De Diego|pe||15|Paseo Mediterráneo Nº 427|04638||5r9|my2||1
+Arco Plaza|h|1|14|PLAZA NUEVA Nº - Compl.Dom. CALLE AIRE BAJO 1|04638||5pr|mqz||1
+Casa Justa|h|1|14|Calle Morote, 5|04638|||||1
+Complejo Sal Marina|h|2|14|C/ Juan Ramón Jiménez, 1|04638|||||1
+Bellavista|h|1|13|Cl. Romance, 211|04638|||||1
+Venta El Molino|pe||13|Barriada Sopalmo|04638||n0d|ca9||1
+Jardines De La Mata|h|2|12|CALLE LA MATA Nº 11 Compl.Dom. VISTA DE LOS ANGELES|04638|||||1
+Rancho Del Mar|h|1|12|PASEO MEDITERRANEO Nº 377 Compl.Dom. PLAYA DESCARGADOR|04638||5pc|mx9||1
+Esperanza|pe||11|Calle Paseo Mediterraneo Nº 207|04638||5iq|mu9||1
+Playa|h|2|11|Av Mediterraneo, 30|04638||5kf|mw4||1
+Hospederia Ancladero|pe||10|C/ Condor, Nº 27 (paraje La Paratá)|04638|||||1
+El Olivar|h|2|9|C/ Estación Nueva, Nº 11|04638||u4f|f40||1
+Virgen Del Mar Holidays|h|1|9|Paseo Mediterraneo|04638|||||1
+Mamabel's|h|2|8|Cl. Embajadores, 5|04638|||||1
+Hotel Cabo Sur|h|1|5|CALLE PIEDRA VILLAZAR Nº 1 Compl.Dom. PLAYA DE MOJACAR|04638|||||1
+Torreon|pe||5|Cl Jazmin|04638|||||1
+Kaela Suites|h|1|4|Calle Alboran Nº 19|04638|||||1
+La Casa de José Y Ana|mh||3|Calle de Murillo 1|04638||5k9|mv7|o
+El Rincón de la Olvido|mh||||||srx|fbh|o
+Hostal Los Arcos|h||||||ub5|f19|o
+Hotel Restaurante El Rincón de la Espe|h||||||u7u|f95|o
+Appartement touristique (nom non renseigné)|ap||||||w7|19n|mo
+Appartement touristique (nom non renseigné)|ap|||271|||ws|1ae|mo
+Appartement touristique (nom non renseigné)|ap||||||we|1ah|mo
+Bungalows Cortijo los Rosales|ch||||||tzy|fam|mo
+Castillo del Rey|ap||||||wl|1aq|mo
+El Vallejo de Jabalera I|ap||||||u0y|fmv|mo
+Hôtel (nom non renseigné)|h||||||5k3|mvi|mo
+La Casita del Molinero|ap||||||u0w|fmj|mo
+Malibú Mansions|ap||||||wl|19i|mo
+Mar Azul|ap|2||Paseo Del Mediterraneo, 297|04638||5l5|mw4|m|1
+Marina del Rey|ap||||||wl|1ai|mo
+Marina del Sol|ap||||||wh|19q|mo
+Marina del Sol|ap|||Calle Marina del Sol 199|||wr|1ab|mo
+Mojacar Beach|ap|4||CALLE SOLANA Nº 2 Compl.Dom. HOTEL MOJACAR BEACH|04638||5j4|mug|m|1
+Panorama|ap||||||wj|1ad|mo
+Playamojacar|ap|4||CARRETERA GARRUCHA CARBONERAS Km 9 Compl.Dom. Urbanización Puerto Marina. Plaza Alfaix, 1|04638||||m|1
+Pueblo Marina|ap||||||wc|1aj|mo
+San Diego Suites|ap||||||vv|197|mo
+Santa Cruz Suites|ap||||||vj|18x|mo
+Villa sol Y mar|ap||||||wj|1ad|mo

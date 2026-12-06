@@ -1,0 +1,13 @@
+@es_selva|39.6|2.7|es|Selva
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Can Riera|h|4|8|Passeig DE SA CREU, 4-6. 07314 Moscari, SELVA, Mallorca|07314||19p|1tq||5
+Villa Vegana|mh|4|8|Cami d'es Pedregar|07313||15d|1rd|o
+Can Calco|h||||||19u|1to|o
+ses Rentadores|h||||||16m|1m0|o
+Cas Padrí|ch||||||zd|1v0|mo
+Hôtel (nom non renseigné)|h||||||12l|21x|mo
+Sa Paradella|ch||||||1dh|1q8|mo
+Son Catlar|ch||||||zd|1vi|mo
+Son Oliver|ch||||||145|1i8|mo
+Son Rubí|ch||||||144|1md|mo
+Son Sastre|ch||||||18y|1v0|mo

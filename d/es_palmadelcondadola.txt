@@ -1,0 +1,8 @@
+@es_palmadelcondadola|37.2|-6.8|es|Palma Del Condado, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Morenos|pe||26|Avda. Huelva, 3|21700|||||1
+Leon|h|2|14|Polg. Ind. Dehesa Boyal, Parc. 15-18|21700|||||1
+Tierra De Vinos|h|2|12|C/almonte, Nº. 2 - 4|21700||1ej|1wt||1
+Alojamiento Rural Mirador del Sol|h|||Calle Almirante Pinzón 73|21860||1i9|2ll|o
+Grupo León|h|2|||||18x|1zx|o
+Hotel restaurante Alabique|h||||||ue|1j6|o

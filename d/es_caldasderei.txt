@@ -1,0 +1,12 @@
+@es_caldasderei|42.5|-8.8|es|Caldas de Rei
+Albergue O Cruceiro|ah||5|Avenida Juan Fuentes 44|36650||sm|16y|o
+Hotel O Cruceiro|h||5|Avenida Juan Fuentes 40|36650||sy|16c|o
+Albergue a Queimada|ah||4|Rúa Ferrarías 25-29|36650||s8|17s|o
+GBC Hostel Caldas (formerly Albergue Celenis)|ah||2|As Silgadas 16A|36650||t9|15w|o
+Albergue As pozas Termais|ah||1||||so|179|o
+Albergue Timonel|ah||1||||sf|17v|o
+Alcer|mh||||||s3|17n|o
+Casa Herrería|h|3||Rúa Ferrarías 43|||s3|17q|o
+Hotel Balneario Acuña|h||||||si|17q|o
+Hotel Balneario Dávila|h||||||sr|17m|o
+Hotel Sena|h||||||ss|15b|o

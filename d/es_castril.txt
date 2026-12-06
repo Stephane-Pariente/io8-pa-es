@@ -1,0 +1,7 @@
+@es_castril|37.6|-2.9|es|Castril
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Fuente, La "|h|2|32|Av Portillo 1|18816|||||1
+El Maño 1|pe||16|Cr Anejo De Fatima 42|18816|||||1
+El Geco Verde|h|2|9|Lugar Gorro Nº 2|18816|||||1
+Cortijo el Plantío|h|||Rambla Berza|18816||1iw|ve|o
+El Molino de La Cerrada|mo||||||1h3|x7|o

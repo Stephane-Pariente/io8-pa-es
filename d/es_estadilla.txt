@@ -1,0 +1,5 @@
+@es_estadilla|41.9|0.1|es|Estadilla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Carrodilla|pe||6|Plaza Portal Del Sol, 1|22423|||||7
+Habitaciones "Carrodilla"|mh||6|Avenida Aragón 2|22423||17d|13y|o
+Bar-Restaurante "Carrodilla"|ah|||Portal del Sol 1|22423||17d|13z|o

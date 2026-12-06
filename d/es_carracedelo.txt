@@ -1,0 +1,5 @@
+@es_carracedelo|0|0|es|Carracedelo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Tiempo Recobrado|h|3||Avenida VILLANUEVA 33|24550|||||8
+La Tronera|h|3||Calle EL CAÑO, 1|24565|||||8
+Las Palmeras|h|2||Carretera CTRA. N-VI, KM. 400|24549|||||8

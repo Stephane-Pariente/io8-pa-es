@@ -1,0 +1,8 @@
+@es_tahala|36.8|-3.5|es|Taha, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Maravedí|h|2|16|Cl Fuente Escarda, 5|18414||12n|1b9||1
+Posada San Roque|h|2|8|Cl Cruz 1|18414|||||1
+Cortijo Prado Toro|h||5||||12p|198|o
+Chalet (nom non renseigné)|ch||||||115|1an|mo
+Chalet (nom non renseigné)|ch||||||10p|1aj|mo
+Mecina Fondales|ap|2||Cl De La Fuente, 2|18416||||m|1

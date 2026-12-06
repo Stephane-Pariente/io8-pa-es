@@ -1,0 +1,11 @@
+@es_manises|39.3|-0.6|es|Manises
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Port Azafata Valencia|h|4|128|Cuesta Aeropuerto, 15|46940||1gb|10l||4
+Travelodge Valencia Aeropuerto|h|1|116|Calle Las Rosas, 31|46940|||||4
+Ibis Budget Valencia Aeropuerto|h|1|79|Camino De La Olivereta, 44|46940||1hu|108||4
+Manises|h|1|43|Avenida Generalitat Valenciana, 22|46940||1go|12x||4
+M5 Valencia|h|1|31|Calle Camp De Morvedre (pol. Ind. La Cova), S/n|46940|||||4
+Holiday Inn|h||||||1bw|uc|o
+Ibis Hotel|h||||||1bv|u4|o
+Villa Paula|h|||Camí del Racó 7|46940||1m2|w1|o
+Xon Valencia|h||||||1bv|tr|o

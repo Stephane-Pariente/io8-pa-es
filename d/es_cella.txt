@@ -1,0 +1,6 @@
+@es_cella|0|0|es|Cella
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Poro|h||32|Ctra. Sagunto-burgos, Km. 138|44370|||||7
+Los Herreros|h||20|C/ Albarracin, 31|44370|||||7
+Miedes|h||18|C/ Albarracin, 29|44370|||||7
+La Posada De Clotilde|h||4|C/ San Clemente, 27|44370|||||7

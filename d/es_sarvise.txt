@@ -1,0 +1,14 @@
+@es_sarvise|42.4|-0.3|es|Sarvisé
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Chate|h||41|Ctra. Sarvisé-fanlo, Km. 3,2|22374|||||7
+Los Pinarillos|h||16|Ctra. Boltaña, S/n|22374||1bq|1f6||7
+Pirineos|h||15|C/la Iglesia, 6|22374|||||7
+Hotel-Restaurante Casa Frauca|h||12||||1di|1fi|o
+Casa Frauca|h|1|11|C/ Ordesa, 2|22374|||||7
+Viña Oliván|h|1|10|Ctra. Fanlo, S/n|22374||1d7|1gm||7
+Casa Gallán|h||7|C/ La Iglesia, S/n|22374|||||7
+Casa Rural Cleto|mh||||||1ex|1hz|o
+Appartement touristique (nom non renseigné)|ap||||||1dp|1fo|mo
+Balcón de Pirineos|ap|||Calle Vita 49|22375||1f9|1ht|mo
+Casa Rural Monte Perdido|ap||||22374||1do|1fp|mo
+Hôtel (nom non renseigné)|h||||||1bt|1f2|mo

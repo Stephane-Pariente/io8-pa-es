@@ -1,0 +1,16 @@
+@es_mansilladelasmulas|42.3|-5.6|es|Mansilla de las Mulas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Turismo Rural El Puente|mh||12|Calle Mesones 12|24210||1jg|1eh|o
+Albergue de Peregrinos Municipal Mansilla de las Mulas|ah||8|Calle del Puente 5|24210||1ji|1ef|o
+Las Delicias|h||6|Calle Mesones 22|24210||1ji|1eb|o
+La Pension De Blanca|pe||5|Avenida PICOS DE EUROPA 4|24210||1j1|1fk|o
+Albergue El Jardín del Camino|ah||2|Camino de Santiago 1|24210||1j0|1fj|o
+Albergue Gaia|ah||2|Avenida Constitución 28|24210||1it|1f7|o
+Albergue de Peregrinos Municipal|ah||||||1jd|1g4|o
+Alberguería Del Camino|h|2||Calle CONCEPCIÓN 12|24210||1jc|1ex||8
+Casa Di Doru|pe|||Calle LOS MESONES 20|24210|||||8
+El Puente|h|1||Calle LOS MESONES 12|24210|||||8
+Felipa|pe|||Calle POSTIGO, 1|24210|||||8
+Los Soportales|h|1||Plaza ARRABAL 9|24210|||||8
+San Martin|h|1||Avenida PICOS DE EUROPA 32|24210|||||8
+Casa Rural Molino de Villacelama|ch||||||1fb|13h|mo

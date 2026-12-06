@@ -1,0 +1,3 @@
+@es_tijola|0|0|es|Tijola
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Manantial De Cela|h|2|5|BARRIADA DE CELA Nº 0 Compl.Dom. S/N|04880|||||1

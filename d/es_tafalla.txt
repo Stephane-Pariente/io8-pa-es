@@ -1,0 +1,10 @@
+@es_tafalla|42.3|-1.8|es|Tafalla
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ainhoa|h|||La Plana 30 bajo|31300|||||10
+Arotza|h|||De Navarra 3|31300||1r7|yq||10
+Beratxa|h|3||Escuelas Pías 7|31300||1ri|yv||10
+Hospedaje Ntra. Sra. de Ujué|pe|1||Nuestra Señora de Ujué 18|31300|||||10
+Nuestra Señora de Ujue|mh|1||Avda de Nuestra Senora de Ujue 18|31300||1pw|100|o
+Sercotel Hola Tafalla|h|4||Javier Osés 4|31300||1pu|xg||10
+Tafalla|h|||Pamplona-Zaragoza km. 38 0|31300||1je|z8||10
+Campo de Reyes|ch|||Camino de la Pedrera|31300||1u1|yz|mo

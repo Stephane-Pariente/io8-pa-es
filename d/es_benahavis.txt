@@ -1,0 +1,17 @@
+@es_benahavis|36.3|-5.2|es|Benahavis
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+The Westin La Quinta Golf Resort & Spa|h||170||||1n2|1ki|o
+Melia La Quinta|h|5|168|Cl Urbanizacion La Quinta S/n|29660|||||1
+Villa Padierna Palace Hotel|h|5|130|URBANIZACION VILLA PADIERNA RESORT Km 166|29679|||||1
+Gran Hotel Benahavis|h|4|95|Calle Molino Viejo Nº 0|29679|||||1
+Dehesa de Alcuzcuz Hotel Boutique|h||||||1qf|1gx|o
+Hotel Oh nice Caledonia|h||||||1by|16i|o
+My Villa Alexandra Marbella Boutique Hotel|h||||||1mc|1i5|o
+Royal Suites Marbella|h|||Chopo|29688||1dp|193|o
+Torre de Tramores - Main House|h||||||1vg|15d|o
+Villa candela en la colina|mh|||Urb El Madronal entrada 4 10|29678||1t6|1ib|o
+Alcores del Golf 911|ap|||Calle Tucán 61|||1ll|1nt|mo
+Amanhavis|ap|3||El Pilar. 3|29679||1qd|16l|m|1
+Casa Schelling|ap|||Calle Francisco de Orellana 3AI|29679||1m3|1jw|mo
+Hôtel (nom non renseigné)|h||||||1qx|17h|mo
+Villa lámpara en la colina|ch|||Urb el madronal entrada 6 14|29689||1ts|1j2|mo

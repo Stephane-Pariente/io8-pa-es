@@ -1,0 +1,7 @@
+@es_muelasdelpan|41.3|-6.1|es|Muelas del Pan
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos|ah|||Carretera de Alcañices|||1ti|uh|o
+Atila|h|1||Carretera ALCAÑICES 90|49165|||||8
+De Alba|h|3||Carretera Alcañices 126|49165|||||8
+El Vedal|h|3||Calle Sillada 12|49167||1q1|yc||8
+Apartamentos Rurales "Los Cerezales"|ap||||||1c2|1fp|mo

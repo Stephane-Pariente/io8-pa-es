@@ -1,0 +1,20 @@
+@es_mogarraz|40.3|-6.2|es|Mogarraz
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Apartamentos Ana Teresa|mh|||Calle Hospital 15|37610||1he|15e|o
+Apartamentos Rurales La Zurdina|mh|||Calle del Peso 17|37610||1hl|155|o
+Apartamentos Taurino|mh|||Calle del Pino 5|37610||1h9|14q|o
+Apartamentos Turísticos Azahar|mh|||Calle Cabo la Aldea 7|37610||1hh|154|o
+Apartamentos rurales Casa del Herrero|mh|||Calle Castillo 46|37610||1hm|14q|o
+Carmen|pe|||Plaza España, 7|37610|||||8
+Casa Lucía|mh|||Calle Nueva 14|37610||1hf|14c|o
+Casa Rural Amparo|mh|||Calle Miguel Ángel Maíllo 26|37610||1hk|15g|o
+Casa Rural El Humilladero|mh|||Calle Miguel Ángel Maíllo 57|37610||1hl|15k|o
+Casa Rural Humildad|mh|||Calle Miguel Ángel Maíllo 40|37610||1hk|15l|o
+Casa Rural La Fuente de Arriba|mh|||Plazuela del Banco 1|37610||1hd|14k|o
+Casa Rural La Plazuela|mh|||Calle del Peso 2|37610||1hh|152|o
+Casa Rural de la Parra|mh|||Calle de Don Juan Antonio Melón 28|37610||1hf|14q|o
+Casa rural Los Cerezos|mh|||Calle Nueva 35|37610||1hf|14d|o
+El Balcon De Mogarraz|h|2||Calle BARRIO HONDO 5|37650|||||8
+El Humilladero|h|2||Calle DON MIGUEL ANGEL MAILLO CASCÓN 57|37610|||||8
+Villa De Mogarraz|h|4||Calle MIGUEL ANGEL MAILLO, 54|37610||1hm|15n||8
+Cabo la Aldea|ch|||Calle Cabo la Aldea 17|||1hj|156|mo

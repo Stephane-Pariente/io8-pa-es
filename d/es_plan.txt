@@ -1,0 +1,8 @@
+@es_plan|42.4|0.2|es|Plan
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Apartamento Mediodia|h|4|13|C/. Larga, S/n|22367|||||7
+Casa Rafeleta|h|2|4|C/. Mayor, S/n|22367|||||7
+Hotel Casa Anita Restaurante|h||||||1go|14p|o
+Hotel Mediodía|h|||Calle Larga|||1ea|129|o
+Apartamentos Villa de Plan|ap|||Calle Larga|22367||1eb|12a|mo
+Casa Torres|ap||||||1fz|145|mo

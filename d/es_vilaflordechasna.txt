@@ -1,0 +1,7 @@
+@es_vilaflordechasna|28.0|-16.8|es|Vilaflor De Chasna
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Villalba|h|4|21|Ctra. San Roque, S/N, S/N|38613||18i|17s||2
+Nogal, El|h||20|Camino Real, S/N.,|38614|||||2
+Alta Montaña|h|2|15|C/. Morro El Cano, 1|38613||17b|18o||2
+El Tejar & Spa|h|2|14|C/. El Calvario Esq. El Tejar, 37|38613|||||2
+German|pe|1|10|Santo Domingo, 1|38613||17e|197||2

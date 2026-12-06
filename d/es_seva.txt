@@ -1,0 +1,8 @@
+@es_seva|41.7|2.1|es|Seva
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Montanyà II|h|4|142|Urbanització El Montanyà s/n|08553|||||3
+Montanyà Hotel Lodge|ap|4|98|Urbanització El Montanyà s/n|08553|||||3
+Seva|h|2|23|Carrer Roures 2|08553||11a|1bs||3
+Mas Gasala|h||||||16u|1gd|o
+Mas Pratsevall|h||||||1af|1gf|o
+Mas Boix|ch|||Camí del Serradal|08553||12w|1ci|mo

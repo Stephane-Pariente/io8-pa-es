@@ -1,0 +1,11 @@
+@es_arua|42.2|-8.5|es|A Rúa
+Espíritu Xacobeo|ah||46||||5ib|15m|o
+Fabio|mh|3|25|202|||1hb|amm|o
+Casa Grande da Ferrería de Rugando|h||8||||276|adx|o
+A Rectoral de Seadur|mh||||||1d1|ac4|o
+Albergue Casa da Solaina|ah||||||1j1|ao2|o
+Apartamentos O Acivro|mo|||A Rúa, Camino de Santiago Km 19|15821||5ie|153|o
+Hostal Niza|h|||Rúa Doctor Vila 30|||1ho|aoz|o
+Hotel Berna|h|||Crta N-120 Km468|32350||1ht|akf|o
+Oeste|mh||||||1h8|aml|o
+Pensión Casa da Fonte|mh||||||5ii|15m|o

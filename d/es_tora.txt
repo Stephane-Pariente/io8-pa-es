@@ -1,0 +1,5 @@
+@es_tora|41.7|1.3|es|Torà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Jaumet|h|2|18|Carretera Andorra s/n|25750||uh|sn||3
+Cal Miramunt|h||5|Plaça Major 10|25750|||||3
+Casa Rural Cal Miramunt|mh||||||xh|19o|o

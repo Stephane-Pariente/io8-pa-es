@@ -1,0 +1,6 @@
+@es_entrambasaguas|42.9|-4.4|es|Entrambasaguas
+Albergue Max|ah|||Barrio San Antonio 35|39715||3mt|5q2|o
+Casa Las Cervalizas|h|||Calle La Linde 56|39210||u4|xc|o
+Posada Lindos sueños|h|||Calle El Juego 79|39210||ud|xo|o
+Cabañas de la ecoaldea valyter|ch||||39715||3l3|5pu|mo
+Chalet (nom non renseigné)|ch||||||v4|z6|mo

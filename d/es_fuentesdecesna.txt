@@ -1,0 +1,5 @@
+@es_fuentesdecesna|37.1|-4.4|es|Fuentes de Cesna
+Casa Rural Cortijo los Petronilos|mh||||||20b|12f|o
+Cortijo La Presa|h||||||1ty|11w|o
+Cortijo El Chaparro|ch|||Chaparro Agrasal 1|18295||1fz|19k|mo
+El Cortjo de Don Manuel|ch||||||1ik|1y1|mo

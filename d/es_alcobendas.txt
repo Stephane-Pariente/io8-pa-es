@@ -1,0 +1,28 @@
+@es_alcobendas|40.4|-3.8|es|Alcobendas
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hotel Amura|h|4|160|Avenida de Valdelaparra 2|||11q|186|o
+Trabajo de Goma|h|3|138|Avenida de Fernando Alonso 4|28108||11c|1ei|o
+Amura Alcobendas|h|4||AVDA de Valdelaparra 2|28108|||||9
+Arba|h|||CALLE de Huesca 37|28100|||||9
+El Fronton|h|||BULEV de Salvador Allende 16|28108|||||9
+Eurostars Gran Madrid|h|4||AVDA de la Vega 22|28108||11b|1a2||9
+Eurostars Madrid Congress|h|4||AVDA de la Transición Española 22|28108||11e|1dn||9
+Express By Holiday Inn Alcobendas|h|3||CALLE de la Metalurgia 1|28108|||||9
+Fliv Alcobendas, S.l.|h|1||AVDA de la Industria 7|28108|||||9
+Hotel Hampton By Hilton Alcobendas|h|3||AVDA Fernando Alonso 4|28108|||||9
+Hotel Hualton|h|4||CALLE Huelva 16|28292|||||9
+Hotel La Moraleja Apartamentos|h||||||wk|147|o
+Hotel UVE Alcobendas|h|||Bulevar de Salvador Allende|||123|19s|o
+Hotel apartamento 1 *|h|1||CALLE de la Perdiguera 1|28108|||||9
+Ibis Madrid Alcobendas|h|2||CALLE de Francisco Gervas 1|28108||106|15c||9
+Livensa Living Studios Madrid Alcobendas|h|2||AVDA del Monte de Valdelatas 40|28108|||||9
+Los Angeles|h|||CALLE del Miño 14|28100|||||9
+Los Angeles|h|||CALLE del Manzanares 4|28100|||||9
+Miraflores|h|1||CALLE de Miraflores 9|28100|||||9
+Suio Alcobendas|h|1||AVDA del Monte de Valdelatas 48|28108|||||9
+Villa De Alcobendas|h|2||BULEV de Salvador Allende 10|28108|||||9
+El Carmen|x|||CALLE del Manzanares 16|28100||||m|9
+El Fronton|x|||BULEV de Salvador Allende 16|28108||||m|9
+Hôtel (nom non renseigné)|h||||||14q|13o|mo
+La Casa de Huéspedes|x|||Calle Marquesa Viuda De Aldama 56|28100||||m|9
+Manzanares|x|||CALLE del Manzanares 9|28100||||m|9

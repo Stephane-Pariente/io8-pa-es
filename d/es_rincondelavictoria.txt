@@ -1,0 +1,17 @@
+@es_rincondelavictoria|36.6|-4.4|es|Rincon De La Victoria
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Bluesea Calabahia|h|4|93|Calle Manuel Fernández Moreno Nº 6-7|29720|||||1
+Rincon Sol|h|4|87|Avenida Del Mediterraneo 174|29730||vs|x6||1
+Fay Victoria Beach|h|4|66|Av Mediterraneo 230|29730|||||1
+Maria Cristina|h|2|27|Av Malaga 18|29720|||||1
+Los Caleros|h|1|9|Los Caleros, 10|29730|||||1
+Añoreta Suites|h|2|8|AVENIDA DEL GOLF Nº 1 Plta/Piso 1 Compl.Dom. CLUB SOCIAL AÑORETA GOLF|29730|||||1
+Torre De La Victoria|pe||8|Calle Primavera Nº 5|29730|||||1
+Monisímo|pe||7|CALLE PRIMAVERA Nº 5 Calif.Nº 0 Blq. 0 Portal 0 Esc. 0 Plta/Piso 0 Pta/Letra 0|29730|||||1
+Nomphosumus|pe||5|Picadero 1, Urbanizacion Hacienda Manila|29720|||||1
+Williams Sunny|h|1|5|Calle Sotavento Nº 43|29738|||||1
+El Palacio Málaga|mh|||Calle Almenara 3|29738||va|14a|o
+Victoria Beach|h|||Avenida del Mediterráneo 230|29730||vm|yh|o
+Azalea Biznaga|ap||||||vt|144|mo
+El Hidalgo|ch||||||v3|16c|mo
+Villa Luna|ch||||||v1|15s|mo

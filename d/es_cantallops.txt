@@ -1,0 +1,6 @@
+@es_cantallops|42.3|2.8|es|Cantallops
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Pau|h||13|Carretera Comarcal s/n|17708||ww|vk||3
+Can Xiquet|h|4|5|Carrer AFORES s/n|17708|||||3
+Appartement touristique (nom non renseigné)|ap||||||15u|12j|mo
+Can Seferino - Finca de Requessens|ap||||||15r|12u|mo

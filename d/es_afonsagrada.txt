@@ -1,0 +1,6 @@
+@es_afonsagrada|43.0|-7.2|es|A Fonsagrada
+Albergue Casa Cuartel|ah||6|Avenida de Asturias 19|27100||z9|113|o
+Pensión Casa Manolo|mh||5|Calle Buron 37|27100||zj|10r|o
+Albergue Os Chaos|ah||1|Calle Marmoiral 26|27100||10i|116|o
+Albergue Pensión Cantábrico|ah|||Rúa Ron 5|27100||yw|10v|o
+Albergue de Peregrinos Ramón Rodríguez|ah||||||yv|10q|o

@@ -1,0 +1,3 @@
+@es_cajar|0|0|es|Cajar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Garapa, La|h|3|11|Cl Isaac Peral, 10|18198|||||1

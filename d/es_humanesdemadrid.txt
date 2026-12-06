@@ -1,0 +1,9 @@
+@es_humanesdemadrid|40.1|-4.0|es|Humanes de Madrid
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Barbie|h|1||CALLE de Atenas 3|28970|||||9
+Fabrik|h|1||CALLE de la Orquídea 13|28970|||||9
+Hotel Humanes|h|2||AVDA de la Industria 23|28970|||||9
+Hotel Reset Boutique Stay Experience|h|1||AVDA de Fuenlabrada 104|28970|||||9
+Hotel Riojano|h|1||CALLE de las Islas Cíes 1 A|28970|||||9
+La Union|h|||CALLE de los Metales 62|28970||1bh|1dj||9
+Pizarro|h|2||CALLE Fuensalida 28|28970||157|1ap||9

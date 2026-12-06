@@ -1,0 +1,4 @@
+@es_alcontar|37.2|-2.7|es|Alcontar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Marines|pe||11|Ctra. Baza|04898||1iv|t2||1
+Hotel Boutique Manantial de Cela|h||||||1c5|1xl|o

@@ -1,0 +1,8 @@
+@es_zuera|0|0|es|Zuera
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Las Galias|h|3|24|Ctra. N 330, Km. 527|50800|||||7
+Aisa I|pe||10|C/ San Juan, 1|50800|||||7
+Aisa Ii|h||9|Peregrinos, 3|50800|||||7
+Del Parque|h||9|Av. Pirineos, 14|50800|||||7
+Del Sol Sunlight|h||9|San Pedro, 29,bajo|50800|||||7
+Del Sol Ii|pe||4|Conserans, 24|50800|||||7

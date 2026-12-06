@@ -1,0 +1,5 @@
+@es_merindadderioubierna|42.3|-3.9|es|Merindad de Río Ubierna
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Rio Ubierna|h|1||Carretera CTRA. BURGOS-SANTANDER|09140||10w|1oe||8
+Sotopalacios|h|1||Carretera Santander, km. 10|09140||110|1op||8
+Voluntared|ah||||||17s|1ch|o

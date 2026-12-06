@@ -1,0 +1,4 @@
+@es_sanjusto|0|0|es|San Justo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alimari|h|1||Calle Peña s/n|49350|||||8
+Casa Del Cura|h|3||Calle Barrio Medio 14|49357|||||8

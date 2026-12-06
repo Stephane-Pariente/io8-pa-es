@@ -1,0 +1,5 @@
+@es_reocindelosmolinos|42.7|-4.2|es|Reocín de los Molinos
+Casa Pín|mh||||39419||18t|14t|o
+Casa Rural La Roca|mh|||Calle Mayor|39419||191|14v|o
+Posada Los Carabeos|h||||||1mc|xr|o
+Torre de San Esteban|ch||||||15x|19i|mo

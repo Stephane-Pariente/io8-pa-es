@@ -1,0 +1,5 @@
+@es_monasteriodelasierra|41.9|-3.4|es|Monasterio de la Sierra
+Casa Rural El Mirador del Pedroso|ah||||||1p1|1bv|o
+Casa Rural La Antigua Olma|mh||||||1y5|1kb|o
+Casa del Mayorazgo|ah||||||1xb|1q3|o
+Casa Rural del Toro|ch||6|Calle San Pedro 6|09613||167|1ld|mo

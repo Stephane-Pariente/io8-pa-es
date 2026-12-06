@@ -1,0 +1,19 @@
+@es_arta|39.5|3.1|es|Artà
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Carrossa Hotel - Spa - Villas|h|5|76|Polígon 8, PARC 1. 07570 ARTÀ, Mallorca|07570|||||5
+Es Blau Des Nord|h|4|53|PLA DE MAR, S/N, S/N. 07579 Colònia De Sant Pere, ARTÀ, Mallorca|07579||1sq|17x||5
+Forn Nou|h|4|20|Carrer CENTRE, 7. 07570 ARTÀ, Mallorca|07570||1i0|1xy||5
+Juz de Yartan Arthotel|h|4|17|Carrer DE RAFEL BLANES, 27. 07570 ARTÀ, Mallorca|07570|||||5
+Nema Hotel Boutique & Spa|h|4|17|Carrer Costa d´en Torreta, 3. 07570 ARTÀ, Mallorca|07570|||||5
+Yartan Boutique Hotel|h|4|12|Carrer Hospital , 8. 07570 ARTÀ, Mallorca|07570|||||5
+Jardí D´artà|h|4|11|Carrer ABEURADOR, 21. 07570 ARTÀ, Mallorca|07570||1i7|1yh||5
+Ca´n Moragues|h|4|8|POU NOU, 12. 07570 ARTÀ, Mallorca|07570||1ia|1xo||5
+Petit Rocamar|h|1|8|Carrer SANT MATEU, 9 lletra A. 07579 Colònia De Sant Pere, ARTÀ, Mallorca|07579|||||5
+Solimar|h|2|6|Carrer DE LES MARGALIDES, 14. 07579 Colònia De Sant Pere, ARTÀ, Mallorca|07579|||||5
+Casal d'Artà|h||||||1i2|1xp|o
+Sa Duaia|h|||Carretera Cala Torta|07570||1v5|2cn|o
+Sant Salvador|h||||||1ii|1xt|o
+Hôtel (nom non renseigné)|h||||||1el|26t|mo
+Hôtel (nom non renseigné)|h||||||1f0|1ht|mo
+Hôtel (nom non renseigné)|h||||||1qj|276|mo
+Hôtel (nom non renseigné)|h||||||1mq|262|mo

@@ -1,0 +1,10 @@
+@es_una|40.0|-2.3|es|Uña
+Aire Turismo Rural|ah|||Calle de la Fuente s/n|16152||1qh|2i5|o
+Albergue Fuente de Las Tablas|ah||||||1hs|2yk|o
+Casa Rural El Rincón del Juez|ah||||||1q3|2ha|o
+Hostal Ciudad Encantada|h||||||1lh|29y|o
+Hostal La Laguna|ah||||||1q0|2h2|o
+Hotel Uña|h||||||1q2|2hm|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2vi|2au|mo
+Chalet (nom non renseigné)|ch||||||2hc|155|mo
+Chalet (nom non renseigné)|ch||||||1vi|1ja|mo

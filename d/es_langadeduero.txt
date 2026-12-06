@@ -1,0 +1,6 @@
+@es_langadeduero|41.4|-3.6|es|Langa de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Ribera De Langa|h|2||Real, 52|42320||1mc|1jc||8
+Casa Rural Casa Gañán|ch|||Calle San Blas 30|||1ms|1j2|mo
+Casa Rural Fresno|ch|||Calle Real 16|||11p|1ym|mo
+Casa Rural Valle del Duero|ch|||Calle del Río 63|||1lu|1j9|mo

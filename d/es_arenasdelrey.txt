@@ -1,0 +1,4 @@
+@es_arenasdelrey|36.8|-4.0|es|Arenas del Rey
+Bar El Nota|ah||||||15h|1cf|o
+La Yesera|ah|||Gr-3302|18126||1a1|x4|o
+Wolfgang|mh||||||19d|11f|o

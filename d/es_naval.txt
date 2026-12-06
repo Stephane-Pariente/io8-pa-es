@@ -1,0 +1,4 @@
+@es_naval|42.0|0.0|es|Naval
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+San José|h||13|C/ La Balsa, 10|22320|||||7
+Albergue Municipal de Naval|ah|||Calle Daniel Ballarín 28|22320||1i8|16g|o

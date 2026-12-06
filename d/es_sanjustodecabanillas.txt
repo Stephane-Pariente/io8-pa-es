@@ -1,0 +1,9 @@
+@es_sanjustodecabanillas|42.5|-6.6|es|San Justo de Cabanillas
+Albergue El Catoute|ah||||||1ra|2ho|o
+Casa Rural La Coruja|h||||||1ol|1j0|o
+Hotel Rural Las Fontaninas|h|3|||||1n6|1k2|o
+Hotel Rural el Verdenal|h||||||1ma|1jz|o
+La Cabaña del Trasgu|ah||||||2f6|1qp|o
+Casa Rural La Ruda|ch||||||1hn|1tm|mo
+Casa Rural la Jara Blanca|ch||||24319||1i2|1sk|mo
+Casa rural La Gándara|ch||||24319||1hu|1th|mo

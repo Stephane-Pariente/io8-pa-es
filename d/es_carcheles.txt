@@ -1,0 +1,3 @@
+@es_carcheles|0|0|es|Carcheles
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Oasis|h|2|25|Autovia De Sierra Nevada, Km. 59|23191|||||1

@@ -1,0 +1,7 @@
+@es_pinosgenil|37.0|-3.7|es|Pinos Genil
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Labella Maria|h|3|84|Calle Estacada De Montes, S/n|18191||18u|1hx||1
+La Duquesa|h|3|49|Cr Sierra Nevada Km. 8|18191||18y|1hm||1
+Finca Aldabra|h|1|15|Paraje Pago Delbermejal Km 11,6|18191||17o|1l9||1
+El Refugio|h|1|9|Calle Romanilla Nº 1|18191|||||1
+Hostal Restaurante Los Puentes|h||||||12r|1o2|o

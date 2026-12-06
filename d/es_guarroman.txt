@@ -1,0 +1,10 @@
+@es_guarroman|38.0|-3.8|es|Guarroman
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Diam|h|1|40|Avenida Linares Nº 17|23210|||||1
+Complejo La Mezquita|h|1|22|Avenida Andalucia Nº 111|23210||1fe|w6||1
+Yuma|h|2|15|Cr N. Iv, Km. 281 0|23210||1ht|zp||1
+Hotel Guarroman|h|3|14|Ctra. De Madrid-cadiz, Km. 282|23210|||||1
+Casa Chaves|pe||12|Cr Madrid Cadiz, 280|23210|||||1
+Hostal-restaurante Los Mellizos-servi-ruta|h|2|11|Cr Madrid-cadiz, Km. 280 0|23210|||||1
+Palacio Del Intendente|h|2|11|Av. Andalucia, 35|23210|||||1
+Hotel El Olivo|h||||||1e6|tt|o

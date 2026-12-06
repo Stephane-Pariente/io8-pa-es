@@ -1,0 +1,3 @@
+@es_pratdecomte|0|0|es|Prat de Comte
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Ca L'àngels|h||5|Carrer Font 6|43595|||||3

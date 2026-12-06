@@ -1,0 +1,9 @@
+@es_santurtzi|28.0|-14.4|es|Santurtzi
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Barlovento|pe|||Itsasalde kalea, 15|48980||1a2|1ds||11
+El Puerto|pe|||Simón Bolivar, 2|48980|||||11
+Iruña|pe|||Vapor Habana, 1|48980|||||11
+Las Viñas|pe|||Las Viñas, 73|48980||3a80|1tca||11
+Oriol jauregia|h|4||Murrieta hiribidea 27|48980||3a99|2fry|o
+San Jorge|h|2||Antonio Alzaga, 51|48980|||||11
+Urh Palacio De Oriol|h|4||Cristobal de Murrieta. 27|48980|||||11

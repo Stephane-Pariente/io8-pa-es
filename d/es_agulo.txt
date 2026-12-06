@@ -1,0 +1,8 @@
+@es_agulo|28.0|-17.4|es|Agulo
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Rural Los Lugo|h||10|Pintor Aguiar, 33|38830|||||2
+Casa Luga|h||||||1fz|1kz|o
+Las Casas del Chorro|h|||Calle de la Palmita|38830||1e0|1ij|o
+Los Helechos|mh||||||1gh|1lc|o
+DanySer Apartementos|ap||||||1gb|1lf|mo
+Viviendas Vacacionales Escuela|ap|||Calle del Pintor Aguiar 10|||1g6|1l8|mo

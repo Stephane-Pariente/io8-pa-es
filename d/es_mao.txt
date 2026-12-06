@@ -1,0 +1,19 @@
+@es_mao|38.6|1.3|es|Maó
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Mar De Menorca|h||280|Urb. Cala Canutells||||||6
+Catalonia Mirador Des Port|h||119|C/ Dalt Vilanova, 1||||||6
+Senator Port Mahon|h||82|Av. Fort De L´eau, 13||||||6
+Hotel Artiem Capri|h||75|C/ San Esteban, 8|||9xz|mt9||6
+Cala Llonga Hotel Menorca|h||45|C. De La Balandra, 1104 (parc. 1.104)||||||6
+Jume|h||39|C/ Concepcion, 6||||||6
+Isla, La|h||22|C/ Sta.catalina, 4||||||6
+Sa Roqueta|h||22|C/ Del Carme, 122|||110|14l||6
+Eurohotel|h|2|19|C/ Santa Cecília, 41|||9y0|mx4||6
+San Miguel|h|2|16|C/ Comerç, 26||||||6
+Hostal Cristine Bedfor Guest Houses|h||15|C. Infanta, 19||||||6
+Hevresac|h||8|Carrer de San Fernando 1|07702||9xq|mvy|o
+Sant Jaume, 27|mh||3|Carrer de Sant Jaume 27|07701||9ye|muq|o
+Boutique Hotel Ses Bruixes|h|||Carrer de San Fernando 26|07702||9xi|mw3|o
+Cristine Bedfor|h|||Carrer de la Infanta 19|07702||9xl|mvp|o
+Hotel Rosamar|h|||Carrer del Gambaner 12|07871||10m|146|o
+Apartaments Laguna|ap|||Carrer del Gambaner 8|07871||10j|144|mo

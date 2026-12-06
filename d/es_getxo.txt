@@ -1,0 +1,12 @@
+@es_getxo|43.2|-3.2|es|Getxo
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Neguri|h|2|10|Algorta Etorbidea, 14|48992||12y|1h5|o
+Areeta|pe|||Mayor, 13|48930|||||11
+Artaza|h|2||Los Chopos, 12|48992||11x|1iv||11
+Basagoiti|pe|||Basagoiti Etorbidea, 72|48993||16a|1fr||11
+Embarcadero|h|4||Zugatzarte etorbidea, 51|48930|||||11
+Getxo Rooms|pe|||Amistad, 10|48930|||||11
+Igeretxe|h|4||Muelle Ereaga 3|48992|||||11
+Igeretxe hotela|h||||||143|1ga|o
+Palacio Arriluce Hotel|h|5||Atxekolandeta, 15|48992||12w|1g6||11
+Petit Palace Tamarises|h|3||Bajada de Ereaga, 4|48992||13s|1gc||11

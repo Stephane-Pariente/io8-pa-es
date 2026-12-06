@@ -1,0 +1,14 @@
+@es_hoyosdelespino|40.2|-5.3|es|Hoyos del Espino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Galayos|h|2|20|Calle CTRA. DEL BARCO, Nº 21|05634||17i|y3|o
+Alfonso|h|1||Avenida DE LA CONSTITUCION 8|05634|||||8
+Apartahotel Gredos|ap|1||Calle NAVAZUELOS, S/N.|05634|||||8
+Cuarto De Milla|h|2||Calle TRIGUERAS 4|05634||175|yw||8
+El Milano Real|h|2||Calle DEL TOLEO S/N|05634||16z|z1||8
+Hostal Alto Gredos|h||||||14y|yf|o
+Hotel Rural Altogredos|h|4||Carretera PLATAFORMA SN|05634|||||8
+J. J.|h|1||Carretera DEL BARCO S/N|05634|||||8
+La Majá|h||||||17o|xr|o
+La Mira|h||||||15x|z8|o
+Mira De Gredos|h|1||Carretera AV-941 - KM. 16,5|05634|||||8
+Pico Almanzor|pe|||Calle PICO ALMANZOR, 8|05634|||||8

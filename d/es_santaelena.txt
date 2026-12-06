@@ -1,0 +1,9 @@
+@es_santaelena|38.1|-3.7|es|Santa Elena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Meson De Despeñaperros|h|2|19|Avenida De Andalucia Nº 91|23213||1vr|19c||1
+Alfonso Viii|h|3|10|CARRETERA A4 Km 259|23213|||||1
+El Añadío|h||8||||17d|1vw|o
+La Teja|h||||||2ee|1k4|o
+Casa Rural Finca el Collado de los Jardines|ch||8||||29m|1m6|mo
+Casa rural" Mesa del Rey"|ch||||||21w|10o|mo
+Hôtel (nom non renseigné)|h||||||17a|1vu|mo

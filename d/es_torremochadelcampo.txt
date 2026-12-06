@@ -1,0 +1,11 @@
+@es_torremochadelcampo|40.8|-2.9|es|Torremocha del Campo
+Albergue|ah||||||17h|15l|o
+Casa Rural La Galiana|mh||||||1a0|1se|o
+Casa Rural Molino El Salobre|mh||||||10d|38n|o
+Hostal Restaurante Casa Juanis|mo||||||1db|26d|o
+Hotel AVIS Alcolea del Pinar|h||||||1t3|37t|o
+La Casa del Nido|ah||||||1bj|1gv|o
+Motel 112|mo||||||179|1t6|o
+Villa Cangrejo|ah||||||1bh|1ge|o
+Casa Rural Caballito de Madera|ap||||||1nn|20s|mo
+Casa rural La Alegría de la Alcarria|ch|||Calle Don Juan Manuel Alavedra 16,18,20|19268||1dh|26a|mo

@@ -1,0 +1,27 @@
+@es_andratx|39.4|2.2|es|Andratx
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Alua Gran Camp de Mar|h|4|416|Avinguda GABRIEL COVAS ALEMANY, 2. 07160 Camp De Mar, ANDRATX, Mallorca|07160||12e|1pi||5
+Zafiro Palace Andratx|h|5|304|Carrer CROMLEC, 3. 07160 Camp De Mar, ANDRATX, Mallorca|07160||134|1r2||5
+Playa Camp De Mar|h|4|286|Carrer GABRIEL COVAS ALEMANY, 1. 07160 Camp De Mar, ANDRATX, Mallorca|07160||12f|1pt||5
+Steigenberger Camp de Mar|h|5|166||||133|1qn|o
+Steigenberger Golfresort & Spa|h|5|165|Carrer TAULA, 2. 07160 Camp De Mar, ANDRATX, Mallorca|07160|||||5
+Mon Port|h|4|122|CALA D´EGOS, S/N, S/N. 07157 Port D´Andratx, ANDRATX, Mallorca|07157||15f|1e8||5
+H10 Blue Mar|h|4|101|DEL SALINAR, 8. 07160 Camp De Mar, ANDRATX, Mallorca|07160||129|1qe||5
+Universal Hotel Aquamarin|h|4|85|Carrer CALA CONILLS, 4. 07159 Sant Elm, ANDRATX, Mallorca|07159||1d9|16w||5
+Brismar|h|3|56|Carrer ALMIRALL RIERA ALEMANY, 6. 07157 Port D´Andratx, ANDRATX, Mallorca|07157|||||5
+Dragonera|h|1|24|Avinguda REI JAUME I, 5. 07159 Sant Elm, ANDRATX, Mallorca|07159||1dm|16d||5
+Villa Italia|h|4|21|Camí SANT CARLOS, 13. 07157 Port D´Andratx, ANDRATX, Mallorca|07157||138|1f6||5
+Catalina Vera|h|2|17|ISAAC PERAL, 63. 07157 ANDRATX, Mallorca|07157||13l|1g2||5
+Amores|h||||||1fd|14n|o
+Brismar Affiliated by FERGUS|h|3||Av. Almirante Riera Alemany 4a|07157||13w|1fz|o
+Lyconet|mh||||||11j|1pw|o
+Ses Fontanelles|mh|||carretera d'Estellencs|07150||1oi|1py|o
+Son Pujol|h||||||1g3|1l5|o
+Bahia Camp De Mar Suites|ap|4||Francisca Capllonch Plomer, 11|||||m|5
+Cas Garriguer|ch||||||17d|1r9|mo
+Chalet (nom non renseigné)|ch||||||1fa|153|mo
+Don Camilo|ap|4||CALA ES CONILLS, 5. 07159 Sant Elm, ANDRATX, Mallorca|07159||||m|5
+Hôtel (nom non renseigné)|h||||||1a5|1pj|mo
+La Pergola|ap|4||Avinguda S´ALMUDAINA, 16. 07157 Port D´Andratx, ANDRATX, Mallorca|07157||15e|1el|m|5
+San Telmo frente al mar|ch||||||1f0|15g|mo
+Son Pol|ch||||||1k3|1nz|mo

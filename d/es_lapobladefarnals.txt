@@ -1,0 +1,6 @@
+@es_lapobladefarnals|39.4|-0.4|es|La Pobla De Farnals
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Estimar Marina Farnals 5 & Two|h|4|130|Avenida Neptuno, 1|46137|||||4
+Meraki Beach Hotel|h|3|12|Paseo De Colón, 33|46137||19y|wl||4
+Estimar Marina Farnals|h||||||1a8|wn|o
+Valhotel RTL El Puig|h||||||1e3|yt|o

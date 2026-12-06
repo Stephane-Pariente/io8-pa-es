@@ -1,0 +1,8 @@
+@es_totana|37.7|-1.7|es|Totana
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Executive Sport|h|||El Granado, Pol. I. El Saladar|30850|||||12
+Jardines De La Santa|h|||Totana-Aledo|30850||s0|13r||12
+La Torreta|h|||de Los Molinos|30850||b99|ace||12
+Olimpia|h|||Balsón de Guillén, Pol. Ind. El Saladar|30850|||||12
+Totana Sur|h|||N-340, km 613|30850|||||12
+Casa Rural Corredor de Santiago|ch||||||s0|13h|mo

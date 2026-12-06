@@ -1,0 +1,25 @@
+@es_suances|43.3|-4.2|es|Suances
+Hotel Mar Azul y Surf|h||30|Calle de Acacio Gutiérrez 98|39340||116|16y|o
+Apartamentos El Caserío|h||||||12y|172|o
+BioSurfcamp|mh|||Calle Serapio Beade|||xl|188|o
+Casa Rural Sobremonte Park|h||||||x0|180|o
+Costa Esmeralda Apartamentos|h|||Calle de San Martín 2|39340||10y|18g|o
+Don Diego|h||||||wq|18v|o
+El Muelle de Suances|h|3||Calle El Muelle|39340||10g|19e|o
+Gran Hotel Suances|h|4||Calle Ceballos 45|39340||10h|17u|o
+Hospedaje Roiz|h||||||109|17i|o
+Hotel Arha Albatros|h|3||Calle Madrid 18|39340||11f|15s|o
+Hotel Costa Esmeralda Suites|h|||Calle de Ceballos 53|39340||10p|183|o
+Hotel El Castillo de los Locos|h|||Calle de Acacio Gutiérrez 141|39340||12i|16w|o
+Hotel Montañés|h|||Calle Jaime del Amo|39340||zf|17v|o
+Hotel Playa Ribera|h|||Calle Comillas 14|39340||zc|193|o
+Hotel Sandra II|h|3|||||wr|19d|o
+Hotel Soraya|h|3||Calle El Muelle 27|39340||10y|19j|o
+Hotel Surfantes|h|||Calle Ceballos|||10v|17v|o
+Hotel Vivero Playa|h|2||Calle Palencia 4|39340||11f|17f|o
+La Concha de Suances|h|3||Paseo de la Marina Española 12|39340||113|198|o
+Pensión Amarantos|ah||||||z7|17s|o
+Posada Marino|h||||||y5|19r|o
+Sydney|h|||Calle El Muelle 25|39340||10t|19f|o
+Hijos del tío Tom|ap|||Calle El Muelle 17|39340||10x|19b|mo
+Kangaroo|ap|||Calle Ceballos 79|39340||10z|17g|mo

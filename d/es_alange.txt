@@ -1,0 +1,14 @@
+@es_alange|38.5|-6.4|es|Alange
+Gran Hotel Aqualange|h|4|80|Paseo Huertas 3|06840||26u|177|o
+Apartahotel Trinidad|ap||6|Calle Castillejo 3|06840||279|15c|o
+Casa Rural La Casina|mh||4|Calle Almendros 27|06840||271|16c|o
+Casa López|ah||||||2gv|1d9|o
+Casa Rural "Don Álvaro de Luna"|mh||||||2p4|yj|o
+Casa Rural "La Posá de María"|ah||||||198|2ag|o
+Casa Rural "Los Cortinales"|mh||||||2g7|1di|o
+Casa Rural "Tíbula"|mh||||||2ov|y9|o
+Casa Rural Romana "Quinta del Triario"|ah||||||2nw|11p|o
+El Romeral|ah||||||2h1|1dk|o
+Hotel Rural "El Arriero"|h||||||2hb|1f3|o
+Hotel Varinia Serena|h||||||279|17l|o
+Villa Vacacional|h||||||1a1|29i|o

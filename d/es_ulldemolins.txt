@@ -1,0 +1,4 @@
+@es_ulldemolins|41.2|0.7|es|Ulldemolins
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Toldrà|h||11|Carrer Major 33|43363|||||3
+Fonda Toldra|h|||Carrer Major 33|||xr|1d6|o

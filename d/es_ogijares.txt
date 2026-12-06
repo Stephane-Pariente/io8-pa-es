@@ -1,0 +1,4 @@
+@es_ogijares|0|0|es|Ogijares
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo Landete|h|4|18|Calle Buganvillas Nº 6|18151|||||1
+Llanos, Los|pe||11|Cr Ctra. Bailen-motril Km 138|18151|||||1

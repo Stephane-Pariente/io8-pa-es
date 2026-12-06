@@ -1,0 +1,4 @@
+@es_santelm|39.4|2.2|es|Sant Elm
+Universal Aparthotel Don Camilo|h|4|87|carrer de Cala es Conills 5|07159||1d7|175|o
+Arlequín|ch||||||1d3|171|mo
+El Nido|ap||||||1dw|1it|mo

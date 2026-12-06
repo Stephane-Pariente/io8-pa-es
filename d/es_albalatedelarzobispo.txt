@@ -1,0 +1,5 @@
+@es_albalatedelarzobispo|41.0|-0.7|es|Albalate del Arzobispo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casas El Molino Del Castillo|pe||5|Ronda Pintor Garate, 10|44540|||||7
+Albergue Municipal|ah||||||ww|1gw|o
+Casa Rural El Molino del Castillo|mh|||Ronda del Pintor Gárate 10|44540||xg|1gt|o

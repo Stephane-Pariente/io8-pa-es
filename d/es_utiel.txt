@@ -1,0 +1,10 @@
+@es_utiel|39.4|-1.4|es|Utiel
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Tollo|h|3|35|Calle Alto San Agustin, S/n|46300|||||4
+Vegano Ii, El|h|2|19|Calle Isabel La Católica, 2|46300|||||4
+El Vegano|pe||8|Calle San Sebastian, 13|46300||1am|1ix||4
+Pensión El Carro|pe||2|Calle Heroes Del Tollo, 21|46300|||||4
+Finca Calderón|h||||||z4|1ok|o
+Vera De Estenas|ap|2|6|Carretera N-iii Km 266 Paraje La Cabezuela, S/n|46300||||m|4
+Appartement touristique (nom non renseigné)|ap||||||1al|1ix|mo
+Urbanización El Hontanares|ch||||||1rl|1uj|mo

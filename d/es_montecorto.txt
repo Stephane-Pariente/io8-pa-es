@@ -1,0 +1,3 @@
+@es_montecorto|0|0|es|Montecorto
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal El Pinar|pe||8|Calle Antonio Machado Nº 2|29430|||||1

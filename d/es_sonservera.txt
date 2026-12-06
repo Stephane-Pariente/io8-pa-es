@@ -1,0 +1,89 @@
+@es_sonservera|39.4|2.2|es|Son Servera
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Sabina Suites|h|4|229|Carrer NA PEÑAL, S/N. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Hipotels Eurotel Punta Rotja|h|4|217|COSTA DE LOS PINOS (EDIFICI EUROTEL), S/N. 07559 Costa De Son Jordi, SON SERVERA, Mallorca|07559||1tp|9de||5
+Levante|h|4|202|Passeig MARITIM, 6. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Catalonia Del Mar|h|4|189|DEL MOLL, 15. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1nq|96x||5
+Protur Alicia|h|4|185|NA LLAMBIES, SN. 07560 Cala Millor, SON SERVERA, Mallorca|07560||1m3|96i||5
+Sabina Playa|h|4|144|Carrer ES RAFAL, 4. 07560 Cala Millor, SON SERVERA, Mallorca|07560||1lb|960||5
+Hipotels Don Juan|h|3|126|Polígon de la Mar|07560||1jl|951|o
+Hotel Ilusion Vista Blava|h|3|125|Carrer SES PLANES, 8. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Caleia Talayot Spa Hotel|h|4|114|Carrer SON SARD,, 2. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Millor Sun|h|3|112|Joan Servera Camps, S/n, S/n||||||5
+Protur Bonamar|h|4|112|ES COMELLA FONDO, 2, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Welikehotel Millor Sol|h|3|112|Avinguda Joan Servera Camps|07560||1l5|940|o
+Cala Bona|h|4|108|ING. ANTONIO GARAU, 7. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Levante Park|h|4|105|Maritim, 15|||1my|96p||5
+Sur|h|2|102|Passeig MARITIM, 25. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Atolon|h|4|97|Passeig MARITIM, 42. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1lq|96j||5
+Blue Sea Don Jaime|h|3|95|Carrer SA JORDANA, 20. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Hotel Globales Cala Bona|h|4|86|Carrer LLIRI, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1mk|96a||5
+Hotel Ilusion Moreyo|h|4|82|MARITIMO, 8. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1n5|96x||5
+Pula Suites Boutique Resort|h|5|68|Crta. Son Servera Capdepera|07550||1wp|92m|o
+Voramar|h|3|68|BINICANELLA, 2. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Amàrac|h|4|59|Carrer VINYA DEL MAR, 1. 07560 Cala Millor, SON SERVERA, Mallorca|07560||1jp|954||5
+Gran Sol|h|4|58|MARITIMO, 4. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Hotel Senator Cala Millor|h|4|48|Carrer BINICANELLA, 3. 07560 Cala Millor, SON SERVERA, Mallorca|07560||1k3|957||5
+Marins Naiya|h|4|42|Passeig MARITIM, 29. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1n6|96r||5
+Cala Azul|h|4|33|Avinguda ENGINYER ANTONI GARAU ROCA, 17. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Pergola|h|4|30|Avinguda ENGINYER A. GARAU, 11. 07559 Cala Bona, SON SERVERA, Mallorca|07559||15e|1el||5
+Son Corb|h||23|SON CORP, S/N. 07550 SON SERVERA, Mallorca|07550||1pb|958||5
+La Luna|h|2|21|Carrer XALOC, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Bhc Boutique Hostal Cala Millor|h|1|20|Carrer SON COMPARET, 8. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Seven Hostal & Spa|h|1|20|Carrer SON COMPARET, 1. 07560 Cala Millor, SON SERVERA, Mallorca|07560|||||5
+Nemo|h|4|15|Carrer MITJORN, 2. 07559 Cala Bona, SON SERVERA, Mallorca|07559|||||5
+Bonamar|h||||||1lf|964|o
+Casa Primavera|ah||||||1ln|90h|o
+Don Juan|h||||||1jm|94z|o
+El Encinar de Artà|h||||07550||1zx|902|o
+Finca Can Duvai|mh||||||1m2|8s7|o
+Sabina|h||||||1ju|951|o
+Sol i Mar|h|||Carrer de Na Llambies 57|||1mb|96b|o
+Talaiot|h||||||1l0|95z|o
+Welikehotel Tropicana|h|4||Carrer de les Flors|07560||1ks|93u|o
+Hipotels Cala Bona Club|ap|4|363|Carretera CALA BONA-COSTA DELS PINS (URBANITZACIÓ PORT ROIG), S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1p1|96y|mo
+Mallorca Mar|ap|4|270|CALA BONA A COSTA DE LOS PINOS, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1pj|976|mo
+Globales Isabel|ap|3|113|RONDA D´ES PRATS, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1po|96u|mo
+Sol Y Luna Cala Millor|x||10|Avinguda JOAN SERVERA CAMPS, 23. 07560 Cala Millor, SON SERVERA, Mallorca|07560||||m|5
+Amàrac Suites|ap|4||Carrer VINYA DEL MAR, 4. 07560 Cala Millor, SON SERVERA, Mallorca|07560||||m|5
+Apartments Sema|ap||||||1n2|96j|mo
+Balkon Apartment|ap||||||1m2|8s6|mo
+Blaues Apartment|ap||||||1m3|8s8|mo
+Bonaire|ap|4||CALA BONA COSTA DE LOS PINOS, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559||l16|77v|m|5
+Ca ses Nines|ch||||||19q|1k7|mo
+Cabot Cap de Mar SPA|ap|4||Passeig MARITIM, 5. 07559 Cala Bona, SON SERVERA, Mallorca|07559||1ml|96k|m|5
+Can Bernat|ch||||||1t9|91h|mo
+Chalet (nom non renseigné)|ch||||||1a2|1ir|mo
+Chalet (nom non renseigné)|ch||||||1ba|1mb|mo
+Ciudad Laurel|ap|3||Ametllers, S/n|||1lv|94t|m|5
+Club Simo|ap|3||AMETLLERS, 24. 07560 Cala Millor, SON SERVERA, Mallorca|07560||1kf|93i|m|5
+Englisches Apartment|ap||||||1m2|8s6|mo
+Finca Granja|ch||||||1la|8sd|mo
+Floriana Park|ap|3||JUANETES, URBANITZACIÓ SON FLORIANA, S/N. 07560 Cala Millor, SON SERVERA, Mallorca|07560||||m|5
+Hôtel (nom non renseigné)|h||||||1oz|8ym|mo
+Hôtel (nom non renseigné)|h||||||1wb|92r|mo
+Hôtel (nom non renseigné)|h||||||1zv|8ni|mo
+Hôtel (nom non renseigné)|h||||||1ti|8wh|mo
+Hôtel (nom non renseigné)|h||||||1xd|8vv|mo
+Hühnerhaus|ch||||||1m2|8sa|mo
+Lavendelhaus|ap||||||1lz|8s9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1yj|8o3|mo
+Mallorquin Apartment|ap||||||1m2|8s7|mo
+Marins Playa|ap|4||Na Llambias, 41|||1ll|95z|m|5
+Marins Playa Suite|ap|4||Carrer CA NA LLAMBIES, 41. 07550 Cala Millor, SON SERVERA, Mallorca|07550||||m|5
+Masters Home|ap||||||1m3|8s8|mo
+Mondhaus|ap||||||1lz|8s6|mo
+Orangenes Apartment|ap||||||1m3|8s7|mo
+Orangenhaus|ap||||||1m0|8s5|mo
+Pastell Apartment|ap||||||1m3|8s8|mo
+Port Roig|ap|4||CALA BONA A COSTA DELS PINS, S/N. 07559 Cala Bona, SON SERVERA, Mallorca|07559||||m|5
+Rittersaal|ap||||||1m3|8s7|mo
+Rosenhaus|ap||||||1lz|8s8|mo
+Rotes Apartment|ap||||||1m2|8s8|mo
+Sa Font d'en Ros|ch||||||1sg|919|mo
+Son Sard|ch||||||1sx|91s|mo
+Sonnenhaus|ap||||||1lz|8s7|mo
+Stil Pula Suites|ap|5||PREDIO DE PULA, S/N. 07550 SON SERVERA, Mallorca|07550||||m|5
+Tià|ch||||||1t5|90z|mo
+Tolo|ch||||||1sy|918|mo
+Tropicana|ap|4||FLOR, S/N. 07560 Cala Millor, SON SERVERA, Mallorca|07560||||m|5

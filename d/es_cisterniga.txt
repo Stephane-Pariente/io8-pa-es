@@ -1,0 +1,9 @@
+@es_cisterniga|41.4|-4.8|es|Cistérniga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alojamientos Weier|pe|||Calle POZO, 8|47193|||||8
+Campestre|h|2||Ronda Del Sauce, Nº 26|47193||1ii|10t||8
+El Viejo Portazgo|h|1||Plaza Mayor, Nº 28 Bajo|47193|||||8
+La Cisterniga|h|1||C/ Pozo, 3|47193|||||8
+La Morada|h|2||Avenida LOS ÁLAMOS S/N|47193|||||8
+Ruta Del Duero|h|3||Avdª De Los Alamos,s/n (poligono La Mora)|47193||1ji|z6||8
+San Cristobal|h|2||Carretera CTRA. SORIA, KM. 5,5|47193|||||8

@@ -1,0 +1,6 @@
+@es_peque|41.9|-6.5|es|Peque
+Casa de la Parrada|mh||3|Calle Arriba 38|49318||1cq|1qk|o
+Albergue de peregrinos|ah||||||y5|1aq|o
+Alojamiento El Pajat|ah|||Plaza de la Iglesia 5|||y1|1an|o
+Cabañas Vallecino|ch||||||17j|uj|mo
+Hôtel (nom non renseigné)|h||||||xl|1er|mo

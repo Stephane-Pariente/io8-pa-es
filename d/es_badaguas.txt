@@ -1,0 +1,5 @@
+@es_badaguas|42.4|-0.6|es|Badaguas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Golf & Spa Real Badaguas-jaca|h|4|74|C/ La Paúl, 2 - Urb.badaguas|22700|||||7
+Gaia|pe||4|C/. La Corona, 27|22700|||||7
+Hotel Golf&Spa Real Badaguás|h|4||Calle La Paul 2|22714||1f5|11t|o

@@ -1,0 +1,7 @@
+@es_banosdemolgas|42.0|-7.8|es|Baños de Molgas
+Albergue de Peregrinos|ah||||||xt|1x4|o
+Albergue de Peregrinos Vilar de Barrio|ah||||||18r|1gw|o
+Balneario Hotel Baños de Molgas|h|||Samuel González Movilla 26|||1vg|zp|o
+Hostal Os Milagres|mh||||||1sf|1bf|o
+Hotel Ansuíña|h|||Samuel González Movilla 31|||1vh|zy|o
+A Casa do Adelino|ch|||Camino de Vilar 37|||17w|1hg|mo

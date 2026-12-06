@@ -1,0 +1,17 @@
+@es_chinchon|40.0|-3.6|es|Chinchón
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Casa De La Marquesa|h|||CALLE de Morata 9|28370|||||9
+Casa Rural|h|||CALLE de la Sociedad de Cosecheros 5|28370|||||9
+Chinchon|h|||CALLE Grande 16|28370||12z|1dj||9
+Condesa De Chinchon|h|3||CALLE de los Huertos 26|28370||12s|1ct||9
+Hotel Rural Plaza Mayor Chinchon|h|||PLAZA Mayor 38|28370|||||9
+Hotel Spa La Casa Del Convento|h|||CALLE de Zurita 7|28370||12q|1d9||9
+La Abubilla|mh|||Avenida de España 25|||18x|1s6|o
+La Balquina|h|||CALLE de la Puerta Bonita 10|28370||13p|1dg||9
+La Cerca|h|3||CALLE de la Cerca 9|28370|||||9
+La Quinta De Santillán|h||||||12g|1dw|o
+Nuevo Chinchon|h|3||CALLE de Doña Francisca y Don Francisco Fausto 45|28370|||||9
+Parador De Chinchón|h|4||CALLE del Convento 1|28370|||||9
+Plaza Mayor|h||||||12u|1db|o
+Rincón De Torres|mh|||Calle de las Postes|||191|1sj|o
+Hôtel (nom non renseigné)|h||||||rz|ul|mo

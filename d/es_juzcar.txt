@@ -1,0 +1,8 @@
+@es_juzcar|36.5|-5.3|es|Júzcar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Bandolero|h|2|17|Cl Tercio Mora Figueroa 0|29462|||||1
+Hotel Restaurante Bandolero|h||8|Avenida Havaral 41-43|29462||yd|10a|o
+Alojamientos Rurales Júzcar|mh|||Avenida Havaral 45|29462||yb|10c|o
+El Refugio Hostel|ah|||Calle de Cerillo 3D|29452||14c|14i|o
+Posada Fray Leopoldo|h||||||v9|164|o
+Casas Rurales El Viejo Alcornoque|ch||||||w9|199|mo

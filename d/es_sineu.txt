@@ -1,0 +1,8 @@
+@es_sineu|39.5|2.9|es|Sineu
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Can Joan Capo|h|4|8|DEGÀ JOAN ROTGER, 4. 07510 SINEU, Mallorca|07510||13k|v7||5
+León|h||||||14a|uw|o
+Son Cleda|h||||||13r|uy|o
+sa Barcella|h||||||131|tr|o
+Can Serrete|ch||||||13r|u8|mo
+Maison d'hôtes (nom non renseigné)|mh|||carrer del Veguer de Fora 11|||14h|vb|mo

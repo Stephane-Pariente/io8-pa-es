@@ -1,0 +1,5 @@
+@es_susqueda|0|0|es|Susqueda
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Santuari del Far|h||11|Carrer Santuari del Far s/n|17166|||||3
+Hostal del Coll|h||9|Carretera Osor-El Coll KM 7|17166|||||3
+Coll de Condreu|h||5|Carretera Vic-Olot KM 38,5|17166|||||3

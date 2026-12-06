@@ -1,0 +1,3 @@
+@es_pedroche|0|0|es|Pedroche
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural Convento de la Concepción|h|2|9|CALLE Francisco Botello Nº 14|14412|||||1

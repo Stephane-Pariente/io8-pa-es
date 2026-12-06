@@ -1,0 +1,9 @@
+@es_santacristinadaro|41.7|-2.6|es|Santa Cristina d'Aro
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Golf Costa Brava|h|4|91|Urbanització Golf Costa Brava s/n|17246||t3|1737||3
+Casa Santa Elena|h|1|59|Carretera AFUERAS s/n|17246||cg5|1lj||3
+Mas Tapiolas|h|4|52|Barri Solius s/n|17247||xb|16xm||3
+Hotel Mas Torrellas|h|4|51|Carretera Antiga de Santa Cristina a Castell d'Aro km 1,713 s/n|17246|||||3
+Hotel Rural Casa Mas Gran|h|3|8|Vall Repos 316|17246||1ac|179u|o
+Barnés|h||6|Carrer Teulera 52-54|17246|||||3
+Arrigorri Ostatu Jatetxea|ah|||Arrigorri auzoa 3|48700||cil|1ej|o

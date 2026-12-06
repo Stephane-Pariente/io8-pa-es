@@ -1,0 +1,13 @@
+@es_orio|43.1|-2.3|es|Orio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Agroturismo Maddiola|h|||161|||1j9|1s3|o
+Albergue Txurruka alterpea|ah|||Laurgain barreiatua 81|20810||1fa|1ah|o
+Arteta erromesen aterpea|ah|||San Martin auzoa 30|20810||1do|1df|o
+Hotel & Thalasso Villa Antilla|h|||Hondartza bidea 1|||1fy|1c6|o
+Igeldo Turismo Rural|h|||Benta aldea 68|20810||1j7|1mj|o
+Mirotza Rooms|pe|||Almirante Oa, 2|20810|||||11
+Txanka Erreka|h|1||Txanka aldea, 5|20810||1e3|1fl||11
+Txoko del Peregrino|ah||||||1hb|1j7|o
+Villa Antilla|h|3||Hondartza Bidea, 10|20810|||||11
+Xaloa|pe|||Estropalari, 24|20810|||||11
+Paorra baserria|ap||||||19c|1ha|mo

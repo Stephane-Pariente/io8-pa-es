@@ -1,0 +1,4 @@
+@es_paternaderivera|0|0|es|Paterna De Rivera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Perro De Paterna (el)|h|2|10|Plaza De La Constitucion, 7|11178|||||1
+Parada (la)|pe||6|Avda.blas Infante, 11|11178|||||1

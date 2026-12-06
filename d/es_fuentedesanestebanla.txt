@@ -1,0 +1,10 @@
+@es_fuentedesanestebanla|40.5|-6.5|es|Fuente de San Esteban (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Rollanejo|ah||||||2zt|1pb|o
+Albergue de Peregrinos|ah||||||25r|2va|o
+Albergue de Peregrinos "Jacinto Martín García"|ah||||||1bt|1fk|o
+Casa De Juanjo|h|2||Carretera NACIONAL 620 BURGOS-PORTUGAL, KM. 291|37208|||||8
+El Cruce|h|2||Ctra. Tamames, S/n|37200|||||8
+Hostal-spa Mare Nostrum|h|2||Plaza PLAZA DE ESPAÑA 7|37200|||||8
+La Vega de Don Teo|h||||||2p2|3gu|o
+Vegallana|h|1||Ctra. Burgos-portugal, Km. 289|37208||2b1|25s||8

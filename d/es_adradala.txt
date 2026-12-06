@@ -1,0 +1,5 @@
+@es_adradala|0|0|es|Adrada (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Avenida|pe|||Avenida AVDA. CASTILLA Y LEON, 34|05430|||||8
+Hostal Avenida Dos|h|1||Calle ANTONIO MACHADO 2|05430|||||8
+La Drada|h|4||Paraje NAVALASVIÑAS. POLIGONO 4. PARCELA 23|05430|||||8

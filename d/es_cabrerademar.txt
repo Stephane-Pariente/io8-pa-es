@@ -1,0 +1,4 @@
+@es_cabrerademar|0|0|es|Cabrera de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mare Nostrum|h||8|Carretera N-II KM 642|08349|||||3
+La Mer Hotel|h|3|6|Carrer del Camí de Santa Elena 30|08349|||||3

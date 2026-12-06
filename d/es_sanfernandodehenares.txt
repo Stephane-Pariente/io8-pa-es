@@ -1,0 +1,8 @@
+@es_sanfernandodehenares|40.3|-3.7|es|San Fernando de Henares
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Goyma|h|||CALLE de Gonzalo de Córdoba 11|28830|||||9
+Goyma|h|||CALLE de Antonio Machado 42|28830|||||9
+Goyma Iii|h|||CALLE de Gonzalo de Córdoba 13|28830|||||9
+Hostal Henares|h|||AVDA de la Coruña 6|28830||zs|19a||9
+Hostal Quinta Santillan|h|||AVDA de la Coruña 3|28830|||||9
+Goyma Ii|x|||CALLE de Gonzalo de Córdoba 21|28830||||m|9

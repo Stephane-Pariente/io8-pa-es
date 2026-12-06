@@ -1,0 +1,88 @@
+@es_santander|43.3|-4.0|es|Santander
+Hotel Dorma Coliseum|h|4|92|Plaza de los Remedios 1|39002||19a|1h7|o
+NH Ciudad de Santander|h|3|62|Paseo de Menéndez Pelayo 13|||1a0|1jx|o
+Hotel Vincci Puertochico|h|4|52|Calle de Castelar 25|39004||19c|1lf|o
+Hotel Antoyana|h|1|31|Calle Ojaiz 134|39011||13m|vx|o
+Hotel Palacio del Mar|h|4|20|Calle del Alcalde Vega Lamera 5|39005||1dh|1l7|o
+Royal Suite Santander|h|1|9|Paseo de Menéndez Pelayo 63|39006||1ad|1kp|o
+Albergue Monte Corona|ah|||Calle de Aviche 37|39012||1bw|1d4|o
+Albergue de Peregrinos Santos Mártires|ah|||Calle de Ruamayor 9|39008||18j|1gw|o
+Albergue turístico Villa Miguela|ah|||Paseo de Menéndez Pelayo 66|39006||1ad|1ld|o
+Alojamientos Puerto Príncipe|ah|||Calle de las Islas Baleares 1|39007||186|1bu|o
+Apartamentos Las Brisas|h|||Avenida de Fernández Castañeda 17|||1cu|1mj|o
+Arha Santander|h|||Calle de Juan de Santander 15|||177|1fe|o
+Boutique Las Brisas|h|1||Calle de la Braña 14|39005||1ci|1n8|o
+Central Suites Santander|mh||||||19v|1ja|o
+El Balcón de la Bahía|h|||Paseo de Menéndez Pelayo 44|39006||1a9|1kq|o
+El Carmen|ah|||Calle de San Fernando 48|||18d|1d8|o
+El Hostel & Co.|ah||||||185|1gf|o
+Enjoy Santander|ah|||Calle de Andrés del Río 7|39004||19p|1kt|o
+Estudios Aranzadu|mh|||Calle de Mies del Valle 4|||18h|1dc|o
+Eurostars Hotel Real|h||||||1a4|1oi|o
+Gran Hotel Sardinero|h|4||Plaza de Italia 2|||1bx|1o8|o
+Hospedaje Cervantes|mh|||Calle Cervantes 5|||193|1gb|o
+Hospedaje Magallanes|h|2||Calle Magallanes 22|39007||196|1fk|o
+Hostal Cabo Mayor|ah|||Calle de Cádiz 1|39002||18c|1gl|o
+Hostal Carlos III|h|2||Avenida de la Reina Victoria 141|39005||1bh|1p3|o
+Hostal La Mexicana|ah|||Calle de Juan de Herrera 3|||192|1h2|o
+Hostal La Torre|ah|||Avenida de los Castros 53|||1bp|1kq|o
+Hostal Liébana|h|||Calle de Nicolás Salmerón 9|||17h|1ga|o
+Hostal Mimosa|ah|||Calle del Jazmín 8|||182|1am|o
+Hostel Allegro|ah|||Calle Alta 42|39008||18f|1fe|o
+Hostel Santander|ah|||Paseo de Pereda 15|||191|1iy|o
+Hostel de las Facultades|ah|||Avenida de los Castros 137A|39006||1a7|1dg|o
+Hoster B&B&B|ah||||||18e|1h6|o
+Hostería Las Palmeras|ah|||Calle El Somo 114|39012||1a6|121|o
+Hostería Santander|h|||Calle de Joaquín Costa 43|39005||1bl|1oe|o
+Hotel Abba Santander|h|3||Calle de Calderón de la Barca 3|39002||18a|1h1|o
+Hotel Apartamentos Don Carlos|h|||Calle del Duque de Santo Mauro 20|39005||1be|1ot|o
+Hotel Art|h|||Calle de Santa Teresa de Jesús 20|||1a6|1jb|o
+Hotel Bahia|h|4||Calle de Cádiz 22|39002||18k|1ht|o
+Hotel Bedoya|h|2||Calle de Federico Vial 8|||17g|1fv|o
+Hotel Chiqui|h|||Calle de Manuel García Lago 9|39005||1ee|1n0|o
+Hotel Citrea|h|||Calle Florida 10|39010||198|1ft|o
+Hotel Dorma Sardinero|h|||Avenida de la Reina Victoria 153|||1bm|1ox|o
+Hotel Escuela Las Carolinas|h|3||Paseo de Altamira 115|39006||19f|1di|o
+Hotel Faranda Alisas Santander|h|2||Calle de Nicolás Salmerón 3|||17m|1g8|o
+Hotel Hoyuela|h|||Avenida de los Hoteles 7|39005||1bq|1o3|o
+Hotel Mataleñas|h|2||Calle de Bellavista 54|||1el|1iw|o
+Hotel Náutico Santander|h|3|||||16x|1dn|o
+Hotel Picos de Europa|h|2||Calle Vargas 15|39010||18l|1et|o
+Hotel Puerta Santander|h|3||Calle de Abilio García Barón 1|39011||13k|194|o
+Hotel San Glorio|h|2||Calle de Federico Vial 3|39009||17i|1fv|o
+Hotel San Millán & SPA|h|3||Avenida de José Ortega y Gasset 94|39011||14v|11l|o
+Hotel Soho Boutique Palacio de Pombo|h|4||Calle de Marcelino Sanz de Sautuola 2|39004||194|1im|o
+Hotel Sol Boutique|h|4||Calle del Sol 31|39003||19y|1jm|o
+Ibis Styles|h|||Avenida de Parayas 2A|39011||16d|1bo|o
+Isabel Rooms|mh|||Cuesta del Hospital 4|||18t|1go|o
+Jardin Secreto|ah|||Calle del Cardenal Cisneros 37|39007||19a|1fe|o
+Le Petit Boutique Hotel|h|||Avenida de los Castros 10|39110||1c9|1n7|o
+Lemon Suites|h|||Calle del Limón 9|39008||18u|1gi|o
+Lucy|ah|||Calle del Marqués de la Hermida 68|||16h|1d3|o
+Pensión A Madrid|mh|||Calle de Madrid 21|||17j|1gg|o
+Pensión Botín|h|||Calle de Isabel II 1|39002||199|1gz|o
+Pensión Fernando|mh|||Calle de Atilano Rodríguez 9|||17v|1gt|o
+Pensión La Bolera|mh|||Calle de Campogiro 10|||171|181|o
+Pensión Plaza|mh|||Calle de Cádiz 13|||18g|1gz|o
+Pensión Real|mh|||Plaza de la Esperanza 1|39001||19a|1gx|o
+Plaza Pombo B&B|h|||Calle de Hernán Cortés 25|39004||199|1j4|o
+Posada Las Rocas|ah|||Calle Nesteo 6|39012||1gs|1i7|o
+Rhin Garden|h|||Avenida de los Castros 17|39005||1c5|1n5|o
+Santander Antigüo|h|1||Avenida de los Castros 65|39005||1b8|1if|o
+Santemar|h||||||1b9|1ob|o
+Suit Home Pinares|mh|||Avenida de los Infantes 23|39005||1bi|1mx|o
+Suite Home Sardinero|h|||Avenida de Cantabria 22|39012||1dm|1kr|o
+Urban Suites Santander|mh|||Calle del Cardenal Cisneros 8|39001||19d|1gh|o
+Vintage|ah|||Paseo de Menéndez Pelayo 16|||1a1|1k6|o
+Apartamentos Bahía Arena|ap|||Calle de Nicolás Salmerón 14|39009||17e|1g9|mo
+Apartamentos Fernándo de los Ríos|ap|||Calle de Fernando de los Ríos 51|39006||1b0|1jo|mo
+Apartamentos Joaquín Costa|ch||||||1b3|1nt|mo
+Apartamentos Reina Victoria|ch|||Avenida de la Reina Victoria 12|39004||19e|1mr|mo
+Apartamentos River Santander|ap||||||134|vm|mo
+Appartement touristique (nom non renseigné)|ap|||Paseo de Altamira 236B|39006||1af|1f3|mo
+Costa Bella|ap|||Calle de Camús 71|39012||1fd|1jn|mo
+Exotique Santander|ch|||Calle de Santa Teresa de Jesús 6|39003||1a5|1jk|mo
+Hôtel (nom non renseigné)|h||||||127|19z|mo
+Hôtel (nom non renseigné)|h||||||1bl|1ow|mo
+Loft Centre Santander|ap|||Calle Garmendia 10|39009||18s|1gf|mo
+Suitehaus|ap||||||189|1dm|mo

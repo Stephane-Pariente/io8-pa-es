@@ -1,0 +1,18 @@
+@es_losardelavera|40.0|-5.8|es|Losar de la Vera
+Casa Rural Aguas del Venero|h|||Calle Venero 35|10460||yi|1h2|o
+Casa Rural La Covacha|h|||Camino los Mártires 1|10460||wt|1jd|o
+Casa Rural La Garzona|h|||Avenida de Carlos V 21|10460||xt|1gu|o
+Casa Sebastiana|h|||Calle Fuente Vieja 33|10460||wu|1ht|o
+Casa Verata (Casa Rural)|h|||Travesía de los Molinos 1a|10460||y0|1h7|o
+Casa rural el Corral de la vera|h|||Calle de Santa Teresa 13|10460||xs|1i1|o
+Hostal El Rincón de la Vera|h|||Calle Real 8|10460||xl|1ie|o
+Hostal Vadillo|h|||Plaza de la Viñuela 2|10460||xz|1hn|o
+Hotel Rural Hostería Fontivieja|h|||Finca Los Mártires 11|10460||wd|1ji|o
+Apartamentos El Roble|ch||||||xj|2hs|mo
+At La Viñuela|ap|||Plaza de la Viñuela 21|10460||xr|1hi|mo
+Casa Rural La Canchalera|ch|||Calle L-16 83|10460||x0|1jq|mo
+Cervantes 18|ap|||Calle Cervantes 18|10460||y5|1hv|mo
+Chalet (nom non renseigné)|ch||||||sg|1jh|mo
+Chalet (nom non renseigné)|ch||||||sd|1iy|mo
+El Secadero|ch||||||ys|177|mo
+Finca La Coronilla|ch||||||yc|18b|mo

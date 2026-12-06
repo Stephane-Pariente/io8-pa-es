@@ -1,0 +1,40 @@
+@es_antigua|28.2|-14.1|es|Antigua
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Barcelo Fuerteventura Mar|h|4|486|Avda. Del Castillo|35610||1is|1v8||2
+Barcelo Fuerteventura Castillo|h|4|480|Avenida Del Castillo|_U|||||2
+Elba Carlota Beach & Golf & Convention|h|4|346|C/ Las Marismas, Fuerteventura Golf Resort, 3|35610|||||2
+Costa Caleta|h|3|308|Avda. Alcalde Juan Ramon Soto Morales, S/N|35610||1jd|1vx||2
+Broncemar Beach Suites|h|4|283|C/ Ajican, 4|35610||1j3|1u5||2
+Elba Castillo De San Jorge & Antigua|h|3|272|C/ Franchy Roca , S/N|35610|||||2
+Elba Sara|h|4|266|Urb. Fuerteventura Golf Club, Parc. Rli-3, Sect.3,|35610|||||2
+Sheraton Fuerteventura|h|5|266||||1gk|1u1|o
+Sheraton Fuerteventura Golf, Beach & Spa Resort|h|5|264|Carretera Fv-2, Km. 11, S/N|35610|||||2
+Eurostars Las Salinas|h|4|222|Paseo Marítimo, S/N|35610||1hp|1uf||2
+Elba Lucia Sport & Suite Hotel|h|3|169|Teniente Coronel José Zerra Guevara, Nº 8|35610||1nh|1vx||2
+Ereza Mar|h|4|160|José Franchy Roca, Nº 6|35610||1j0|1w8||2
+Globales Costa Tropical|h|3|143|C/ Maestro Leonardo, S/N|35630||1mp|1vs||2
+Labranda Caleta Amarilla Ii|h|3|69|Barrilla, S/N|35610|||||2
+Elba Palace Golf|h|5|60|Urbanizacion Fuerteventura Golf Club,|35610|||||2
+La Casita|h|1|17|C/ Alcalde Francisco Berriel Jordán, 8|35610|||||2
+El Artesano|pe|1|10|C/ Real, 23|35630|||||2
+77|mh||||||1iz|1rm|o
+Aparthotel la Piramide|ap|||Berlina 7|35610||1nj|1ws|o
+Barceló Fuerteventural Castillo|h||||||1i5|1w2|o
+Caleta Dorada|h||||||1im|1ss|o
+Castillo Beach|h||||||1j6|1rk|o
+Castillo Mar|h||||||1j6|1w4|o
+Elba Carlota Beach & Convention Resort|h|4|||||1g5|1tn|o
+Elba Sara Beach & Golf Resort|h||||||1f9|1t8|o
+Hotel Elba Palace|h||||||1go|1qm|o
+Hotel Fuerteventura|h||||||1j0|1rs|o
+Los Geranios Suites & Spa|h||||||1hv|1ug|o
+Puerto Caleta|h||||||1j3|1vh|o
+Residencia apartamentos Bouganville|h|||Calle Berlina 3|35610||1n9|1wy|o
+Suite Hotel Elba Castillo San Jorge & Antigua|h|3|||||1jc|1wi|o
+villas salinas golf & beach|mh|||Avenida Salinas de Antigua 112|||1f1|1pu|o
+Appartement touristique (nom non renseigné)|ap|||Calle Isla de la Graciosa|35610||1mr|1w7|mo
+Appartement touristique (nom non renseigné)|ap||||||1il|1t8|mo
+Casa Aurora|ch||||||ti|14x|mo
+Casa Pilar|ch||||||th|14x|mo
+Casa Tarabilla|ch||||||tc|14c|mo
+Hôtel (nom non renseigné)|h||||||1j5|1vs|mo

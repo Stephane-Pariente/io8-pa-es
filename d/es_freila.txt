@@ -1,0 +1,7 @@
+@es_freila|37.4|-3.1|es|Freila
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Chaparros|h|1|15|A-315, Km. 90 (cruce Freila-bacor)|18812|||||1
+Casa Triana|mh||4|Calle Triana 90|||1jz|1eh|o
+Alojamiento Rural Arucema|h|||Carril Cortijo del Cura|18812||162|1g6|o
+Cuevas de la Luz|mh||||||14z|14n|o
+Cabañas Negratín|ch||||||19r|15i|mo

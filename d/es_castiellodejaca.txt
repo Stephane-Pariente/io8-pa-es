@@ -1,0 +1,5 @@
+@es_castiellodejaca|42.5|-0.7|es|Castiello de Jaca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Restaurante Mesón Castiello|h|1|26|Avenida de Francia 4|||zf|16c|o
+El Mesón|h|1|25|Ctra. De Francia, 4|22710|||||7
+Albergue A' Noguera|ah||||||11j|13s|o

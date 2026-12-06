@@ -1,0 +1,7 @@
+@es_casarabonela|36.6|-5.0|es|Casarabonela
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Alcaparain|h|2|17|Av Federico Muñoz 14|29566|||||1
+Cortijo San Antonio|h|3|15|Ctra.a.357.km. 32,5|29566||1nk|1lz||1
+El Caseron De Bonela|h|2|10|Ctra A7275 Km 03|29566|||||1
+La Era|h|3|9|Cl P.martina.los Cerrillos.p.85 0|29566|||||1
+Hôtel (nom non renseigné)|h||||||1e2|1ap|mo

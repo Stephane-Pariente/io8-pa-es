@@ -1,0 +1,23 @@
+@es_palasderei|42.7|-8.1|es|Palas de Rei
+Albergue de Peregrinos de Palas de Rei|ah||7|Avenida de Compostela 19|27200||1c3|1s7|o
+Albergue Meson de Benito|ah||6|Rúa da Paz 26|27200||1bw|1sp|o
+Albergue Buen Camino|ah||4|Travesía do Peregrino 3|27200||1c3|1ry|o
+Albergue Outeiro|ah||4|Plaza de Galicia 25|27200||1ca|1sn|o
+Albergue de Peregrinos Os Chacotes|ah||3|Calle As Lagartas|27200||1cd|1vg|o
+Albergue A Casina di Marcello|ah||2|Aldea de Abaixo|27200||1c4|1r7|o
+Pensión O'Cruceiro|mh||2|Rúa do Cruceiro 13|27200||1c0|1sn|o
+Albergue Castro|ah|||Avenida de Ourense 24|27200||1c1|1sb|o
+Albergue O Cabalo Verde|ah|||Travesía do Mercado 13|27200||1cj|1sn|o
+Albergue Outeiro|ah|||Plaza de Galicia 25|27200||1c7|1rx|o
+Albergue San Marcos|ah|||Travesía da Igrexa|27200||1bz|1sh|o
+Albergue Turístico A Bolboreta|ah|||O Vilar - Remonde|27329||1ba|188|o
+Albergue Valín Lama|ah|||Avenida do Compostela 58|||1c5|1q1|o
+Albergue Zendoira|ah|||Rúa Grupo Escolar 10|27209||1ax|1sd|o
+Arenas Palas|ah||||||1ca|1s2|o
+Casa Curro|mh||||||1c2|1sd|o
+Hotel Mica|h|||Rúa do Cruceiro 12|27200||1bz|1sn|o
+Lar do Peregrino|h|||Rúa da Paz 25|27200||1bw|1sl|o
+Pensión A Fonte|ah|||Avenida de Compostela 24|27200||1c7|1s2|o
+Pensión Km 66|ah||||||1c3|1si|o
+Pensión San Marcos|mh|||Avenida de Lugo 2|27200||1cf|1se|o
+Hôtel (nom non renseigné)|h|||Avenida de Compostela 20|27200||1c8|1s2|mo

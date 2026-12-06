@@ -1,0 +1,4 @@
+@es_cedeira|43.5|-8.2|es|Cedeira
+Chelsea|mh||||||18g|14e|o
+Hospedería Casa Cordobelas|h|||29b|15350||15c|17s|o
+Hotel Herbeira|h|||Lugar de Cordobelas|15350||15h|177|o

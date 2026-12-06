@@ -1,0 +1,4 @@
+@es_elescobal|43.2|-5.1|es|El Escobal
+Valle la Fuente|mh||7||||150|1i5|o
+Casa rural el Toral|mh||5||||154|1hv|o
+El caserio de San Pedro|mh||||||1dq|1ji|o

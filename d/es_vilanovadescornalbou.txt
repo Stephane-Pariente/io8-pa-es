@@ -1,0 +1,5 @@
+@es_vilanovadescornalbou|41.0|0.8|es|Vilanova d'Escornalbou
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Rural Ca l'Amadeu|h||8|Carrer Carrer del Sac 16|43311|||||3
+Villa Olivo|h||4|Partida Racons Poligono 13 Parcela 5 S/N|43311|||||3
+Ca l’Amadeu|h|||Plaça de la Font|||vq|11u|o

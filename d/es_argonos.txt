@@ -1,0 +1,6 @@
+@es_argonos|43.3|-3.7|es|Argoños
+Hospedaje Argoños|h||||||171|1nd|o
+Hotel Costa Cántabra|h|||Barrio Tejiro 5|39197||16y|1nd|o
+Hotel La Traina|h|||Avenida Siete Villas 18|39197||17s|1ms|o
+Posada El Trasmerano|h|||Calle Real 20-A|39197||17w|1iv|o
+Apartamentos turísticos Noray|ap||||||17f|1nc|mo

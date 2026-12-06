@@ -1,0 +1,9 @@
+@es_montblanc|38.8|1.0|es|Montblanc
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Els Pins|h|1|21|Plaça l'Església s/n|43400||1ar|29v||3
+Hotel Viaurèlia|h|2|15|Carrer BATLLE DIONIS MESTRE SERRAT 3|43400||jv7|19t||3
+Cal Blasi|h|2|9|Carrer Alenyà 11-13|43400|||||3
+Els Àngels|h||9|Plaça Àngels 1|43400|||||3
+Fonda Cal Blasi|h|||Carrer d'Alenyà 11-13|43400||jvz|198|o
+Mas de Requí|mh|||Rojals|||jit|sr|o
+Fonda Riuot|ap|1|14|Carrer Pleta-Vilasalba i Riuot Alt 21|43400||||m|3

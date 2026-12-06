@@ -1,0 +1,7 @@
+@es_ametllademarl|40.7|0.6|es|Ametlla de Mar, l'
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ametlla Mar|h|4|240|Urbanització Roques Daurades-Cala Bon Capo s/n|43860||1cs|1hs||3
+L'Alguer|h|2|37|Carrer Mar 20|43860|||||3
+Hotel Bon Repos|h|3|35|Carrer de la Llibertat 49|43860|||||3
+Del Port|h|1|16|Carrer Major 11|43860|||||3
+Motel del Golf|ap|3|12|Urbanització Sant Jordi d'Alfama s/n|43860||||m|3

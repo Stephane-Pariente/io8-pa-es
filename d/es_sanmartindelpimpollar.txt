@@ -1,0 +1,7 @@
+@es_sanmartindelpimpollar|40.2|-5.2|es|San Martín del Pimpollar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Rasquilla|h||6||||1c6|1ej|o
+El Yantar De Gredos|h|3||Calle CAÑADILLA 1|05132|||||8
+Las Cuatro Calles|h|1||C/ Mayor, 49|05132|||||8
+Venta Rasquilla|h|1||Carretera CTRA. AVILA-ARENAS DE SAN PEDRO|05132|||||8
+Molino de Navarenas|ch|||Calle del Molino|05132||1ai|144|mo

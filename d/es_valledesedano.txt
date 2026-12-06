@@ -1,0 +1,22 @@
+@es_valledesedano|42.6|-4.0|es|Valle de Sedano
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Complejo Residencial Miguel Delibes|ah||34||||v8|1zi|o
+Apartamentos Rurales Complejo Residencial Miguel Delibes|h||||||v2|1zv|o
+Casa Rural "Talamo"|mh||||||1fd|23q|o
+Casa Rural El Abrigaño del Cañón|mh||||||1jx|25d|o
+Casa Rural El Abuelo|mh||||||1sy|1la|o
+Casa Rural El Puente|mh||||||1k0|259|o
+Casa Rural “Valle del Rudrón”|mh||||||1ck|1sp|o
+Casa rural La Casona de Escalada|mh||||||1mr|1pw|o
+Casa rural Sedano|mh||||||wa|1yu|o
+El Arco|h|3||Barrio de Arriba, 7|09146|||||8
+Hotel Rural El Arco|h|3|||||1jn|25n|o
+Hotel rural Agua Azul|h||||||11z|1ja|o
+La Casona De Escalada|h|3||Calle Real 3|09145|||||8
+La Puebla|h|3||Calle La Iglesia, 41|09145||1tm|1lb||8
+La Tahona Cántabra|pe|||Calle VALMOJADA 10|09145|||||8
+Lolo Y Vicent|h|2||Calle Real, 18|09145||1mu|1q2||8
+Palacio De La Fuente Bustamante|h|4||Calle DE LA FUENTE 5|09146||1f9|23b||8
+Casa Rural El Molino|ch||||||we|1xe|mo
+El Molino de la Cascada|ch||||||1t3|1lh|mo
+Marquina Rural|ch||||||1jf|2du|mo

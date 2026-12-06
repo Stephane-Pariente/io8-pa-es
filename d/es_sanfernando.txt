@@ -1,0 +1,15 @@
+@es_sanfernando|36.3|-6.4|es|San Fernando
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Bahia Sur|h|4|100|Cl Caño Herrera, S/n|11100|||||1
+Salymar|h|4|55|CALLE REAL Nº 32 Compl.Dom. PLAZA DE LA IGLESIA|11100||1a6|1kl||1
+Hospederia San Marcos|h|2|21|C/. San Marcos, Nº 124|11100|||||1
+Paris|h|2|19|Cl Pintor Jose Martinez Pepiño 5|11100||1c9|1l0||1
+Andaluza (la)|h|2|18|Cl Real, 226|11100||17j|1hd||1
+Muelle|h|1|15|CALLE FRESADORES Nº 2 Compl.Dom. POLIGONO INDUSTRIAL FADRICAS|11100|||||1
+Roma|h|2|14|Cl Real, 52|11100||19z|1ke||1
+Islasol|pe|2|13|Cl Jardinillo 22|11100||1ab|1lg||1
+Inmatur|ap||3|Calle Matrona Ana Mariscal 2|||184|1hy|mo
+Alojamientos logísticos de la armada de marinería y tropa “GALEAZA”|ap||||||1ee|1mj|mo
+Hôtel (nom non renseigné)|h||||||1bh|1gm|mo
+Residencial Dulce nombre de Maria|ch|||Onofre Ory|||1dl|1kq|mo
+Residencial Real Carenero|ch||||||1de|1l0|mo

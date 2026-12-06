@@ -1,0 +1,4 @@
+@es_tornos|40.8|-1.7|es|Tornos
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Las Grullas|h||16|Pza. España, 5|44230||18y|221||7
+Allucant|ah||||||1ic|1hu|o

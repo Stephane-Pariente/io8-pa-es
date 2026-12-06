@@ -1,0 +1,5 @@
+@es_salvatierradetormes|40.4|-5.7|es|Salvatierra de Tormes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Salvatierra|h||10|Calle Larga 6|37779||1ge|sk|o
+Albergue Villa de Salvatierra|ah||9||||1g8|s5|o
+Salvatierra|h|4||Calle LARGA 6|37779|||||8

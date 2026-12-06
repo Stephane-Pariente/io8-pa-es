@@ -1,0 +1,12 @@
+@es_avin|43.2|-5.1|es|Avín
+Casa rural el Campu|mh||7||||11k|158|o
+Hotel rural Alda|h|2|5||||11d|14u|o
+La Corrolada|mh||5||||11h|157|o
+La Espriella|mh||3||||11h|15n|o
+Casa Criseva|mh||2||||11n|15g|o
+Albergue Casa de la Montaña|ah||||33556||11l|14t|o
+Casa Flor|mh||||||11p|159|o
+La Casina - Picos de Europa|mh||||||11p|15a|o
+Apartamentos Aires De Avín|ap||||33556||11d|149|mo
+Apartamentos La Cueva|ap|||128 A|33556||11o|14u|mo
+El Pedrayu|ap||||||11m|13y|mo

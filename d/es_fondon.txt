@@ -1,0 +1,3 @@
+@es_fondon|0|0|es|Fondon
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Marmita De Ahlam|h|3|11|Paraje Del Encinar, S/n|04479|||||1

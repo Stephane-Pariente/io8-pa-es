@@ -1,0 +1,59 @@
+@es_chiclanadelafrontera|36.2|-6.3|es|Chiclana De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Riu Chiclana|h|4|842|Parcelas Th 17 Y Th 18. La Loma Del Puerco|11130||121|12t||1
+Valentin Sancti Petri|h|4|549|Urb.novo Sancti Petri|11130||17t|zw||1
+Iberostar Royal Andalus|h|4|451|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Iberostar Waves Royal Andalus|h|4|413|Avenida Amílcar Barca|11130||15g|112|o
+Barrosa Park|h|4|400|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Hipotels Barrosa Park|h|4|400|Avenida Amílcar Barca 8|11139||16z|109|o
+Barrosa Garden|h|4|372|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Amare Beach Hotel Sancti Petri|h|5|335|CALLE AMILCAR BARCA Nº S/N Compl.Dom. AMARE BEACH HOTEL SANCTI PETRI|11130|||||1
+Hipotels Barrosa Garden|h|4|335|Avenida Octavio Augusto 4|11139||16e|10y|o
+Royal Hideaway Sancti Petri|h|5|283|Urbanizacion Loma Sancti Petri Nº S/n|11130||11b|135||1
+Aldiana Club Andalusien|h|4|280|CALLE AMILCAR BARCA Compl.Dom. UR NOVO SANCTI PETRI|11130|||||1
+Iberostar Selection Andalucía Playa|h|5|274|CALLE AMILCAR BARCA Compl.Dom. UR NOVO SANCTI PETRI|11130||152|11c||1
+Playa La Barrosa|h|4|264|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Hotel Palacio De Sancti Petri|h|5|223|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Hipotels Playa la Barrosa|h|4|214|C. Amílcar Barca 8|11130||16n|108|o
+Vincci Costa Golf|h|4|195|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Hipotels Barrosa Palace|h|5|190|Avenida Octavio Augusto 4|11139||16a|10m|o
+Barrosa Palace|h|5|186|CALLE AMILCAR BARCA Nº S/N Compl.Dom. SANCTI PETRI-LA BARROSA|11130|||||1
+Hotel Crisol Chiclana|h|3|67|Plaza Andalucia Nº 1|11130||1ph|170||1
+Balneario De Chiclana|h|3|48|Carretera Fuente Amarga Nº S/n|11130|||||1
+Villa|h|2|42|Cl Virgen Del Carmen, 14|11130|||||1
+Cortijo Los Gallos|h|2|27|Carretera La Barrosa Nº 116|11130||1ij|za||1
+Marisma Sancti Petri|h|3|24|Ctra. De La Barrosa, Km. 3,5|11130|||||1
+Jardin (el)|h|2|17|Centro Comercial El Patio. La Barrosa|11130|||||1
+Campa Playa (la)|h|1|16|Calle Pescadores Nº S/n|11139|||||1
+Hospederia Santiago|h|2|16|Calle Capilla Nº 6|11139|||||1
+Aroma De Mar|h|3|15|Calle Boquerón Nº 3|11139|||||1
+Maria Antonia|h|2|14|Avda. De Los Pescadores, Nº 5|11130|||||1
+Noli|h|1|13|La Sardina Nº S/n|11139||1al|xq||1
+Casa 4 Boutique Hotel Sancti Petri|h|3|11|Calle La Morena Nº 4|11130|||||1
+Coral Playa|h|3|10|Carretera Barrosa Nº 179|11130||19i|yr||1
+Novomar|h|2|10|Carretera De La Barrosa Esquina Calle El Choco Nº 2|11139||18q|yz||1
+Azalea Playa|h|2|9|Carretera De La Barrosa Nº 143|11130||1ab|y9||1
+Casa Laja|h|1|8|Calle Laja Nº 1|11130|||||1
+Campanario (el)|h|1|7|Cl Rompeolas, S/n-la Barrosa 0|11130|||||1
+Amaré|h|||Avenida Amílcar Barca|11139||13y|11v|o
+Apartahotel Sancti Petri|h||||||18c|zv|o
+Apartamentos Al Sur|ah|||Carretera de la Barrosa|||1cg|w8|o
+Aparthotel Las Dunas|h|4|||||18a|zh|o
+Aparthotel Novo Sancti Petri|ap|3||Cr.labarrosa, Esq.c/almeja|11130|||||1
+Club Aldiana Andalusien|h||||||13m|123|o
+Cortijo Flamingos|h|||Camino Punta Maspalomas, 11130 Chiclana de la Frontera, Cádiz, Spanje 2|||20v|18r|o
+Hostal El Jardín|h||||||1ah|xv|o
+Hotel Boutique Aroma de Mar|h||||||18z|yq|o
+Hotel Escuela Fuentemar|h|||Carretera de Fuente Amarga|11130||1kd|16n|o
+Hotel Mariantonia|h|||Calle del Cangrejo|11139||1bd|xf|o
+La Campa|ah||||||1cr|yk|o
+Novo Resort The Residence Luyury Apartaments|h||||||11g|13g|o
+Nuestra señora del Rosario|mh||||||1rb|17j|o
+Palacio de Sancti Petri Gran Meliá|h|5||Avenida Amílcar Barca|11130||14p|11g|o
+Ilunion Sancti Petri|ap|4|268|CARRETERA LOMA DEL PUERCO Compl.Dom. TH-21|11139||12t|15h|mo
+Chalet (nom non renseigné)|ch|||Camino del Río Celemín|11138||1y4|1el|mo
+Dunas (las)|ap|4||Ur Novo Sancti Petri, Sn 0|11130||||m|1
+Hôtel (nom non renseigné)|h||||||152|119|mo
+Sol Sancti Petri|ap|4||Ur Novo Sancti Petri, Sn 0|11130||||m|1
+casa Costa Sancti Petri|ch||||||1ee|t8|mo
+mi casa|ch|||camino del Río celemín 3|11130||1y3|1em|mo

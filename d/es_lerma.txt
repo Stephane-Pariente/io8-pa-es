@@ -1,0 +1,20 @@
+@es_lerma|36.6|-4.1|es|Lerma
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Parador de Lerma|h|4|70|Plaza Mayor 1|09340||15vb|2ns|o
+Albergue Molino Solacuesta|ah||||||15vn|2nf|o
+Alisa|h|3||Carretera CTRA. MADRID-IRUN, KM.203|09340|||||8
+Angeles|h|1||Pza. De Los Mesones, 18|09340||15t|1ih||8
+Ceres|h|3||Calle Hospital 6|09340|||||8
+Docar|h|2||Paseo De Los Mesones, Nº 30|09340|||||8
+Docar Ii|h|2||Pº De Los Mesones, Nº 21|09340|||||8
+El Cedro|h|4||Calle José Zorrilla 8|09340|||||8
+El Zaguán|h|3||Calle Barquillo, 6|09340|||||8
+Hotel rural el Cedro|h||||||15ve|2mt|o
+La Casa del Abuelo Lucas|mh||||||14yu|34f|o
+La Fonda de Lerma|ah|3|||||15v9|2mw|o
+La Hacienda De Mi Señor|h|3||Calle BARCO 6|09340||15v5|2na||8
+La Posada De Eufrasio|h|2||Calle Vista Alegre 15|09340||15v6|2o8||8
+Palacio Ducal De Lerma|h|4||Plaza PLAZA MAYOR, 1|09340|||||8
+Villa De Lerma|h|2||Calle Cuesta, 7|09340|||||8
+El Desván del Brigante|ch||||||15va|2ne|mo
+Hôtel (nom non renseigné)|h||||||154j|2li|mo

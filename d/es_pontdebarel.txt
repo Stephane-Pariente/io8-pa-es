@@ -1,0 +1,4 @@
+@es_pontdebarel|0|0|es|Pont de Bar, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sant Vicenç|h|3|20|Carrer Els Banys de Sant Vicenç s/n|25722|||||3
+Hosteria de Toloriu 1848|h|3|12|Carrer Major 8|25723|||||3

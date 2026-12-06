@@ -1,0 +1,9 @@
+@es_alfajarin|37.2|-6.1|es|Alfajarin
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Rausan-alfajarin|h|2|42|Ctra. N-ii Km. 341|50172|||||7
+Casa Paco|h||22|Pza. De España, 1|50172|||||7
+Alfajarin|h||7|Avda. Europa, 74|50172||y2h|15mb||7
+Javier|h||6|Avda. Europa, 73-75|50172||1fu|vd||7
+Hostal Danae|h||||||xqc|15by|o
+Hostal Restaurante Casa Paco|h|||Plaza España 1|||y2d|15n3|o
+Rausan|h|||Carretera Nacional II km 341|50172||xzx|15q8|o

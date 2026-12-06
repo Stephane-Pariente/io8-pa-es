@@ -1,0 +1,3 @@
+@es_turrillas|0|0|es|Turrillas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirador De Turrillas|pe||5|Cl Jose Segura Nieto, 1|04211|||||1

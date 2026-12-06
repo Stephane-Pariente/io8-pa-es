@@ -1,0 +1,4 @@
+@es_orosalto|42.4|-0.5|es|Orós Alto
+Casa Rural Orós|mh||4||||1ll|1fg|o
+Alojamiento Turístico San Chus Pelopín|mh||||||1is|1ki|o
+Casa Jacinto|ch||||||1lf|1fo|mo

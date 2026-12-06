@@ -1,0 +1,4 @@
+@es_poio|42.3|-8.8|es|Poio
+Casa Poio|mh||||||117|13s|o
+Don Pepe|h|5||Avenida da Barca 24|36005||10z|144|o
+Duerming Paris Pontevedra Hotel|h|||Avenida Encoirados 1|36163||122|z0|o

@@ -1,0 +1,31 @@
+@es_zarautz|43.1|-2.3|es|Zarautz
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Alameda|h|2|40|Seitximeneta, 4|20800||1fj|103|o
+Karlos Arguiñano|h|4|12|Mendilauta 13|20800||1ga|122|o
+Zarautz Hostel|ah||4|Gipuzkoa kalea 59|20800||1fa|137|o
+Berazadi Berri|h|1||Talaimendi Auzoa, 723|20800|||||11
+Blai Blai Hostel|ah|1||Nafarroa etorbidea 37A|20800||1fo|11c|o
+Ekia|pe|||Elizaurre 3|20800|||||11
+Galerna Zarautz Hostel|ah|||Mitxelena kalea 35|20800||1ez|11g|o
+Gran Camping Zarautz|ah||||||1gt|16p|o
+Ipar|pe|||Ipar 14|20800|||||11
+Kein Hostel Zarautz|ah||||||1fw|zd|o
+Lagunak|ah||||||1f6|z4|o
+Lorien|pe|||Gaztainpe 1|20800|||||11
+Makala|ah||||||1f7|14e|o
+Musika Plaza|pe|||Nagusia 7|20800||1fp|y7||11
+Norte|h|1||Amezti, 1|20800|||||11
+Norte Hotela|h|||Amezti kalea 1|20800||1ft|ya|o
+Olatu|h|1||Ipar , 10|20800|||||11
+Sömn Hipsuites|pe|||Salbide Kalea, 1A|20800|||||11
+Txiki Polit|pe|||Orape, 8|20800|||||11
+Ur Bare|h|4||Elkano, 3|20800|||||11
+Youth Hostel Zarautz|ah||||||1ev|xj|o
+Zarauz|h|3||Nafarroa, 26|20800||1fl|10p||11
+Zarauz Playa|pe|||Mendilauta 20|20800|||||11
+Zerupe|h|2||Zigordia, 24|20800||1fe|z2||11
+3Krabi|ap||3||20800||1ft|yb|mo
+3Kabi|ap||||||1fs|ya|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1gm|16i|mo
+Grand Duke|ap||||||1fz|z1|mo
+Hôtel (nom non renseigné)|h||||||1f2|y4|mo

@@ -1,0 +1,12 @@
+@es_mojacarplaya|36.9|-2.0|es|Mojácar Playa
+Hotel Servigroup Marina Mar|h|4|389|Avenida del Mar 7|04638||1zd|1bc|o
+Hotel Servigroup Marina Playa|h|4|344||||1z6|1c7|o
+Parador de Mojácar|h|4|99|Paseo del Mediterráneo 339|04638||1sh|1av|o
+Apartamentos Turísticos Best Pueblo Indalo|h|||Paseo del Mediterráneo 233|04638||1oj|19c|o
+Casa Rural Mi Abuela María|h|||Calle Poniente 18|04638||1bb|11s|o
+Gran Vista Marina AT|h|||Puerto Martima|04638||1jq|15d|o
+Hotel Best Oasis Tropical|h|4||Avenida del Mar 1|04638||1ze|1c7|o
+Mojácar Playa Aquapark Hotel|h|||Puerto Martima|04638||1j6|15a|o
+Appartement touristique (nom non renseigné)|ap||||||1ro|1ah|mo
+Hôtel (nom non renseigné)|h||||||1rs|186|mo
+MDA Playa del Cantal|ap|||Calle El Cantal 5|04638||1ro|1ai|mo

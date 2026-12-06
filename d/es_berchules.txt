@@ -1,0 +1,9 @@
+@es_berchules|36.8|-3.4|es|Bérchules
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Turismo Rural & SPA El Cercado|h|3|14|A-4130|18451||1bh|1ml|o
+Hotel Berchules|h|2|11|Cl Carretera Granada 20|18451|||||1
+Mirador del Avellano|mh||6||||1dw|1vm|o
+El Paraje|h|||A-4130|18451||19q|1jh|o
+Hotel Rural Los Bérchules|h||||18451||1bg|1ln|o
+Pensión Tino|mh||||||153|1c3|o
+Pure Mountains|mh||||||1eq|1i9|o

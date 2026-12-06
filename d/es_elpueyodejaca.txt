@@ -1,0 +1,5 @@
+@es_elpueyodejaca|42.6|-0.4|es|El Pueyo de Jaca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Aparthotel Peña Telera Resort|ap|3|21|Calle La Llana|22662||xj|rv|o
+Casa Escolano|h|1|7|Plaza Mayor, 12|22662||x8|s1||7
+Albergue Quinta Vista Alegre|ah|||Calle Caldarés 15|22662||wr|rz|o

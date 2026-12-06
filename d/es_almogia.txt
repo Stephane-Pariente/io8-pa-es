@@ -1,0 +1,9 @@
+@es_almogia|36.7|-4.7|es|Almogia
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo Los Pilones|pe||16|FINCA LOS PRADOS Km 0|29150|||||1
+Puerto El Peral|h|4|11|Finca El Peral Monterroso,s/n|29150|||||1
+Hotel La Posada|h|1|6|Avenida Juan Carlos 1 Rey De España Nº Sn|29150|||||1
+Albergue de Peregrinos "La Noria"|ah|||Avenida Juan Carlos I Rey de España|||10a|182|o
+Hostal Posada de Almogía|h|||Avenida Juan Carlos I Rey de España|29150||10l|17y|o
+Chalet (nom non renseigné)|ch||4||||1aj|1ku|mo
+Albergue La Noria|x||2|Avenida Juan Carlos I Rey De España Nº Sn|29150||||m|1

@@ -1,0 +1,5 @@
+@es_pedrosoel|37.7|-5.9|es|Pedroso, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Entreolivos|h|2|9|Av La Estacion 15|41360||12c|11z||1
+Hostal Restaurante Finca Mirador|h|2|6|CARRETERA CAZALLA DE LA SIERRA A-432 Km 31 Compl.Dom. FINCA EL MIRADOR|41630|||||1
+Maison d'hôtes (nom non renseigné)|mh||||||1bu|t0|mo

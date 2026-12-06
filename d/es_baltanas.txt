@@ -1,0 +1,4 @@
+@es_baltanas|41.8|-4.4|es|Baltanás
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Del Cerrato|h|2||Calle REAL 4|34240|||||8
+Apartamentos Turísticos Escorraladas|ap||9|Plaza de las Escorraladas 14|34240||125|16z|mo

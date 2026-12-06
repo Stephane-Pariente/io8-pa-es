@@ -1,0 +1,8 @@
+@es_urdunaorduna|42.8|-3.2|es|Urduña/Orduña
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Amaia|pe|||San Francisco Auzoa 22|48460|||||11
+Balneario Orduña Plaza|h|4||Foru Plaza, 15|48640|||||11
+Hotel Balneario Aduana|h||||||1i3|1gp|o
+La Granja|ah||||||1if|1a9|o
+Lupardika|pe|||Donibane, 11|48460||1ia|1gm||11
+Apartamentos Ciudad de Orduña|ap|||Oruño kalea 2|48460||1i8|1gs|mo

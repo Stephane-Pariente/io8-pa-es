@@ -1,0 +1,8 @@
+@es_trefacio|42.0|-6.8|es|Trefacio
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural El Corzo|h||||||139|13u|o
+Casa Rural El Sendero del Agua|h|||Calle del Barrio Seco 8|||xw|152|o
+Casa Seis. Coliving y Coworking en el Rural|h||||||10d|1d5|o
+Casas rurales de Trefacio|h|||Calle de Don Manuel 29|||xy|15r|o
+El Molino del Botero|h||||||13a|17h|o
+El Rincón De Trefacio|h|3||Carretera San Ciprián 2|49359||wl|15a||8

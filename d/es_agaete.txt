@@ -1,0 +1,15 @@
+@es_agaete|27.9|-15.9|es|Agaete
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Occidental Roca Negra|h|4|140|Alfredo Kraus, 42|35480|||||2
+Roca Negra|h|4|87|Avenida Alfredo Kraus 42|35480||1ld|1he|o
+Puerto De Las Nieves|h|4|28|Alcalde Jose De Armas Medina, S/N|35480||1kb|1gn||2
+Finca Las Longueras Casa Roja|h||10|Finca Las Longueras, S/Nº|35480|||||2
+Apartamentos El Angosto|h||||||1ko|1i7|o
+Apartments Turman|h||||||1ku|1ie|o
+Casa Alamo Agaete|mh|||Calle Juan Valls y Roca 4|35480||1jn|1jd|o
+Hotel El Cabo|h||||||1k6|1go|o
+Can Fredy|ap||1|Carretera al Puerto de Las Nieves 5|35480||1jg|1i5|mo
+Redondo de Guayedra - EcoResort & Events|ch||||||1fi|1h8|mo
+Villa Abenchara|ch||||||1ek|1hm|mo
+Villa Altabaca|ch||||||1en|1hj|mo
+Villa Muladares|ch||||||1ep|1hk|mo

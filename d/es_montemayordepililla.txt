@@ -1,0 +1,5 @@
+@es_montemayordepililla|41.4|-4.6|es|Montemayor de Pililla
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Los Abuelos|h|||Calle Norte 15|47320||ue|13f|o
+Los Abuelos|h|2||Calle NORTE 15|47320|||||8
+Apartamento Rural Los Abuelos|ap||||||uh|13e|mo

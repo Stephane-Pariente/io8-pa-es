@@ -1,0 +1,4 @@
+@es_escatron|0|0|es|Escatron
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Club Nautico Escatron|h||16|Camino De La Barca, S/n|50790|||||7
+Mayor|pe||7|Plaza Mayor, 41|50790|||||7

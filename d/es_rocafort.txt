@@ -1,0 +1,4 @@
+@es_rocafort|39.4|-0.6|es|Rocafort
+Student Living|mh|||Carrer de Jaume Roig 8|46111||10p|1fx|o
+Altos de Santa Bárbara|ap||||||15m|1dx|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||y5|1e2|mo

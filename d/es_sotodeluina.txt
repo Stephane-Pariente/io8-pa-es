@@ -1,0 +1,7 @@
+@es_sotodeluina|43.4|-6.4|es|Soto de Luiña
+Hotel Rural Casa Vieja del Sastre|h|3|14|Camino de Santiago|33156||18b|1bd|o
+La Reguera|ah||4||||18i|1c4|o
+Albergue de Peregrinos|ah||||||19d|1au|o
+Apartments Rural Casona La Sierra|h||||||14v|1eu|o
+Hostal Paulino|mo|1|||||18d|1bc|o
+Hr|mo|3|||||18c|1bd|o

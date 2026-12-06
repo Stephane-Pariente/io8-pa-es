@@ -1,0 +1,14 @@
+@es_villalpando|41.6|-5.8|es|Villalpando
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Posada Los Condestables|h||10|Calle Real 24|49630||218|2zy|o
+Albergue de Peregrinos|ah|||Calle La Fuente 15|||219|2ym|o
+Albergue de peregrinos|ah||||||20q|2za|o
+Athlanta|h|2||Carretera N-VI MADRID-LA CORUÑA 12|49630||20e|2z5||8
+Casa Pintas|mh||||||14a|189|o
+Casa rural «El Rincón de San Cayetano»|h|||Calle Cercas de Santiago 27|49630||20x|2z7|o
+Cañada Real|h|2||Camino CAÑADA DEL TESORO|49630||1r6|38r||8
+Master|h|2||Carretera MADRID 58|49630||21t|2xj||8
+Auberge de jeunesse (nom non renseigné)|ah|||Calle La Fuente 15|||217|2ym|mo
+Casa del Trotamundos|ch||||||2b2|3f4|mo
+Hôtel (nom non renseigné)|h||||||20g|2yy|mo
+Hôtel (nom non renseigné)|h||||||21u|2xi|mo

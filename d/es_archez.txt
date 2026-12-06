@@ -1,0 +1,3 @@
+@es_archez|0|0|es|Archez
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada Meson Mudejar|pe||5|Alamos, 6|29753|||||1

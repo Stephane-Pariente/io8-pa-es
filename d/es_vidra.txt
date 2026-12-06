@@ -1,0 +1,5 @@
+@es_vidra|42.0|2.2|es|Vidrà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Serrasolsas|h||27|Carrer Creu de l'Arç 2|17515||yo|vi||3
+Espai Vidrà|h|1|13|Carrer de la Ferreria 2|17515||y3|ue||3
+Can Font de Ciuret|mh||||||142|11e|o

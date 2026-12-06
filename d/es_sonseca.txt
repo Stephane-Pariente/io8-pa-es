@@ -1,0 +1,8 @@
+@es_sonseca|39.5|-4.1|es|Sonseca
+Posada de la cal|h||12||||15z|1m8|o
+Albergue Parroquial Fray Gabriel de la Magdalena|ah|||Calle Arroyada 35|45100||1dd|zf|o
+Hotel Hípica Spa Villa Nazules|h|4|||||1v1|1io|o
+La Perdiz|ah||||45100||1dj|103|o
+Casa Rural K'Alfonso|ch||||||1op|274|mo
+Casa rural La Bodega|ch|||Calle Orgaz 14|45100||1cu|z7|mo
+La Rosaleda de Orgaz|ch||||||15n|1mm|mo

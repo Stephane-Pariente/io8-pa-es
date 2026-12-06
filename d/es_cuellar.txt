@@ -1,0 +1,18 @@
+@es_cuellar|41.2|-7.8|es|Cuellar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Apartahotel Santa Marina|h||10||||1jk|qwg|o
+El Rincón Castellano|h||8||||1js|qwj|o
+El Albergue de la Magdalena|ah||6|Calle de la Magdalena 6|40200||1k8|qw6|o
+Centro Rural el Bandolerito|ah||||||1l3|q6v|o
+Centro Turístico Rural El Bandolero|ah||||||1l1|q7j|o
+Ditirambo|h|1||C/ Santa Marina, 3|40200|||||8
+Golfciconiaciconia|h|2||C/ Pozones, Nº 11|40230|||||8
+Hospedería El Rincón|h|2||Plaza MAYOR 13|40200|||||8
+Hotel Florida|h|||Autovía de Pinares|40200||1ck|qzv|o
+San Francisco|h|2||Calle CAMILO JOSE CELA 2|40200|||||8
+Tirontillana|h|3||Calle EN MEDIO 30|40230|||||8
+Apartamentos Turísticos Puerto rico|ap||||||1kn|qvv|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||109|qyr|mo
+La Aurora del Henar|ch||||||1vu|qlm|mo
+La Morería|ap|||Calle Morería 19|||1ju|qw1|mo
+Santa Marina|ap|2||Calle SANTA MARINA 1|40200||ceh|1hg|m|8

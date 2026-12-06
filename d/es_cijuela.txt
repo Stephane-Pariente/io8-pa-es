@@ -1,0 +1,3 @@
+@es_cijuela|0|0|es|Cijuela
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Molino|h|2|21|Calle Cl Sevilla - (urb. El Tercio, S/n) Nº 37|18339|||||1

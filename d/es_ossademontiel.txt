@@ -1,0 +1,20 @@
+@es_ossademontiel|38.6|-3.2|es|Ossa de Montiel
+Hotel Spa Galatea|h||12|Calle Escudero Guadiana 2|02611||2qg|3ak|o
+Albergue Juvenil Alonso Quijano|ah|||Carretera Lagunas de Ruidera|02611||2r3|2m8|o
+Cabañas Cuevamontesinos|mh||||||2qb|3ak|o
+Cabañas rurales Quijote Sancho|mh||||||2qc|3am|o
+Cabañas rurales de Lagunas Ruidera|mh||||||2q9|3ah|o
+Casa Rural Hermano Galo|mh||||||12y|1hz|o
+Casa Rural La Buena Siesta|mh||||||2jp|2t1|o
+Casa rural Abuelo Raimundo|mh||||||2lu|2px|o
+Casa rural La Ínsula|h||||||2m6|2q4|o
+Casas Rurales Ramírez|mh|||Calle Belerma 2|02611||2q6|3b2|o
+Hostal Garijo|ah||||||2lc|2qb|o
+Hostal Rural La Cañada|ah||||||2sa|2nd|o
+Hotel Rural Albamanjon|h|3|||02611||2k8|2tj|o
+La Gavilla|h|||Calle Campo de Montiel 6|||12z|1hv|o
+Laguna Blanca|mh|||Camino de Villahermosa a la Ossa|||22w|344|o
+Apartamentos La Cañada|ap||||||2s9|2nh|mo
+Casas Rurales de Lagunas Ruidera|ch||||||2q9|3ah|mo
+Chalet (nom non renseigné)|ch|||Calle Corrientes 11|13333||178|1vg|mo
+Hôtel (nom non renseigné)|h||||||2m6|2q9|mo

@@ -1,0 +1,10 @@
+@es_amer|41.6|2.3|es|Amer
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Restaurant Sant Marçal|h||12|Carretera DOLOT C-63 48|17170||399|28z||3
+Sant Marçal|h||12|Carretera Olot C63 KM 47|17170||1kj|xf||3
+Giralt|h||7|Plaça Sant Miquel 5|17170|||||3
+El Buxaus|mh||5||||1mu|17p|o
+Hostal Santa Fe|h||||||1c9|19t|o
+Masia d’Amer|h||||||37u|2dj|o
+el Solei|mh||||||1nj|18f|o
+Barraketa|ch|||Pr-c 208|||1bt|18f|mo

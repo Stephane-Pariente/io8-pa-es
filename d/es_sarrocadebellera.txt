@@ -1,0 +1,3 @@
+@es_sarrocadebellera|0|0|es|Sarroca de Bellera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Taleia|h|1|8|Camí Únic s/n|25555|||||3

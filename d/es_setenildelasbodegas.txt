@@ -1,0 +1,14 @@
+@es_setenildelasbodegas|36.7|-5.3|es|Setenil De Las Bodegas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Almendral (el)|h|3|27|Carretera Setenil-puerto Del Monte Nº S/n|11692|||||1
+Villa De Setenil|h|2|11|C/. Callejon, Nº 10|11692||19m|wv||1
+Casa Hay que Vivir el Momento|mh|||Calle Cantarería Baja 6|11692||190|x2|o
+Casa Nazarí - Setenil de las Bodegas|mh|||Calle Camilo José Cela 26|11692||19g|yp|o
+Casa Rural "Cortijo El Guarda"|h||||||1te|18r|o
+Casa Rural "Molino Romano"|h||||||1k1|10f|o
+Casa del Mar a la Sierra|mh|||Calle Vílchez 32|11692||19d|wu|o
+Casita Zamudio|mh|||Calle Jabonería 27|11692||19g|xi|o
+Cortijo Rural "El Chaparral"|h||||||1c1|14c|o
+Hostal Rural "La Esperanza"|h||||||1jx|10h|o
+Las Errizas|h||||||1ij|128|o
+Los Tajos de Setenil|mh|||Calle Cuevas de la Sombra 28|11692||191|xq|o

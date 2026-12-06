@@ -1,0 +1,3 @@
+@es_calders|41.7|1.9|es|Calders
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Urbisol|h|4|13|Carretera N-141C Manresa-Vic KM 20|08275||sf|xi||3

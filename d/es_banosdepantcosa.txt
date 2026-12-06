@@ -1,0 +1,3 @@
+@es_banosdepantcosa|42.6|-0.4|es|Baños de Pantcosa
+Balneario de Panticosa|h||||||18r|1aj|o
+Gran Hotel|h|4||Calle Balneario|22650||18f|1a4|o

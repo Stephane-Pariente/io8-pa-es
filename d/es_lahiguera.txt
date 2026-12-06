@@ -1,0 +1,11 @@
+@es_lahiguera|40.8|-4.3|es|La Higuera
+Casa Rural El Choricero|h||||||1jp|1es|o
+Casa Rural El Rincón de La Higuera|h||||40191||1nh|1p8|o
+Casa Rural La Serrana|h||||||1nl|1pr|o
+Casa rural Dalt la Figuera|h|4||Calle Baja 34|40191||1ob|1pm|o
+El Balcón de la Mata|h||||||1r7|1g4|o
+El Cierzo de la Mata|h||||||1r0|1ge|o
+El Refugio de la Esquina|h||||||1r8|1gf|o
+Hotel Rural La Casona De Espirdo|h|3|||40191||1iy|1qs|o
+OYO Hostal la Posada|h|1|||40191||1io|1qt|o
+Pincherres|h||||||1r1|1gj|o

@@ -1,0 +1,6 @@
+@es_quintanapalla|42.3|-3.7|es|Quintanapalla
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Boomerang Cottage|pe|||Calle Principal, 55|09290||ty|1a6||8
+Casa Rural el Brocal|mh||||||wx|1nm|o
+Hotel rural Quintanapalla|h||||||u5|1a9|o
+Quintanapalla|h|1||Calle Mayor 28|09290|||||8

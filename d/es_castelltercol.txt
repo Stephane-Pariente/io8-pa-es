@@ -1,0 +1,6 @@
+@es_castelltercol|41.6|2.0|es|Castellterçol
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Violeta|h|4|6|Carretera Barcelona 2|08183|||||3
+Bungalows El Solei|mh||||||18r|14k|o
+el Munt|ch||9||08183||11k|ul|mo
+Castell de Sant Miquel|ch||||||14b|xf|mo

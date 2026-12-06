@@ -1,0 +1,10 @@
+@es_bordils|41.9|2.7|es|Bordils
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Racó del Cargol|h||11|Carretera Palamós 58|17462|||||3
+Can Tallada|h|2|8|Camí Pla s/n|17462||148|1n5||3
+Mas Carreras 1846|h|2|8|Barri Molí 10|17462|||||3
+Can Carreras 1846|h||||||12j|1j7|o
+Can Carreras del Mas|mh|||Carrer de la Creu 34|17462||14k|1na|o
+Can Dama|mh||||||146|1nh|o
+La Lolita|mh||||||xh|1tb|o
+Mas de la Roda|mh|||Carrer de la Creu 31|17462||14v|1nb|o

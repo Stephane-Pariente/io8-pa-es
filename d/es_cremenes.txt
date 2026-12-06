@@ -1,0 +1,10 @@
+@es_cremenes|42.8|-5.3|es|Crémenes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Reyes|h|||Plaza Víctor de Felipe 5|24980||sx|17l|o
+El Sabinar|h|3||Plaza REPUBLICA ARGENTINA 1|24980|||||8
+Hotel Rural El Sabinar|h||||||ss|17i|o
+Hotel Rural Huelde|h|||Calle Juan Guereño 71|24980||td|182|o
+Huelde|h|3||Calle JUAN GUEREÑO, 71|24980|||||8
+My Rooms Las Salas. León. Hotel Boutique|pe|||Carretera de Riaño 124 a|24990|||||8
+Vegalion|h|1||Calle CARRETERA, 3|24990|||||8
+Ventasierra|h|2||Carretera CISTIERNA RIAÑO|24970|||||8

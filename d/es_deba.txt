@@ -1,0 +1,20 @@
+@es_deba|43.1|-2.5|es|Deba
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Arriola Txiki|mh||||||1fc|14p|o
+Donibane Nekazalrurismoa|h||||||1gl|17w|o
+Eleizondo|mh||||||15u|1a6|o
+Endañeta-berri|mh|||Elorriaga auzoa 29|20829||1fy|1rt|o
+Erromesen aterpetxea|ah||||20820||1hr|146|o
+Goikola|mh|||Lastur Goia auzoa 17|20829||15g|1b7|o
+Hotel Kanala|h||||||1dc|1az|o
+Kanala Itziar|h|2||Itziar Auzoa, 2|20829|||||11
+Lasturko aterpetxe turistikoa|ah|||San Nikolas plaza 2|20829||15v|1ab|o
+Perlakua - Saka|h||||||1f7|14s|o
+Zelaieta Berri|mh|||Itsaspe auzoa 5B|20829||1ee|1cg|o
+Zubeltzu-torre baserria|h|2||Mardari auzoa 18|20829||1a8|1jg|o
+Zumardi|pe|||Mariñel, 12|20820|||||11
+Zumardi pentsioa|mh|||Marinel kalea 11|||1io|14r|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1hq|148|mo
+Chalet (nom non renseigné)|ch||||||yl|18j|mo
+Hiru Uhinak|ap|4|||20820||1is|14q|m|11
+Hôtel (nom non renseigné)|h||||||1fy|18r|mo

@@ -1,0 +1,7 @@
+@es_villaresdelareina|40.8|-5.8|es|Villares de la Reina
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Resotel|h|3|11|Paseo DE LAS DELICIAS 27-41|37184||1kx|15u|o
+Hotel Viccar|h||10|Carretera de Valladolid 1|37184||1ge|16o|o
+Corona De Castilla|h|1||Carretera De Zamora Km. 3|37184||1hx|114||8
+Hotel Helmantico|h|3||Carretera CTRA. N-630, KM. 1.SALAMANCA-ZAMORA|37184||1if|110||8
+Los Villares|h|2||C/ Rosales, 7|37184||1lg|168||8

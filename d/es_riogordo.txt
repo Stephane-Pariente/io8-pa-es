@@ -1,0 +1,7 @@
+@es_riogordo|36.7|-4.4|es|Riogordo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia El Retamar|h|2|11|Cr Partido Bujeo-finca Retamar 30|29180|||||1
+Casa Rural El Algarrobo|mh||5|Partido del Rio, Buzon n° 71|29180||1g8|zx|o
+La Era|h|1|5|San Jacinto 11|29180|||||1
+Casa Rural Paz y Más|h||4|Vereda Marcelo y Riogordo|29180||1tu|104|o
+Casa Granadina|mh||||||1bc|16a|o

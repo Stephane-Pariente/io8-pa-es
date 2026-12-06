@@ -1,0 +1,12 @@
+@es_todoque|28.5|-18.1|es|Todoque
+La Hacienda BuenVivir|ap||5|Camino La Majada 100|38760||tu|1jl|mo
+Amalava|ch||||||u1|1od|mo
+Casa Caro & Mira|ch||||||tt|1j4|mo
+Casa Pedrito|ch||||||t9|1nm|mo
+Casa Penthaus|ch||||||su|1kj|mo
+Casa mar-y-lido|ch||||||ti|1jg|mo
+Cerca Nueva|ap||||||tg|1pf|mo
+Mirador Azul|ch||||||ty|1of|mo
+Puro Atlantico|ch||||||tc|1jh|mo
+Villa Tamanca|ch||||||tj|1om|mo
+Villas Las Cercas|ch||||||ti|1pb|mo

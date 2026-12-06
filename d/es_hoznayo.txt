@@ -1,0 +1,4 @@
+@es_hoznayo|43.2|-3.9|es|Hoznayo
+Palacio de los Acevedo|h||15|Barrio La Plaza 2|39716||1gg|1jd|o
+Hotel Adelma|h||||||1gb|1mw|o
+Hotel Villa Pasiega|h|||Barrio Las Barreras|39716||1ga|1ma|o

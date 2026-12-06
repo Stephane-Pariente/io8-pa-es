@@ -1,0 +1,4 @@
+@es_sotillodelaadrada|0|0|es|Sotillo de la Adrada
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Chico|h|2||Carretera DE LA ADRADA, 74 (LOS GUIJUELOS Nº 1)|05420|||||8
+El Venero|h|1||Calle CARRETERA DE CASILLAS 107|05420|||||8

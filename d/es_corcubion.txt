@@ -1,0 +1,6 @@
+@es_corcubion|42.8|-9.3|es|Corcubión
+Hotel Insua|h||50|Playa de Quenxe|15130||17j|tr|o
+Hotel El Hórreo|h|3|42|Rúa Santa Isabel 1|15130||15c|tz|o
+Albergue Camiño de Fisterra|ah|||Rúa Cruceiro de Valdomar 11|15130||15o|u2|o
+Casa da Balea|mh|||44|||14y|tm|o
+O Abeiro|ap|||8|||143|ti|mo

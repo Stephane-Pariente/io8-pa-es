@@ -1,0 +1,8 @@
+@es_mendexa|43.2|-2.6|es|Mendexa
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Endai|pe|||Likoa Auzoa 52-A|48289|||||11
+Garazar|h|1||Zelaia Auzoa 29|48289||14h|wn||11
+Itsaso Aldegi|h|||Likoa auzoa 30|48289||18p|t8|o
+Metrokua|h|2||Playa de Karraspio|48289||196|t3||11
+Zelaigane|pe|||Zelaia Auzoa, 1|48289|||||11
+Villa Itsaso|ap|3||Likoa Auzoa, 30|48289||||m|11

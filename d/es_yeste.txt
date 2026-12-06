@@ -1,0 +1,11 @@
+@es_yeste|38.2|-2.6|es|Yeste
+Casa rural Molino Jaraíz|mh||4|carretera de Yeste a Tus km 14|02485||1b7|1b8|o
+Casa Rural Ger|mh||3|Camino con vehiculo a Casa Rural Ger 77|22820||wax|eq4|o
+Balneario de Tús|h||||||1bb|1er|o
+Casas Rurales Batán Río Tus|mh|||Carretera de Collado Tornero|02485||1bi|1cn|o
+Hostal Márquez|h|||Carretera de Hellín 50|02480||1b0|27o|o
+Hotel Yeste|h||||||1az|26d|o
+Lugares Comunes|ah||||||1dw|18o|o
+Posada Peñarrubia|h||||||1q0|383|o
+casa rural Molino Jaríz|h||||||1b4|1b8|o
+Apartamento Rural Castillo de Yeste|ap|||Calle San Bartolomé|02480||1am|266|mo

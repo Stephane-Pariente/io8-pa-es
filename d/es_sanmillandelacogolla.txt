@@ -1,0 +1,6 @@
+@es_sanmillandelacogolla|42.1|-3.0|es|San Millán de la Cogolla
+Fábrica de Harinas “La Gloria”|h|||Carretera de Estollo 3|26326||1rj|136|o
+Hostería San Millán|h||||||1qt|11i|o
+La Posada de San Millán|mh||||||1qh|119|o
+Valdevenados|h||||||18i|1t0|o
+Valvanera 30|ap||||||1ud|14o|mo

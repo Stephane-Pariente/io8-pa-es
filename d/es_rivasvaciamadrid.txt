@@ -1,0 +1,8 @@
+@es_rivasvaciamadrid|40.2|-3.7|es|Rivas-Vaciamadrid
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Be Casa Rivas|h|1||CALLE Beatriz Galindo 12|28521|||||9
+Express By Holiday Inn Madrid Rivas|h|3||AVDA de la Técnica 8|28522|||||9
+Holiday Inn Rivas|h||||||16f|164|o
+Sercotel Ab Rivas|h|3||Avda Francisco De Quevedo 2|28522||12p|1aj||9
+Velilla|h|2|||||19q|1nt|o
+hostel Madrid|ah||||||1a4|1m9|o

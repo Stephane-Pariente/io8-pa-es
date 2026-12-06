@@ -1,0 +1,4 @@
+@es_buera|42.0|-0.1|es|Buera
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Posada De Lalola|h|2|7|C/ La Fuente, 14|22146||12x|13d||7
+La Fuente|h||3|C/ La Fuente, Nº 15|22146|||||7

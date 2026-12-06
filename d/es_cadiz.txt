@@ -1,0 +1,92 @@
+@es_cadiz|36.4|-6.5|es|Cádiz
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cádiz Bahía|h|4|268|Glorieta Ana Orantes Nº 5|11010||ti|1pn||1
+Playa Victoria|h|4|188|Glorieta Ingeniero La Cierva, 4|11010||t8|1pr||1
+Cadiz Paseo Del Mar|h|4|143|Avenida Amilcar Barca Nº 47|11009||u0|1pa||1
+Parador De Turismo De Cádiz|h|4|124|Av Duque De Najera, 9|11002|||||1
+Monte Puertatierra|h|4|98|Av Andalucia, 34|11008|||||1
+Occidental Cadiz|h|4|96|Avenida De Andalucia, 89|11008|||||1
+Senator Cadiz Spa|h|4|91|Rubio Y Diaz, 1|11004||10v|1l9||1
+Francia Y Paris|h|3|54|Pl San Francisco 2|11004||11d|1kl||1
+Regio|h|3|50|Av Ana De Viya, 11|11009|||||1
+Petit Palace La Viña|h|3|49|Calle Flamenco 12|11005||109|1li|o
+Spa Cadiz Plaza|h|4|48|Glorieta Ingeniero La Cierva, Nº 3|11010||t6|1pw||1
+Regio Ii|h|3|45|Av Andalucia, 79|11008|||||1
+Aurea Casa Palacio Sagasta|h|4|38|Calle Sagasta Nº 1|11004||11d|1kh||1
+Soho Boutique Cadiz|h|3|37|Calle Flamenco Nº 12|11005|||||1
+Hospederia Las Cortes|h|3|36|San Francisco, 9|11004|||||1
+Casual Con Duende Cadiz|h|1|35|Calle Obispo Urquinaona Nº 15|11005||104|1kj||1
+Centro Sol|h|1|27|Cl Manzanares, 7|11005||10f|1l7||1
+Convento Cadiz|h|1|26|CALLE SANTO DOMINGO Nº 2 Plta/Piso BAJO|11006|||||1
+Sal Bypillow (la)|h|1|24|Calle Compañia Nº 5|11005||10a|1kj||1
+Soho Boutique Columela|h|3|23|Calle Columela Nº 4|11001||10k|1ke||1
+Bahia|h|2|21|Cl Plocia, 5|11005|||||1
+La Caleta Qe Hotels|h|3|21|Calle Pericon De Cadiz Nº 16|11002|||||1
+Argantonio|h|2|20|Calle Argantonio Nº 3|11004||115|1l3||1
+Casa De Las Cuatro Torres|h|2|20|Plaza Argüelles Nº 3|11004||11r|1l9||1
+BYPILLOW Casa Gades|h|2|19|CALLE Rosario Nº 7|11004|||||1
+San Francisco.es|h|1|19|Cl San Francisco, 12|11004|||||1
+Alquimia Hostel Cadiz|pe||18|Calle Santiago Terry Nº 9|11004|||||1
+Dormos Hotel|h|2|17|Calle Mirador Nº 3|11006|||||1
+Canalejas|h|1|16|Cristobal Colon, Nº 5|11005||10e|1lg||1
+Hospederia Marques|pe||16|Cl Marques De Cadiz, 1|11005|||||1
+BYPILLOW Tiento|h|3|15|Calle Cobos Nº 11|11002|||||1
+España|pe||15|Cl Marques De Cadiz 9|11005|||||1
+Boutique Hotel Olom|h|3|14|Plaza de la Catedral|||101|1kx|o
+Olom|h|3|14|Plaza De La Catedral Nº 9|11005|||||1
+Casa Nautilus|h|1|13|Calle Barrocal Nº 5|11002||108|1kt||1
+Fantoni|h|1|13|Cl Flamenco 5|11005||107|1lh||1
+Plaza De La Luz Cadiz|h|1|13|CALLE Corralon de los Carros Nº 59|11003|||||1
+Plaza De La Luz I|h|1|13|Calle Corralon De Los Carros Nº 61|11002|||||1
+Cuatro Naciones (las)|pe||12|Plocia, 3-1º Izqda.|11005|||||1
+apodaca rooms|pe||12|CALLE antonio lopez Nº 10|11004||11j|1ku||1
+Cadiz|pe||10|Cl Feduchy, 20-bis. 1º|11005|||||1
+Casa Canovas|h|4|10|Calle Canovas Del Castillo Nº 32|11004||scr|xnz||1
+Colon Don Miguel|h|1|9|Calle Marques De Cadiz Nº 6|11005|||||1
+Hospederia La Cantarera|pe||9|Cl Montañes 7|11001|||||1
+Imar|pe||5|Dr.herrera Quevedo, 3-bajo|11010|||||1
+Abner's place|mh||||||118|1kr|o
+Amazeinn Cádiz Backpackers|ah||||||11r|1kd|o
+Casa Piratas|ah|||Callejón de los Piratas 4D|||zu|1l4|o
+Cortes de Cádiz|h||||||115|1kw|o
+Cádiz Inn Backpackers|ah||||||zo|1mb|o
+Hospederia Imar|h||||||sx|1q5|o
+Hostal Avenida Cuenca|mh||||||sc8|xo4|o
+Hostal Posada Huécar|h|||Paseo del Huécar 3|16001||scv|xpl|o
+Hostal San Francisco|h|||Calle San Francisco 12|11004||115|1kx|o
+Hotel Alfonso VIII|h|3|||||sca|xoa|o
+Hotel Alquimia|h|||Calle Santiago Terry 9|11004||11s|1kr|o
+Hotel Boutique Convento de Cádiz|h|||Calle de Santo Domingo 2|11006||zq|1md|o
+Hotel Occidental Cádiz (Barceló)|h|||Avenida Andalucía 89|||vr|1ot|o
+Hotel Puertatierra|h||||||xh|1nm|o
+Hotel Torremangana|h|4|||||scv|xnb|o
+La Casa Morada|mh|||Calle General Morla 2|11003||11t|1j8|o
+Palacete de la Alameda|mh|||Calle Vea Murguía 23|11003||11u|1jr|o
+Palacio de Boadilla|h||||||sd4|xp8|o
+Parador de Cádiz|h|4||Avenida Duque de Nájera 9|11002||11d|1hx|o
+Patios de Panadero|h|||Calle San José 49|||110|1jm|o
+Pension Cuatro Naciones|mh||||||104|1lr|o
+Plaza de la Luz|h|||Calle Corralón de los Carros 62|11002||105|1im|o
+Regio 2|h|3|||||w2|1op|o
+Rosario UNO Aparthotel|h|||Calle Rosario 1|||11a|1kl|o
+South Hostels Cadiz|ah|||Calle José del Toro 13 D|11004||10t|1ko|o
+Planeta Cadiz Hostel|x||21|Calle Montañes Nº 16|11001||10k|1kn|m|1
+Summer Hostel Cadiz|x||13|Calle Hospital De Mujeres Nº 35|11001||||m|1
+South Hostel Cadiz|x||9|CALLE JOSE DEL TORO Nº 13 Calif.Nº DUPLICADO|11004||||m|1
+Casa Caracol|x||6|Calle Suarez De Salazar Nº 4|11006||||m|1
+De Cadiz Cadi Hostel|x||4|C/soledad, 4 Bajo|11003||||m|1
+Apartamento Playa Santa Maria del Mar|ap||3|Plaza de la Almudaina 2|11008||x8|1nh|mo
+Inmatur|ap||2|Patio de Santa Teresa 2|11010||tz|1qg|mo
+Rosa De Los Vientos|x||1|Calle Rosa Nº 6|11002||||m|1
+Alojamiento Turístico EntreHoces|ch||||||sco|xoy|mo
+Apartamentos El Navegante|ap||||||scq|xp1|mo
+Apartamentos Urania|ap|||Calle San Francisco 21 d|||10s|1l5|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Cruz Roja 5,  3 A|11009||us|1oy|mo
+Appartement touristique (nom non renseigné)|ap||||||sd0|xpd|mo
+El Ático de Botica|ap||||||zl|1m9|mo
+OH Cádiz|ap||||||zf|1mg|mo
+Tandem Ancha 34|ap|||Calle Ancha 34|11001||10z|1kf|mo
+Tandem Palacio Veedor de Galeras Suites|ap|||Calle Veedor 3|11003||11m|1jn|mo
+Tandem Puerto Chico|ap|||Calle San Juan 17|11005||zx|1kd|mo
+Tandem Pópulo|ap|||Calle Ruiz de Bustamante 1|11005||106|1la|mo
+Tandem Torres de Cádiz Suites|ap|||Calle Manuel Rancés 18|11004||11n|1l3|mo

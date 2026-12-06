@@ -1,0 +1,7 @@
+@es_cardes|43.2|-5.5|es|Cardes
+Casa Escuela de Torín|h||||||15t|1h4|o
+Hotel La Reboria|h||||||15d|17d|o
+Hotel Palacete Real|h||||||181|1hb|o
+Hotel Restaurante Benidorm|h|||Carretera nacional N-634|33583||18u|1is|o
+Casa El Trébano|ch|||El Trebano|33539||12c|16w|mo
+La Llongar|ap|||La Llongar|33539||12f|17p|mo

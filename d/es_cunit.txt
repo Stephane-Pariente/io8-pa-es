@@ -1,0 +1,6 @@
+@es_cunit|41.1|1.5|es|Cunit
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Adia Hotel Cunit Playa|h|3|42|Avinguda Mediterrani 6|43881|||||3
+La Diligència|h||12|Carrer Major 4|43881|||||3
+Sand Cunit|ap|4|32|Carrer Major, 34 34|43881||||m|3
+Masia de Cal Santó|ap||||||xa|110|mo

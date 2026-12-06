@@ -1,0 +1,4 @@
+@es_paradadelsil|42.2|-7.7|es|Parada del Sil
+Reitoral de Chandrexa|mh||||||1d9|16g|o
+Alcobas do Sil|ch||||||1d1|188|mo
+Cabañas Ribeira Sacra|ch||||32747||1dv|1ba|mo

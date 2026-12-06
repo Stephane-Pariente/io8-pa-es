@@ -1,0 +1,12 @@
+@es_salasdelosinfantes|41.8|-3.5|es|Salas de los Infantes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Benlloch|h|2||Cardenal Benlloch, 5|09600||1pn|1mr||8
+Casa Moreno|h|2||Cl/filomena Huerta, 3|09600|||||8
+Casa Rural Campoelvalle|mh||||||1ez|1m8|o
+Casa Rural La Chimenea Serrana|mh||||||1f3|1mf|o
+Casa Rural Árbol Fósil|mh||||||1ff|1mt|o
+Casa rural Zarragatanita|mh||||||1fm|1d8|o
+Casa rural la Morera de Agustina|mh||||||1ff|1d2|o
+Las Dehesas De Costana|h|3||Calle Burgos 36|09600||1q4|1lq||8
+Las Nubes|h|2||Calle CARDENAL BENLLOCH 15|09600||1pr|1mp||8
+Mayale|h|1||Avenida AVDA. INFANTES DE LARA, 19|09600||1pq|1n7||8

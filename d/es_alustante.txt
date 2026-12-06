@@ -1,0 +1,8 @@
+@es_alustante|40.4|-1.9|es|Alustante
+Apartamentos Herranz|h||||||1r6|16r|o
+Campamento El Endrino de Abajo|mh||||19320||1m7|1f3|o
+Casa Rural El Pilar|mh||||||1ng|1ve|o
+El Endrino del Medio|mh||||19320||1lc|1f5|o
+Hospedería Herranz|h||||||1qt|16p|o
+Hotel La Gerencia|h|||Plaza Tiro de Barra 2|19310||1fo|uk|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1fp|uk|mo

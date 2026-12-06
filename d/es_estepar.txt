@@ -1,0 +1,4 @@
+@es_estepar|0|0|es|Estépar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Peregrino|h|2||Ctra/valladolid, Km.30|09230|||||8
+Hotel Brazuka|h|2||Carretera VALLADOLID KM 20 SALIDA 21 21|09230|||||8

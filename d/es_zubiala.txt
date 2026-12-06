@@ -1,0 +1,6 @@
+@es_zubiala|36.9|-3.7|es|Zubia, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Zubia, La|h|2|12|Cl Murcia 22|18140|||||1
+El Balcon De Las Nieves|h|3|10|Alayos, Cumbres Verdes, 174|18140||1id|171||1
+Cortijo Balzaín|h|3|||||1jr|11n|o
+Silverfield Villa|h||||||1ii|yn|o

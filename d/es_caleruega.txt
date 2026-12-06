@@ -1,0 +1,7 @@
+@es_caleruega|41.7|-3.7|es|Caleruega
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Valdeande Mágico|ah||||||10n|1bo|o
+Casa rural Valdecid|mh||||||119|1bg|o
+Las Peñas|pe|||Avenida AVDA/PADRE CARRO, 23|09451|||||8
+Paseo Del Rio|h|1||Calle Valdeande 1|09451|||||8
+Prado De Las Merinas|h|3||Calle RÍO 35|09451||z5|1lz||8

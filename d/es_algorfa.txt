@@ -1,0 +1,4 @@
+@es_algorfa|0|0|es|Algorfa
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+La Finca Golf& Spa Resort|h|5|120|Carretera Algorfa-los Montesinos, Km. 3|03169|||||4
+Algorfa|h|2|8|Calle Pablo Picasso, 1|03169|||||4

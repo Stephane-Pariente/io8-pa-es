@@ -1,0 +1,4 @@
+@es_noudeberguedala|42.0|1.7|es|Nou de Berguedà, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Marginet|h||14|Cases Can Marginet s/n|08699|||||3
+Camprubí|h||6|Carrer Malanyeu s/n|08699||1a9|1fj||3

@@ -1,0 +1,22 @@
+@es_medinaceli|36.6|-4.2|es|Medinaceli
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Medina Salim|h|3|10|Calle Barranco|42240||z9l|dmq|o
+Albergue municipal|ah||||||zf6|d1l|o
+Ana De Las Tejas Azules|h|3||Calle LAS ERAS 2|42248||zq1|dil||8
+Bavieca|h|2||Calle CAMPO DE SAN NICOLAS, 6|42240|||||8
+Casa Palaciega El Cuartel|h|||Calle San Román 2|42240||zaf|dmc|o
+Casa Rural Cuevas de Longarza|ah||||||y5a|e3x|o
+Casa Rural Julian|ah||||||z04|dfn|o
+Catalán|h||||||z85|dpv|o
+Esteras|h|2||Ctra. N-ii, 141|42230|||||8
+Hostal Restaurante Torremar|ah||||||zeu|dvk|o
+Hvm Medinasalim|h|3||Calle BARRANCO, 15|42240|||||8
+La Antigua Fonda|h|||Plaza de la Estación 4|42240||z84|dpx|o
+La Ceramica|h|3||Plaza DEL CARMEN 6|42240||za2|dmg||8
+Lascasas&arte|h|4||Plaza OBISPO MINGUELA 2|42240|||||8
+Nico Hotel|h|3||Ctra. N-ii, Km. 151|42240||z91|dq2||8
+Nicolas|h|1||Ctra. N-ii, Km. 151|42240|||||8
+Posada Las Retajas|h||||||z9o|dm5|o
+Rafa|h|1||Avenida De Madrid, 30-32|42240|||||8
+Torremar|h|2||Carretera N-II, KM. 154|42248||130|ts||8
+Hôtel (nom non renseigné)|h|2|||||y9a|dhy|mo

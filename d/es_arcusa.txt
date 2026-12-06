@@ -1,0 +1,5 @@
+@es_arcusa|42.2|-0.1|es|Arcusa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Tierra Buxo|h|3|5|C/. San Esteban , Nº 14|22149||xg|1d8||7
+Albergue el Condor|ah||||||ts|13f|o
+El Rincón del Nogal|ch|||Calle San Pedro 2|22149||xt|1cz|mo

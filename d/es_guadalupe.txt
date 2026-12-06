@@ -1,0 +1,14 @@
+@es_guadalupe|39.3|-5.6|es|Guadalupe
+Alba Taruta|h||||||16n|23c|o
+Alfonso XII|h||||||16b|23e|o
+Bar Pension Restaurante El Montero|mh||||||15y|2y4|o
+Bar-Cafeteria Albergue de Navezuelas|ah||||||1li|196|o
+El Escudo de Calatrava|mh||||||2ci|3iz|o
+Hospedería Monasterio Guadalupe|h|2||Plaza de Su Majestad Juan Carlos I|10140||16l|23l|o
+Hostal Cerezo II|h||||||166|23m|o
+Hostal restaurante Lujuan|h|||Calle de Gregorio López 19|10140||160|23x|o
+Mesón Isabel|h||||||167|23s|o
+Parador de Turismo de Guadalupe|h|4||Calle Marqués de Romana 12|10140||16a|241|o
+Posada del Rincón|h|3||Plaza Santa María de Guadalupe 11|10140||168|23t|o
+Solaire|h||||||2i5|1fl|o
+Casa rural 'El Hogar de Ardwina'|ap||||||15j|2xx|mo

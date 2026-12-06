@@ -1,0 +1,34 @@
+@es_lepe|28.0|-17.3|es|Lepe
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Puertoantilla Gran Hotel|h|4|401|Avenida De Islantilla, S/n|21440|||||1
+Ohtels Islantilla|h|4|346|Avenida De Riofrio, S/n|21449||1z1p|25oy||1
+Doubletree By Hilton Islantilla Beach Golf Resort|h|4|204|Paseo Barranco Del Moro, S/n Nº -|21440|||||1
+Marlin Antilla|h|2|73|C/cefiro, .esquina C/ Delfin, S/n Nº -|21440|||||1
+La Barca|h|2|41|Ctrª.n. 435 - Km. 113, Valle De La Barca|21440|||||1
+Valsequillo|h|3|38|Finca Valsequillo, S/n|21440|||||1
+Alojamiento Cultural El Alamo|pe||21|Avdª. De Castilla, Nº 56|21440|||||1
+La Noria|h|2|20|Avdª. Diputacion, Nº 8|21440|||||1
+Portugal|h|2|18|Ctrª.n. 431 Huelva-ayamonte, Km. 120|21440|||||1
+Hostal Ciudad De Lepe|h|1|16|Calle Rio Segre Nº 49|21440|||||1
+El Patio|pe||15|C/rio Odiel, Nº 4|21440|||||1
+La Parada|pe||14|Avda De La Antilla, 21|21440|||||1
+Azul|h|2|11|Avda De La Antilla, 29|21440|||||1
+Hostal Puerto Lepe|h|1|10|Calle Guzman Y Zuñiga Nº 39|21440|||||1
+Antilla Riad|pe||9|Avenida De La Antilla Nº 25|21440|||||1
+Playa|pe||8|Avda De La Antilla, 23|21440|||||1
+Hostal El Patio Ii|h|1|7|Calle Río Odiel Nº 1|21440||2wh|4da||1
+Sol Y Mar|pe||7|Avda De La Antilla, 27|21440|||||1
+Casa Lita|mh||||||1d1|v3|o
+Casa Rural La Leona|h||||||1ct|wp|o
+Casa Rural Ondina|h||||||1cr|wu|o
+Finca Santa Catalina|h||||||1d1|w1|o
+Los Veroles|h||||||1d7|wa|o
+Puerto Antilla Grand Hotel|h||||||1z1e|25p2|o
+Villas Rurales Santa Catalina|h||||||1dg|wc|o
+Waingunga|x||23|Finca Dehesa Del Piorno, S/n|21440||||m|1
+Ama Islantilla Resort|ap|4||Paseo De Las Cumbres, S/n|21440||||m|1
+Casa Vista Teide|ap||||||1cj|ui|mo
+Eden Gomera Suites Los Telares|ap|||C. Lepe 25|38830||1fw|vg|mo
+Jardin La Punta|ch||||||1dw|vp|mo
+Lan Suites|ap|2||CALLE CORALES Nº 65 Compl.Dom. MODIFICADO ACCESO AL PUBLICO (ANTIGUAMENTE AVDA CASTILLA Nº 106)|21449||||m|1
+Villa Delfines|ch||||38830||1fx|vm|mo

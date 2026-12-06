@@ -1,0 +1,7 @@
+@es_arraiamaeztu|42.6|-2.7|es|Arraia-Maeztu
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Casa Rural Izki|mh||||||12h|1xt|o
+Hotel Rural los Roturos|h||||||12g|1ya|o
+Los Roturos|h|1||Herreria 10|01120|||||11
+Virgala|pe|||Carretera Vitoria-Estella 0-A|01129||165|1qv||11
+Casa Rural Kañiko|ch||||||199|vg|mo

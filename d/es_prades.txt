@@ -1,0 +1,6 @@
+@es_prades|41.2|0.8|es|Prades
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Espasa|h|1|18|Carrer de Sant Roc 1|43364|||||3
+La Botiga|h||9|Plaça Major 14|43364||uf|1g4||3
+Hotel Espasa|h|||Carrer de Sant Roc 1|43364||ue|1gg|o
+El Xalet De Prades Sl|ap|3|41|Carrer RIU BRUGENT 16|43364||||m|3

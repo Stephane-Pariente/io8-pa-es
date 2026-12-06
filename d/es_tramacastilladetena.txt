@@ -1,0 +1,20 @@
+@es_tramacastilladetena|42.5|-1.1|es|Tramacastilla De Tena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mariana|h|1|22|C/. La Iglesia, 9|22663||30d|18y||7
+El Privilegio De Tena|h|4|20|Zacalera, 1|22663||1nj|61p||7
+La Posada Del Pirineo|pe||5|Plaza Mayor, S/n|22663|||||7
+Albergue Bosque del Betato|ah||4|Calle Costareta 3|22665||1ij|5yz|o
+Albergue Txamantxoia|ah||||||3b7|1wj|o
+Allurkos|mh||||||31c|17v|o
+Asolaze aterpetxea|ah||||||33k|1o1|o
+Casa Choromillo|mh||||||30q|18f|o
+Casa Marcelo|mh||||||31d|183|o
+Casa Parda Hr|h|||C/ Chamediana, Nº 7|22663|||||7
+El mirador de mi abuela|mh||||||30x|17s|o
+Hotel Mariana Restaurante|h|1||Calle de la Iglesia|22663||1ng|61z|o
+Kabila Enea I|mh||||||316|18f|o
+Pedroixko Etxea|mh||||||30r|18g|o
+Residencia Juvenil "Agustín Gericó"|ah|||Carretera a Tramacastilla|22663||1n4|62j|o
+Apartamentos Lavedán|ap|||Calle Navero 19|22663||1nt|61m|mo
+Borda La Salle Bilbao|ch|||Carretera Burgui - Isaba - Francia|||33z|1ne|mo
+Maison d'hôtes (nom non renseigné)|mh||||||30d|18y|mo

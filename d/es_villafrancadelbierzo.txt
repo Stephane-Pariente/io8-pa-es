@@ -1,0 +1,25 @@
+@es_villafrancadelbierzo|42.5|-7.8|es|Villafranca del Bierzo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue El Castillo|ah||22|Calle del Castillo 8|24500||t1|7mp|o
+Albergue La Yedra|ah||18|Calle Yedra 9|24500||tm|7mx|o
+Hotel Posada Plaza Mayor|h||15|Plaza Mayor 4|24500||th|7n5|o
+El Cruce|ah|1|13|Calle SAN SALVADOR, 37|24500||ty|7la|o
+Casa Mendez|h|2|12|Calle ESPIRITU SANTO, 1|24500||uj|7lz|o
+Albergue Leo|ah||7|Calle Ribadeo 10|24500||u5|7mq|o
+La Puerta Del Perdon|h|1|7|Plaza PLAZA PRIM, 4|24500||t0|7n8|o
+Refugio Ave Fénix (Jato)|ah||5|Calle Santiago 10|24500||sv|7ni|o
+Hostal Vinoteca Ultreia|mh||4|Calle Puentecillo 8|24500||td|7n0|o
+Albergue Hospedería San Nicolás el Real|ah|||Calle San Nicolás 4|24520||tv|7nf|o
+Albergue Municipal Villafranca del Bierzo|ah|||Calle del Campo de la Gallina|24500||t2|7nz|o
+Albergue de la Piedra|ah|||Calle Espíritu Santo 14|24500||up|7lz|o
+Bed & Breakfast Venecia|pe|||Calle 22 PEÑA PICON, 2 2|24500|||||8
+Burbia|h|2||Fuente Cubero, nº 13|24500|||||8
+Casa Rural Carrín|mh|||Calle Rinconada Salinas 6|24500||td|7mr|o
+El Casino|h|1||Plaza MAYOR 15|24500|||||8
+Finca Esencial|h|4||Calle SANTIAGO 77|24500|||||8
+Las Doñas del Portazgo|h||||||u7|7mr|o
+Parador Villafranca Del Bierzo|h|4||Avenida AVDA. CALVO SOTELO, 28|24500||st|7lz||8
+San Francisco|h|1||Plaza MAYOR 6|24500|||||8
+San Nicolas El Real|h|2||Travesía San Nicolas, 3|24500|||||8
+Tres Campanas|h|2||Avenida AV PARADASECA, 27|24500|||||8
+Ultreia|h|1||Calle PUENTECILLO 8|24500||2dj|1ew||8

@@ -1,0 +1,11 @@
+@es_castellplatjadaro|41.7|2.9|es|Castell Platja d'Aro
+Monterrey|h||||||u3|19r|o
+Barbaramar|ap||||17250||v6|19k|mo
+Carolinamar|ap|||Avinguda de Madrid 21|17250||v3|19d|mo
+GoettenMar|ap|||Avinguda de Madrid 21|17250||v3|19d|mo
+Piamar 1-4|ap|||Avinguda de la Reina Fabiola|17250||uy|19m|mo
+Piamar 12|ap|||Avinguda de la Reina Fabiola|17250||ux|19o|mo
+Piamar 5 - 11|ap|||Avinguda de la Reina Fabiola|17250||uy|19o|mo
+Pirineu Turístic — Loft Platja d'Aro|ap||||17250||tt|19v|mo
+Susanamar|ap|||Avinguda de la Reina Fabiola|17250||v2|19n|mo
+Tinamar|ap|||Avinguda de Madrid|17250||v6|19d|mo

@@ -1,0 +1,8 @@
+@es_hinojosadelduque|38.3|-5.4|es|Hinojosa Del Duque
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural "piedra Y Luz"|h|3|12|AVENIDA del Parque Nº 55|14270||1hh|1zh||1
+El Cazador|h|1|11|Marques De Santillana, Nº 112|14270||1i5|218||1
+Ruda|pe||3|Padre Manjon, Nº 2|14270|||||1
+Albergue de Peregrinos Municipal|ah||||||1jl|1y1|o
+Lantigua Casa Rural|h|||Calle Virgen de la Antigua 14|14270||1jm|1xl|o
+Casa Rural La Loma|ch||||||37m|18t|mo

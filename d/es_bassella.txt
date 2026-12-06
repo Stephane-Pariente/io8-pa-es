@@ -1,0 +1,3 @@
+@es_bassella|0|0|es|Bassella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Ton|h||3|Carrer Major 20|25289|||||3

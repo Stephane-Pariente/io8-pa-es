@@ -1,0 +1,4 @@
+@es_llinares|43.1|-6.2|es|Llinares
+Casa de la Veiga Hotel Rural|h||||||1nm|1ei|o
+Cielo Astur|h||||||1dy|1cr|o
+Hotel Restaurante La Navaliega|h||||||1n0|1mv|o

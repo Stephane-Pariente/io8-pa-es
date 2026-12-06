@@ -1,0 +1,9 @@
+@es_duruelodelasierra|41.8|-3.1|es|Duruelo de la Sierra
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Hospedería de Castroviejo|mh|2|10|Calle la Peña 12|||16z|1am|o
+ECO Urbión|h||4||||1ai|1cd|o
+Casa Rómulo|h|2||Berrocal, S/n|42158||17i|1as||8
+Duruelo Mountain Suites|h|4||Calle LAVADERO 23|42158|||||8
+Ecourbion|h|2||Paraje LAS HUERTAS, 612|42158|||||8
+La Hosteria De Castroviejo|h|2||Calle LA PEÑA 12|42158|||||8
+Torreblanca|h|2||Calle NICOLAS ASENJO 79|42158||16l|1ba||8

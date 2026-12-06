@@ -1,0 +1,8 @@
+@es_elrisco|27.8|-16.0|es|El Risco
+Hotel Los Cascajos|h|1|20||||1fs|1oi|o
+Albergue La Hoyilla|ah||||||1h2|1ju|o
+Bed&Breakfast Charco Azul|mh|||Agaete 1|||1wh|23m|o
+Casita mil estrellas|mh||||||17j|1f3|o
+La Aldea suite|h||||35470||1ev|1or|o
+Que Encanto la Italiana|mh||||||1ej|1pe|o
+Casa Plaza|ap||||||1fh|1oo|mo

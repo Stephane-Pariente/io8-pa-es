@@ -1,0 +1,11 @@
+@es_luzaidevalcarlos|42.9|-1.6|es|Luzaide/Valcarlos
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue de Peregrinos de Valcarlos|ah||2||31660||1hb|2at|o
+Luzaideko aterpea|ah||2|Calle Elizaldea 52|31660||1hm|2aw|o
+Apartamentos De Montaña Mendiola - Casa Ferran|ah|||Elizaldea kalea 113|31660||1i9|2bq|o
+Camino de Santiago|h|||Elizaldea 10|31660||1h8|2am||10
+Casa Etxezuria|pe|2||Elizaldea 60|31660||24a|wp||10
+Etxeale|pe|2||Elizaldea 8|31660|||||10
+Bidandaenea|ch||||||1hs|2b7|mo
+Etxezuria landetxea|ch||||||1hs|2bd|mo
+Gîte Lodge en Pays Basque|ch||||||1oa|2ic|mo

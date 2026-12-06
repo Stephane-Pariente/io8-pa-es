@@ -1,0 +1,10 @@
+@es_santamariadelcami|39.5|2.6|es|Santa Maria del Camí
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Read´s|h||21|Carretera VELLA SANTA MARIA - ALARO, KM 2´5, S/N. 07320 SANTA MARIA DEL CAMÍ, Mallorca|07320||1an|1dt||5
+Cas Metge Mates|mh||8|Camí de Coanegra|07320||17l|1c5|o
+Ca'n Cunso|h||||||1a8|1ns|o
+Finca Es Cabàs|h||||07320||1cl|15u|o
+Asís|ap||||||13i|16u|mo
+Can Lluc|ch||||||1ch|1g7|mo
+Hôtel (nom non renseigné)|h||||||13e|189|mo
+Pura vida|ch||||||10g|1nd|mo

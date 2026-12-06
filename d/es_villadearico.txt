@@ -1,0 +1,4 @@
+@es_villadearico|28.0|-16.7|es|Villa de Arico
+Tenerife Climbing House|ah||5|Calle La Asomadita 8|38580||1a7|1jg|o
+BaseCamp Ortiz|ah|||Lugar Ortiz 1|38580||1fe|1eg|o
+Chalet (nom non renseigné)|ch||||||1gs|1r3|mo

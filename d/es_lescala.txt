@@ -1,0 +1,7 @@
+@es_lescala|42.0|3.0|es|L'Escala
+Hotel Can Català|h||40|Plaça de les Escoles|17130||y4|10p|o
+Taverna de la Sal Boutique Hotel|h||6|Carrer de Santa Màxima 7|17130||yz|112|o
+Holiday home rental|ah||||||wr|10g|o
+Pensió Vista Alegre|mh||||||z2|10t|o
+Appartement touristique (nom non renseigné)|ap||||||um|zl|mo
+L'Escala Resort|ch|||Carrer dels Masos 4-62|17130||up|zb|mo

@@ -1,0 +1,4 @@
+@es_daimiel|38.9|-3.9|es|Daimiel
+El Cortijo de Daimiel|h||||||1a2|1cp|o
+Hostal Las brujas|ah|||Paseo del Bruja|13250||1d1|2ck|o
+Hotel Rural Los Pinos|h|2||Carretera de Daimiel a las Tablas, km. 7,5|13250||1o6|1oo|o

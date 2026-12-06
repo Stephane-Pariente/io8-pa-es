@@ -1,0 +1,10 @@
+@es_ferreries|39.8|3.8|es|Ferreries
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Meliá Cala Galdana|h|4|341|Av. De Sa Punta, S/n|||127|18w||6
+Loar Ferreries|h|3|54|Av. Verge Del Toro, 2|||1ex|1mr||6
+Anhel|h||5|C. Fred, 19||||||6
+Albergue juvenil|ah||||||1e5|1c5|o
+Hotel Sant Patrici Ferreries|h|3||Camí de Sant Patrici o Son Vives|07750||1i9|1pa|o
+Appartement touristique (nom non renseigné)|ap||||||1id|1p4|mo
+Hôtel (nom non renseigné)|h||||||197|1fq|mo
+Hôtel (nom non renseigné)|h||||||17n|1ht|mo

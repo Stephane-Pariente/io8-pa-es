@@ -1,0 +1,6 @@
+@es_villarrobledo|39.1|-2.8|es|Villarrobledo
+Hotel Juan Carlos I|h||46|Plaza Ramón y Cajal 22|02600||19l|1i9|o
+Castillo|h|3|28||||18q|1jh|o
+Hotel Restaurante Milán|h||||||2ck|2vh|o
+Valero|mh||||||25x|1pr|o
+Alamancha casas rurales|ap|||Calle Princesa Zaida 16|||1t5|3aq|mo

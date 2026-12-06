@@ -1,0 +1,14 @@
+@es_morella|40.4|-0.3|es|Morella
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Rey Don Jaime|h|3|44|Calle Juan Giner, 6|12300||1pa|1js||4
+El Cid|h|2|22|Calle Puerta San Mateo, 3|12300|||||4
+Cardenal Ram|h|3|16|Calle Cuesta Suñer, 1|12300||1ok|1j5||4
+La Muralla|h|1|14|Calle Muralla, 12|12300|||||4
+Del Pastor|h|3|12|Calle San Julian, 12|12300||1on|1jo||4
+La Fonda Moreno|h|2|9|Calle San Nicolas, 12|12300|||||4
+Alberg Juvenil Francesc de Vinatea|ah||||||1ow|1ae|o
+Apartamentos Rojo y Naranja|mh|||Calle San Nicolás 11|12300||1ok|1ji|o
+Casa Rural Torre Gargallo|h||||||1el|1ld|o
+Casa la Mestra|ch||||||20s|25w|mo
+Escola d'Herbeset|ch||||||20t|25v|mo
+La Fonda de Xiva|ap||||||1zz|1cf|mo

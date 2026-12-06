@@ -1,0 +1,4 @@
+@es_espeja|0|0|es|Espeja
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Complejo Campo De Argañan|h|1||Cruce De Espeja, S/n|37497|||||8
+Los Chopos|h|1||Carretera BURGOS-PORTUGAL, KM. 341|37497|||||8

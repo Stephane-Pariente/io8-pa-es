@@ -1,0 +1,3 @@
+@es_pereirodeaguilar|42.2|-7.9|es|Pereiro de Aguilar
+Casa Vieira|h|||Lugar O Tombo 2|32791||15t|180|o
+Rectoral de Armariz|h||||||1cb|1d3|o

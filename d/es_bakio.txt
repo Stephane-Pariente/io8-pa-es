@@ -1,0 +1,10 @@
+@es_bakio|42.8|-3.0|es|Bakio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Soloa (Casa Rural)|h||5|Basigoko bide nagusia 1|48130||4rb|1g3|o
+Albergue Otxarkoaga Aterpetxea|ah||||||4vj|1m0|o
+Arimune|h|1||Bentako Plaza, 1|48130||4uw|1hy||11
+Casa Rural Gaubeka Landetxea|mh||||||4tg|1e4|o
+Gaztelu Begi|pe|||Gibelorratzagako San Pelaio Auzoa 78|48130|||||11
+Haizea|h|1||Basigoko Bide Nagusia, 134|48130||1dl|clu||11
+Hotel Restaurante Joshe Mari|h||||||4tc|1ft|o
+Torrea|h|||Ibarratorre kalea|48130||4sz|1fz|o

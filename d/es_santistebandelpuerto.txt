@@ -1,0 +1,10 @@
+@es_santistebandelpuerto|38.1|-3.4|es|Santisteban Del Puerto
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+San Cristobal|h|2|18|Avda Andalucia, S/n|23250|||||1
+Albergue Vaquerizo|pe||16|Finca La Carniceri, S/nº|23250|||||1
+Olivo, El|pe||10|Av Andalucia, S/n|23250|||||1
+Rey Sancho Iv|h|2|9|Avda. Andalucia, 10|23250||15z|1ja||1
+Los Alamos|pe||7|Ctra. Autonomica 312, Km. 51|23250|||||1
+Hostal Peinado|h||||||1rs|244|o
+Pensión Silvino|mh||||||20v|2k4|o
+Hôtel (nom non renseigné)|h||||||16h|1kb|mo

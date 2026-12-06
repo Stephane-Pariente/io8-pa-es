@@ -1,0 +1,5 @@
+@es_laespina|43.2|-6.5|es|La Espina
+Albergue Casa Aladino|ah||2||||1if|1a5|o
+Albergue El Cruce|ah||1|Calle El Cruce 5|33891||1i1|19f|o
+Albergue el Texu|ah|||Plaza de la Iglesia 6|33891||1ij|1a2|o
+Albergue el minero|ah||||||1gs|176|o

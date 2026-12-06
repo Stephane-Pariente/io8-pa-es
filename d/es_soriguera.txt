@@ -1,0 +1,7 @@
+@es_soriguera|42.1|0.9|es|Soriguera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Farré|h||18|Carretera Sort s/n|25593|||||3
+Hostal Restaurant Can Mariano|h||14|Carrer N-260 Baro s/n|25593|||||3
+Farré|h||13|Carrer Únic s/n|25593|||||3
+Hostal Alt Pirineu|h||6|Carrer Únic 16|25593||20d|1fg||3
+Cal Rossa|ah||||||1gv|29d|o

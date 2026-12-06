@@ -1,0 +1,7 @@
+@es_torrecaballeros|40.8|-4.2|es|Torrecaballeros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Burgos|h|2||Carretera SAN ILDEFONSO 1|40160||bx6|3z4||8
+El Rancho|h|4||Plaza DEL MEDIODIA 1|40160|||||8
+Hotel El Rancho Cuatro Estrellas|h||||||1ih|1d1|o
+La Posada Del Rancho|h|1||Plaza MARQUÉS DE LOZOYA 3|40160||1ic|1dg||8
+Las Fuentes|h|2||Carretera DE SAN ILDEFONSO 25|40160|||||8

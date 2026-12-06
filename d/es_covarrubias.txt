@@ -1,0 +1,18 @@
+@es_covarrubias|41.9|-3.7|es|Covarrubias
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Nuevo Arlanza|h|3|45|Plaza Doña Urraca, 11|09346||18b|1e0|o
+Hotel rural bioclimático Sabinares del Arlanza|h||8||||120|up|o
+Casa Galin|pe|||Plaza DOÑA URRACA, 4|09346||186|1dz||8
+Casa rural Casa Juana|mh||||||vm|158|o
+Doña Sancha|h|2||Avda/victor Barbadillo, Nº 31|09346|||||8
+Hotel Rural Covarrubias|h|3||Calle Los Barbadillos 2A|09346||183|1dc||8
+Hotel Rural Doña Sancha|h|2||Avenida Víctor Barbadillo 31|09346||18b|1fp|o
+Palacio Yasmin|h|4||Calle San Roque, 30|09346|||||8
+Princesa Kristina|h|3||Calle Fernán González, 8|09346||188|1dt||8
+Rey Chindasvinto|h|3||Plaza PLAZA DEL REY CHINDASVINTO, Nº 5|09346||181|1e9||8
+Appartement touristique (nom non renseigné)|ap||||||18b|1du|mo
+CR La Olma Hueca|ch||||||108|1i4|mo
+Casa Rural Las Mamblas|ap|||Calle Dimas Camarero 11|||184|1dy|mo
+Casa Rural Los Castros|ap|||Calle los Castros 10|09346||185|1dr|mo
+Casa Rural Palacio de Yasmín|ap|||Calle San Roque 30|||17i|1dq|mo
+La casa del Conde|ap|||Calle Fernán González 8|||188|1du|mo

@@ -1,0 +1,8 @@
+@es_vilagarciadearousa|42.4|-8.9|es|Vilagarcía de Arousa
+Hotel Alda Castelao|h|||Rúa Arzobispo Lago 5|36600||1i5|114|o
+Hotel Ciprés|h||||||1d0|1d5|o
+Hotel Pazo O Rial|h||||||1dg|sm|o
+Hotel Playa Compostela|h|||Avenida Rosalía de Castro 138|36610||1mu|zq|o
+Hotel Vilagarcía|h|1||Avenida da Mariña 16|36600||1i9|10q|o
+Pazo Baión|h||||||19i|1de|o
+Apartamentos Turísticos Vilagarcía – Río Ulla|ap||||||1sm|131|mo

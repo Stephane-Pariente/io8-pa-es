@@ -1,0 +1,5 @@
+@es_navalagamella|40.3|-4.3|es|Navalagamella
+Albergue La Frontera|ah||||||1d2|1g9|o
+Hostal Almais|h||||||1k9|1su|o
+Alojamientos rurales La Aldaba|ap|||Calle la Cuesta 6|28212||1ay|1cv|mo
+Hôtel (nom non renseigné)|h||||||xi|sf|mo

@@ -1,0 +1,3 @@
+@es_sagas|0|0|es|Sagàs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Els Casals|h|3|10|Carrer Els Casals s/n|08517|||||3

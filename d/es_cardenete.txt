@@ -1,0 +1,6 @@
+@es_cardenete|39.6|-1.9|es|Cardenete
+La Casa de Yémeda|mh||||||190|1dc|o
+Casa Rural El Atroje|ap||3|Calle Amargura 15|16373||1ah|1mt|mo
+Apartamentos Rurales El Nido|ap|||Calle del Obispo Torrijos 1|16373||1a3|1mz|mo
+Casa Rural La Tinaja|ap|||Plaza Sanochadores 2|16373||1aj|1n4|mo
+Las Casas de la Vega|ch||||||t4|2eh|mo

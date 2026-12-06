@@ -1,0 +1,4 @@
+@es_paymogo|37.6|-7.5|es|Paymogo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Paymogo|pe||8|C/el Santo, Nº. 102|21560||12n|17o||1
+Villa La Palmera|ap||||||1j0|2fl|mo

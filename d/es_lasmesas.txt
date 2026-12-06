@@ -1,0 +1,9 @@
+@es_lasmesas|39.1|-2.9|es|Las Mesas
+Albergue de peregrinos|ah|||Calle de los Hermanos Amorós 4|16650||275|11u|o
+Albergue de peregrinos|ah||||||2q1|1qp|o
+Hortensia|h||||||1fr|tv|o
+Hostal El Bomba|h||||||2n9|1rk|o
+Hostal Las Torres|h||||||2ab|2bp|o
+Hôtel (nom non renseigné)|h||||||1ii|sl|mo
+Hôtel (nom non renseigné)|h||||||1g2|t3|mo
+Hôtel (nom non renseigné)|h||||||1ek|to|mo

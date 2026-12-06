@@ -1,0 +1,5 @@
+@es_soses|41.4|0.3|es|Soses
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sense especificar|h||3|Carrer del Portal 34|25181|||||3
+Hostal Catalunya i Aragón|h|||A-2 Autovia del Nord-est|25181||143|1ci|o
+Ático spa rural|ap|||Av. Ernest Lluch 6|25180||193|1os|mo

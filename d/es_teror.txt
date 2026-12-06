@@ -1,0 +1,5 @@
+@es_teror|27.9|-15.7|es|Teror
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Pino (El)|h|1|9|Cabildo Insular, 141|35330|||||2
+Casa Los Castaños|mh||||||12j|175|o
+Casa Norb|ap|||Los Corrales 3|35338||160|166|mo

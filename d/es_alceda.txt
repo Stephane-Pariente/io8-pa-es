@@ -1,0 +1,3 @@
+@es_alceda|43.0|-4.1|es|Alceda
+Hotel Balneario de Alceda|h||||39570||1j1|1ed|o
+Complejo Rural El Cerradón|ch|||Barrio El Gatón|39680||1h8|1h0|mo

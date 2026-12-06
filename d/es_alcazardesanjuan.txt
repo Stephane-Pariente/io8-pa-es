@@ -1,0 +1,14 @@
+@es_alcazardesanjuan|39.2|-3.5|es|Alcázar de San Juan
+Hotel Intelier Airén - Alcázar de San Juan|h||66|Avenida Herencia|13600||1g0|245|o
+Casa El Yelmo de Mambrino|h|||Calle Cuesta de la Virgen de la Paz 3|||1lp|2w6|o
+Casa de la Torrecilla|h||||||1kx|2vj|o
+Hostal HAR Numancia|ah|||Avenida Criptana 11|13600||1ht|2a0|o
+Hotel Alcázar|h||||||1ic|24v|o
+Hotel Barataria|h||||||1g4|22m|o
+Hotel Château Viñasoro|h|4||Cm-3107|13600||xw|21t|o
+Hotel Convento Santa Clara|h|||Plaza Santa Clara|13600||1gk|2ak|o
+Hotel Ercilla Don Quijote|h|||Avenida de Criptana 5|13600||1hv|29t|o
+Hotel Hidalgo Quijada|h|||Calle Rondilla de la Cruz Verde 91|13600||1i2|28a|o
+La Casa del Tío José|h|||Calle Bachiller Sansón Carrasco 26|||1lq|2wb|o
+Pensión Restaurante Ego's|ah||||||1kb|2ug|o
+Callejón de virgilio|ch|||18|13640||1aa|125|mo

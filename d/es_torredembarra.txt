@@ -1,0 +1,13 @@
+@es_torredembarra|36.7|-5.5|es|Torredembarra
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Checkin VM Torredembarra|h|3|79|Carrer de Pérez Galdós 15|43830|||||3
+Hotel Nueva Europa|h|3|48|Carretera NACIONAL 340 KM 1180|43830||ydc|1hg2||3
+Hostal Coca|h||38|Carrer d' Antoni Roig 97|43830|||||3
+Paradís|h|1|10|Camí del Moro 65|43830||119|1cz||3
+Finca La Donaira|h||||||15h|1k4|o
+Morros|h||||||yac|1hbu|o
+Tidex|h||||||yab|1hbv|o
+Casa Romántica|ch||||||11u|1cu|mo
+El Paraíso Escondido|ch||||||11n|1cd|mo
+El Rancho|ch||||||120|1d4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Passeig de Rafael Campalans 42 42|43830||ya5|1hbi|mo

@@ -1,0 +1,7 @@
+@es_espluguesdellobregat|41.2|2.0|es|Esplugues de Llobregat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+aparto Diagonal Suites|h|1|526|Avinguda Ahrensburg 37-39|08950|||||3
+Abba Garden|h|4|138|Carrer Santa Rosa 33|08950||1fh|sc||3
+Hostal Lami|h||67|Carrer Laureà Miró 278|08950|||||3
+Esplugues|h|2|43|Carrer Ignasi Iglesias 83|08950|||||3
+Home|ap|||Carrer dels Cavallers|||1fx|u4|mo

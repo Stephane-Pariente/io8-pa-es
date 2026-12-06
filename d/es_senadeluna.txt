@@ -1,0 +1,10 @@
+@es_senadeluna|42.7|-6.0|es|Sena de Luna
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alojamiento Caldas De Luna|pe|||Calle BALNEARIO, 7|24146|||||8
+Balneario De Caldas De Luna|h|3||Camino DEL BALNEARIO S/N|24146||1sp|14u||8
+Dias De Luna|h|3||Calle MAGISTRADO QUIROS 24|24145|||||8
+El Hotelito de Caldas|h||||||1rg|11w|o
+La Collada De Aralla|h|1||Carretera LA POLA DE GORDON (PUERTO DE ARALLA) S/N|24146||1kr|1hz||8
+Pulfer|h|2||Carretera Carretera, 22|24145|||||8
+Casa Rural "Pepe y Mari"|ch||||||149|12m|mo
+Chalet (nom non renseigné)|ch||||||14b|12n|mo

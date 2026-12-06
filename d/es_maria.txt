@@ -1,0 +1,5 @@
+@es_maria|0|0|es|Maria
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Velad Sierra Maria|h|2|17|Paraje La Moratilla|04838|||||1
+Torrente|h|1|11|Camino Real Nº 11|04838|||||1
+Casa Antigüo Convento Sierra De Maria|x||13|Calle Hornos, 31|04838||||m|1

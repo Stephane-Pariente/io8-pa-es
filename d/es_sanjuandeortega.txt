@@ -1,0 +1,5 @@
+@es_sanjuandeortega|42.2|-3.6|es|San Juan de Ortega
+Albergue Parroquial de San Juan de Ortega|ah||3|Monasterio de San Juan de Ortega|09199||1cw|196|o
+Albergue El Descanso de San Juan Ortega|h||||||1ct|19k|o
+El Descanso de San Juan|ah||||||1ct|19k|o
+Hotel Rural La Henera|h|||Calle Enmedio|||1cq|19k|o

@@ -1,0 +1,6 @@
+@es_sabiote|37.9|-3.5|es|Sabiote
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Casa Palacio Las Manillas|h|3|27|C/ Castillo, Nº 1|23410||1bb|1ik||1
+Hotel Molino Del Albaicin|h|1|9|Calle Castillo Nº 4|23410|||||1
+Casa Rural "La Fábrica"|h||||||1a4|1g8|o
+Hotel Rural Molino del Albaicín|h|||Calle Castillo 4|23410||1ba|1il|o

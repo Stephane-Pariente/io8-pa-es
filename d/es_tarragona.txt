@@ -1,0 +1,42 @@
+@es_tarragona|41.0|1.1|es|Tarragona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+SB Ciutat de Tarragona|h|4|168|Plaça Imperial Tarraco 5|43005||ww|145||3
+H10 Imperial Tarraco|h|4|144|Rambla Vella 2|43003||vx|17i||3
+Tarraco Park|h|4|124|Carretera València 206|43006||vy|ww||3
+AC Hotel Tarragona|h|4|115|Avinguda Roma 8|43005|||||3
+SB Express|h|3|90|Plaça Corts Catalanes 4|43005||yc|11x||3
+Hotel Astari|h|4|85|Via Augusta 95-97|43007||wk|19w||3
+Lauria|h|3|72|Rambla Nova 20|43004|||||3
+B B Hotel Tarragona Centro Urbis|h|3|60|Carrer Reding 20|43001|||||3
+Núria|h|3|57|Via Augusta 145|43007||xo|1ck||3
+Canadá|h|3|56|Carretera València 213|43006|||||3
+Sant Jordi|h|3|39|Via Augusta 185|43007|||||3
+Casa Roma|h||35|Avinguda de Roma 32|43005|||||3
+Hotel Catalunya Express|h|2|31|Carrer GENERAL CONTRERAS 16|43004||v1|166||3
+Noria|h||24|Plaça Font 53|43003|||||3
+Forum|h||20|Plaça Font 37|43003|||||3
+Plaça de la Font|h|1|20|Plaça Font 26|43003||wi|179||3
+Hostal \\\"el Callejón\\\"|h||17|Via Augusta 141|43007|||||3
+Cosmos|h|1|14|Carrer Estanislau Figueres 57|43002||x0|14u||3
+Tarragona Beach Stay|h||12|Carrer Via Augusta 147|43007|||||3
+Hostal Europa|h||10|Carrer d' Orosi 9|43004|||||3
+Mr|h|1|10|Carrer Francolí 59|43006|||||3
+Riu Clar|h||8|Carrer de l' Or Pol. Ind. Riu Clar 169|43006|||||3
+lapety hotel|h|4|8|Camí de la cuixa 19|43007|||||3
+Alhambra|h||6|Carrer Estanislau Figueras 51|43002|||||3
+Casa Carmen|h||5|Carrer Cartagena 10|43004|||||3
+Hostal 977|h||4|Carrer Cavallers 4|43003|||||3
+Hotel Apartaments La Cabana|ap|1|3|Carrer CAMI ESTACIO ALTAFULLA 1|43007|||||3
+AC Hotel Tarragona;Hotel AC Tarragona|h|||Avinguda de Roma 8|||wu|13k|o
+Patio De La Luna by Vivere Stays|ah|||Via Augusta 147|43007||xp|1cn|o
+Residencia Familiar Casa Nostra|h|||Calle Higini Angles 1|43001||wp|14i|o
+Residencia Universitaria Resa Sant Jordi|ah||||||xj|13s|o
+unik vacation.com|h|||Carrer de Cavallers 6|||wn|17e|o
+Cala Azul|ap|2|16|Plaça Comarques Catalanes 2-3|43008||||m|3
+Luna Nueva|ap|1|10|Carrer de la Palma 5|43003||||m|3
+Acogedor apartamento en el corazon medieval de Tarragona|ap|||Carrer de la Mare de deu de la Mercè 17|43003||ww|18h|mo
+Apartament Casa Corderet|ap|||Carrer de la Merceria 17|43003||ws|17y|mo
+Apartamento Airbnb|ap|||Travessera del Pi 2|43007||yy|1ge|mo
+Apartamento De Anna|ap|||Passeig Marítim de Rafael Casanova 66|43007||wt|1bu|mo
+Pigal|ap|||Carrer de la Merceria 16|43003||ws|17y|mo
+Portal del Carro|ap|||Carrer del Portal del Carro 7|43003||x9|18e|mo

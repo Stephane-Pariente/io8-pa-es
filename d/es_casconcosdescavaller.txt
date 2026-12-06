@@ -1,0 +1,6 @@
+@es_casconcosdescavaller|39.3|3.0|es|Cas Concos des Cavaller
+Petit Hotel Can Mel|h||4|carrer Major 3|07208||ww|127|o
+Can Descans|h||3|carrer Major 28|07208||wl|12c|o
+Finca Franzi|ah||||||11a|z5|o
+sa Galera Nova|h||||||sr|zk|o
+Son Ramonet petit|ch||||||13x|y9|mo

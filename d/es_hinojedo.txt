@@ -1,0 +1,4 @@
+@es_hinojedo|43.3|-4.2|es|Hinojedo
+Albergue Paradiso|ah|||Calle La Ermita 18|39350||th|15s|o
+Casa Rural Noelia|mh||||||sp|16b|o
+Posada Santa Ana|h||||||ul|18k|o

@@ -1,0 +1,5 @@
+@es_sanjuandeplan|0|0|es|San Juan De Plan
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Anita|h|2|18|C/ Alta, S/n|22367|||||7
+Casa Laplaza|h||9|Plaza Mayor, S/n|22367|||||7
+De Mur|pe||5|C/ El Real, S/n|22367|||||7

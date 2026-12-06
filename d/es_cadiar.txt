@@ -1,0 +1,10 @@
+@es_cadiar|36.8|-3.4|es|Cadiar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Montoro|pe||7|Cl San Isidro 20|18440|||||1
+Vamos! Cycling|ah||5|Calle Alfarería 2|18440||12x|1ph|o
+El Montoro|h||||||14m|1pd|o
+Alqueria De Morayma|ap|2||Cl Reinosos S/ 0|18440||yj|1nw|m|1
+Casa Paqui|ap||||||zv|1g3|mo
+Casa Rural La Plaza|ap||||||zx|1fz|mo
+El Huerto de Lobras|ap|||Calle Iglesia 2|||100|1g2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13o|1p4|mo

@@ -1,0 +1,15 @@
+@es_cortijosnuevos|38.0|-3.0|es|Cortijos Nuevos
+Albergue Cortijada Los Pinares|ah||||||19p|2t1|o
+Apartamentos Raisa|h||||||1o5|26m|o
+Hostal El Cruce|h||||||1o0|26e|o
+Hostal Losam|h||||||1no|1vu|o
+Hostal-Restaurante El Mirador|h||||||1nz|265|o
+Hostal-Restaurante Raisa|h||||||1o2|26f|o
+La Luna Rural|mh||||||1wn|24k|o
+Pensión Los Pinos|h||||||1wl|243|o
+Refugio del Segura|mh||||||x1|2j1|o
+Ruta de la Segura|h||||||wg|2jx|o
+Castillo de Altamira Casa Rural|ch||||23293||1yl|1zv|mo
+Cortijo del Cura|ch||||||1yr|210|mo
+Hôtel (nom non renseigné)|h||||||1eh|1qu|mo
+Las Casas de Nani|ap||||||1y0|tu|mo

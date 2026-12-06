@@ -1,0 +1,4 @@
+@es_lamiana|42.4|0.0|es|Lamiana
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Lamiana|h|1|8|C/. Unica, S/n|22364||1f5|1b1||7
+La posada de Silván|ch||||||1cd|1f8|mo

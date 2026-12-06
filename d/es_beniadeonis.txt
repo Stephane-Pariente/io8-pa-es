@@ -1,0 +1,8 @@
+@es_beniadeonis|43.2|-5.1|es|Benia de Onís
+Hotel Apartamentos Peña Santa|h|2|22||||11d|10k|o
+Hotel Restaurante Casa Morán|h|1|21||||11d|109|o
+Casa de Aldea Puente Conceyu|mh||6||||11j|10t|o
+La Corredoria|mh||5||||11i|11w|o
+Casa Nardo|mh||3||||11k|11p|o
+El Cotorollu|mh||||||11o|10y|o
+Hotel Spa María Manuela|h|4|||||11j|10b|o

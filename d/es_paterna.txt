@@ -1,0 +1,17 @@
+@es_paterna|36.4|-5.0|es|Paterna
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Mas Camarena|h|4|140|Calle Nicolas Copernico, 2|46980||oa4|z2f||4
+Azz Valencia Tactica|h|4|102|Calle Botiguers, 1|46980||o0j|z3a||4
+Valencia Congress|h|4|100|Calle Botiguers, 49|46980||o0e|z5j||4
+B&b Valencia Aeropuerto|h|2|98|Calle Ciutat De Lliria, 4, Polígono Empresarial Táctica, 4|46980|||||4
+Posadas De España|h|3|82|Calle Juan De La Cierva, 1|46980||9e4|v7i||4
+Mitre Paterna|h||19|Calle Perez Galdos, 12|46980|||||4
+Vista Al Sol|h|2|19|Calle Montgo, 5|46980|||||4
+Pilarica, La|h|1|17|Calle Virgen Del Pilar, 13|46980||u6|wr||4
+Dos De Mayo|h|1|11|Calle Virgen Del Pilar, 9|46980|||||4
+Orange Vibes Inn|pe||8|Calle Doctor Machi, 2|46980|||||4
+Cruz De Gracia|h|2|6|Calle Cirerers (urb. Cruz De Gracia), 12|46980|||||4
+Aparthotel Wellness|ap|3|||||oak|z24|o
+Hostal La Estrella|mh|||Calle San Cristóbal 36|29601||u3|wp|o
+The Town House Marbella|h|||Calle de Alderete 7|29601||uc|wa|o
+Wellness|ap|1|60|Calle Juan De La Cierva, 27|46980||||m|4

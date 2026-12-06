@@ -1,0 +1,9 @@
+@es_cartama|36.5|-4.8|es|Cártama
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gce Hoteles|h|2|34|Avda. Andalucia, 12|29690|||||1
+Moya|h|2|14|Cl Miguel Hernandez 5|29580|||||1
+Posada Los 7 Arcos|h|2|6|Barrio García Agua Nº 32|29580|||||1
+Dos Iberos Bed & Breakfast|mh||||||1gm|zr|o
+La casa del arco|mh|||Pilar Alto 8|29570||1m6|1au|o
+Mariposa Libre|mh||||||1lj|14s|o
+Casa Serrano|ch||||||1uo|1jf|mo

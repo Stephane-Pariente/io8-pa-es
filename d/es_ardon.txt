@@ -1,0 +1,5 @@
+@es_ardon|42.2|-5.7|es|Ardón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Cancun|mo|2||Carretera ARDON-VALDEVIMBRE S/N|24232||1uu|x1||8
+San Miguel|h|2||Carretera Nº 630 KM. 169 16|24233|||||8
+Hôtel (nom non renseigné)|h||||||1if|10d|mo

@@ -1,0 +1,3 @@
+@es_viloriaderioja|42.3|-3.3|es|Viloria de Rioja
+Albergue Parada Viloria|ah||3|Calle Bajera 27|09259||zc|1jo|o
+Refugio de peregrinos Acacio y Orietta|ah||1|Calle Nueva 4|09259||z4|1jh|o

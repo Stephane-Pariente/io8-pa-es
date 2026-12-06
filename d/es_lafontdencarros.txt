@@ -1,0 +1,4 @@
+@es_lafontdencarros|38.8|-0.4|es|La Font D'en Carròs
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Molí El Canyisset|h|2|17|Carretera La Font D'en Carros A Beniarjó, S/n|46717||yh|1pt||4
+Antic Palau dels Barons d'Almiserà|ch||||||wb|w2|mo

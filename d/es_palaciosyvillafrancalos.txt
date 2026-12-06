@@ -1,0 +1,11 @@
+@es_palaciosyvillafrancalos|37.0|-6.1|es|Palacios Y Villafranca, Los
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Manolo Mayo|h|4|44|Av De Sevilla 29|41720||190|1cs||1
+San Sebastian|h|1|21|Av De Sevilla 57|41720|||||1
+Al Andalus|h|1|17|Av De Cadiz 71|41720|||||1
+Santa Cruz|h|1|15|Postas, Esquina C/ Santa Clara|41720|||||1
+La Venta|h|1|10|Av De Utrera 153|41720|||||1
+Virgen Del Rocio|h|1|6|Av Cadiz 44|41720|||||1
+Albergue juvenil Maribáñez|ah||||||11p|1mf|o
+Sebastian|h||||||19m|1co|o
+Virgen el Rocio|ah||||||17q|1cu|o

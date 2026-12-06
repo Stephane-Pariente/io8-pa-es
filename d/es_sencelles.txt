@@ -1,0 +1,7 @@
+@es_sencelles|39.5|2.8|es|Sencelles
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Son Jorda|h||20|Carretera VELLA DE SINEU KM22 POLIGON 16, PARC.128,152,195,335., S/N. 07140 Ruberts, SENCELLES, Mallorca|07140||y4|127||5
+Can Porretí|h||||||11d|19h|o
+Es Jardí|h|4|||||17h|15q|o
+Galileo|h||||||17t|15s|o
+Hôtel (nom non renseigné)|h||||||wk|x5|mo

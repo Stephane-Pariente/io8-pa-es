@@ -1,0 +1,5 @@
+@es_guaro|36.5|-5.0|es|Guaro
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Villa De Guaro|pe||8|Cl Monda 8|29108|||||1
+El Molino De Santisteban|pe||6|A366, Km. 52-53|29108||1et|18a||1
+La Molineta De Guaro|ap|3||Paraje La Molineta|29108||||m|1

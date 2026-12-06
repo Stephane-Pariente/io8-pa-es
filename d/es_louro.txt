@@ -1,0 +1,18 @@
+@es_louro|42.6|-9.3|es|Louro
+Apartamentos Matilde|mo||||||1gi|1uq|o
+Casa Rural A Xacobeira, Louro, Muros|h||||||18i|1rk|o
+Faro de Lariño|h||||||1bx|1cn|o
+Hostal Porto Carral|mo|||Porto Carral|15291||180|1ns|o
+Hostal-Restaurante Playa Atlántica|h||||||185|1pi|o
+Hotel Otantus|h|||Lugar Miraflores 30|15250||1d6|1tj|o
+Hotel do Porto|h||||||1cj|1vu|o
+Hotel-Restaurante La Muradana|h||||||1dd|1up|o
+J. Lago|h||||||1cw|1uy|o
+Marbella|h||||||1fx|1vz|o
+Pensión Arly|h||||||18i|1rd|o
+Pensión Ría de Muros|h||||||1cx|1uy|o
+Pensión Sahorta|h||||||18h|1qx|o
+Pensión Solymar|h||||||18f|1rd|o
+Restaurante-Hostal o Formoso|h||||||188|1q8|o
+Apartamentos Ancoradoiro|ap||15|O Ancoradoiro|15291||17h|1g6|mo
+Chalet (nom non renseigné)|ch||||||196|1qu|mo

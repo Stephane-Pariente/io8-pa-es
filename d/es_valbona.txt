@@ -1,0 +1,6 @@
+@es_valbona|40.0|-1.0|es|Valbona
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Masia El Molinete|h|3|38|Masia El Molinete, S/n|44430||1b7|1p2||7
+Casa Chimo|h||7|C/ Ibañez Martin, 17|44430|||||7
+Casa Chimo|h||6|C/ Ibañez Martin, 17|44430|||||7
+Hotel & Restaurante Atalaya|h||||||13c|1h8|o

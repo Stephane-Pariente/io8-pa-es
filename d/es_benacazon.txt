@@ -1,0 +1,5 @@
+@es_benacazon|37.2|-6.3|es|Benacazon
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Abades Benacazón|h|4|195|Cr Autovia Sevilla-huelva Km. 14|41805||18d|s4||1
+Domin|pe||9|C/ Cabo De Gata, Nº 1|41805|||||1
+Hospedaje A49|h|1|8|Calle Grazalema Nº 6,8|41805|||||1

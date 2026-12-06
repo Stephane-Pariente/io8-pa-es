@@ -1,0 +1,7 @@
+@es_cavia|42.1|-4.1|es|Cavia
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Area Estépar|h||||||1dl|1m7|o
+Casa Rural Cuarenta y Ocho Luces|ah||||||1n4|251|o
+El Peregrino|h|2|||||1d0|1kc|o
+La casa del Molino|ah||||||1fk|1g3|o
+Rio Cabia|h|2||Autovia AUTOVÍA A-62, KM. 17|09196||1hz|1y2||8

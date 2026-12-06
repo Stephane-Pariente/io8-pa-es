@@ -1,0 +1,4 @@
+@es_lavallduixo|39.7|-0.4|es|La Vall D'uixó
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Belcaire|h|3|48|Avenida Europa, 1|12600||wd|1at||4
+Hotel Plana Suites|ap|3|36|Calle Luis Roig D'alos, 26|12600|||||4

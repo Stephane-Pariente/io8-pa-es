@@ -1,0 +1,8 @@
+@es_santelices|42.8|-3.9|es|Santelices
+Albergue Camino Olvidado|ah|||Camino de la Estación|||1kh|18r|o
+Casa Rural El Rotín|mh||||||1d4|1ni|o
+Casa Rural Fuentetrigo|mh||||||1as|1sa|o
+Casa Rural Manzanela|mh||||||1cn|1v7|o
+Casa Rural Rio Nela|mh|||Calle la Torre 29|||1cw|1n9|o
+ME by Meliá|h||||||1c5|1n3|o
+La Kubía|ch||||||1k9|1w8|mo

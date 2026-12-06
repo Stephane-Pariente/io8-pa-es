@@ -1,0 +1,6 @@
+@es_villafranca|42.1|-2.0|es|Villafranca
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+La Cepa|h|2|9||||zs|w1|o
+El Corzo|h|||Pamplona-Zaragoza km 70 0|31330||1et|1zg||10
+Hospedería de Alesves|h|||Bajo el Arco 34|31330||1dj|1xe||10
+Martínez|h|||Mayor 20|31330|||||10

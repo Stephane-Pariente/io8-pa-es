@@ -1,0 +1,5 @@
+@es_macanetdelaselva|41.6|2.6|es|Maçanet de la Selva
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Bonaterra|h||4|Carrer Vidreres 43|17412|||||3
+Hostal Cal Coix|mh||||||14v|15z|o
+Masia la Pineda|mh||||17412||1at|xa|o

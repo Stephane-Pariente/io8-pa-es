@@ -1,0 +1,3 @@
+@es_hinojares|0|0|es|Hinojares
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural Valle Del Turrilla|h|2|11|CARRETERA HUESA Nº S/N Compl.Dom. CALLE LAS VEGUETAS|23486|||||1

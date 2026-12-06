@@ -1,0 +1,4 @@
+@es_pintindearriba|42.6|-7.5|es|Pintín de Arriba
+Casa Cines|mh||7|5|27619||1cb|18k|o
+Casa Camiño|mh||||||1cc|18m|o
+Casa Grande de Láncara|mh||||||21n|19e|o

@@ -1,0 +1,4 @@
+@es_carcabuey|37.3|-4.4|es|Carcabuey
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Zamora|h|1|5|Ctra. A-340 Estepa-guadix, Km. 62|14810||o2z|5eg||1
+La Posada de Amena|mh|||Calle Tercia 14|14810||13s|zj|o

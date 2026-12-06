@@ -1,0 +1,4 @@
+@es_moscardon|0|0|es|Moscardon
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Castellar|h|2|11|C/ El Horno, N 19|44124|||||7
+Casa De Los Maestros|h||10|C/ San Sebastian, 11-13|44124|||||7

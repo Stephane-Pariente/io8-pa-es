@@ -1,0 +1,10 @@
+@es_forallac|42.0|1.8|es|Forallac
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Aatu|h|4|14|Camí Mas Geli 1|17113|||||3
+Hotel \\\"mas Generós\\\"|h|3|12|Carrer SANT GENERÓS 21|17110|||||3
+El Cau del Papibou|h|3|8|Carrer Major 10|17113|||||3
+Hostal La Riera|h||8|Plaça de les Voltes 3|17113|||||3
+Mas Rabiol|h|3|8|Camí Canapost a Peralta 12|17110|||||3
+Blau|h|1|6|Carrer Forn 6|17113|||||3
+El Pati|h|2|5|Carrer Hospital 13|17113||113|1az||3
+les Eres de Guardilans|mo||||||10v|176|o

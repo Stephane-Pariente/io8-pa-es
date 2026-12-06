@@ -1,0 +1,5 @@
+@es_alamedadelvalle|40.8|-4.0|es|Alameda del Valle
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Pajar de Alameda|ah||||||xd|17c|o
+El Refugio de la Sauca|ah|||Travesía de la Huertas 3|28749||x0|17v|o
+Posada De Alameda|h|3||CALLE Grande 32|28749||xp|173||9

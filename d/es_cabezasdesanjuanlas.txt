@@ -1,0 +1,10 @@
+@es_cabezasdesanjuanlas|36.7|-6.2|es|Cabezas De San Juan, Las
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Venta El Pan|h|1|19|CARRETERA A471 Km 16|41730||24s|1us||1
+Andaga|pe||10|Ctra. C-471, Km. 16,5|41730|||||1
+El Cruce|ah|2|||||22x|2ke|o
+Hotel Cortijo Los Naranjos|h||||||1v0|26e|o
+Hotel LB|h||||||1ow|11j|o
+Hotel-Restaurante Vía Sevilla-Cádiz|h|2|||||171|18i|o
+Hacienda San Rafael|ap|3||Carretera Nacional IV, Km 594,5|41730||||m|1
+Hôtel (nom non renseigné)|h||||||27i|20v|mo

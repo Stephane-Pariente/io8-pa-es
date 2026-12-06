@@ -1,0 +1,7 @@
+@es_castellon|39.8|-0.2|es|Castellón
+Hotel Castellón Center Affiliated By Meliá|h|4||Ronda del Mijares 86|||1f5|17d|o
+Hotel Dona Lola|h||||||1fw|16e|o
+Hotel Luz|h||||||1gi|15f|o
+Pension Dina|mh||||||1fi|16d|o
+Residencia universitaria|ah||||||1hi|za|o
+Zaymar|h|2|||||1fr|16h|o

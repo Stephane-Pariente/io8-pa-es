@@ -1,0 +1,4 @@
+@es_manzanaldearriba|0|0|es|Manzanal de Arriba
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Caserón|h|3||Calle Estación 2|49593|||||8
+El Pingón|h|2||Calle REAL 118|49594|||||8

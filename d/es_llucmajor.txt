@@ -1,0 +1,63 @@
+@es_llucmajor|39.3|2.6|es|Llucmajor
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Tent Bahía de Palma|h|3|423|Carrer TRENCADORS, 74. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1jm|16i||5
+Sun Club El Dorado|h|2|324|PREDIO TOLLERICH CTRA.CABO BLANCO KM. 11, S/N. 07620 LLUCMAJOR, Mallorca|07620||w6|13h||5
+Luna Park|h|3|318|Carrer MOSSEN ANTONI MARIA ALCOVER, 6. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620|||||5
+Best Delta|h|4|288|Carrer TUDÓ, s/n. 07609 LLUCMAJOR, Mallorca|07609||161|16u||5
+Mediterranean Bay|h|4|245|Carrer SANT BARTOMEU, 16 I 18. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1ja|16m||5
+Azuline Hotel Bahamas|h|3|239|Avinguda D´EUROPA,S/N, S/N. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620|||||5
+Globales Hotel Maioris|h|4|238|Carrer TUDÓ, 6. 07609 LLUCMAJOR, Mallorca|07609||16f|16n||5
+Caribbean Bay|h|3|229|Carrer TRENCADORS, 48. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1jz|16l||5
+Luna|h|3|221|Carrer MOSSEN ANTONI MARIA ALCOVER, 8. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Ipanema Park|h|4|206|Carrer MOSSEN ANTONI MARIA ALCOVER, 11. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1j0|16t||5
+Tent Arenal|h|3|198|Carrer MARIA ANTONIA SALVA, 44. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1jq|16s||5
+Ipanema Beach|h|4|186|Carrer ANTONI MARIA ALCOVER, 8. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1iu|16o||5
+Reina Del Mar|h|3|180|Carrer MARIA ANTONIA SALVA, S/N. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1jw|16u||5
+Hotel Blue Sea Mediodía|h|3|178|Carrer SANT CRISTOFOL, 13. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Hsm Son Verí|h|3|170|Avinguda EUROPA, 3. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1j6|16x||5
+Blue Sea Arenal Tower|h|3|156|Carrer BALEARS, 2. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620|||||5
+Don Pepe|h|3|154|Carrer SAN CRISTOBAL, 43, S/N. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Kilimanjaro|h|3|154|Carrer GRAN I GENERAL CONSELL, 47. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1jo|16z||5
+Hacienda Son Antem, Autograph Collection|h|5|150|Carretera MA 19, SORTIDA 20, S/N. 07620 LLUCMAJOR, Mallorca|07620|||||5
+Torre Azul & Spa|h|4|133|SANT BARTOMEU, 24. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1j7|170||5
+Whala!beach Solimar|h|3|126|Carrer BERGA, 7. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Js Hotel Paradise Sport|h|3|125|Carrer SANT BARTOMEU, 10. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Bluesea Costa Verde|h|3|124|Avinguda d'Europa 33|07600||1ib|17g|o
+Hotel Blue Sea Costa Verde|h|3|124|Avinguda EUROPA, 33. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Whala! Fun|h|4|121|TERRAL,23, S/N. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1jm|16e||5
+O7 Alea|h|3|112|Carrer JOSEP MARIA QUADRADO, 4. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Cassandra|h|3|111|Avinguda EUROPA, 6. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1is|170||5
+Amazonas|h|3|110|Carrer SANT BARTOMEU, 4. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1jb|166||5
+Azuline Hotel Bahamas Ii|h|3|106|Avinguda EUROPA, 19. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Hotel Selva Arenal|h|2|106|Carrer GIRONA, 17. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1ik|17j||5
+Hotel Zöetry Mallorca|h|5|101|Camí DE SA TORRE, KM 8,7, S/N. 07609 Torre (La), LLUCMAJOR, Mallorca|07609||12f|1jn||5
+Manaus|h|3|101|Carrer JOSEP MARIA QUADRADO, 7. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1iq|16y||5
+Costa Mediterraneo|h|2|92|GIRONA, 11. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1iv|17b||5
+Gracia|h|3|78|BERGAS, 12. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+Costa Mediterraneo Resort|h|2|64|Carrer Girona, 9 lletra B. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1iv|17b||5
+Fenix|h|4|64|Carrer MARQUES DE LA ROMANA, 1. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620|||||5
+Son Veri|h|3|44|Carrer SAN BARTOMEU, 4. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||1j6|16x||5
+Famous|h|1|34|Carrer SAN CRISTOBAL, 38. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620|||||5
+Cap Rocat|h|5|31|BATERIAS 8 I 9. CAP ENDERROCAT, S/N. 07620 LLUCMAJOR, Mallorca|07620||1ct|yw||5
+Atlanta|h|1|30|TERRAL, 50. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600||1jh|16m||5
+Mix Hotel Smart|h|3|30|Carrer MOSSEN ANTONI MARIA ALCOVER, 10. 07620 Son Verí Nou, LLUCMAJOR, Mallorca|07620||1iv|16t||5
+The Beetroot|h|1|24|Avinguda EUROPA, 9. 07600 Arenal (L´), LLUCMAJOR, Mallorca|07600|||||5
+La Marineta|h|1|23|Carrer TRENCADORS, 1. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620|||||5
+Bennoc Petit Hotel|h||15|Camí DE S´ÀGUILA (CTRA. LLUCMAJOR-CAP BLANC KM. 2,9), S/N. 07620 LLUCMAJOR, Mallorca|07620|||||5
+Alea|h||||||1it|16s|o
+Arenal Pins|h||||||1iv|175|o
+Bahamas|h||||||1io|171|o
+Europa|h||||||1ja|16j|o
+Paradise Beach|h||||||1jb|16d|o
+Son Antem, Autograph Collection|h|||Carretera Ma-19|07620||1cf|1ra|o
+VMG Horse Ranch Hotel|h|||Camí de Tió|||1m1|1ro|o
+es Puig de Ros d'Alt|h||||||166|1gu|o
+sa Bassa Crua|h||||||12c|1b0|o
+Jardin Torrero|x||17|Avinguda EUROPA, 1. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||||m|5
+Can Fosquet|ch||||||zf|24z|mo
+Hôtel (nom non renseigné)|h||||||1f1|22i|mo
+Hôtel (nom non renseigné)|h||||||1i5|1zw|mo
+Hôtel (nom non renseigné)|h||||||12z|25a|mo
+Hôtel (nom non renseigné)|h||||||19j|21n|mo
+Son Verano|ch||||||1eo|12p|mo
+Whala! Beach San Diego|ap|3||Avinguda MIRAMAR, 1. 07620 Arenal (L´), LLUCMAJOR, Mallorca|07620||||m|5

@@ -1,0 +1,5 @@
+@es_cobena|40.4|-3.7|es|Cobeña
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Apartahotel Cobeña|h|1||CTRA de Alcalá-Torrelaguna 15|28863|||||9
+El Rey De Oros|h|3||Ctra M-114 7|28863||1as|1in||9
+Hostal La Reserva|h|||CMNO Alcalá (Huerta de Leotinos) 3|28863|||||9

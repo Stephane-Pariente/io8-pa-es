@@ -1,0 +1,8 @@
+@es_penarandadebracamonte|40.8|-7.5|es|Peñaranda de Bracamonte
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Público de Peregrinos de Mondoñedo|ah||2||||k9y|116|o
+Bracamonte|h|2||Calle ISABEL LA CATOLICA,10 10|37300||ka8|10o||8
+El Portico|h|2||Plaza España, 7|37300||s4|hqo||8
+Hostal Montserrat|h|1||Paseo DE LA ESTACIÓN 2|37300|||||8
+La Granja|h|1||Nuestra Señora, 2|37300|||||8
+Las Cabañas|h|3||Carmen, 16|37300||rz|hqq||8

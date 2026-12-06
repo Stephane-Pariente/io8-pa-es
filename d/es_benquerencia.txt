@@ -1,0 +1,13 @@
+@es_benquerencia|39.0|-6.3|es|Benquerencia
+Albergue "La Jarilla"|ah||||||2yf|21t|o
+Alojamiento Rural "Casa Gibranzos"|mh||||||2xm|1y4|o
+Apartamento Rural El Balcón de Flor|mh||||||24e|1dt|o
+Finca Flores Amarillas|mh||||||1go|1y2|o
+Hostel El Altozano|ah||||||1qh|153|o
+Hotel Las Glorias|h|2|||||20c|1i0|o
+Hotel Resort Hípico El Hinojal|h||||||1nt|1km|o
+Hotel Rural "El Labriego"|h||||||2xl|1ya|o
+La Estrella|mo||||||20g|1hv|o
+Alojamientos Rurales|ch||||||2og|x5|mo
+Casa Rural Piedras De Benquerencia|ch|||Calle Hogar 3|||2e2|1np|mo
+Maison d'hôtes (nom non renseigné)|mh|||Parade las Perdices s/n 10161 Arroyomolinos|||1e3|1bo|mo

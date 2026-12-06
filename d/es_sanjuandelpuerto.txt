@@ -1,0 +1,6 @@
+@es_sanjuandelpuerto|0|0|es|San Juan Del Puerto
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Toscano|h|2|29|C/real, Nº 12|21610|||||1
+Niza|pe||28|Plaza De La Solea, S/n|21610|||||1
+Real|h|1|19|C/ Real, Nº. 35 - A|21610|||||1
+Don Diego|h|2|18|Ctrª.de Circunvalacion, S/n|21610|||||1

@@ -1,0 +1,21 @@
+@es_camprodon|39.7|0.9|es|Camprodon
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sayola|h||36|Carrer Josep Morer 4|17867|||||3
+Camprodon|h|3|35|Plaça Doctor Robert 3|17867||k60|bav||3
+Calitxó|h||26||||kf0|bly|o
+Edelweiss|h|4|24|Carretera Sant Joan s/n|17867||k4i|ba4||3
+Hotel Cims|h|2|22|Plaça de Santa Maria 9|17867|||||3
+Sant Roc|h|1|22|Plaça Carme 4|17867||k56|baz||3
+Puig Francó|h|3|16|Urbanització Font Rubí s/n|17867|||||3
+Maristany|h|3|10|Avinguda Maristany 20|17867||13i|h7m||3
+L'Hotelet del Bac|h|1|9|Carrer Bac de Sant Antoni, s/n s/n|17867|||||3
+La Placeta|h||9|Plaça Carme 9|17867||k58|bau||3
+Mas de Xaxàs|h|2|9|Carrer Freixemet 30|17867|||||3
+Hotel Els Avets|h|2|8|Carretera de Molló 3|17867||mnz|14a||3
+Hostal EL FORN|h||4|Carrer de Josep Duñach, en \\\"feliça\\\" s/n|17867|||||3
+Casa Etxalde Turisme Rural|h||||||kbc|bup|o
+Kshanti les Gavatxes|mh||||||k1i|c51|o
+Refugi Els Estudis|ah||||||knr|bkd|o
+les Bernedes|mh||||||khj|bmm|o
+Can Simonet de Rocabruna|ch|||Mas Can Simonet de Rocabruna|17867||kcn|bzd|mo
+Can Soler de Rocabruna|ch|||Mas Can Soler de Rocabruna|17867||kd4|byc|mo

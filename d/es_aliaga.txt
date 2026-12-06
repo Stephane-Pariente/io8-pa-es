@@ -1,0 +1,8 @@
+@es_aliaga|40.5|-0.9|es|Aliaga
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Albergue de Aliaga|ah||15|Calle Castellón|44150||1cv|1ej|o
+Molino Alto|h|2|13|Ctra. Miravete, Km. 0,8|44150||1aa|1iy||7
+La Parra|h|2|9|C/ San Antonio, 22|44150|||||7
+Casa Rural EL Horno de Aliaga|mh||4|Calle Mayor Alta 16|44150||1c2|1ij|o
+casa Rural "El Corralico"|mh||||||uy|14o|o
+Hôtel (nom non renseigné)|h||||||1ac|1iy|mo

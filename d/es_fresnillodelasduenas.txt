@@ -1,0 +1,6 @@
+@es_fresnillodelasduenas|41.5|-3.8|es|Fresnillo de las Dueñas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural "La casa del cura"|mh||||||14x|16u|o
+Hotel Rural Kinedomus Bienestar|h||||||157|154|o
+Kinedomus Bienestar|h|4||Carretera Nacional 122 - KM 266|09491|||||8
+Los Rastrojos|h|3|||||1ez|1a7|o

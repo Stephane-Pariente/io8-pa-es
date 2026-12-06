@@ -1,0 +1,3 @@
+@es_espartinas|37.2|-6.3|es|Espartinas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Nuevo Espartinas|h|2|30|CALLE ANTONIO ALBANES Nº 1 Compl.Dom. EDIFICIO|41807||1ed|1ej||1

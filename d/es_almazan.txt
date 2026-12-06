@@ -1,0 +1,17 @@
+@es_almazan|36.4|-4.7|es|Almazán
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Antonio|h|3|20|Avenida DE SORIA 13|42200||13aa|gpc|o
+Rincon Del Nazareno|mh|2|12|Calle CUESTA SANTIAGO, 3|42200||139b|gpw|o
+Hotel Rural La Estación del Alma|ch|4|8|Paraje de la Dehesa|42200||1337|goq|o
+Tirso De Molina|mh|2|6|Calle PALACIO 1|42200||1390|gpo|o
+Plaza Mayor|mh|2|5|Calle DIEGO LAINEZ 2|42200||1390|gpq|o
+Alda Villa de Almazán|h|4||Avenida de Soria 29|42200|||||8
+Betania|pe|||Avenida SALAZAR Y TORRES, 21 4º E|42200||1gw|1b5||8
+El Arco|h|1||San Andres, 5-7|42200|||||8
+Estación De La Dehesa|h|4||Calle BARRIO DISEMINADOS 22|42200|||||8
+Hotel Villa de Almazán|h|4|||||13az|gox|o
+Mateo's|pe|||San Lazaro, 2-2º B-c|42200|||||8
+Puerta De La Villa|h|2||Calle ARCO DE LA VILLA 5|42200||1397|gpw||8
+Casa Rural Ca´l Gonzalo|ch||5|Calle Real 33|42211||13gn|gjs|mo
+Appartement touristique (nom non renseigné)|ap|||Plaza Mayor 2|||1455|hki|mo
+Chalet (nom non renseigné)|ch||||||144z|hky|mo

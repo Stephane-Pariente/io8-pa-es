@@ -1,0 +1,4 @@
+@es_elpuerto|42.9|-6.4|es|El Puerto
+Braña La Peral|mh||||||149|15p|o
+Hotel Restaurante El Coronel|h||||||z2|1c4|o
+Casa Rural La Cueta Alto Sil|ap|||Fosinas|24141||vu|1n6|mo

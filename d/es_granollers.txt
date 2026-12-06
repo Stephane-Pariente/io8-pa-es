@@ -1,0 +1,17 @@
+@es_granollers|41.4|2.1|es|Granollers
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ciutat de Granollers|h|4|111|Carrer Turó d'en Bruguet 2|08402||1ju|1ig||3
+Holiday In Express Granollers|h|3|100|Camí Can Gordi 15|08403|||||3
+Hotel Ibis Montmeló|h|2|100|Camí de Can Gordi 1|08403|||||3
+Aparthotel Atenea Vallès|h|4|84||||1jt|1fo|o
+Granollers|h|3|72|Avinguda Francesc Macià 300|08401||1hy|1fk||3
+Iris|h|3|53|Avinguda Sant Esteve 92|08400|||||3
+Fàtima|h||38|Carretera Caldes 40|08403|||||3
+Casa Fonda Europa|h|3|37|Carrer Anselm Clavé 1|08400|||||3
+Villa Romero|h|1|30|Carretera Masnou 95|08402|||||3
+Alpí|h||22|Carrer Álvarez de Castro 34|08402|||||3
+B&B Hotel Barcelona Granollers|h|||Carrer Valldoriolf 1|08520||1nh|1kn|o
+Can Montcau|mh||||||1fu|21r|o
+Hotel H|h||||||1e6|1f1|o
+Atenea Valles|ap|4|77|Carrer Magallanes-Aragó s/n|08400||||m|3
+Apartam Granollers|ap|1|1|Carrer de Ramon Llull 4|08401||||m|3

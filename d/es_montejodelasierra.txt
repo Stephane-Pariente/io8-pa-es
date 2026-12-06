@@ -1,0 +1,5 @@
+@es_montejodelasierra|0|0|es|Montejo de la Sierra
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Monte Del Tejo|h|||CALLE del Pozo 23|28190|||||9
+Montejo|h|1||CALLE de los Zarzales S/N|28190|||||9
+Recuenco|h|||CALLE Real 12|28190|||||9

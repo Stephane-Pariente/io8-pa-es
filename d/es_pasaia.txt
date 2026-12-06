@@ -1,0 +1,4 @@
+@es_pasaia|43.2|-2.1|es|Pasaia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Donibanea|pe|||Bonantzako Pasealekua 2,|20110|||||11
+Santa Ana|ah|||Donibane ibilbidea 1|20110||yz|1e8|o

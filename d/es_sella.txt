@@ -1,0 +1,8 @@
+@es_sella|38.5|-0.5|es|Sella
+Casaitana|mh||5|Carrer Cirineo 21|03579||ud|1rg|o
+Refugio Font de l'Arc|ah|1|||||xc|21p|o
+Apartamentos turísticos Ca Isa i Toni|ap||||||ug|1rl|mo
+Cabaña en Aitana|ch||||||125|1kg|mo
+Casa rural Ca Isa i Toni|ch||||||ue|1rk|mo
+Casas Marcelino y Pepa Rosa|ch||||||ue|1rm|mo
+Mas de Seguró de Dalt|ch||||||12f|1dl|mo

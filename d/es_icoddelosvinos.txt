@@ -1,0 +1,28 @@
+@es_icoddelosvinos|28.2|-16.9|es|Icod de los Vinos
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+San Agustin|h||8|C/ San Agustin, 18,|38430|||||2
+San Marcos|h||6|C/ Hercules, 11, 11|38430|||||2
+Drago De San Antonio|h|3|3|C/. La Rosa (San Antonio), 10|38430||19i|1e9||2
+Finca Las Carmenes|mh||3||38439||13v|1cv|o
+Casa Armando|mh||1|Camino Lomo de la Cruz 39|38430||1ad|1mb|o
+Casa Rural Califurnia|mh||||||188|1eu|o
+Casa Rural La Campiña|mh|||Camino el Reventón 71/b|38438||15j|1gp|o
+Casa antonia Guest house|mh|||Camino Real 4|38434||1d0|1ho|o
+Casas Rurales Los Guinderos|mh|||Camino el Reventón 78|38430||15o|1fj|o
+Drago nest hostel|ah|||43|||1ak|1gx|o
+Finca Los Ciruelos Casas Rurales|mh||||38430||15h|1hd|o
+Hotel Emblematico San Marcos|h|||Calle Hércules 11|38430||1ao|1df|o
+Hôtel San Augustin|h||||||1ag|1ei|o
+Lourdes|h||||||1dx|1dl|o
+Rural house La Furnia|mh||||||188|1ew|o
+Piso en Icod de los Vinos|ap||3|Calle San Agustín 91|38430||1b3|1fj|mo
+Apartamento Playa San Marcos|ap||1|Paseo las Américas|38430||1d7|1cy|mo
+AD San Marcos by Alberto Dorner - Boutique & Luxury Lodging|ap|||Calle Sterlitzia 40|38430||1df|1fd|mo
+Appartement touristique (nom non renseigné)|ap||||||18u|1f4|mo
+Casa Finca Mortero|ch||||||14t|1ij|mo
+Chalet (nom non renseigné)|ch||||||1dh|1r9|mo
+Chalet Las Vinos|ap|||Camino de Playa Moreno 50|38430||1eg|1jb|mo
+Finca Casa Yaya|ch||||||179|1lz|mo
+Finca La Sorriba|ch||||||1dh|1ra|mo
+Las Villas de Gardel|ap||||||1e8|1jg|mo
+Los Claveles Rentals|ap|||Calle Los Claveles|38430||1dq|1dk|mo

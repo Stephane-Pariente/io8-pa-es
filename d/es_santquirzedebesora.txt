@@ -1,0 +1,8 @@
+@es_santquirzedebesora|41.9|2.0|es|Sant Quirze de Besora
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sant Quirze de Besora|h|3|14|Carretera Berga 2|08580||1k0|1oh||3
+Montcel|h||||||15c|1c0|o
+Can Cisquet|ch||3||||1r4|1z6|mo
+el Pla|ch||||||1qv|1yf|mo
+la Roca|ch||||||15f|sj|mo
+la Tria|ch||||||132|x8|mo

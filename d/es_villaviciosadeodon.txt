@@ -1,0 +1,10 @@
+@es_villaviciosadeodon|40.2|-4.1|es|Villaviciosa de Odón
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Puerto|h|||CALLE Guazalate 24|28670|||||9
+Frankfurt|h|||CTRA M-501 (San Martín de Valdeiglesias) 25,00|28670|||||9
+Hotel Patricia|ah||||||1e4|1cy|o
+Hotel Villa Odon|h|4||AVDA Quitapesares 35|28670||15u|1l2||9
+The Crib|h|||Calle Cea 11|||1dy|1by|o
+casa Richi sus tíos.|mh||||||1h6|1br|o
+Hospederia Las Encinas|x|||AVDA Príncipe de Asturias 127|28670||||m|9
+Hospederia Las Encinas|x|||AVDA Príncipe de Asturias 68|28670||||m|9

@@ -1,0 +1,7 @@
+@es_guadamur|39.6|-4.3|es|Guadamur
+Hotel Layos Golf|h|4|108||||1bc|1rt|o
+Departamento compartido|mh||||||1fn|z2|o
+Dpto Diego Gaston|mh|||Calle Santa Bárbara|||1fo|z5|o
+Casa Pepi|ch||4|Calle Tradición 7|45160||1ma|16i|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1fn|12h|mo
+Casa Rural La Perdiz Dorada|ch|||Plaza de España 3|||18n|1c3|mo

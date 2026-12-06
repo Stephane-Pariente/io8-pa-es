@@ -1,0 +1,10 @@
+@es_mirafloresdelasierra|40.7|-3.9|es|Miraflores de la Sierra
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue Valle de los Abedules|ah||||||15f|17l|o
+La Cristalera|h||||||xj|vx|o
+La Muñequilla|h|||Paseo de los Álamos 6|28792||vj|10q|o
+La Parada Del Rey|h|||AVDA de Madrid 16|28792|||||9
+La Posada|h|||PASEO de los Álamos 6|28792|||||9
+Miraflores|h|3||CALLE del Río S/N|28792|||||9
+Palacio De Miraflores|h|5||CALLE Fuente del Pino 6|28792|||||9
+El Encanto|ap|||Calle de Santa María|||vl|11c|mo

@@ -1,0 +1,3 @@
+@es_alpera|38.8|-1.4|es|Alpera
+Hostal Stop|h||7|Paseo Constitución 71|||182|1ap|o
+Albergue|ah||||||17x|1bq|o

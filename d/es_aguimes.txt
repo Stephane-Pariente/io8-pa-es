@@ -1,0 +1,17 @@
+@es_aguimes|27.7|-15.6|es|Agüimes
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Elba Vecindario Aeropuerto|h|4|171|Avenida del Atlántico 353|||134|185|o
+Hotel Avenida de Canarias|h|2|60||||15e|17p|o
+Casa De Los Camellos|h||12|Progreso (El), - Esq. Retama, 12|35260||1la|16j||2
+Villa De Agüimes|h|2|6|Sol (Sol), 03|35260||1lb|16u||2
+Playa De Arinaga|h|1|4|Polizón, , 55 Playa De Arinaga|35118|||||2
+Albergue Juvenil|ah||||||1b1|1n4|o
+Ayes Del Sur|mh||||||1l9|173|o
+Ferienwohnung|mh||||||1kt|17h|o
+Hostal Casa Paco|mh|1|||||153|17j|o
+Hostal Riquelme|ah||||||16g|18h|o
+Villa El Eden|mh|||Calle Hermanos Lumiere 52|35118||1hc|1jk|o
+Calle Adeje 38|ap||3|Calle Adeje 38|35118||1d6|1a1|mo
+HC Luxe|ap|||Calle Agustín Zurbarán 38|||18q|1ag|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l9|174|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle Carlina duplix 14|35110||16c|19u|mo

@@ -1,0 +1,17 @@
+@es_islacristina|37.0|-7.5|es|Isla Cristina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ilunion Hotels Islantilla|h|4|344|Avenida De Islantilla Nº S/n|21410||1l4|21m||1
+Smy Isla Cristina|h|4|343|Calle Doctor Delgado Carrasco, S/n|21410|||||1
+Tui Blue Isla Cristina Palace|h|5|173|Avenida Del Carnaval Nº 148|21410|||||1
+El Paraiso Playa|h|3|36|Avdª. De La Playa, Nº. 33|21410|||||1
+Sol Y Mar Playa|h|2|16|Urb. Ciparsa,|21410|||||1
+ADH Isla Cristina|h|||Calle Don Justo Rodríguez Pulido|21410||1j0|1i5|o
+Apartamentos Paraíso Andaluz|h||||||1in|1gz|o
+Barceló Isla Cristina|h|4|||||1ig|1ds|o
+Hotel Estival Islantilla|ap|4||AVENIDA ISLANTILLA Nº S/N Compl.Dom. HOTEL ESTIVAL ISLANTILLA|21431||1kz|1zh||1
+Hotel Isla Cristina Palace|h|||Avenida Parque 148|21410||1id|1fz|o
+Sol y Mar|h||||||1ic|1hg|o
+Estival Isla Cristina|ap|4||Avenida Del Carnaval Nº S/n|21410||||m|1
+Hôtel (nom non renseigné)|h||||||1kx|1xp|mo
+Islantur|ap||||||1li|20l|mo
+On Family Islantilla|ap|3||CALLE PINAR, S/N Compl.Dom. URB. URBASUR|21410||||m|1

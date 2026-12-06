@@ -1,0 +1,6 @@
+@es_carrizo|0|0|es|Carrizo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hospederia Los Reales|h|3||Calle LAS HUERGAS S/N|24270|||||8
+Los Cazurrines|pe|||Avenida ASTURIAS 1 2º DC|24270|||||8
+Miralrio|h|2||Dr. Gonzalez Alvarez, S/n|24270|||||8
+The Garden House 1975.la Casa De La Pradera|h|1||Calle LA CAMPAZA 60|24270|||||8

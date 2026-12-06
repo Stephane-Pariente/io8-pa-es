@@ -1,0 +1,3 @@
+@es_alfazdelpi|38.4|-0.2|es|Alfaz del Pi
+Albir Garden Resort|h|3|318|Camino Viejo de Altea 29|||1bd|xp|o
+Lux Albir|ap|||Calle Riu Girona|03581||1c3|xz|mo

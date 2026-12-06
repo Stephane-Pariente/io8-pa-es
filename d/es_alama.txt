@@ -1,0 +1,3 @@
+@es_alama|42.2|-8.6|es|A Lama
+Casa Florencio|mh|||O Verdugo 1|36838||1nl|17e|o
+Hotel Candor|h||||||1i3|184|o

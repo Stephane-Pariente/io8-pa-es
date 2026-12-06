@@ -1,0 +1,8 @@
+@es_valverdedelavirgen|42.4|-5.8|es|Valverde de la Virgen
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+San Froilan|h|2|22|Avda. Peregrinos, 1|24198||1e6|17h|o
+Plaza|h|2|9|Avenida DE ASTORGA 96|24198||1dv|17v|o
+Central|h|1||Avenida ASTORGA 85|24198|||||8
+Hostal Soto|mh||||||1fc|1b8|o
+Julio Cesar|h|1||Calle CERVANTES, 6|24198||1ef|18m||8
+Villapaloma|h|2||Avenida AVDA. ASTORGA, 47|24198||1ee|18v||8

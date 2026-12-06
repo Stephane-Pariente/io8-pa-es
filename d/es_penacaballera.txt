@@ -1,0 +1,6 @@
+@es_penacaballera|40.2|-6.0|es|Peñacaballera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Apartamentos Sierra de Béjar|mh|||Calle El Chozo 2|37727||14b|12t|o
+El Jardin Del Conde|h|3||Calle EXTRARRADIO 17|37728|||||8
+La Casa del Rincón|mh|||Calle El Acebo 10|37727||144|12k|o
+Mánsio De La Plata|h|3||Calle Chozo 6|37728|||||8

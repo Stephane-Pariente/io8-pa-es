@@ -1,0 +1,6 @@
+@es_santamargaridaielsmonjos|38.6|-6.5|es|Santa Margarida i els Monjos
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Milenium|h||17|Passeig Fluvial 30|08730||1h8|xw||3
+El Serral Hotel & Spa|h|4|14|Camí DEL FONDO S/N|08730|||||3
+Casa Paco|h||12|Carretera Cal Rubió 36|08730|||||3
+Albergue Rojo Plata|ah|||Calle José de Espronceda 23A|||1h8|yj|o

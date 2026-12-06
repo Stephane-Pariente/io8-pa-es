@@ -1,0 +1,40 @@
+@es_cadaques|42.1|3.1|es|Cadaqués
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sol Ixent|h|3|49|Avinguda Sant Baldiri 10|17488||1fd|1hr||3
+Playa Sol|h|4|48|Lloc Pianc 3|17488|||||3
+Calina|h|2|44|Lloc Portlligat-Salvador Dalí 33|17488||1i2|1fn||3
+Octavia|h|3|41|Torrent Sant Vicenç s/n|17488||1gm|1d0||3
+Llané Petit|h|3|35|Carrer Doctor Bartomeus 37|17488||1et|1cv||3
+La Tarongeta|h|2|33|Disseminat Tarongeta s/n|17488||1gs|1c8||3
+Marina|h||30|Carrer Riera 3|17488|||||3
+Hotel Port Lligat|h|3|28|Avinguda Salvador Dalí S/N|17488||1hu|1fi||3
+Blaumar Cadaqués|h|3|27|Carrer Massa d'Or 21|17488|||||3
+Ubaldo|h|1|23|Carrer Unió 13|17488|||||3
+Cristina|h||20|Carrer Riera s/n|17488|||||3
+Hotel Villa Salvador|h|4|16|Camí de s Arenella 12|17488|||||3
+Nou Estrelles|h|2|15|Carrer Sant Vicenç s/n|17488||1gr|1c9||3
+Arrels Cadaqués|h|2|14|Carretera Roses-Cadaques 4|17488|||||3
+Hotel Villa Gala ****s|h|4|14|Carrer Solitari 3|17488|||||3
+Vehí|h|2|13|Carrer Església 6|17488||1gb|1cx||3
+Can Pepin|h|2|11|Carrer Miquel Rosset 23|17488||1gx|1dj||3
+El Rancho|h||11|Avinguda Caritat Serinyana s/n|17488|||||3
+Esblau|h|1|11|Carrer Vigilant 12|17488|||||3
+La Residència|h|2|11|Carrer Caritat Serinyana 1|17488|||||3
+Misty|h|2|11|Carretera Nova de Port lligat s/n|17488||1hg|1e6||3
+Tramuntana|h|2|11|Carrer de la Torre 9|17488|||||3
+Casa Nereta|h||10|Carrer PINTOR JOAN PONÇ 1|17488|||||3
+La Fonda|h||10|Carrer Tórtora 64|17488||1h1|1dt||3
+L'hostalet De Cadaques|h||8|Carrer de Miquel Rosset 13|17488||1gt|1di||3
+Horta d'en Rahola|h|4|6|Torrent Sant Vicenç 1|17488|||||3
+Calma Blanca|h|4|5|Avinguda Salvador Dalí 8|17488|||||3
+Mas Perafita|h||4|Camí del Pení|||1i3|11o|o
+Blaumar|h|3||Massa d'Or 21|17488||1g4|1ez|o
+Cadaques|h||||||1g9|1ej|o
+Hostal El Ranxo|h||||||1gq|1d1|o
+Hotel Boutique Horta d'en Rahola|h|4||Sa Tarongeta|17488||1go|1c9|o
+Hotel Carpe Diem|h||||||1hp|1e3|o
+La Residencia|h||||||1gl|1dc|o
+S'Aguarda|h|3||Carretera de Port-Lligat 30|17488||1hp|1dj|o
+Rec de Palau Villas|ap|3|12|Carrer Rec de Palau 15|17488||||m|3
+L'Heretat|ap|2|8|Carrer Maltret s/n|17488||||m|3
+Hôtel (nom non renseigné)|h||||||1fx|1cl|mo

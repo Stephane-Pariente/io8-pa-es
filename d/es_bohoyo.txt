@@ -1,0 +1,7 @@
+@es_bohoyo|40.2|-5.6|es|Bohoyo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casas rurales El Real de Bohoyo|mh|||Carretera de Navamediana 10B|05690||w8|18m|o
+Real De Bohoyo (cierre Temporal)|h|5||Ctra. Navamediana, S/n|05690|||||8
+Real de Bohoyo|h|5|||||w8|18u|o
+Chalet (nom non renseigné)|ch|2|||||11u|1xy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||187|1t4|mo

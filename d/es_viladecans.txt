@@ -1,0 +1,8 @@
+@es_viladecans|41.2|1.9|es|Viladecans
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+BB Hotel Barcelona Viladecans|h|3|216|Avinguda Olof Palme 24|08840|||||3
+Four Points By Sheraton Barcelona Airport|h|4|202|Carrer de la Tecnologia 15|08840||vd|107||3
+Ibis Barcelona Aeropuerto Viladecans|h|1|102|Carretera de Barcelona 84|08840|||||3
+Ibis Budget Barcelona Aeropuerto Viladecans|h||99|Carretera Barcelona 82|08840|||||3
+Hostal Parada|h||8|Carrer Jaume Balmes 61|08840|||||3
+B&B Hotels|h|||Avinguda d'Olof Palme 24|||ul|zc|o

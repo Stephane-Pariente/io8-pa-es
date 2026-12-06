@@ -1,0 +1,5 @@
+@es_santaeulaliadegallego|42.1|-0.9|es|Santa Eulalia De Gallego
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Corral de Concilio|h||12||||1l0|179|o
+Alen D'aragon|h|3|8|Camino De Moran, S/n|22806||1gt|12z||7
+Casa Coronazo|ch||||||1ga|12j|mo

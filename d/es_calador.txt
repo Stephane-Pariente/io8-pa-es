@@ -1,0 +1,14 @@
+@es_calador|39.2|3.1|es|Cala d'Or
+BLUESEA Club Martha's|h|3|279|Carrer del Parc de la Mar 6|07660||19b|zb|o
+MarSenses Ferrera Blanca Hotel Family|h|4|139|Carrer Partions 1|07669||1e7|11x|o
+BLUESEA Cases Dor|h|3|44|Carrer del Parc de la Mar 6|07660||19b|z7|o
+AluaSoul Mallorca Resort (Adults Only)|h|4||Avinguda de Cala Egos|07660||18v|ym|o
+BLUESEA Es Bolero|h|3||Carrer del Parc de la Mar 6|07660||19l|z7|o
+Cala d'Or Gardens|h||||||18o|y5|o
+Club Calimera Es Talaial|h|||Avinguda d'es Fortí 20|07660||19u|zq|o
+Dolce Farniente|h||||07660||195|yq|o
+La Mirada|h||||||19q|zf|o
+Parque Mar|h|||Carrer Parc de la Mar|07660||18t|zz|o
+Apartament Marina Cala d'Or|ap||3|urbanització Porto Cari 1|07660||1bf|xs|mo
+Arkadia|ch||||||18b|yi|mo
+Vinka|ch||||||1ed|s6|mo

@@ -1,0 +1,3 @@
+@es_ledigos|42.2|-5.0|es|Lédigos
+Albergue El Palomar|ah|||Calle Ronda de Abajo 23|34347||16l|11c|o
+Albergue La Morena|ah|||Calle Carretera 3|34347||16z|11d|o

@@ -1,0 +1,5 @@
+@es_elpayo|40.1|-6.9|es|El Payo
+Casa Rural La Calzada|ch|||Calle Calzada 15|37524||1fu|1c4|mo
+Casa Tío Iko|ch|||Calle la Ladera 11|37524||1fo|1c6|mo
+Los Parasoles|ch|||Calle Eras 13|37524||1fm|1bp|mo
+Los Soles|ch|||Calle los Chalets 2|37524||1tx|21a|mo

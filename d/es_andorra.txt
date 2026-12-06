@@ -1,0 +1,6 @@
+@es_andorra|36.6|-2.3|es|Andorra
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Sierra De Arcos|h|2|78|Avda. Albalate, 13|44500|||||7
+Media Luna|h||16|C/ Belmonte, 3|44500||z7|tc||7
+Santa Barbara|h|2|14|C/ Hijar, S/n|44500|||||7
+La Terraza|pe||8|C/ Plano Bajo, 15|44500|||||7

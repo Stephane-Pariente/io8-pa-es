@@ -1,0 +1,10 @@
+@es_baga|42.1|1.7|es|Bagà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Blat|h|3|32|Carrer Berga 67-69|08695||12q|1cj||3
+Ca l'Amagat|h|1|18|Carrer Clota 4|08695||16b|193||3
+La Pineda|h|1|16|Carrer Raval 50|08695|||||3
+Cal Batista|h||14|Carrer Raval s/n|08695||15c|1ak||3
+Niu Descans|h|1|7|Carrer Gaudí 9|08695|||||3
+Rústic Vilella|ah||||||15j|xn|o
+Be 1960|ap|2|4|Carrer Font del Sofre 4|08695||||m|3
+Eliette|ap|||Avinguda de la Reina Elisenda 14|||16z|198|mo

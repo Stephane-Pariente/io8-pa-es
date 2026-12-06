@@ -1,0 +1,6 @@
+@es_lacavada|43.2|-3.9|es|La Cavada
+Posada El Remanso de Triviecu|h||8|Calle de Cuatro Caminos 2|39720||13g|1r5|o
+El Real Sitio|h|||Calle de Arriba 64|39720||165|1gt|o
+Hostal Riotuerto|h|1||Avenida de Alisas 4|39720||16b|1hs|o
+Pensión Dehesa|mh|||Avenida de Alisas|39720||169|1hw|o
+Posada Carlos III|h|||Real Sitio 6|39720||16g|1hh|o

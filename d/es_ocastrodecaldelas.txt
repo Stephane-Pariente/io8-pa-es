@@ -1,0 +1,8 @@
+@es_ocastrodecaldelas|42.2|-7.6|es|O Castro de Caldelas
+Hotel Casa de Caldelas|h|2|8|Praza do Prado 5|32760||1cp|1fa|o
+Pensión Rústica Caldelas Sacra|mh|3|7|Rúa Grande 17|32760||1cu|1f1|o
+Casa Alberto|mh|||Rúa Grande 17|32760||1cr|1f2|o
+Hotel Cima da Vila|h|1||Rúa do Mercado 5|32760||1d5|1f8|o
+Pousada Vicente Risco|mh|||Rúa Grande 4|32004||1cq|1f5|o
+Vivenda Turística A Palleira|mh||||||1qe|1m8|o
+A Casa do Lugar|ap||||||1fa|18o|mo

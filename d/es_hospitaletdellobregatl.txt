@@ -1,0 +1,35 @@
+@es_hospitaletdellobregatl|40.2|-3.8|es|Hospitalet de Llobregat, l'
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Renaissance Barcelona Fira|h|4|357|Plaça Europa 50|08902||8x8|19pb||3
+Hotel Porta Fira|h|4|311|Plaça Europa 45|08908|||||3
+Hesperia Tower|h|5|281|Carrer Gran Via 144|08907|||||3
+SB Plaza Europa|h|4|243|Carrer Ciències 11-13|08908||8xz|19rw||3
+Hampton by Hilton Barcelona Fira Gran Via|h|3|241|Carrer de les Ciències 72|08908||8x3|19qe||3
+Easyhotel Barcelona|h|1|204|Avinguda GRAN VIA DE L'HOSPITALET 22|08902|||||3
+Leonardo Royal Hotel|h||204||||8xh|19tm|o
+Meininger Hotel Barcelona Fira Gran Via|h|1|162|Carrer Botànica 41|08908||8vx|19rs||3
+Eurohotel Gran Via Fira|h|4|116|Carrer de Miguel Hernández 130|08908||8vz|19ok||3
+AC Som|h|4|102|Carrer Arquitectura 1-3|08908||8y2|19s3||3
+Hotel Fira Congress|h|4|98|Carrer José Agustín Goytisolo 9-13|08908|||||3
+Travelodge L'Hospitalet|h|3|83|Carrer Botànica 25-27|08908||8w3|19s6||3
+Hotel Orangine|h|4|47|Carrer JOVENTUT 55-59|08904|||||3
+Eurostars Lex|h|4|46|Carrer Buenos Aires 49-51|08902|||||3
+Madanis|h|4|30|Carrer Onze de Setembre 1|08903||92w|19ou||3
+Madanis Liceo|h|3|23|Carrer Francesc Layret 2|08903||92p|19ol||3
+Serennia Fira Gran Via|h|2|16|Carrer BUENOS AIRES 37|08902||8zv|19rb||3
+Hotel Radha|h|3|13|Carrer de l'arquitectura 14-18|08908|||||3
+Hotel Plini|h|2|10|Carrer de Plini 1|08901|||||3
+Hotelito Boutique Mercat de Collblanc|ap|2|7|Carrer d' Estruch 14|08904|||||3
+Casa Nanit|h||6|Carrer del rosselló 107|08903|||||3
+Olala Homes|h||5|Carrer BÒBILES 40B|08901||1ir|10f||3
+Barcelona Urban Boutique|h||4|Carrer de Terra Baixa 66|08901|||||3
+Hotelito Boutique Cinca|ap|2|4|Carrer del Cinca 14|08904|||||3
+Olala The Hotel|h|1|4|Carrer del Montseny 72|08903|||||3
+El Barco Aparta Hotel|ap|1|3|Carrer de Sant Francesc Xavier 21|08905|||||3
+El Hotelito|ap|2|3|Travessera Collblanc 19|08904|||||3
+Hotel Apartament|ap|1|2|Carrer de la Joventut 14|08904|||||3
+Alguer Hotel|h|||Passatge de Pere Rodríguez 20|||92y|19nv|o
+Aura Park|h|||Avinguda de la Fabregada 54-56|||8y9|19l1|o
+Hesperia Fira Suites|ap|5|52|Carrer Mare de Deu de Bellvitge 3|08907||||m|3
+Global Apartments|ap|2|9|Carrer Rambla Catalana 27|08903||||m|3
+Barcelona Touch Apartments - Campalans|ap|2|2|Carrer de Rafael Campalans 9 BIS|08903||||m|3

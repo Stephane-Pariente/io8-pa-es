@@ -1,0 +1,4 @@
+@es_barrioescribano|36.7|-4.5|es|Barrio Escribano
+B&B Finca La Loma|mh||||||13u|1ru|o
+Finca Serrato|mh||||||165|1cw|o
+Finca Piso Duro|ch||||29195||12c|1io|mo

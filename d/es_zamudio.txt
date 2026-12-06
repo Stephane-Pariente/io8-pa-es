@@ -1,0 +1,8 @@
+@es_zamudio|43.1|-3.0|es|Zamudio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Agroturismo Iabiti-Aurrekoa|h|||Arteaga auzoa 13|48170||1es|13n|o
+Albergue de Peregrinos|ah||||||1cs|1a5|o
+Aretxarte|h|3||Parque Tecnológico 200|48170||1gs|12i||11
+Artea Errota|h|2||Arteaga Auzunea 63|48170||1fn|11u||11
+Hotel Rural Matsa|h|||Barrio Aretxalde 153|||1cb|15o|o
+Hotel The Park Derio|h|||806|48170||1ht|zd|o

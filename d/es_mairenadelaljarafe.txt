@@ -1,0 +1,8 @@
+@es_mairenadelaljarafe|37.2|-6.2|es|Mairena Del Aljarafe
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Git Via Sevilla Mairena|h|4|119|Avda. De Los Descubrimientos S/n|41927||15h|14v||1
+Hostal Lepanto|h|1|29|Cl Valencia, 3|41927|||||1
+Hotel Apartamentos Simon Verde|ap|3||Calle Ciaurriz Nº 144|41927|||||1
+Hotel Lux Aljarafe|h|||Calle Zaragoza 29|||166|192|o
+Hotel apartamento Simon Verde|h||||||122|18y|o
+Puerto Gelves, SEVILLA+POOL.5 kms del centro|ap||||||12m|1d0|mo

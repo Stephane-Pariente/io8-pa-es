@@ -1,0 +1,4 @@
+@es_berja|0|0|es|Berja
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Don Miguel Plaza|h|3|14|Plaza Del Mercado Nº 20|04760|||||1
+Casa Palaciega De Berja|h|1|13|C/ Agua, 61|04760|||||1

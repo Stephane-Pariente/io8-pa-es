@@ -1,0 +1,8 @@
+@es_moclin|37.2|-4.0|es|Moclin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Escudo De Granada|h|1|18|Avda. Andalucia, S/n|18249||108|1ap||1
+Albergue De Moclin|h|1|10|Calle Real Nº 68|18247|||||1
+Balcon De Velillos|pe||8|San Jose, 25|18249|||||1
+Casa Rural La Fundaciòn|h||||||12u|1np|o
+Pósito de Moclín|ah|||Calle Mota|18247||13a|1nl|o
+La Casa del Tío Patricio|ch||||||1wl|1vq|mo

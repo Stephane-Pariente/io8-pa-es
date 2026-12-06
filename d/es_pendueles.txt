@@ -1,0 +1,5 @@
+@es_pendueles|43.2|-4.8|es|Pendueles
+Casa Flor|ah||4||||1ip|192|o
+Hotel Bufón de Arenillas|h||||||1ik|zi|o
+Hotel Sidreria|h||||||1i9|11g|o
+el caseron de vidiago|ah||||||1ik|10r|o

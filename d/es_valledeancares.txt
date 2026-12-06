@@ -1,0 +1,7 @@
+@es_valledeancares|0|0|es|Valle de Ancares
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Puente De Ancares|h|1||Calle EL PUENTE DE ANCARES 1|24433|||||8
+El Rincón Del Cuco|h|3||Calle LA CUESTA 3|24433|||||8
+La Candileira|pe|||Calle LA CARRETERA 6|24433|||||8
+Miravalles|h|1||Carretera DE ANCARES S/N|24433|||||8
+Valle De Ancares|h|3||Calle LAS CANCELAS 4|24433|||||8

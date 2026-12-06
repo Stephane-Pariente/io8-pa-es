@@ -1,0 +1,3 @@
+@es_tirvia|0|0|es|Tírvia
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Nadalet|h||16|Carrer Coberts s/n|25595|||||3

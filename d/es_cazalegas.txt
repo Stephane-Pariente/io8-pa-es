@@ -1,0 +1,3 @@
+@es_cazalegas|39.8|-4.9|es|Cazalegas
+Hostal Cazalegas|h|2||Plaza de España 12|45683||1mk|1pn|o
+Hostal Restaurante Alfil|h|||Polígono Sector 7|45683||1d1|17o|o

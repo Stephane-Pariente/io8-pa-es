@@ -1,0 +1,4 @@
+@es_lodosa|42.3|-2.2|es|Lodosa
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Rural "Villa de Lodosa"|h|||Avenida de Navarra 147|31580||yu|ve|o
+Marzo|h|||Ancha 24|31580|||||10

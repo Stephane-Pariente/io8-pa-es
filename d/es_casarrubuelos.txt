@@ -1,0 +1,4 @@
+@es_casarrubuelos|40.0|-4.0|es|Casarrubuelos
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Rocio|h|||CALLE de José Venancio Garvia Díaz 17|28977||1c1|1b5||9
+La Era Hotel Rural|h||||||1ht|18k|o

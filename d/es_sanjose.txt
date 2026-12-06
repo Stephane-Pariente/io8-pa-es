@@ -1,0 +1,5 @@
+@es_sanjose|36.6|-2.3|es|San José
+Cortijo El Sotillo|h|4|25||||1bh|1hl|o
+HA Carolina y Vanessa|h|2||Avenida de San José 18|04118||19c|1gt|o
+Hostal Las Gaviotas|h|2|||04118||1ag|1gh|o
+La Buganvilla Apartamentos Turisticos|ap||||04118||1af|1gp|mo

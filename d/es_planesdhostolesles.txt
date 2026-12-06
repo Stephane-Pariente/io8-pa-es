@@ -1,0 +1,5 @@
+@es_planesdhostolesles|41.9|2.4|es|Planes d'Hostoles, les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Arnau|h||19|Carrer Salvador Simón 2|17172|||||3
+Can Garay|h|2|7|Avinguda NARCIS ARNAU 6|17172||178|13m||3
+La Cabanya del Llober|mh||||||191|12l|o

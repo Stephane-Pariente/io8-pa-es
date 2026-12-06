@@ -1,0 +1,4 @@
+@es_vegacervera|0|0|es|Vegacervera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Fuentes Blancas|h|3||Carretera LEON-COLLANZO KM 34,5|24836|||||8
+Hotel Rural Chousa Verde|h|3||Calle NIEVES GONZÁLEZ 9|24836|||||8

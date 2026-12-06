@@ -1,0 +1,20 @@
+@es_canizares|40.3|-2.4|es|Cañizares
+Albergue|ah||||||231|15m|o
+Apartamentos Rurales El Corral|mh|||Calle Jimena 10|16891||1p5|1lr|o
+Casa Checa|h||||||1pg|1m7|o
+Hotel Fuertescusa|h||||||1ct|1pi|o
+La Cabaña|h||||||1cp|1kg|o
+Cabaña 1|ch||||||1n5|1kf|mo
+Cabaña 10|ch||||||1n8|1ke|mo
+Cabaña 11|ch||||||1n8|1kd|mo
+Cabaña 12|ch||||||1n8|1kc|mo
+Cabaña 2|ch||||||1n6|1kg|mo
+Cabaña 3|ch||||||1n6|1kg|mo
+Cabaña 4|ch||||||1n7|1kh|mo
+Cabaña 5|ch||||||1n7|1kh|mo
+Cabaña 6|ch||||||1n8|1ki|mo
+Cabaña 7|ch||||||1n8|1kh|mo
+Cabaña 8|ch||||||1n8|1kg|mo
+Cabaña 9|ch||||||1n8|1kf|mo
+Chalet (nom non renseigné)|ch||||||190|1bg|mo
+Llano de los Conejos - Recepción|ch||||||18p|1bh|mo

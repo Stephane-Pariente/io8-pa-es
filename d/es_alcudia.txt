@@ -1,0 +1,120 @@
+@es_alcudia|36.4|-4.7|es|Alcúdia
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Club Pollentia Portblue Resort & Spa|h|4|532|Carretera ALCUDIA-PORT POLLENSA PM 220 PK 64-65, S/N. 07400 ALCÚDIA, Mallorca|07400|||||5
+Condesa|h|4|475|Carrer ROSSELLES, 4. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qd8|1ob1||5
+Jupiter|h|3|463|TUCAN, S/N. 07410 ALCÚDIA, Mallorca|07410||1ia|1c7||5
+Saturno|h|3|326|TUCAN, S/N. 07410 ALCÚDIA, Mallorca|07410|||||5
+Iberostar Waves Ciudad Blanca|h|4|303|Carretera d'Artà 43|07400||qhj|1obs|o
+Marte|h|3|282|TUCAN, S/N. 07410 ALCÚDIA, Mallorca|07410|||||5
+Delfin Azul|h|4|275|DE LA FOTJA, 1. 07400 ALCÚDIA, Mallorca|07400|||||5
+INNSIDE by Meliá Alcudia|h|4|275|PEDRO MAS REUS,S/N, S/N. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Alua Bocaccio|h|4|272|Avinguda PERE MAS I REUS, 3. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Bv Lagomonte|h|3|272|Carrer ESTANY PETIT, 8. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Eden Alcudia|h|4|260|Carretera ARTA-ALCUDIA, 135. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qcy|1oar||5
+Maritimo|h|4|258|Carretera PORT D´ALCUDIA - ARTA, SN. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Inmood Aucanada|h|4|242|Camí D´ AUCANADA, S/N. 07400 ALCÚDIA, Mallorca|07400||qj3|1omi||5
+Globales Condes De Alcudia|h|3|238|DE LA PLATJA. ZONA COMERCIAL CARABELA, 4. 07410 ALCÚDIA, Mallorca|07410||qk9|1oeq||5
+Bahia De Alcudia|h|4|234|Avinguda DE LA PLATJA, 6. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||qkh|1oel||5
+Platja D´or|h|3|232|JOAN CARLES I, 1. 07410 ALCÚDIA, Mallorca|07410||qec|1oax||5
+Js Hotel Sol De Alcudia|h|4|220|VENECIA, 3. 07410 ALCÚDIA, Mallorca|07410||qhj|1oan||5
+Eix Alcudia Hotel|h|4|210|TEODOR CANET, 43. 07410 ALCÚDIA, Mallorca|07410||qki|1ofu||5
+THB Bamboo Alcúdia|h|4|208|Avinguda DE PERE MAS I REUS, 3 lletra A. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||qh3|1oax||5
+Piscis|h|3|206|Carrer TEODOR CANET, 41. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qmy|1wgn||5
+Astoria Playa|h|4|175|Avinguda DE MEXICO, 1. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qhn|1obc||5
+Bordoy Alcudia Bay|h|4|171|Carrer SA GAVINA, 4. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qj7|1obr||5
+Club Jet Tours Alcudia|h|3|163|ES MORER VERMELL, S/N, S/N. 07409 ALCÚDIA, Mallorca|07409|||||5
+More|h|4|135|Carrer TIRANT LO BLANC, 8. 07400 ALCÚDIA, Mallorca|07400|||||5
+Mal Pas|h|4|113|DE LA VICTORIA,1, S/N. 07409 Mal Pas - Bonaire, ALCÚDIA, Mallorca|07409||qpz|1oht||5
+Trendhotel Alcudia|h|4|69|Avinguda MEXIC, 3. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qhp|1ob1||5
+Hotel Bordoy Alcudia Port Suites|h|5|66|Avinguda MADRE PERLA, S/N. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Alcanada Golf Hotel|ap|4|45|Carrer S´ILLOT, 2. 07410 Alcanada, ALCÚDIA, Mallorca|07410||qj3|1on4|o
+Hostal Diana|h|1|30|Carrer TEODOR CANET, 25. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Vista Alegre|h|1|29|Passeig MARITIM, 10. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Hostal Alma|h|2|21|Camí CA´N SOCIAS, 2. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410|||||5
+Boutique Hotel & Spa Forum Alcudia|h|4|16|Carrer CRISTÒFOL COLOM, 2-4. 07400 ALCÚDIA, Mallorca|07400|||||5
+Hostal Brisa Marina|h|1|11|Passeig Marítim, 8. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400|||||5
+Hotel Can Mostatxins|h|4|8|Carrer LLEDONER, 15. 07400 ALCÚDIA, Mallorca|07400||qnc|1ocn||5
+ARA Alcudia|h|||Carrer de Sant Vicenç 8|07400||qn4|1ocv|o
+Aguila Apartments|h||||||1im|1br|o
+Alcudia Center|h||||||qhf|1ob0|o
+Alcúdia Petit Hotel|h||||||qmx|1ocv|o
+Alua Boccaccio|h|4||Avinguda de Pere Mas i Reus 3|07400||qh3|1ob4|o
+Apartamentos Solecito|h||||||qj3|1oa4|o
+Beach room|mh||||||qev|1oao|o
+BelleVue Club|h|3||Avenida Pere Mas i Reus|07400||qgc|1o94|o
+Bona Vida|h||||||qht|1oca|o
+Ca'n Pere|h|||Carrer d'en Serra 12|07400||qn3|1oco|o
+Can Tem|h|4|||||qmz|1oca|o
+Caprice Playa de Alcudia|h|2||Carrer de Minerva 21|07400||qi5|1oci|o
+Capricornio|mh||||||qmv|1wgy|o
+Carles V|h|||Plaça de Carles V 2|07400||qn3|1ode|o
+Cas Ferrer|h||||||qnh|1ocv|o
+Club MAC|h|3|||||qjk|1o9u|o
+Escorpio|mh||||||qmz|1wgj|o
+Fonda Llabrés|ah|||Plaça de la Constitució 6|07400||qn9|1oct|o
+Fòrum|h|||Carrer Cristòfol Colom|||qna|1ocw|o
+Grupotel Port d'Alcúdia|h||||||qit|1obg|o
+Hercules Apartments|h||||||1ir|1b9|o
+Hostageria Ermita de la Victòria|ah||||||qsx|1oqg|o
+Hotel San Fermin|h|||Calle de San Fermin 11|||1ic|1cv|o
+Iberostar Selection Albufera Playa|h|4||Avinguda de les Platges de Muro|07458||q4u|1oen|o
+Iris Apartments|h||||||1it|1bj|o
+Mar Blau|h|||Carrer dels Geranis 7|07400||qcz|1ob7|o
+Minerva Apartments|h||||||1ii|1c2|o
+Mirada de Alcudia|h|||Carrer dels Geranis 3|07400||qd3|1ob7|o
+Ona Aucanada|h|||Carrer des Mirador 11|07400||qiy|1okx|o
+Palm Garden Apartments|h|2||Carrer de la Punta|07400||qjx|1odw|o
+Panoràmic|h||||||qpt|1od4|o
+Sagitario|mh||||||qn0|1wgq|o
+Serenity Apartments|h|||Avinguda de Noruega 2|07400||qip|1oae|o
+Sofía|h||||||qi7|1ocj|o
+Son Siurana|h||||||qck|1nsn|o
+Tauro|mh||||||qmz|1wgv|o
+Virgo|mh||||||qmy|1wgz|o
+Viva Edén Lago|h|4|||||qdf|1oa2|o
+Viva Golf Hotel Adults Only|ap|4||Carretera ARTA, 13. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400|||||5
+la Victòria|ah||||||qsb|1onx|o
+Llabres|x||21|Carrer CONSTITUCIO, 6. 07400 ALCÚDIA, Mallorca|07400||||m|5
+Ermita la Victòria|x||13|Carretera Del Cap del Pinar , s/n. 07400 ALCÚDIA, Mallorca|07400||||m|5
+Villa Ses Glasses|ap||5|Camí de l'Olivera|07440||ql1|1o9f|mo
+Ran de Mar|ch||4|carrer de Canet del Rosselló 5|07400||qoc|1o87|mo
+Alcudia Garden|ap|3||Avinguda DE LA PLATJA, 1. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||||m|5
+Apartamentos Lago Playa|ap|||Carretera d'Artà 162|||qcr|1oai|mo
+Apartamentos Lagomar|ap||||||qdt|1oax|mo
+Apartamentos Lagomar|ap|||Carretera d'Artà 160|||qcu|1oah|mo
+Appartement touristique (nom non renseigné)|ap||||||qp3|1ol5|mo
+Bon Pas|ch||||||qpv|1ogm|mo
+Botel Alcudiamar Club|ap|4||Passeig MARITIM, 1. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||qj6|1ofb|m|5
+Ca na Vinga|ch||||||qkl|1oj2|mo
+Ca na Vinga|ch||||||qpr|1ofq|mo
+Ca'n Salom|ch|||camí de Manresa 19|07400||qq0|1oha|mo
+Can Magnus|ch||||||qog|1og5|mo
+Can Xaneta|ch||||||qm1|1ogd|mo
+Chalet (nom non renseigné)|ch||||||qnd|1ocu|mo
+Chalet (nom non renseigné)|ch||||||qo2|1oc9|mo
+Coral De Mar|ap|4||MARISTANY, S/N. 07410 ALCÚDIA, Mallorca|07410||qkd|1of1|m|5
+Eden Lago|ap|4||Carrer SES SAVINES, S/N. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||||m|5
+Estrella De Mar|ap|4||Carrer ESTRELLA DE MAR, S/N, S/N. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||||m|5
+Finca Roca Son Simó|ch||||||qcl|1nvg|mo
+Hôtel (nom non renseigné)|h||||||qep|1ntt|mo
+Iberostar Ciudad Blanca|ap|4||Carrer JOAN CARLES I, 43. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||||m|5
+Ivory Playa|ap|3||Carretera ARTA, 113. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||qdx|1oaw|m|5
+Nuevas Palmeras|ap|3||Carrer MINERVA, 15. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||||m|5
+Orquidea Playa|ap|4||CANYES, 5. 07410 ALCÚDIA, Mallorca|07410||qgn|1obm|m|5
+Paraiso De Alcudia|ap|4||Avinguda LAS PALMERAS, S/N. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||qh0|1obq|m|5
+Port D´alcudia|ap|4||CIGNE BLANC, SOLAR H, S/N. 07410 ALCÚDIA, Mallorca|07410||||m|5
+Princesa|ap|4||Avinguda MINERVA, 11. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||||m|5
+Sea Club Mediterranean Resort|ap|4||Avinguda MEXICO, S/N. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||||m|5
+Ses Dàlies|ap|||Carrer de les Canyes|||qgs|1obj|mo
+Sofia Alcudia Beach|ap|4||Avinguda MINERVA, 19. 07410 Port D´Alcúdia, ALCÚDIA, Mallorca|07410||||m|5
+Son Simó Vell|ch||||||qe6|1ntr|mo
+Son Simó de D'alt|ch|||Ma-13 43|||qd6|1ntc|mo
+Venècia|ap||||||qgf|1obg|mo
+Villa Sky|ap||||||qnk|1om1|mo
+Villa Views|ap||||||qnn|1om0|mo
+Viva Sunrise|ap|4||Avinguda MEXICO, S/N. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||qhq|1oag|m|5
+Your house|ap||||||qh8|1o9p|mo
+Zafiro Palace Alcudia|ap|5||TEODORO CANET, S/N, S/N. 07400 ALCÚDIA, Mallorca|07400||qks|1ogd|m|5
+Zafiro Tropic|ap|4||Carrer ANSELM TURMEDA, 1. 07400 Port D´Alcúdia, ALCÚDIA, Mallorca|07400||qkd|1odz|m|5
+villa Costa|ch||||||qnn|1obr|mo
+villa Muralla|ch||||||qnu|1obj|mo

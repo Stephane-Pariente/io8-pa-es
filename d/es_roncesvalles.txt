@@ -1,0 +1,4 @@
+@es_roncesvalles|42.9|-1.5|es|Roncesvalles
+La Posada de Roncesvalles|ah||48||31650||u3|1e6|o
+Casa de los Beneficiados|h||24|Calle Nuestra Señora de Roncesvalles 14|31650||uj|1dy|o
+Erromesen aterpetxea|h||3|Carretera Francia|31650||uo|1e7|o

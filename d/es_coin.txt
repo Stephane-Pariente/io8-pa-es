@@ -1,0 +1,9 @@
+@es_coin|36.5|-4.9|es|Coin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ciudad Del Cine|h|3|24|Los Llanos Del Nacimiento|29100|||||1
+Coin|pe||24|Cl Doctor Palomo 36|29100|||||1
+Albaicin|h|2|20|CALLE CANONIGO ORDOÑEZ Km 17|29100||17z|132||1
+Santa Fe|pe||5|Cr Monda Km.3 0|29100|||||1
+Corazon Andaluz|mh||4||||1a8|ur|o
+Finca Johanna|h|||La Trocha 3c 3c|||1g7|1ff|o
+Finca Pereila|mh||||29100||15g|w7|o

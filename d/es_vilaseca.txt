@@ -1,0 +1,22 @@
+@es_vilaseca|40.9|1.0|es|Vila-seca
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Estivalpark Salou|h|4|939|Camí del Racó 15-17-19|43481|||||3
+Hotel Gold River by PortAventura World|h|4|501|Avinguda Alcalde Pere Molas km 2 2|43480|||||3
+Hotel Gold River|h|4|500||||1hf|171|o
+Hotel PortAventura by PortAventura World|h|4|500|Avinguda Pere Molas, km 2 s/n|43480|||||3
+Palas Pineda|h|4|482|Carrer Muntanyals s/n|43480|||||3
+Golden Donaire Beach|h|4|354|Carrer Vaporet 1|43481||1a7|1dj||3
+Gran Hotel La Hacienda|h|4|260|Plaça Unió Europea 1|43481||1f1|1en||3
+Hotel Colorado Creek by PortAventura World|h|4|198|Avinguda Alcalde Pere Molas km 2 2|43480|||||3
+Hotel Colorado Creek|h||150||||1ho|17v|o
+Hotel Gran Palas|h|5|145|Carrer Sèquia Major 5|43481|||||3
+Terramarina|h|4|102|Avinguda Pau Casals 108|43480||1dz|1f4||3
+Raval de la Mar|h|4|36|Carrer Verge de la Pineda 21|43480||1mg|14l||3
+Hotel Mansión de Lucy|h|5|31|Avinguda de l'Alcalde Pere Molas|43480||1hf|17j|o
+4 Carreteres|h|1|24|Carretera N-340 KM 269,8|43480||1kj|105||3
+Salvado|h||20|Plaça l'Església 18|43480|||||3
+Atenea Aventura Apparthotel|h||||||1lq|14y|o
+El Paso|h|4|||||1g6|15i|o
+Pensio Salvado|ah||||||1mm|14f|o
+Ponient Vila Centric|ap|4|136|Avinguda de Ramon d'Olzina 52|43480||||m|3
+Pineda Park|ap||62|Carrer d'Amadeus Vives 32|||1ed|1ep|mo

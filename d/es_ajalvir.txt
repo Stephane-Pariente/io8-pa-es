@@ -1,0 +1,5 @@
+@es_ajalvir|40.4|-3.6|es|Ajalvir
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hospederia De Antonia|h|||CALLE San Blas 2|28864||111|xc||9
+Siglo XXI|h|3|||||10a|x3|o
+Villa De Ajalvir|h|3||CALLE Paloma 33|28864||110|xh||9

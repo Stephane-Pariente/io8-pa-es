@@ -1,0 +1,5 @@
+@es_roa|41.5|-4.1|es|Roa
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hospedería Solterra|pe|||Carretera Roa-Pedrosa, Km 1.5|09300|||||8
+Raíz|h|3||Carretera Circunvalación, R 30|09300|||||8
+Vadorrey|h|3||Calle LAS CRUCES 21|09300||1ii|1az||8

@@ -1,0 +1,7 @@
+@es_andosilla|42.1|-2.2|es|Andosilla
+Villa de Andosilla|h|3|21|San Cosme y San Damián 6|31261||253|1z1|o
+Albergue de Peregrinos Calahorra|ah||||||1jm|1v0|o
+Hotel Zenit Calahorra|h||||||1p2|1jf|o
+Parador de Turismo Marco Fabio Quintiliano|h||||||1l7|1ub|o
+Chalet (nom non renseigné)|ch||||||25m|1yf|mo
+Hôtel (nom non renseigné)|h||||||19c|26i|mo

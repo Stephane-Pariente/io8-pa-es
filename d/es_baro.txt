@@ -1,0 +1,3 @@
+@es_baro|42.2|0.9|es|Baro
+Casa Perramon|h||||||zu|152|o
+Fonda Farré|h||||25593||18f|1dq|o

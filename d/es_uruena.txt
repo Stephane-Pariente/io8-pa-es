@@ -1,0 +1,8 @@
+@es_uruena|41.6|-5.4|es|Urueña
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Pozolico|h|||Corro de Santo Domingo 9|47862||z2|1iy|o
+Pozolico|h|3||Calle CORRO SANTO DOMINGO 9 BIS|47862|||||8
+Casa Rural Villa de Urueña|ch|||Corro de San Andrés 6|47862||zd|1ih|mo
+Casa Rural de Los Ilustres|ch|||Calle la Parra 24|47862||zm|1ih|mo
+Casa de La Anunciada|ch|||Calle de Catahuevos 5|47862||z6|1im|mo
+Casa de Los Beatos|ch|||Calle Nueva 4|||zf|1j0|mo

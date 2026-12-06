@@ -1,0 +1,4 @@
+@es_orihueladeltremedal|0|0|es|Orihuela Del Tremedal
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Los Pinares|h|1|23|Ctra. Caude-albarracin, Km. 38|44366|||||7
+San Millan|h||14|Camino El Vallejuelo, S/n|44366|||||7

@@ -1,0 +1,12 @@
+@es_quintanardelasierra|41.8|-3.2|es|Quintanar de la Sierra
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Ramon Dos|h|2||Calle ERNESTO SANZ Y SANZ 1|09670|||||8
+Casa Ramon Tres|h|2||Carretera DE NEILA KM2|09670|||||8
+Costa Oxígeno|pe|||Calle Campamento Rodrigo Díaz de Vivar 24A|09670||1ge|1bq||8
+De pino a pino|mh||||||17s|1fk|o
+Domingo|h|2||Calle CL/CONDE JORDANA, 28|09670|||||8
+La Quinta del Nar|h|2||Calle el Majano 2|09670||1be|18v|o
+Muñalba|h|1||Calle Colegio Juventus, 10|09670|||||8
+Pensión San Cristóbal|mh||||||1el|190|o
+Posada Las Mayas|mh|4|||||1e8|180|o
+Casa Rural La Ermita|ch||||||10y|15v|mo

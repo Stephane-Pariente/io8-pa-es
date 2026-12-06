@@ -1,0 +1,7 @@
+@es_atzenetadelmaestrat|40.0|-0.3|es|Atzeneta del Maestrat
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Fonda Gilbert|pe||8|Avenida Castellon, 11|12132|||||4
+La Pallissa|h|1|8|Carretera Xodos Km 3,4, Masía Del El Mangranar, S/n|12132|||||4
+Casa con Encanto|mh||||||1p6|zy|o
+Mas del Gat|mh||||12132||1h7|vf|o
+Casa Rural Mas els Vilars|ch||||||1jr|1bz|mo

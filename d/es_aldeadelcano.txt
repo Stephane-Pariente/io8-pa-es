@@ -1,0 +1,5 @@
+@es_aldeadelcano|39.0|-6.5|es|Aldea del Cano
+Albergue Municipal Miliario del Verdinal|ah|||Ctra. N-630|||27l|1dw|o
+Albergue de los Esclavos de Alcuéscar|ah|||Avenida de Extremadura 2|||1ed|20s|o
+Casa Grande de Extremadura|h|||Calle Doctor Huertas|||1ee|23g|o
+Hostal Los Olivos|ah||||||19o|1tn|o

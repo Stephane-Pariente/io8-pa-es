@@ -1,0 +1,4 @@
+@es_albalatedecinca|37.8|-1.2|es|Albalate De Cinca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Santos|h||13|C/ Sebastián Martín Retortillo|22534||213|16l||7
+La Pinada 86|mh|||La Pinada 86|30164||1dj|1q3|o

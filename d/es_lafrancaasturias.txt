@@ -1,0 +1,9 @@
+@es_lafrancaasturias|43.2|-4.8|es|La Franca Asturias
+Albergue Triskel|ah||2|Barrio Corral de Abajo 50|33590||1fo|1qk|o
+Albergue Renacer|ah||||||1fy|1pz|o
+Don Silvio|h|4|||||1d1|1t0|o
+El Molino|h||||||1ce|1gl|o
+La Parra|h|1|||||1fk|1rf|o
+Mirador de La Franca|h||||||1he|1q6|o
+Molino de Gasparín|mh||||||1da|1le|o
+Valleoscuru|h||||||1dp|1hf|o

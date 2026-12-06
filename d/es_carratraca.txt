@@ -1,0 +1,6 @@
+@es_carratraca|36.7|-5.0|es|Carratraca
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Villa Padierna Thermas Hotel|h|5|44|Calle Baños 1|29679|||||1
+El Principe|pe||30|Cl Antonio Rioboo, 4 0|29551|||||1
+Balneario de Carratraca|h|||Avenida Antonio Rioboó 11|||166|1e8|o
+Finca Solmark|h||||||135|1d8|o

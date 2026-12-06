@@ -1,0 +1,12 @@
+@es_banyeresdemariola|38.5|-0.9|es|Banyeres De Mariola
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Venta El Borrego|h|1|12|Carretera Villena-onteniente, Km. 18|03450||1qy|1lb||4
+Mesón El Castillo|h|1|11|Calle Alcoy, 8|03450|||||4
+Gasolinera De Bañeres|h|1|9|Calle Les Molines, 35|03450|||||4
+Albergue Ull de Canals|ah||||||1jb|20b|o
+Albergue de Rita|ah||||||1vr|10f|o
+Caseta dels Caçadors|ah||||||1ui|160|o
+Castillo de La Fenasosa|ah||||||1ef|1xn|o
+Hotel Banyeres|h|||Avinguda Les Molines 35|03450||1p5|1rj|o
+Hotel Rural Mas Fontanelles|h||||||17u|167|o
+MasQi, The Energy House|mh|||Camino de la Mallaeta|03450||1pa|20r|o

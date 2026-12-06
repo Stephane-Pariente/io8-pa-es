@@ -1,0 +1,15 @@
+@es_sosdelreycatolico|42.3|-1.4|es|Sos Del Rey Catolico
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+P.n. De Sos Del Rey Catolico|h|4|66|Arq. Saiz de Vicuña, 1|50680|||||7
+Parador Nacional de Sos del Rey Católico|h|4|66|Calle Arquitecto Sanz de Vicuña|50680||1je|1fe|o
+Hotel Alda Triskel|h|3|24|Calle Afueras 9|50680||1hk|1ft|o
+Triskel|h|3|22|Las Afueras, 9|50680|||||7
+El Peiron|h|3|14|Fernando El Catolico ,24|50680||1i6|1f7||7
+Vinacua|h|3|13|Pintor Goya, 24|50680|||||7
+Las Coronas|h||10|Pons Sorolla, 1|50680|||||7
+Casa Del Infanzon|h||8|Coliseo, 3|50680||1ic|1f2||7
+Casa Rural Ruta del Tiempo|mh||7|Calle Larraldia 1|50680||1ij|1fc|o
+Casa Rural El Nido del Gavilán|mh||4|Calle Gil de Jaz 6|50680||1ip|1f4|o
+Mayor 25|h||3|Fernando El Católico, 25|50680||1i8|1f9||7
+Albergue de Juventud|ah||2|Calle Azucena 6|50680||1j2|1fb|o
+Monasterio de Nuestra Señora de Valentuñana|mh||||||1kf|1i3|o

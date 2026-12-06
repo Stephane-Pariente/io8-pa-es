@@ -1,0 +1,39 @@
+@es_escalal|38.8|1.4|es|Escala, l'
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Rv Hotels Nieves Mar|h|3|106|Passeig del Mar 8|17130|||||3
+Hostal Empúries|h|4|54|Carrer Portitxol (platja) s/n|17130||ppb|da9||3
+Cal Català|h|1|40|Plaça Escoles s/n|17130|||||3
+Hotel Riomar|h|1|33|Carrer del Riuet 0|17130||1dx|10b||3
+Hotel Voramar|h|3|27|Passeig de Lluís Albert 2|17130|||||3
+La Vinya|h||24|Avinguda Girona 10|17130|||||3
+El Roser|h||22|Carrer Església 7|17130|||||3
+L'Escala Centre|h|2|18|Carrer Migdia 18|17130||pna|ddu||3
+Hotel Rallye|h|1|16|Avinguda Ave Maria 1|17130||pn9|ded||3
+Vista Alegre|h||16|Carrer Cargol 16|17130|||||3
+Miryam|h|2|14|Ronda Pedró 4|17130||pn4|dcu||3
+Hotel Torrent|h||13|Carrer de la Riera 24|17130|||||3
+Pensió Solivent|h||13|Carrer PASSATGE RIUET EMPURIES S/N|17130|||||3
+Pensió Torrent|h||13|Carrer RIERA 28|17130||pnj|dd3||3
+Grup Bonaire 2024 Sl|h|1|12|Carrer del Bonaire 14|17130|||||3
+Reina|h|1|11|Carrer Closa del Llop s/n|17130|||||3
+Molí De L'escala|h|4|9|Carrer de les Corts 0|17130|||||3
+Jardi de Pedra|h|3|8|Carrer Mig 3|17130||pnr|ddi||3
+La Farandola|h||8|Plaça Gerani 4-6|17130||pke|df2||3
+Hostal Poch|h||7|Carrer de Gràcia 10|17130|||||3
+Taverna De La Sal|h|3|6|Carrer de Santa Màxima 7|17130|||||3
+Alberg Empúries|ah|||Carrer de Puig i Cadafalch 36|||pog|dab|o
+Grand Hotel Palladium|h||||||1ci|109|o
+Hotel Gastronòmic El Molí de l'Escala|h|||Carrer de les Corts|||pnf|d96|o
+Ibizazen Boutique|h||||||1e8|z1|o
+Insotel Fenicia Prestige Suites & SPA|h|5|||||1dq|zk|o
+Mongibello Ibiza|h||||||1cu|107|o
+Nativo Ibiza|h||||||1cy|ym|o
+RVHotels Nieves Mar|h||||||pmt|del|o
+Sirenis Club Siesta|h||||||1db|zb|o
+El Cargol|ap|3|6|Carrer del Port 39|17130||||m|3
+Appartement touristique (nom non renseigné)|ap|||Avinguda del Montgó 97C|||pkc|dgx|mo
+Boutique Marsol Ibiza|ap||||||1e4|10e|mo
+Can Rudayla|ch||||||1bz|ze|mo
+Casa Roser|ap|||Avinguda del Montgó 97|||pkd|dgu|mo
+Hôtel (nom non renseigné)|h||||||1cy|yj|mo
+Villa Alta Vista|ch||||||1bn|zb|mo

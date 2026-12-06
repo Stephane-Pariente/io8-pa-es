@@ -1,0 +1,5 @@
+@es_peramola|0|0|es|Peramola
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Can Boix De Peramola|h|4|41|Camí Can Boix s/n|25790|||||3
+La Masia|h||17|Carrer Major 1|25790|||||3
+La Masia Forné|h||17|Avinguda Roser Roca s/n|25790|||||3

@@ -1,0 +1,4 @@
+@es_alcoleadecinca|0|0|es|Alcolea De Cinca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Portal|h||12|Avda. Constitución|22410|||||7
+Las Ripas|h||9|C/ Mayor, 5|22410|||||7

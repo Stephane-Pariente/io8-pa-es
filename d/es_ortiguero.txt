@@ -1,0 +1,11 @@
+@es_ortiguero|43.2|-5.1|es|Ortiguero
+La Terraza de Picos|h||11||||yr|1j4|o
+La Casona del Jou|mh||7||||zh|1if|o
+Casa rural el Cuetu II|mh||5||||zm|1ig|o
+La Cabada III|mh||5||||z2|1iq|o
+El Llagarín de Jou|mh||3||||zj|1ic|o
+La Cabada I|mh||3||||z3|1ip|o
+La Cabada II|mh||3||||z2|1ip|o
+La Gaitana de Agustín|mh||3||||z0|1iy|o
+Refugio del Cares|mh||3||||zh|1i9|o
+Casa rural el Cuetu I|mh||2||||zi|1id|o

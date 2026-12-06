@@ -1,0 +1,16 @@
+@es_barbastro|41.5|-1.0|es|Barbastro
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Rey Sancho Ramírez|h|3|75|Ctra. Nacional-240, Km.162,700|22300|||||7
+Gran Hotel Ciudad De Barbastro|h|4|41|Plaza Del Mercado, 4|22300||450|8oi||7
+Mi Casa En Barbastro|h|3|36|Avenida Pirineos, 12|22300|||||7
+Clemente|h|2|32|C/ Corona De Aragón, 5|22300||450|8pb||7
+Palafox|h||28|C/ Corona De Aragón, 20|22300||15u|vt||7
+Pirineos|h||27|C/ General Ricardos, 13|22300|||||7
+San Ramón Del Somontano|h|4|18|C/ Academia Cerbuna, Nº 2|22300|||||7
+Goya|pe||12|C/ Argensola, 13|22300|||||7
+Albergue de Castillazuelo|ah||||||4dw|881|o
+Antiguo albergue Alto Aragón|ah||||||43i|8qg|o
+Casa ra Tenaja|mh||||||4dy|87n|o
+Hotel La Abadia Somontano|h||||||4dw|87o|o
+Hotel Mi Casa|h|3||Avenida de los Pirineos 12|22300||45a|8pt|o
+Casa rural La Portellada|ch||5||||40j|8ua|mo

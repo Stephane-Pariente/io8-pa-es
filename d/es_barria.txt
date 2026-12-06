@@ -1,0 +1,3 @@
+@es_barria|42.8|-2.6|es|Barria
+Albergue Errotazarra|ah|||San Bernardo kalea 1|01208||w4|1a3|o
+Albergue Juvenil Barria|ah|||San Bernardo kalea 3|01208||w5|19q|o

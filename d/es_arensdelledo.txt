@@ -1,0 +1,4 @@
+@es_arensdelledo|40.8|0.1|es|Arens De Lledo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Laure Y Mª Jose|h||7|C/ Larga, 3|44622|||||7
+La Sociedad|h||7|Avda. Cataluña, 9|44622||1ha|1bt||7

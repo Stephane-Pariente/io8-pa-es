@@ -1,0 +1,4 @@
+@es_cinera|42.7|-5.8|es|Ciñera
+Albergue Juvenil Villamanín|ah||||||1ty|141|o
+Hostal Golpejar|ah||||||1x9|12v|o
+Pensión JL|mh||||||1f4|19j|o

@@ -1,0 +1,5 @@
+@es_yecladeyeltes|40.7|-6.6|es|Yecla de Yeltes
+Casa Vettonia|mh|||Calle Tomás de la Puente 1|37219||205|v7|o
+El Charro del Yeltes III|mh||||||1cy|10q|o
+La Brezosa|mh||||||1d5|10l|o
+Los Alegría|mh||||||1cy|11t|o

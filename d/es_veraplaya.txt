@@ -1,0 +1,9 @@
+@es_veraplaya|37.1|-2.0|es|Vera Playa
+Apartahotel México|h||||||ud|1fc|o
+Apartahotel Reina|h|4|||||ur|1ft|o
+Desert Springs Resort|h||||||175|1cl|o
+Hotel Vera Playa Naturismo|h||||||zd|1jd|o
+Zimbali Playa|h||||||vr|1h3|o
+Home Star Thalassa|ap||2|Calle del Tomillo 2|04621||101|1dj|mo
+la Marea de Thalassa|ap||2|Calle del Tomillo 2|04621||10l|1d8|mo
+Palomares Beach|ap||||||11j|1ka|mo

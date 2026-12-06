@@ -1,0 +1,4 @@
+@es_carpiodeazaba|40.4|-6.8|es|Carpio de Azaba
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Diolindamaria|h|3||Calle TRAVESIA LARGA 6|37497|||||8
+Casa Rural El Cartero|ch|||Calle la Fuente 2|37497||1id|16v|mo

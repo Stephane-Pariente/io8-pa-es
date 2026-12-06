@@ -1,0 +1,3 @@
+@es_fondarella|41.5|0.7|es|Fondarella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel La Rosaleda|h|1|13|Avinguda President Macià 9|25244||103|1ev||3

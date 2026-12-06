@@ -1,0 +1,4 @@
+@es_baqueira|42.6|0.8|es|Baqueira
+Eurostars La Pleta|h|||Carretera de Baqueira a Beret|25598||sm|11j|o
+Eurostars Royal Tanau|h|||Urbanización Tanau Ctra. de Baqueira a Beret Naut Arán|25598||sr|129|o
+Hotel Xalet Bassibé|h||||||so|11s|o

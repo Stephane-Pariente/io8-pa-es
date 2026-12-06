@@ -1,0 +1,4 @@
+@es_pratdip|40.9|0.7|es|Pratdip
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Mas Mariassa|h|4|8|Carretera T-311 KM 30|43320||14j|17q||3
+Mas del Collet|h||||||1ef|u1|o

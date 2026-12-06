@@ -1,0 +1,5 @@
+@es_linaresdelavid|41.5|-3.6|es|Linares de la Vid
+Hotel Boutique El Lagar de Isilla|h||21|Calle Camino Real 1|09471||104|uw|o
+Casa rural Filuchi|mh||||||10m|u5|o
+Monasterio de Santa María de la Vid|h||||||zt|v7|o
+Estación de Energías Renovables|ch||3||||z5|z2|mo

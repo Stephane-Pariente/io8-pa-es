@@ -1,0 +1,6 @@
+@es_herran|43.2|-4.3|es|Herrán
+Casa Rural|h||||39330||1ev|1ga|o
+Hospedaje Vega|mh||||39330||1ed|1gu|o
+Posada Penna|mh||||39330||1em|1gp|o
+Salldemar|h|2|||39330||1er|1h6|o
+Señorío de Altamira|h|||Paseo al Museo de Altamira 34|39330||1e2|1he|o

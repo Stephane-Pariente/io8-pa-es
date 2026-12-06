@@ -1,0 +1,4 @@
+@es_laencina|40.3|-6.7|es|La Encina
+Casa Rural La Siesta|mh|||Calle Peña 1|37515||1j7|1b4|o
+Casa Rural Buena Vista|ch|||Calle Ciudad Rodrigo 18|37515||1je|1az|mo
+Casa Rural La Fragua Casa de Cuento|ch||||||1np|1h7|mo

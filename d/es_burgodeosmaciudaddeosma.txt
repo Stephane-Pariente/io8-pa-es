@@ -1,0 +1,22 @@
+@es_burgodeosmaciudaddeosma|41.4|-3.3|es|Burgo de Osma-Ciudad de Osma
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Rio Ucero|h|3|86|Carretera CTRA. N-122, KM. 214|42300||1gb|1r9|o
+Castilla Termal Burgo De Osma|h|4|70|Calle UNIVERSIDAD, 5|42300||1g8|1t6|o
+Hospedería El Fielato|mh|2|21|Avda. Juan Carlos I, 1|42300||1g4|1ss|o
+Mayor 71|mh|2|15|Calle PEDRO SOTO 4|42300||1fj|1s3|o
+La Dehesa De Osma|mh|2|12|Real , 92|42318||1fl|1p2|o
+HR El Lagar de la Navazuela|h|4|5|Carretera de La Rasa 3|||129|1iv|o
+Akla Hotel Burgo De Osma|h|4||Calle Mayor 49|42300|||||8
+Albergue El Castillo|ah|||Avenida Santos Iruela|||1fb|1q2|o
+Casa Rural ValdeOsma - Soria|h||||||1gh|1q7|o
+Casa pinariega sur|ah||||||sp|1k0|o
+Don Marcos|h|5||Camino FUENTE VIEJA 35|42300|||||8
+El Lagar De La Navazuela|h|4||Calle MAYOR S/N|42310|||||8
+El Mirador|h|2||Marques De Vadillo, 10|42300|||||8
+Ii Virrey|h|4||Calle MAYOR 2-4|42300||1g2|1so||8
+La Perdiz|h|2||Calle UNIVERSIDAD 33|42300|||||8
+La Quimera De Aitana|h|4||Carretera GENERAL DE LODARES 3|42313|||||8
+Apartamentos Virrey Palafox|ap||7|Calle Escuelas 2|||1ga|1tj|mo
+Apartamentos Argaela|ap|2||Calle Alharides 27|||1g7|1q2|mo
+Apartamentos Real Alfolí|ap|||Calle de Pedro Soto 6|||1fj|1s4|mo
+CR Villa Kora|ch|||Calle Ignacio Muga 54|||1ai|1a6|mo

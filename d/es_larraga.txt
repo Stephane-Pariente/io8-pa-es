@@ -1,0 +1,6 @@
+@es_larraga|42.4|-2.0|es|Larraga
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Perico|h|||Berbinzana 8|31251|||||10
+El Castillo|h|1||El Pinar 46|31251|||||10
+El Diezmo|mh||||||1h4|1t3|o
+Villa de Larraga|h|4||de Berbinzana 12|31251||17o|15x||10

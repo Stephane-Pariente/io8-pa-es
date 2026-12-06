@@ -1,0 +1,4 @@
+@es_fontanalsdecerdanya|0|0|es|Fontanals de Cerdanya
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Fontanals Golf|h|4|60|Carrer FONTANALS 2|17538|||||3
+Fonda dels Pics|h||8|Carrer de la Rufaca 4|17538|||||3

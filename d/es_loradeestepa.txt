@@ -1,0 +1,6 @@
+@es_loradeestepa|37.1|-5.0|es|Lora De Estepa
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Hacho|h|1|11|Ctra. Sevilla-malaga, Km. 110,5|41564||1d2|18u||1
+Hostal-Restaurante "Cora"|h||||||211|166|o
+Hotel El Carmen|h||||||29v|1w1|o
+Hotel Las Acacias|h|||Calle Laurel|||2b5|1u1|o

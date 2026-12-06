@@ -1,0 +1,4 @@
+@es_petilladearagon|42.3|-1.2|es|Petilla de Aragón
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Rural El Balcón D'Onsella|mh||6|La Plaza 1|50687||1gb|146|o
+Santiago Ramón y Cajal|h|||Nueva 1|50686||18s|tr||10

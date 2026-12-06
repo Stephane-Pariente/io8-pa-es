@@ -1,0 +1,14 @@
+@es_santacolomadefarners|41.7|2.5|es|Santa Coloma de Farners
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Solà|h|4|78|Carretera Sils s/n|17430||15c|1gl||3
+Termas Orión|h|4|66|Barri Vall s/n|17430|||||3
+Pinxo|h|3|30|Carrer Hospital 1|17430||19g|19f||3
+Can Gurt|h||17|Carretera Sils 32|17430|||||3
+Joan|h||11|Carrer Prat 9|17430|||||3
+Hostal L'argolla|h||4|Carrer del Firal 36|17430|||||3
+Ca n'Oller|mh||||||1lm|1bc|o
+Can Font Casa de Colònies|ah||||||1kr|1f3|o
+Fonda Joan|h|||Carrer del Prat 9|17430||19t|197|o
+Hotel Balneari Termes Orion|h||||||14m|1bn|o
+Can Gallart|ap|3|7|Carrer Francesc Moragas 60|17430||||m|3
+Auberge de jeunesse (nom non renseigné)|ah||||||1jl|1nk|mo

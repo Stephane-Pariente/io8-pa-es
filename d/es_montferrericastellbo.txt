@@ -1,0 +1,4 @@
+@es_montferrericastellbo|0|0|es|Montferrer i Castellbó
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Alto Segre|h|2|48|Carretera N-260 KM 230|25711|||||3
+Hotel Mas D'en Roqueta, Sl|h|3|7|Lloc MAS EN ROQUETA s/n|25712|||||3

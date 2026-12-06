@@ -1,0 +1,14 @@
+@es_bunyola|39.5|2.5|es|Bunyola
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+L´hermitage|h|4|20|Carretera ALARO-ORIENT KM 8, POL. 5 PARC. 20, S/N. 07349 Orient, BUNYOLA, Mallorca|07349||1tn|23r||5
+Dalt Muntanya|h|3|16|Carrer BORDOY, 6. 07349 Orient, BUNYOLA, Mallorca|07349||1t1|20c||5
+Camp d'aprenentatge d'Orient|ah||||||1t5|20f|o
+Es Corté vell|h||||||1hr|1k6|o
+Son Bonavista|h||||||1k0|1jx|o
+Son Palou|h||||||1t4|1zu|o
+Bunyola|ch|||carrer dels Germans Cabot, Franciscans 31|07110||1jk|1kh|mo
+Can Cristo|ch||||||1ju|1jl|mo
+Can Toni Cat|ch||||||1g0|1hw|mo
+Chalet (nom non renseigné)|ch||||||1ji|1iy|mo
+Hôtel (nom non renseigné)|h||||||1hf|1di|mo
+Hôtel (nom non renseigné)|h||||||1qi|1p9|mo

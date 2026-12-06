@@ -1,0 +1,486 @@
+@es_sevilla|36.4|-6.3|es|Sevilla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Eurostars Al-andalus|h|4|623|Av Palmera, S/n|41012|||||1
+Melia Lebreros|h|4|429|Cl Luis De Morales 2|41005||7m2|2iv||1
+Nodis Sevilla Los Remedios|h|1|367|Calle Samuel Morse Nº 1|41001|||||1
+Melia Sevilla|h|4|365|Cl Doctor Pedro De Castro 1|41004|||||1
+Exe Sevilla Macarena|h|4|331|Calle San Juan de Ribera 2|41009||7qo|2ew|o
+Sevilla Macarena|h|4|331|Cl San Juan De Ribera 2|41009|||||1
+Barceló Renacimiento|h|5|295|Cl Isla De La Cartuja, S/n|41092||7sn|2ch||1
+Nh Plaza De Armas|h|4|262|Cl Marques De Paradas, 2|41001||7nq|2ap||1
+Nh Collection Sevilla|h|4|252|Diego Martínez Barrio, Nº 8|41018||7iv|2hx||1
+Eurostars Torre Sevilla|h|5|244|CALLE GONZALO JIMENEZ DE QUESADA Nº 2 Plta/Piso PRIMERA|41092|||||1
+Hesperia Sevilla|h|4|241|Av Eduardo Dato 49|41005||7l7|2ia||1
+Sevilla Center|h|4|233|Avda. De La Buhaira, Nº 24|41018||7km|2gu||1
+Ibis Styles Santa Justa|h|3|218|Avenida De La Buhaira Nº 2|41018|||||1
+Only YOU Hotel Sevilla|h|5|209|Avenida Kansas City, S/n 0|07800|||||1
+Don Paco|h|3|201|Plaza Padre Jeronimo De Cordoba Nº 4-5|41003|||||1
+Ma Sevilla Congresos|h|4|200|Avenida Alcalde Luis Uruñuela Nº 2|41020|||||1
+B&b Hotel Sevilla San Jeronimo.|h|2|188|Calle Cataluña Nº 1|14015|||||1
+Hotel Giralda Center|h|4|186|Calle Juan Mata Carriazo Nº 7|41018||7kj|2g2||1
+Novotel Sevilla|h|4|171|Avenida Eduardo Dato Nº 71|41018|||||1
+Novotel Sevilla Marqués de Nervión|h|4|171|Avenida de Eduardo Dato 71|||7l2|2j2|o
+Hotel Gran Meliá Colon|h|5|167|Calle Canalejas Nº 1|41001||7n9|2bp||1
+Hotel Torre Sevilla|h|5|167|Plaza Alcalde Alfredo Sánchez Monteseirín 2|41092||7nc|28h|o
+Vertice Sevilla|h|4|164|AVDA DE LA AERONAUTICA Nº s/n|41020|||||1
+Fernando Iii|h|4|157|Cl San Jose 21|41004|||||1
+Mk Estudiantes Cartuja / Vibe Stay Cartuja|h|1|155|Calle Juan Bautista Muñoz Nº 3|41092|||||1
+Ribera De Triana|h|4|150|Plaza Chapina Nº S/n|41010||7mr|29b||1
+Ac Sevilla Forum|h|4|144|Luis Fuentes Bejarano, 45|41020||7s1|2qd||1
+Hotel Alfonso Xiii|h|5|144|San Fernando Nº 2|41004|||||1
+Hilton Garden Inn Sevilla|h|4|140|Calle Ingenieria Torre 12 Nº 11|41015||7xf|2j6||1
+Becquer|h|4|134|Cl Reyes Catolicos 4|41001||7mr|2ba||1
+Hotel Las Casas De La Juderia|h|4|134|Calle Santa Maria La Blanca Nº 5|41004||bep|bpn||1
+Macia Sevilla Kubb|h|4|134|Plaza Pl Carmen Benitez Nº 3|41003|||||1
+Eurostars Guadalquivir|h|4|133|Avenida Republica Argentina Nº 23|41011|||||1
+Hotel Ybarra Sevilla|h|4|128|Avenida Cardenal Bueno Monreal Nº 50|41013|||||1
+Zenit Sevilla|h|4|126|Cl Pages Del Corro 90|41010||7l3|2a2||1
+Catalonia Santa Justa|h|4|124|Cl Jose Laguillo 8|41003||7o0|2g5||1
+Ibis Budget Sevilla Aeropuerto|pe||116|Calle Aviacion Nº 8||||||1
+Sercotel Sevilla Don Luciano|h|4|116|Calle Trajano Nº 1|41002||7o0|2ck||1
+Residencia Universitaria Rudma Sevilla|h|1|115|Avenida Reino Unido Nº 5|41012|||||1
+Hotel Monte Triana|h|4|110|Cl Clara De Jesus Montero 24|41010||7mb|293||1
+Catalonia Giralda|h|4|107|Calle Sierra Nevada Nº 3|41003||7n2|2fk||1
+Bellavista Sevilla|h|4|104|Avda Bellavista, 153|41014||737|2k4||1
+Vincci La Rabida|h|4|104|Castelar, 24|41001||7mb|2c5||1
+Thompson Sevilla|h|5|99|Plaza Dela Concordia Nº 2|41002|||||1
+Catalonia Híspalis|h|3|98|Avenida Andalucia Nº 52|41006||7lw|2r9||1
+Alcazar|h|3|97|Cl Menendez Pelayo 10|41004|||||1
+Hotel Barceló Sevilla Convention Center|h|4|96|Avenida Alvaro Alonso Barba Nº S/n|41092|||||1
+Exe Sevilla Palmera|h|4|95|C/ Cardenal Ilundain, 28|41013|||||1
+Querencia Sevilla, Autograph Collection|h|4|95|CALLE FERNANDEZ Y GONZALEZ Nº 4 Compl.Dom. PORTALES 4 A 12|41001|||||1
+Hotel Abba Sevilla|h|4|94|Plaza Encarnación Nº 24|41003|||||1
+Letoh Letoh Sevilla|h|1|94|Calle Rioja Nº 14-16|41001||7na|2ck||1
+Hotel Cervantes 4 ****|h|4|91|Calle Cl Cervantes Nº 10-12|41003|||||1
+Virgen De Los Reyes|h|4|91|Cl Luis Montoto 129|41007|||||1
+Eurostars Regina|h|2|90|Cl San Vicente 97|41002|||||1
+Hotel Occidental Sevilla Viapol|h|4|90|C/ Balbino Marron,9|41018||7ju|2hh||1
+Radisson Collection Hotel, Magdalena Plaza Sevilla|h|5|88|PLAZA de la Magdalena Nº 1|41001|||||1
+Ac. Ciudad De Sevilla|h|4|86|Cl Manuel Siurot 25|41013|||||1
+Inglaterra|h|4|86|Pl Nueva 7|41001|||||1
+Hotel América|h|4|85|Cl Jesus Del Gran Poder 2|41002|||||1
+Hotel San Gil|h|4|85|Cl Parras 28 Nº 28|41002|||||1
+Hotel Porcel Torneo|h|4|81|Avda.sánchez Pizjuán Nº 32|41009||7te|2fr||1
+Pasarela|h|4|77|Av La Borbolla 11|41004||7jf|2fr||1
+Petit Palace Vargas|h|2|77|Calle Trastamara Nº 33|41001||7n6|2an||1
+Derby|h|3|75|Pl Duque 13|41002|||||1
+H10 Casa De La Plata|h|4|73|Calle Lagar Nº 2|41004||7nc|2df||1
+H10 Corregidor Boutique Hotel|h|3|73|Calle Amor De Dios Nº 34|41002|||||1
+Exe Isla Cartuja|h|4|72|Calle Sector Norte Estadio Olimpico Nº S/n|41092|||||1
+Hotel Vincci Molviedro|h|4|70|Plaza Plaza De Molviedro Nº 1|41001||7mf|2bu||1
+Ibis Sevilla|h|1|70|CALLE AVIACIÓN Nº 12 Compl.Dom. (POLÍGONO CALONGE)|41007||7s4|2p3||1
+Room007 Select Tetuan|h|1|69|Calle Jovellanos Nº 6 8|41001|||||1
+Petit Palace Puerta De Triana|h|3|68|Cl Reyes Catolicos 5|41001||7mn|2bg||1
+Hotel Monte Carmelo|h|4|65|Calle Virgen De La Victoria Nº 7|41011||7i3|ss||1
+Murillo|h|2|64|Cl Lope De Rueda 7,9|41004|||||1
+Hotel Doña Maria|h|4|62|Cl Don Remondo 15|41004||7m0|2do||1
+Soho Boutique Catedral|h|4|62|Avenida De La Constitucion Nº 8|41001|||||1
+Intelier Casa De Indias|h|4|61|PLAZA ENCARNACION, DE LA Nº 5 Compl.Dom. PLAZA DE LA ENCARNACIÓN 5 Y 6|41003|||||1
+Hotel One Shot Palacio Condes De Torrejon|h|4|60|Calle Conde De Torrejon Nº 9|41003|||||1
+La 15 Triana Students Resicence|h|1|60|Calle Castiila Nº 59|41010|||||1
+Do¥a Carmela|h|3|59|Av Jerez 14|41014|||||1
+Petit Palace Marques Santa Ana|h|4|57|Jimios, 9-11|41001||7ma|2cp||1
+Petit Palace Canalejas|h|2|52|Cl Canalejas 2|41001||7na|2bl||1
+Eme Catedral Mercer 5*|h|5|50|Alemanes Nº 27|41004|||||1
+Hotel Coolrooms Palacio De Villapanés|h|5|48|C/ Santiago, Nº 31 Y C/ Ave Maria, Nº 4|41003|||||1
+Ocean Drive Sevilla|h|1|48|Plaza Encarnación (de La) Nº 15|41003||7nv|2ds||1
+Hostal Jentoft|h|2|46|Cl Benidorm 2|41001||7mt|2ai||1
+Hotel Petit Palace Santa Cruz|h|4|46|C/ Muñoz Y Pabón, Nº 18|41002||7mk|2ea||1
+Las Casas De Los Mercaderes|h|3|46|Cl Alvarez Quintero 9|41004|||||1
+Serras Sevilla, Sl|h|5|43|CALLE GARCIA DE VINUESA Nº 10 Compl.Dom. EDIFICIO - ESQUINA AV DE LA CONSITUCION|41001|||||1
+Amadeus Sevilla|h|4|42|Farnesio, 6|41004||7m8|2eh||1
+Hotel Los Seises Sevilla|h|4|42|Calle Segovias Nº 6|41004||7ma|2dn||1
+Sevilla Palace|h|3|42|Pz De La Encarnación, Nº 17|41002|||||1
+Casa Romana|h|4|41|Trajano, 15|41002|||||1
+Las Casas Del Rey De Baeza|h|4|41|Pl Cristo De Redencion 2|41003||7ne|2f1||1
+Eurostars Sevilla Boutique|h|4|40|C/ Abades, Nº 41-43|41004|||||1
+Hotel Simon|h|1|39|Calle Garcia Vinuesa Nº 19|41001|||||1
+Hotel Vincci Selección Unuk|h|5|39|Calle Ortiz De Zuñiga Nº 8|41004||7ne|2dy||1
+Patio De La Alameda|h|3|39|Alameda De Hércules Nº 31|41002||7pw|2d7||1
+Cubasol|pe||38|Cr Sevilla-brenes, Km 2|41007|||||1
+Posada Del Lucero|h|4|38|Almirante Apodaca 7, San Felipe, 14|41003|||||1
+Hotel Cetina Sevilla|h|4|37|Calle Puente Y Pellon Nº 22|41004|||||1
+Gran Plaza|pe||36|Cl Gran Plaza 4|41005|||||1
+Sierpes|h|1|36|Cl Corral Del Rey 22|41004||7mm|2du||1
+Convento La Gloria|h|3|35|Argote De Molina Nº 26-28|41004|||||1
+Rey Alfonso X|h|4|35|Ximénez De Enciso, 35|41000||7m3|2em||1
+Aacr Monteolivos|h|3|34|Cl Monte Olivete 5|41007|||||1
+Hotel Adriano|h|3|34|Adriano, 12|41001||7m0|2c8||1
+Hotel Zaida|h|3|34|Calle San Roque Nº 26|41001|||||1
+Casa 1800|h|4|33|C/ Rodrigo Caro Nº 6|41004|||||1
+Hotel Lobby Room|h|5|33|Calle Reyes Católicos Nº 23|41002|||||1
+Hotel CASUAL SEVILLA DE LAS LETRAS|h|2|31|Calle Alhóndiga Nº 24|41003|||||1
+Hotel Kivir|h|4|31|Paseo Cristobal Colon Nº 4|41001||7m9|2b5||1
+Hotel Sevilla|h|2|31|Plaza Fernando De Herrera Nº 3|41003|||||1
+Hotel Murillo Reinoso|h|2|30|Calle Reinoso Nº 6|41004|||||1
+La15 Residence by SOHO Boutique|h|1|30|Avenida Manuel Siurot Nº 58|41013|||||1
+Noches En Triana|h|1|29|Calle Pages Del Corro Nº 33|41010||7lg|29s||1
+Reyes Catolicos|h|3|29|Cl Gravina 57|41001||7mw|2bf||1
+Hotel Cristine Bedfor Sevilla|h|4|28|CALLE AMOR DE DIOS Nº 29 Compl.Dom. NOTA: OTRA REF. CATASTRAL 4931719TG3443B0001PF (TRAJANO, 22)|41002|||||1
+Las Casas Del Arenal|h|4|28|Calle Castelar Nº 14|41001|||||1
+Plaza Santa Lucía|h|3|28|Calle Santa Lucía Nº 33-35|41003||7p2|2fv||1
+La Duquesa|h|2|27|Pz Duque De La Victoria, 11|41002|||||1
+Santiago15 Hotel Casa Palacio|h|1|27|Calle Santiago Nº 15|41004|||||1
+B And B Naranjo|h|1|26|Cl San Roque Nº 11|41001|||||1
+Casona De San Andres|h|3|26|Daoiz, 7|41002||7o5|2cz||1
+Hotel Legado Magdalena|h|4|26|Calle San Pablo Nº 22|41001|||||1
+Hotel Patio De Las Cruces|h|1|26|Cl Cruces, 10|41004||7lw|2em||1
+Hotel Plaza|h|1|26|Albareda, 15|41004|||||1
+Hotel Tayko Sevilla|h|4|26|Puerta Jerez Nº 3|41001|||||1
+Nuevo Suizo|pe||26|Cl Azofaifo 7|41004||7nl|2cx||1
+Nüa Imperial|h|4|26|Calle Imperial Nº 29|41003|||||1
+Baco|h|2|25|Pl Ponce De Leon 15|41003|||||1
+Hostal Avenida Andalucia Sevilla, S.l.|h|1|25|Avenida Andalucia Nº 26|41006|||||1
+Nobu Hotel Sevilla|h|5|25|PLAZA SAN FRANCISCO Nº 11 Y 12 Compl.Dom. CALLE ALONSO QUINTERO, 36|41004|||||1
+Pension Puerta Real|pe||25|Calle Gravina Nº 22|41101|||||1
+Hotel Palacio Pinello|h|4|24|Segovias, 1|41004||7mc|2dl||1
+Hotel Don Ramón|h|5|23|Calle Trajano Nº 2|41002||7o1|2cn||1
+Lacentral|pe||23|Miguel Del Cid Nº 25|41002|||||1
+Perez Montilla|pe||23|Cl Pza. Curtidores 13|41004||7m4|2f5||1
+Petit Palace La Campana|h|3|23|Calle Javier Lasso de la Vega 4|41002||7o1|2cv|o
+Casa Palacio Don Pedro|h|2|22|Gerona, 24|41003|||||1
+Europa|h|1|22|Cl Jimios 5|41001|||||1
+Hostel Urban Sevilla|pe||22|El Silencio Nº 8|41001||7nl|2c7||1
+Hotel Abanico|h|3|22|Calle Aguilas Nº 17|41003||7mz|2eh||1
+Hotel Alcántara|h|2|22|Ximenez De Enciso, 28 B|41004|||||1
+Itaca Sevilla|h|3|22|Santillana, 5-7|41004|||||1
+The Honest Museo|h|1|22|Calle San Pedro Martir Nº 1|41001|||||1
+Alcázares|h|2|21|Calle Alcázares Nº 1|41003|||||1
+Casa Candela Sevilla|h|2|21|Calle Alcázares Nº 1|41003|||||1
+Hostal Nervion|h|1|21|Calle Alfonso Xi Nº 02|41005|||||1
+Hostería Del Laurel|h|2|21|Pl Venerables 5|41004||7lm|2e9||1
+Hotel Triana Montalvan|h|3|21|Calle Alfareria Nº 21-23|41010||7lj|29v||1
+Jardin De La Alameda|h|1|21|Cl Jesus Del Gran Poder 130|41002|||||1
+Madrid De Sevilla|h|1|21|Cl San Pedro Martin 22|41001|||||1
+Venecia|h|3|21|Cl Trajano 31|41002|||||1
+Colectia Hotel Parada Del Marques|h|3|20|Calle Marqués De Paradas Nº 45|41001|||||1
+Hostal Atenas|h|1|20|Cl Caballerizas Nº 1|41003|||||1
+Hotel Abril|h|2|20|Calle Jeronimo Hernandez Nº 20|41003|||||1
+Hotel Soho Boutique Sevilla|h|3|20|Calle Javier Lasso De La Vega Nº 6-8|41002|||||1
+Los Gabrieles|pe||20|Cl Pza. La Legion 1|41001||kiy|xoo||1
+Roma|h|1|20|Cl. Gravina, 34|41001|||||1
+Sevilla Dream Hostel|pe||20|Pascual De Gayangos, 32|41002|||||1
+Welldone Sierpes Boutique|h|1|20|Calle Sierpes Nº 41|41004|||||1
+Alcobia|h|1|19|Avenida Menendez Pelayo Nº 51|41003|||||1
+Basic Hotel Doña Manuela|h|2|19|Paseo Catalina De Ribera, 2|41004||7ls|2ey||1
+Doña Blanca|h|2|19|Calle Padre Jeronimo De Cordoba Nº 14|41003|||||1
+Goya|h|2|19|Cl Mateos Gago 31|41004|||||1
+Pensión Azahar|pe||19|Cl Vidrio 9|41003|||||1
+Welldone Quality|h|1|19|Calle Cerrajeria Nº 29|41002|||||1
+Casa Del Poeta|h|4|18|Carlos Alonso Chaparro|41001|||||1
+Dalis|h|1|18|Puerta De Jerez, 3|41004|||||1
+Halo Hotel Boutique|h|4|18|Calle Justino De Neve Nº 2|41004|||||1
+Hostal Santa Catalina|h|1|18|Cl Alhondiga 10|41003|||||1
+Hostal Sevilla Santa Justa|h|1|18|Calleja Juan De Vera Nº 20|41003||7mw|2gi||1
+Hotel Aacr Museo|h|3|18|Calle Pedro Del Toro Nº 3|41001||7ni|2b8||1
+Legado Alcazar|h|4|18|Calle Mariana De Pineda Nº 18|41004||7l3|2dk||1
+Maestranza|h|1|18|Calle Gamazo Nº 12|41001|||||1
+Casa Alhaja|h|3|17|Calle Segovias Nº 3|41004||1g4|co3||1
+Florida|h|1|17|Cl Menendez Pelayo 27|41004|||||1
+Hostal Le Petit Paris|h|1|17|Cl San Pedro Martir|41001||7ne|2bb||1
+Lis Ii|pe||17|Cl Olavide, 5|41001|||||1
+Residencia Reina Mercedes|pe||17|Calle Periodista Ramon Resa Nº 19|41012|||||1
+Rest Alfareria 100|h|1|17|Calle Alfareria Nº 100|41010|||||1
+Alamares|h|1|16|Cl Cortegana 2|41006|||||1
+Arc House Sevilla Two|pe||16|CALLE Juan Rabadan Nº 5|41002|||||1
+Boutique Guesthouse|h|1|16|Sales Y Ferre, 18|41004|||||1
+Cabrera House|h|2|16|Calle Méndez Núñez Nº 11|41001||2ib|lcp||1
+Callejón Del Agua|h|1|16|Cl Corral Del Rey 23|41004||7ml|2dv||1
+Cool Sevilla Hotel|h|2|16|Calle Doña Maria Coronel Nº 12|41003||7nu|2e8||1
+Doña Trinidad|pe||16|C/ Archeros, Nº 7|41004||7m4|2f2||1
+El Rey Moro Hotel Boutique Sevilla|h|4|16|Calle Lope De Rueda Nº 14|41004|||||1
+Gala|pe|2|16|Cl Gravina 52|41001||7ne|2b2||1
+Hostal Arias|h|2|16|Cl Mariana De Pineda 9 Nº 9|41004|||||1
+Hostal Muralla Macarena|h|1|16|Cl Fray Diego Cadiz 39|41003|||||1
+Hotel Boutique Casa De Colon|h|3|16|Hernando Colon, 3|41004|||||1
+Leonardo Da Vinci|h|1|16|Avda. De La Constitución, Nº 20|41001|||||1
+Macarena|pe||16|Cl San Luis, 91|41003|||||1
+Basic Hotel Sevilla Catedral|h|2|15|Calle Alvarez Quintero Nº 38|41004|||||1
+Blue 8|h|2|15|Calle Rivero Nº 8|41004|||||1
+Center Suites San Eloy|h|1|15|Cl San Eloy Nº 43|41001|||||1
+Hostal Alamare|h||15|Calle Cortegana 2|41006||7kr|2ry|o
+Hotel Placido Y Grata|h|4|15|Calle Monsalves Nº 4|41001|||||1
+Itaca Artemisa By Soho Boutique|h|3|15|Calle Valle Nº 13|41003|||||1
+Joya Del Casco|h|3|15|Calle Argote De Molina Nº 15|41001|||||1
+La Banda Suites|pe||15|Redes Nº 28|41002|||||1
+Ntra. Sra. Valme|h|1|15|Cr Nacional Iv, Madrid, 8|41014|||||1
+Basic Hotel Puerta De Sevilla|h|1|14|Calle Puerta La Carne Nº 2|41004|||||1
+Casa del Limonero|h|2|14|CALLE Guzmán el Bueno Nº 4|41004|||||1
+Hostal Lis|h|1|14|Calle Escarpin Nº 10|41004|||||1
+Hostal Van Gogh|ah||14|Calle Miguel de Mañara 4|||7lf|2df|o
+Hotel Giralda Santa Cruz|h|2|14|Calle Abades Nº 30|41004|||||1
+Alegoría Coliving Experience|h|1|13|Calle Cerrajería Nº 23|41004|||||1
+Bienvenido|pe||13|Cl Archeros 14|41004||7m3|2ey||1
+Fabiola|pe||13|Cl Fabiola 16|41004||7m3|2ef||1
+Hostal San Vicente Ii|h|1|13|C/ Beatriz De Suabia, 104|41004||7ku|2kg||1
+Hotel Doña Lina|h|2|13|Gloria,7|41004|||||1
+La Montoreña|pe||13|C/ Virgen Alegria, 9|41004|||||1
+Orense|pe||13|Cl Archeros, 15|41004||7m1|2ez||1
+Paco's|h|1|13|Cl Pedro Del Toro, 7|41001|||||1
+Pensión Catedral|pe||13|C/ Tintes, 22|41003|||||1
+Posada De Los Venerables|h|1|13|Calle Jamerdana Nº 9|41004|||||1
+Un Patio En Santa Cruz|h|2|13|C/ Doncellas, Nº 15|41004||7lw|2es||1
+Welldone Antiquarium|h|2|13|Calle Gerona Nº 6|41003|||||1
+Casa Catedral|pe||12|Calle Miguel De Mañara Nº 4|41004|||||1
+Corneralameda|h|1|12|Cl Alameda De Hercules 31|41002|||||1
+Hostal La Negrilla|h|1|12|Calle Lepe Nº 21|41006||7kn|2rr||1
+Hotel Mercer Casa Palacio Castelar|h|5|12|Calle Castelar Nº 26|41001|||||1
+La Casa Del Maestro|h|1|12|Niño Ricardo, 5|41003|||||1
+La Puerta De Palacio|h|1|12|Calle Miguel De Mañara Nº 8|41004||7ld|2dc||1
+Puerta Carmona|h|1|12|Plaza San Agustin, 5|41003||7mx|2fm||1
+Riosol|pe||12|Cl Marques De Paradas 25|41001||7ni|2aw||1
+Sweet Sevilla Hostel|h|1|12|Calle Padre Marchena Nº 17|41001|||||1
+Vergara|pe||12|Ximenez De Enciso, 11|41004|||||1
+Alcoba Del Rey De Sevilla|h|3|11|Becquer, 9|41002||7qk|2e4||1
+Cavalta Boutique Hotel|h|5|11|Calle San Jacinto Nº 89|41010||7kl|28z||1
+Cordoba|pe||11|Cl Farnesio Nº 12|41004||7m7|2eg||1
+Corral Del Rey Ii|h|3|11|Calle Corral Del Rey Nº 7-9|41004|||||1
+De Dominguez Hoteles|h|2|11|Calle San Miguel Nº 4|41002|||||1
+Doña Lola|h|2|11|Amor De Dios, 19|41003|||||1
+Hostal Hom Museo|h|2|11|Abad Gordillo, 17|41001||7o1|2bl||1
+Hostal San Francisco|h|1|11|Calle Gonzalez De Leon Nº 4|41003||7m6|2fb||1
+Hostal Trajano|h|1|11|Cl Trajano, 3|41002||7o4|2cm||1
+Hostel Central Sevilla|pe||11|CALLE SAN ELOY Nº 41 Plta/Piso 1ª Pta/Letra 1 Compl.Dom. Acceso por C/ Doña Josefa Reina Puerto, 3|41001|||||1
+Hotel La Florida|h|2|11|Calle La Florida Nº 17|41003|||||1
+Hotel Palacio Alcazar|h|4|11|Calle Alianza Nº 11|41004||7ls|2du||1
+Posada Santa Paula|pe||11|CALLE ENLADRILLADA (ENTRADA POSADA) Nº 29 Compl.Dom. CALLE SANTA PAULA, 11|41003|||||1
+Puerta Real Boutique|h|2|11|Cl Gravina, 21|41001|||||1
+U-sense Sevilla Centro|h|3|11|Calle Alvarez Quintero, Nº 52|41004|||||1
+Un Patio Al Sur|h|2|11|Fernan Caballero, 7|41001||7ng|2bt||1
+Arco de la Seda|h|2|10|CALLE Hernando Colón Nº 18|41004|||||1
+Casa Boutique La Pila Del Pato|pe||10|Cl Alhondiga 58|41003||7ng|2eg||1
+Casa Manolo|pe||10|Cl D. Fadrique 5|41009|||||1
+Cicerone De Sevilla|h|2|10|Calle Mesón Del Moro Nº 10|41004|||||1
+Fabrizzio Sevilla Hostel|pe||10|Calle Padre Marchena Nº 17|41001|||||1
+Giraldilla|pe||10|Calle Gravina Nº 32|41001||7nk|2b1||1
+Hostal El Cairo|h|1|10|Cl Reyes Catolicos 13|41001|||||1
+Hostal Hom Museo Ii|h|1|10|Calle Abad Gordillo Nº 13|41002|||||1
+Hostal Plaza De Santa Cruz|h|1|10|Cl Santa Teresa 15|41004|||||1
+Pensión Gravina|pe||10|Cl Gravina Nº 46|41001||7nf|2b1||1
+Sevilla Florida Center|h|1|10|Atanasio Barron, 4|41003|||||1
+The Nomad Hostel & Pension|pe||10|Italica, 1|41001|||||1
+The Spot Central Hostel|pe||10|Adriano, 6|41001||7m0|2c7||1
+Triana Riverside|pe||10|CALLE PAGES DEL CORRO Nº 157 Compl.Dom. PLANTAS BAJA Y PRIMERA|41010|||||1
+Valme|pe||10|Cl Calderero 1|41014|||||1
+Casa Del Buen Viaje|h|1|9|Calle Cristo Del Buen Viaje Nº 12-14|41003|||||1
+Dulces Sueños|pe||9|Cl Santa Maria La Blanca 21|41004||7lv|2f3||1
+El Viajero En Sevilla|pe||9|Calle Fernan Caballero Nº 4|41001|||||1
+Elvira Plaza|h|3|9|Plaza De Doña Elvira, Nº 5 Y 6|41004||7ll|2e0||1
+Hotel Ateneo Sevilla|h|4|9|Angostillo, 10|41003|||||1
+Hotel Tomas Ibarra|h|2|9|Calle Tomas De Ibarra Nº 11|41001|||||1
+Pensión Las Setas|pe||9|Calle Jerónimo Hernández Nº 14|41003|||||1
+Travellers Inn|pe||9|Augusto Plasencia, 5|41004|||||1
+Hotel Rural Ganadería Virgen María|h|1|8|POLIGONO 1 PARCELA 38 CASTILLEJOS ALMENDRO Nº 0 Compl.Dom. FINCA CON VARIAS REFERENCIAS CATASTRALES. CRU 41026000621912|41210|||||1
+Lirium Casa Patio|pe||8|Cl Virgen De La Luz 18|41003|||||1
+Lukanda Hospec|pe||8|Cl Hernando Colon 19|41004|||||1
+Mdd4 Health Experience Hotel|h|2|8|Calle Madre De Dios Nº 4|41004|||||1
+Pension San Benito Abad|pe||8|Calle Canarios Nº 4|41004|||||1
+Pensión Javier|pe||8|Cl Archeros 16|41004||7m2|2ex||1
+Pensión Parlamento|pe||8|CALLE Carranza Nº 12 Plta/Piso Baja Compl.Dom. Puerta de acceso por Calle Don Fadrique nº19|41009|||||1
+San Pancracio|pe||8|Cl Cruces 9|41004|||||1
+Sevilla Suites|h|2|8|C/ Ángeles, Nº 11|41004|||||1
+The Clover|h|2|8|CALLE Jerómino Hernández Nº 14-16|41003|||||1
+Union Campana|h|1|8|Cl Tarifa 4|41002||7nx|2cr||1
+Villa De La Palmera|h|4|8|Avda. De La Palmera, 57|41013|||||1
+Ópera Alameda|h|1|8|Calle Feria Nº 83|41002|||||1
+Alabardero|h|4|7|Cl Zaragoza 20|41001|||||1
+Arenal|pe||7|Pastor Y Landero, 21|41001|||||1
+Casas De Santa Cruz|h|3|7|Pimienta, 4|41004|||||1
+Hostel One Catedral|pe||7|Calle Jamerdana Nº 4|41004|||||1
+Hostel Ritual Alameda|pe||7|Alameda Alameda De Hércules Nº 42|41002|||||1
+Hostly Arenal|h|1|7|Calle Quiros Nº 6|41001|||||1
+La Banda Rooftop Hostel|pe||7|Calle Dos De Mayo Nº 16|41001|||||1
+Las Atarazanas|h|1|7|Cl Garcia De Vinuesa 21|41001||7m0|2cp||1
+Sevilla DosTorres|h|1|7|CALLE General Castaños Nº 7|41001|||||1
+Suites Plaza De Santa Cruz|h|1|7|Ximenez De Enciso, 17|41004|||||1
+Triana House Boutiqe Hotel|h|1|7|Calle Rodrigo De Triana Nº 94|41010|||||1
+Aguilas|pe||6|Cl Aguilas 15|41003|||||1
+Arena Centro|h|1|6|CALLE ENSENADA Nº 1 Compl.Dom. SEVILLA|41013|||||1
+Black Swan Hostel Ii|h|1|6|Calle Bilbao Nº 10|41001|||||1
+Corral Del Rey I|h|3|6|C/ Corral Del Rey, Nº 12|41004|||||1
+El Rincon De Carlota|h|1|6|Cl Juan Rabadan 28|41002|||||1
+Hostal Lukanda Mariana|h|1|6|Mariana De Pineda Nº 10|41004|||||1
+Welldone Placentines|h|1|6|Calle Placentines Nº 21|41002|||||1
+Bailen|pe||5|Cl Bailen, 75|41001|||||1
+Hospederia Luna De San Marcos|pe||5|Calle Bustos Tavera Nº 30|41003|||||1
+Hub Hostel Seville|pe||5|CALLE BAÑOS Nº 58 Plta/Piso BAJO|41002||7om|2b3||1
+Pension Lictores|pe||5|CALLE SANTA JUANA JUGAN (ESQ. CALLE LICTORES Nº 22) Nº 1 Plta/Piso BAJA Pta/Letra LOCAL|41018|||||1
+The Zentral Urban Rooms|h|1|5|CALLE Arroyo Nº 71 Plta/Piso bajo Compl.Dom. Local Bajo|41008|||||1
+Casa N. 7|pe||4|Cl Virgenes 7|41001|||||1
+Casa Sol Y Luna|pe||4|Pérez Galdós, 1|41004|||||1
+Castella Art Corp|h|2|4|Calle Placentines Nº 37|41004|||||1
+Hospedería Monasterio De San Leandro|pe||4|PLAZA SAN ILDEFONSO Nº 1 Compl.Dom. REAL MONASTERIO DE SAN LEANDRO|41003|||||1
+Orgaz|pe||4|General Orgaz, 6|41013|||||1
+Welldone Metropol|h|1|4|Plaza De La Encarnacion Nº 15|41003||7nz|2ds||1
+B & B Casa Alfareria 59|pe||3|Alfareria, 59|41010||7lz|29o||1
+AC Hotel Cuidad de Sevilla|h|4||Avenida Manuel Siurot 25|||7fw|2g4|o
+Airbnb|h|||36|||7ln|2c1|o
+Airbnb|h|||Calle Miguel Cid 24|||7oj|2bp|o
+Albergue Inturjoven|ah||||||7fx|2f1|o
+Albergue peregrinos|ah||||||kyw|x52|o
+Albergues inturjoven|ah||||||bev|bpq|o
+Apartamentos Corral de San José|h||||||7m5|2cn|o
+Apartamentos Metropolis Sevilla|h|||Calle Bajeles 16|41002||7ob|2as|o
+Apartamentos Vacacionales Triana|mh|||Calle Castilla 143|41010||7mp|28n|o
+Arc House II|mh|||Calle Juán Rabadán 5|||7oy|2c2|o
+Black Swan Hostel|ah|||Calle Bilbao 8;10|41001||7mq|2c6|o
+Casa 17|h||||||7ly|2ed|o
+Casa Imperial|h||||||7n6|2f1|o
+Casa Palacio la sal|h|2|||||beu|bps|o
+Casa de Indias|h||||||7o3|2dk|o
+Casas de la Judería|h||||||7m5|2f0|o
+Casual de las Letras|h|2||Calle Alhóndiga 24a|||7nm|2eh|o
+Catedral Boutique|mh|||Avenida de la Constitución 20|41004||7lv|2cy|o
+Centro deportivo Fundición|ah||||||7q3|2ct|o
+Cicerone|h||||||7lx|2e6|o
+El Rey Moro|h|||Calle Lope de Rueda 14|41004||7ls|2ea|o
+Espacio Eslava|mh||||||7p3|2c6|o
+Eurostar Regina|h||||||7pj|2br|o
+Eurostars|h||||||7m3|2dt|o
+H.Paco's Camas|ah||||||7nj|2b9|o
+Hostal Doña Deli|ah||||||7pz|2d1|o
+Hostal Lis I|ah||||||7nj|2dy|o
+Hostal Redes|h||||||7o7|2b8|o
+Hostel Babel|ah||||||7ps|2cw|o
+Hostel Garden|ah||||||7nq|2eu|o
+Hostel avenida de Andalousie|ah||||||7m5|2og|o
+Hotel Abba|h||||||7nm|2dn|o
+Hotel Alfonso|h||||||7kr|2dv|o
+Hotel Alhaurin|h||||||1od|c9y|o
+Hotel Ateneo|h|||Calle Angostillo 10|41003||7o6|2d3|o
+Hotel Ayre Sevilla|h||||||7ms|2id|o
+Hotel Boutique Las Casas de El Arenal|h|||Calle Castelar 16|41001||7m7|2c9|o
+Hotel Casa de Colón|h|||Calle Hernando Colón|||7mf|2d5|o
+Hotel Casa de los Mercaderes|h||||||7ms|2d7|o
+Hotel Cervantes|h|||Calle Cervantes 10|41003||7oi|2d6|o
+Hotel Corregidor|h|3||Calle Amor de Dios 34|41002||7oo|2cy|o
+Hotel Dallis|h||||||7kw|2d0|o
+Hotel Doña Carmela|h||||||75i|2km|o
+Hotel Duquesa Sevilla|h|||Plaza del Duque de la Victoria 10|||7nz|2cn|o
+Hotel EME|h|||Calle Alemanes 27|41004||7m5|2dd|o
+Hotel Isla de la Cartuja|h||||||7u9|2ac|o
+Hotel Itaca|h||||||7nh|2du|o
+Hotel Legado Magdalena 4*|h|||Calle San Pablo 22|41001||7mx|2bi|o
+Hotel Macià Kubb|h|4||Plaza Carmen Benitez 3|41003||7n6|2fx|o
+Hotel Melia|h|||Calle Doctor Pedro de Castro 2|||7jq|2g1|o
+Hotel Monte Olivete|h||||||7ng|2jj|o
+Hotel Palace Sevilla|h|||Plaza de la Encarnación 17|||7ny|2ds|o
+Hotel Puerta de Sevilla|h|||Calle Puerta la Carne 2|||7lt|2f0|o
+Hotel Querencia de Sevilla|h|4||Calle Fernández y González 4|41001||7md|2ct|o
+Hotel Sevilla Congresos|h||||||7rd|2ut|o
+Hotel Sevilla Palmera|h|4||Calle Cardenal Ilundáin|||7g2|2ha|o
+Hotel Silken Al-Andalus Palace|h||||||7cz|2gw|o
+Hotel Vértice|h||||||7mi|2xa|o
+Hotel la Gloria|h||||||7md|2di|o
+Hotel-Apartamentos Doña Lola|ap|2||CALLE Amor de Dios Nº 22|41002|||||1
+ITC Artemisa by Soho Boutique|h||||||7o4|2fo|o
+Ibis Styles|h|||Avenida de la Buhaira 2|||7m6|2hb|o
+La Banda|ah|||16|||7lm|2cf|o
+La Casa del Pozo Santo|h||||||7of|2dc|o
+La Muralla|h|1||Calle Fray Diego de Cádiz 39|||7pz|2f8|o
+La flamenka hostel sevilla|ah||||||7mm|2bc|o
+Lemon Garden Hostel|ah||||||7iq|2gn|o
+Madrid|h|||Calle San Pedro Mártir 22|41001||7nc|2b7|o
+Mercer Hotel|h|||Plaza San Francisco 11-12|||7mi|2d3|o
+NH Central Convenciones|h||||||7iw|2hx|o
+NH Collection|h|4|||||bew|bpg|o
+Oasis Backpackers Hostel Sevilla|ah|||Calle Compañía|41004||7nm|2dg|o
+On Suites Sevilla|h|||Calle Arjona 3|41001||7n5|2an|o
+One Shot Palacio|h|||Calle Conde de Torrejón 9|||7oz|2dj|o
+Onefam Catedral Hostel Seville|ah|||Calle Jamerdana 4|41004||7lr|2e4|o
+Palacio Mármoles|h||||||7mj|2e4|o
+Palacio de Villapanes|h||||||7ng|2f4|o
+Patio de la Cartuja|mo||||||7pz|2cv|o
+Pension Virgen de la Luz|h||||||7my|2fe|o
+Pensión Romero|mh||||||7nl|2b1|o
+Pensión Santa María la Blanca|mh|||Calle Santa María la Blanca 28|41004||7lw|2ew|o
+Pesión San Pancracio|mh|||Calle Cruces 9|||7lz|2eo|o
+Ramón|h|||Calle doctor Cervi 2, planta 7, puerta 4|||7s3|2f5|o
+Room Select Tetuán|h|||C. Jovellanos 8|41004||7n2|2cu|o
+Rosa Pilar|mo|||Calle Ruiz de Alarcón 11|||7n0|2jo|o
+San Isidoro Hostel|ah||||||7mr|2dx|o
+Santiago 15|h||||||7nn|2ev|o
+Sercotel|h||||||7qc|2cx|o
+Sevilla Inn Backpackers|ah|||Calle Ángeles 11|||7lz|2dz|o
+Sevilla Kitsch Hostel Art|ah|||Calle San Gregorio 1|41004||7l7|2dd|o
+Seville|mh||||||7mv|2df|o
+Suites Sevilla Plaza|h|||Calle Zaragoza 52|||7mf|2c9|o
+TOC hostel & suites|h||||||7lc|2d7|o
+Taberna del Alabardero|h||||||7mm|2bu|o
+The Corner House|h||||||7pd|2cx|o
+Thompson Seville|h|5|||||7o5|2c4|o
+Triana con Encanto|h|||Calle Juan Díaz de Solís 13|||7je|28f|o
+pension nuevo pino|ah|||Calle Tarifa 6|||7nx|2cq|o
+welldone|h||||||7na|2cx|o
+Room00 Salvador Hostel|x||33|Calle Buiza Y Mensaque Nº 2|41004||7ni|2de|m|1
+Oasis Palace|x||30|CALLE Almirante Ulloa Nº 1|||7ns|2bt|m|1
+Toc Hostel Sevilla|x||21|Miguel Mañara 18-22|41004||||m|1
+For You Hostel|x||20|Calle Bailen Nº 15|41001||||m|1
+New Samay Hostel|x||17|Avenida Melendez Pelayo,13|41004||7m0|2f9|m|1
+Black Swan Hostel I|x||16|Calle Bilbao Nº 8|41001||||m|1
+La Flamenka Hostel|x||16|Calle Reyes Catolicos Nº 11|41001||||m|1
+Hostel A2C Sevilla|x||12|CALLE Guadiana Nº 15|41002||||m|1
+Hostel One Sevilla Centro|x||12|Angostillo, 6|41003||||m|1
+La Banda Living Hostel|x||11|Calle Teniente Borges Nº 5|41002||7o1|2c6|m|1
+Rio Hostel|x||11|Calle San Gregorio Nº 1|41004||||m|1
+Futurotel Sevilla|x||10|CALLE Virgen de Consolación Nº 6|41011||||m|1
+Hostel Trotamundos|x||9|Bailén, 12|4101||||m|1
+For You Hostel|x||7|Calle Bailen Nº 13|41001||||m|1
+Oasis Sevilla|x||7|CALLE Compañia Nº 1|41004||||m|1
+Traveller Box Hostel|x||7|Calle Crédito Nº 20|41002||||m|1
+Los Venerables|ap||6|Calle Consuelo 2|41004||7lr|2e0|mo
+Urban Cube Hostel Sevilla|x||5|CALLE AMADOR DE LOS RIOS Nº 15 Plta/Piso BAJA|41003||||m|1
+Arc House Sevilla|x||4|Calle Pascual De Gayangos Nº 6|41002||||m|1
+Triana Backpackers|x||4|C/ Rodrigo De Triana, 69|41010||7l1|2ax|m|1
+Apartamento Turístico Entrealberos Azahar Museo|ap||2|Calle Jesús de la Vera-Cruz 7|41002||7nw|2bq|mo
+Ikigai Hostel|x||2|CALLE VIRGEN DE REGLA Nº 18 Plta/Piso BAJO Pta/Letra LOCAL|41011||7jz|2mv|m|1
+Apartments Ole - Pajaritos Terraza|ap||1|Calle Pajaritos 3|41004||7mk|2dk|mo
+Bambu Hostel Capsules|x||1|CALLE BALTASAR GRACIAN Nº 1 Plta/Piso 00 Pta/Letra 10-11|41007||||m|1
+Rincones con Luz CASTILLA|ap||1|Calle Castilla 4|41010||7lx|2a6|mo
+5. Selva La Bella. En el Corazón de Triana|ap||||||7l7|2bb|mo
+AT Amanecer en Sevilla - Callao|ap|||Calle Callao 3|41010||7lu|2a7|mo
+AT Pureza 88|ap|||Calle Pureza 88|41010||7kz|2bc|mo
+AZZ Torre de la Plata|ap||||||7l1|2cj|mo
+Apartamento Jardín de Santa Paula|ap|||Calle Enladrillada 19 - E1 - Bajo A|41003||7ok|2fc|mo
+Apartamentos Las Flores|ap|||Calle San Vicente 90|41002||7pf|2br|mo
+Appartement touristique (nom non renseigné)|ap||||||7oy|2fb|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||7l6|2jt|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||7ox|2bh|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||7or|2bz|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Calle Valladares|||7lg|2ai|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Avenida de Menéndez Pelayo 13|41003||7m0|2f9|mo
+Chalet (nom non renseigné)|ch||||||706|2k4|mo
+Chalet (nom non renseigné)|ch||||||7ot|2cu|mo
+El Escondite de María|ap||||||7le|2a2|mo
+Great apt super close to the Cathedral and Giralda!|ap|||Calle Rodríguez Zapata 2|41004||7m9|2d7|mo
+Hôtel (nom non renseigné)|h||||||7m3|2cb|mo
+Hôtel (nom non renseigné)|h||||||7jv|2hf|mo
+Hôtel (nom non renseigné)|h||||||1k9|c4h|mo
+Hôtel (nom non renseigné)|h||||||7ln|2eh|mo
+Hôtel (nom non renseigné)|h|||Plaza de la Alianza 11|41004||7ls|2du|mo
+Leyenda del Hereje|ap|||Calle San Juan de la Palma 11|||7og|2dy|mo
+Life Apartments Alberto Lista|ap||||||7on|2di|mo
+Maison d'hôtes (nom non renseigné)|mh||||||7lm|2jv|mo
+Maison d'hôtes (nom non renseigné)|mh||||||7l3|2js|mo
+Mi casa.|ap||||||7ky|2mx|mo
+Mupp|ap||||||7oy|2e9|mo
+Overland Suites Catedral|ap||||||7mf|2dp|mo
+Placentines|ap||||||7nn|2bm|mo
+Puerta Catedral|ap||||||7m4|2d8|mo
+Puerta Catedral|ap||||||7lh|2bz|mo
+Ritual Sevilla Apartments|ap||||||7np|2d2|mo
+Résidence Pierre et Vacances|ap||||||7kz|2a8|mo
+San Pablo|ap|4||Av Innovacion, 10|41007||7r7|2vf|m|1
+Selva La Bella. En el Corazón de Triana|ap||||||7ky|2bj|mo
+Sevilla Central Suites|ap||||||7l2|2d9|mo
+Singular Pilatos|ap|||Calle Caleria 10|||7n5|2f4|mo
+Slow Suites Setas|ap|||Plaza del Cristo de Burgos 3|41003||7nn|2e9|mo
+Tempa Museo|ap||||||7nx|2bg|mo
+Teodosius Grand Home|ap||||||7oo|2bw|mo
+The Tourist House|ap||||||7ms|2dd|mo
+The Zentral Suites £ Apartments|ap||||||7nl|2ca|mo
+Torre Homenaje|ap||||||7la|2d6|mo
+Triana Apartments Boutique|ap||||||7lw|29q|mo
+Urban House Siurot 33|ap|1||Calle Ateca Nº 1|41013||||m|1
+nQn aparts & suites|ap|||Calle Santa María de Gracia 13|41004||7no|2cv|mo
+numa Soleá|ap|||Calle Alfonso XII 27|41001||7nt|2bp|mo

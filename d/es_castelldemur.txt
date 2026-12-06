@@ -1,0 +1,6 @@
+@es_castelldemur|41.9|0.7|es|Castell de Mur
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Terradets|h|3|59|Carretera C-13 Balaguer-Tremp KM 75|25631||1aw|1ev||3
+La Rectoria|h|2|7|Carrer Forn s/n|25632||1k3|dua||3
+Alberg Refugi Cellers|ah||||||183|1et|o
+Casa Roca|mh||||||1as|1zs|o

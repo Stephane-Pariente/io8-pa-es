@@ -1,0 +1,5 @@
+@es_calamesquida|39.6|3.3|es|Cala Mesquida
+Zafiro Cala Mesquida|h|4|357|Urbanización Cala Mesquida|07580||13s|105|o
+Vanity|h|4|||||13g|zs|o
+Casa Lisboa|ch||||||135|zv|mo
+Hôtel (nom non renseigné)|h||||||y4|x5|mo

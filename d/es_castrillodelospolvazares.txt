@@ -1,0 +1,6 @@
+@es_castrillodelospolvazares|42.3|-6.3|es|Castrillo de los Polvazares
+Hostería Casa Coscolo|h||8|Calle del Rincón 1|24718||19p|1bu|o
+Hostería Cuca la Vaina|h||7|Calle El Jardín|24718||19o|1bj|o
+Albergue Municipal de Castrillo de los Polvazares|ah|||Calle del Jardín|24718||19p|1bh|o
+Monterrey|h||||||1lb|1dx|o
+La Casa del Arzipreste|ch||||||1hl|1h1|mo

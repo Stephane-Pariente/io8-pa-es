@@ -1,0 +1,8 @@
+@es_murosdenalon|43.4|-6.3|es|Muros de Nalón
+Albergue|mh||||||13f|1ip|o
+Albergue Camino de la Costa|ah||||||13i|1ia|o
+Albergue Casa Carmina|ah||||||132|1k2|o
+Albergue La Naranja Peregrina|ah||||||13a|1kx|o
+Carving Surf Hostel|ah|||Avenida de Fierros|||170|1ns|o
+Globales Playa de Las Llanas|h|3||Aldea Reborio 99|33138||15k|1j9|o
+Gran Hotel Brillante|h||||||16f|1n4|o

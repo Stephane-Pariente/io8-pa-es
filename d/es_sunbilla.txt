@@ -1,0 +1,8 @@
+@es_sunbilla|43.0|-1.8|es|Sunbilla
+Aroxtegi landetxea|mh||||31791||1b2|yy|o
+Exkanda Etxea|mh||||||19a|zc|o
+Gure Lur landetxea|mh|||Donibane karrika 20|31791||1a2|za|o
+Martintzenea landetxea|mh||||||19k|10i|o
+Amazonas Etxea landetxea|ch|||Ukulu urbanizazoia 15|31791||19m|yp|mo
+Angiz Etxea nekazal apartamentuak|ap|||Ukulu urbanizazoia 4|31791||19d|yp|mo
+Gindal Errota Casa Rural|ch|||Gindal Ibiltokia 7|31791||1a6|zw|mo

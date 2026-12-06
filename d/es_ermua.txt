@@ -1,0 +1,4 @@
+@es_ermua|43.0|-2.6|es|Ermua
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Melida|pe|||Bizkaia Etorbidea, 13|48260|||||11
+Villa De Ermua|h|1||Gipuzkoa Etorbidea 54|48260||1e4|s6||11

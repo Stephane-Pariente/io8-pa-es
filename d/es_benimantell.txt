@@ -1,0 +1,10 @@
+@es_benimantell|38.5|-0.4|es|Benimantell
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Vivood Landscape Hotel|h|3|35|Carretera Guadalest-alcoy, 10|03516||1e2|1i8||4
+El Trestellador|h|1|10|Pda. Trestellador, 101|03516|||||4
+Rincón De Pepe|h|1|8|Carretera Polop-benimantell, Km. 7|03516|||||4
+Casa Mika el Molinet|h||5||||192|1xd|o
+Nasilvana|h|2|5|Calle Trencacames, 7|03516||1cw|1gx||4
+Cases Noves|h||||||1co|1jv|o
+El Cántaro|h|||Carrer Calvari 8|||1cy|1gq|o
+El Salat alojamientos rurales|mh||||||1ct|1jx|o

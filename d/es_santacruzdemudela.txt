@@ -1,0 +1,8 @@
+@es_santacruzdemudela|38.5|-3.6|es|Santa Cruz de Mudela
+Hotel Ecológico Toral|h|||Calle Cervantes 44|13730||135|10s|o
+Hotel Restaurante Su Casa|h||||||263|1kx|o
+Hotel Ángel|h||||13730||10m|110|o
+La Caminera|h||||||1a6|28p|o
+Hôtel (nom non renseigné)|h|2|||||u0|11k|mo
+Hôtel (nom non renseigné)|h||||||te|10t|mo
+Hôtel (nom non renseigné)|h||||||1a7|28p|mo

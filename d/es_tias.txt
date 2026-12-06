@@ -1,0 +1,54 @@
+@es_tias|28.8|-13.8|es|Tias
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Jameos Playa|h|4|518|Playa De Los Pocillos,|35000|||||2
+Beatriz Playa & Spa|h|4|404|Matos, 2|35510||110|1ep||2
+Lanzarote Aequora Suites|h|4|398|Venus, 1|35510|||||2
+Sol Lanzarote|h|4|349|Grama , 2|35510||10c|1d2||2
+Vik Hotel San Antonio|h|4|348|Avda. De Las Playas, 84|35510||xo|182||2
+Hotel Riu Paraiso Lanzarote Resort I|h|4|253|Suiza, 06|35000|||||2
+Hotel Riu Paraiso Lanzarote Resort Ii|h|4|248|Suiza, 4|35572|||||2
+Floresta, La|h|3|242|Mercurio, 2|35510|||||2
+Hipotels La Geria|h|4|242|Jupiter, 5|35510|||||2
+Plus Fariones Suite Hotel|h|4|230|Acatife, 2 , 2|35510||xh|11l||2
+Fariones, Los|h|5|213|C/Roque Del Este|35000|||||2
+Lanzarote Village|h|4|211|Suiza, 2|35510||yz|189||2
+Flora|h|3|205|Reina Sofia, 25|35510|||||2
+Las Costas|h|4|187|Avda. De Las Playas 88|35510||y3|189||2
+Costamar|h|3|180|Playa De Los Pocillos, S/N|35510||1p9a|23o2||2
+Lava Beach|h|5|154|C/Marte 6|35572||106|1cf||2
+Bakour Lanzarote Splash|h|4|148|Avda. Juan Carlos I|35510||yy|11b||2
+Gloria Izaro Club|h|4|106|Calle Salinas|35510||yr|zz||2
+Hotel Relaxia Olivina|h|4|102|Grecia, 6|35510|||||2
+Blue Sea Los Fiscos|h|3|99|Cabezos Los, 4|35510|||||2
+La Isla Y El Mar|h|5|81|Reina Sofia, 23|35510|||||2
+Montana Club|h|3|68|Timon, 3|35510|||||2
+Aqua Suites|h|4|67|Anzuelo, 23|35572|||||2
+Pocillos Playa|h|4|59|Calle Burgao|35510||10d|1a8||2
+Cesar Lanzarote|h||18|Camino De San Pedro Pol 15 Pc 63|_U|||||2
+Magec|pe|2|14|Hierro, 8|_U|||||2
+Villa Vista Mar|h||14|Camino de la Vega 15|35572||192|171|o
+Los Lirios|h||6|Camino Los Lirios|35572||2yxj|2txz||2
+Agua Brava|h||||||yl|zh|o
+Atlantic View|h||||||yp|zx|o
+Barcarola Club|h|4||Avda. De Las Playas|_U|||||2
+Caletón Blanco|h|||Avenida de las Playas 11|35510||xm|121|o
+Casa Maria Apartamentos|h||||||zr|12g|o
+Colina del Sol I|h||||||y4|100|o
+Finca Lomos Altos|h||||||12o|tz|o
+Hyde Park Lane|h|4||Calle Hungría|_U||zc|184||2
+Isla de la Graciosa Atos|h||||||y3|100|o
+Isla de la Graciosa II Aptos|h||||||y2|101|o
+La Florida Aptos|h||||||y9|zo|o
+La Solera chill out|h||||||yn|zi|o
+Las Villas de Julia|h||||||yz|10s|o
+Loma Verde|h||||||yn|zm|o
+Rocas Negras|h||||||xk|17c|o
+Sol Beach Apartamentos|h||||||xn|11s|o
+Apartamentos Colina del Sol|ap||||||yd|zv|mo
+Appartement touristique (nom non renseigné)|ap||||||2yx8|2tyd|mo
+Camino de la Val|ap||||||2yx9|2ty9|mo
+Casa María|ap|||Calle Reyes Católicos 9|35572||15y|15k|mo
+Casa Pedro José|ap||||||2yxk|2txz|mo
+Chalet (nom non renseigné)|ch|||Camino las Viñas 2B|||15d|y2|mo
+Hôtel (nom non renseigné)|h||||||109|1ca|mo
+Villas Areté|ch|||Camino las Viñas 2|35571||15a|y4|mo

@@ -1,0 +1,6 @@
+@es_torquemada|41.8|-4.5|es|Torquemada
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Carazo|h|1||Avenida ALBERTO ACITORES 50|34230||1s4|1dn||8
+Catalina De Austria|h|2||C/ Afuera Nº 69|34230||1t4|1e3||8
+Las Lagunas|h|2||Carretera CTRA. A- 62 KM. 61|34230||1xn|1wi||8
+Auberge de jeunesse (nom non renseigné)|ah||||||1e0|vw|mo

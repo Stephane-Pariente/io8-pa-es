@@ -1,0 +1,10 @@
+@es_santjoandelesabadesses|42.1|2.1|es|Sant Joan de les Abadesses
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Restaurant Abbatissa|h|3|15|Camí ERMITA SANT ANTONI 44|17860|||||3
+Hotelet|h||10|Carrer MESTRE JOSEP MARIA ANDREU 3|17860|||||3
+Les Planes del Grau|h|4|10|Disseminat El Grau s/n|17860||153|1pu||3
+Alberg Ruta del Ferro|ah|||Parc de l'Estació|17860||12j|1fn|o
+Apartaments Sant Miquel|ap||3|carrer Sant Miquel 8|17860||10t|1fi|mo
+FEM Coliving|ap|||Carretera C-38|17860||17e|1w7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xg|142|mo
+Mas La Folcrà|ch||||||17e|1w7|mo

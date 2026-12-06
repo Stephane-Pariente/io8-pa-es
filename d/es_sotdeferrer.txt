@@ -1,0 +1,4 @@
+@es_sotdeferrer|39.7|-0.6|es|Sot de Ferrer
+Casa Rural Alto Palancia|h|||Calle Progresso 25|12489||sw|1gs|o
+Casa Rural La Almazara y Alto Palancia|mh|||Calle Carboneras 5|12489||sx|1gv|o
+Maison d'hôtes (nom non renseigné)|mh|||Calle Carboneras 5|12489||sx|1gu|mo

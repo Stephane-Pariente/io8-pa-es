@@ -1,0 +1,12 @@
+@es_sanpedroderozados|40.6|-5.9|es|San Pedro de Rozados
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Mari Carmen|ah|||Calle Oriente 8|||1go|198|o
+Albergue Mutatio Elena|ah|||Calle Concejo 3|37183||1gr|191|o
+Albergue de peregrinos|ah||||||1l6|1k3|o
+Albergue de peregrinos de Morille|ah||||||1lk|1k1|o
+Hotel Rural VII Carreras|h|||Calle del Corpus 10|||1gl|19f|o
+Vii Carreras|h|3||Calle SALAS POMBO 10-12|37183|||||8
+Alojamiento Turístico Casa Romántica|ch||||||1la|1jz|mo
+Apartamentos Walden|ch|||Calle Alba 26|||1ls|1l5|mo
+Casa Oliva|ch||||||1lg|1jn|mo
+Casa Rural Quevedo|ch||||||1m0|1jq|mo

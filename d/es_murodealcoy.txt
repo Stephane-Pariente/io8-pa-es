@@ -1,0 +1,5 @@
+@es_murodealcoy|0|0|es|Muro De Alcoy
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Vila De Muro|h|3|28|Carretera N- 340, S/n|03830|||||4
+Copacabana|h|1|25|Avenida De Alcoy, 6|03830|||||4
+Central|pe||12|Calle Central, 6|03830|||||4

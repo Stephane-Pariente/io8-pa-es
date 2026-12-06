@@ -1,0 +1,12 @@
+@es_fornalutx|39.6|2.6|es|Fornalutx
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Bàlitx d‘Avall|ah||||||1nl|132|o
+Can Reus|h|||carrer de l'Alba 26|07109||1em|13c|o
+Coll d'en Pastor|mh||||||1ga|yr|o
+Fornalutx|h|||carrer de l'Alba 22|07109||1el|13a|o
+Sa Tanqueta|h|||carrer de Sant Bernat|07109||1eb|12j|o
+Ca l'Abat|ch||||||1e7|11q|mo
+Can Verdera|ap|4||Carrer TOROS, 1. 07109 FORNALUTX, Mallorca|07109||1ek|12u|m|5
+Sa Muana|ch||||||1gk|y1|mo
+Sa Tanqueta De Fornalutx|ap|4||SANT BERNAT, S/N, S/N. 07109 FORNALUTX, Mallorca|07109||||m|5
+Ses Fonts|ch||||||1gd|12d|mo

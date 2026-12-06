@@ -1,0 +1,4 @@
+@es_madronal|40.3|-6.2|es|Madroñal
+Casa Rural Belén|ch|||Calle Eras 2|37619||19d|122|mo
+Casa Rural Generoso|ch|||Calle Alhóndiga 10|37619||19k|12d|mo
+Chalet (nom non renseigné)|ch|||Calle de Simón Rodríguez 17|37619||19d|122|mo

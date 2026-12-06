@@ -1,0 +1,8 @@
+@es_calabona|39.5|3.2|es|Cala Bona
+Protur Floriana Resort|h|3|630|C/. Ses Joanetes|07560||ve|1fu|o
+Hipotels Apartamentos Cala Bona|h|4|345|Passeig Marítim de Cala Bona 30|07559||wj|1h5|o
+Protur Bonaire Aparthotel|h|4|208|Avinguda de l'Enginyer Antonio Garau Mullet|07560||wv|1gj|o
+Protur Bahía Azul Apartamentos|h|3|44|Carrer Iris|07560||uz|1fb|o
+Restaurante Residencia Son Floriana|h||8|Avenida Magnolia|07550||v0|1f4|o
+Cala Bona beach|h||||||wt|1h2|o
+Hôtel (nom non renseigné)|h||||||uz|1fb|mo

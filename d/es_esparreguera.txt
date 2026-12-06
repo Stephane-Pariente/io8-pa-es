@@ -1,0 +1,3 @@
+@es_esparreguera|0|0|es|Esparreguera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hosteleria Cal Duran S.l.|h||7|Carrer de Montserrat 13|08292|||||3

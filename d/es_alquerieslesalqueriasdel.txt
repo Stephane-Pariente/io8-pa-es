@@ -1,0 +1,4 @@
+@es_alquerieslesalqueriasdel|39.7|-0.3|es|Alqueries, Les /alquerías Del Niño Perdido
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Plana Parc|h|3|81|Calle Oroval, 8|12539|||||4
+Torre La Mina|pe||8|Calle La Regenta, 1|12539||1h6|1cw||4

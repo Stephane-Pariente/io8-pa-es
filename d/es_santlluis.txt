@@ -1,0 +1,17 @@
+@es_santlluis|39.7|4.1|es|Sant Lluís
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Insotel Club Punta Prima|h||531|Finca Sa Sivina De Baix||||||6
+Seth Punta Prima|h||374|C/ Mestral, 5||||||6
+Minura Sur Menorca & Waterpark|h||262|C. Equinoccis, S/n||||||6
+Alua Illa De Menorca|h||228|10ª Avenida, S/n||||||6
+Xaloc Playa|h||133|Carrer MAJOR, 21 (PLATJA PUNTA PRIMA)||||||6
+Hotel Barceló Nura|h||128|C/ Des Roures S/n||||||6
+Aluasoul Menorca Ii|h||106|3ª Avenida, 2||||||6
+Aparthotel Las Palmeras|h||72|Quinta Avenida, 2||||||6
+Xuroy|h||46|C. Baixada Des Pescador, 4||||||6
+Playa Punta Prima|h||25|C. Major, 20 (antic 1)||||||6
+Mar Blava|h||23|C. Des Pins, 13|||vy|1e4||6
+Alcaufar Vell|h||21|Ctra Alcaufar, Km.8||||||6
+Biniarroca|h||18|Camí Vell De Sant Lluis, 57 (pol. 11, Parc. 20)||||||6
+Noray|h||17|C/ Barlovento, 2||||||6
+AluaSun Far Menorca|h|2||Carrer 8a Avinguda|07713||10y|1k8|o

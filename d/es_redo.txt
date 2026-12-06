@@ -1,0 +1,5 @@
+@es_redo|43.0|-4.9|es|Redo
+Apartamentos La Ventana de Mogrovejo|ap|||Barrio Mogrovejo|39582||14l|1gq|mo
+Apartamentos Luarna|ap|||Barrio Mogrovejo 5|39582||14b|1gw|mo
+Apartamentos Rurales Los Picos de Redo|ch|||Barrio Redo|39587||164|1h7|mo
+Casa Teresa|ap|||Barrio Mogrovejo 24|39582||14t|1gy|mo

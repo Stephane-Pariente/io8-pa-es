@@ -1,0 +1,6 @@
+@es_sanestebandelasierra|40.4|-6.1|es|San Esteban de la Sierra
+Casa Rural El Mirador del Tiriñuelo|mh|||Calle las Monjas 1|37671||ts|1i1|o
+Casa Rural Frutos|mh|||Calle Sahuco 1|37671||ts|1hw|o
+Casa Rural Fuentes de Abajo|mh|||Calle la Roza 3|37671||tw|1hr|o
+Casa Rural La Música|mh|||Calle del Castillo 32|37671||ti|1hl|o
+La Herrera|mh|||Calle Fuente Herrera 28|37671||tb|1hr|o

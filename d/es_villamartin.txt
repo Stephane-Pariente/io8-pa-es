@@ -1,0 +1,6 @@
+@es_villamartin|42.2|-3.9|es|Villamartin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Capricho|pe||14|Cr N.342, Km. 59 0|11650|||||1
+Antigua Estacion (la)|h|3|10|Matadero, S/n|11650||11k|1hu||1
+Cortijo La Fabrica|pe||9|Cortijo La Fabrica. Poligono 29. Parcela 64|11650|||||1
+Appartement touristique (nom non renseigné)|ap||||||111|1h6|mo

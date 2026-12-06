@@ -1,0 +1,15 @@
+@es_triacastela|42.6|-7.4|es|Triacastela
+Albergue Atrio|ah||9|Rúa Peregrino 3|27630||17c|18j|o
+Albergue Aitzenea|ah||4|Rúa Vista Alegre 1|27630||17d|17x|o
+Albergue-pensión Complexo Xacobeo|ah||3|Rúa Leoncio Cadórnigo 12|27630||17b|188|o
+Albergue A Horta de Abel|ah||2|Rúa do Peregrino 5|27630||17e|18l|o
+A Casa de Pepe|mh||||||172|17f|o
+Albergue Berce do Camiño|ah|||Avenida de Camilo José Cela 11|27630||178|17q|o
+Albergue Refugio del Oribio|ah|||Avenida de Castilla 20|27630||17h|18p|o
+Albergue de Peregrinos de Triacastela|ah||||27630||174|19r|o
+Casa David|mh||||||176|17p|o
+Casa Simón|mh|||Praza da Igrexa 3|27630||17b|18j|o
+Hotel Alda Triacastela|h||||||175|17m|o
+Pensión Fernández|mh||||||17g|189|o
+Pensión Garcia|mh||||||17e|19q|o
+Pensión Vilasante|mh||||||177|17m|o

@@ -1,0 +1,7 @@
+@es_benamocarra|36.6|-4.3|es|Benamocarra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cerro La Jaula|h|3|10|Calle Cerro La Jaula 1|29719||1ga|12n||1
+Casa Ana|mh||||||1oq|11d|o
+Casa España|mh||||||1nz|tr|o
+Casa Mango|mh||||||1o0|u9|o
+Hotel Restaurante Cortijo Bravo|h||||||1gb|1at|o

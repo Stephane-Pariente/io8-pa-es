@@ -1,0 +1,96 @@
+@es_pamplonairuna|42.6|-7.8|es|Pamplona / Iruña
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+NH Pamplona Iruña Park|h|4|213|Calle Arcadio María Larraona 1|31008||1ms|1bci|o
+Hotel Tres Reyes|h|4|160|Calle de la Taconera|31001||1o0|1bgk|o
+Maisonnave|h|4|147|Nueva 20|31001||1of|1bho|o
+Albret|h|4|109|Ermitagaña 3|31008||1m9|1bb0|o
+Blanca de Navarra|h|4|102|Pio XII 43|31008||1le|1bdb|o
+Sancho Ramírez|h|3|85|Sancho Ramírez, 11-13 0|31008||1lm|1bce|o
+Yoldi|h|3|50|San Ignacio 11|31002||1nb|1bie|o
+Pamplona Catedral Hotel|h|4|49|Dos de Mayo 4|31001||1p9|1bi1|o
+Residencia Juvenil Fuerte del Príncipe|ah||48|Calle Goroabe 36|31005||1lk|1biz|o
+Gran Hotel La Perla|h|5|44|del Castillo 1|31001||1oh|1bie|o
+Pamplona Plaza|h|3|38|Marcelo Celayeta 35|31014||1qs|1bew|o
+Alda Centro Pamplona|h|2|28|Virgen de la O 7|31001||1ol|1bgf|o
+Ciudadela|h|2|26|Ciudadela 13|31001||1nt|1bh6|o
+Hotel Restaurant Europa|h|3|21|Calle Espoz y Mina 11|31002||1o2|1bin|o
+Castillo de Javier|h|1|19|San Nicolás, 50-52 0|31001||1o2|1bhq|o
+Albergue Xarma Hostel Aterpea|ah||6|Avenida Baja Navarra 23|31003||1ne|1bkg|o
+Albergue Paderborn Aterpetxea|ah||5|Playa de Caparroso 6|31008||1oq|1bjw|o
+Albergue Plaza Catedral|ah||5|Calle Navarrería 35|31001||1p1|1bij|o
+Albergue Casa Ibarrola|h||4|Calle del Carmen 31|31001||1pb|1bi7|o
+Aloha Hostel|ah||4|Calle Sangüesa 2|31003||1n0|1bie|o
+Albergue Diocesano Betania|ah||2|Calle de las Recoletas 1|31001||1og|1bgh|o
+Albergue de Pamplona/Iruñako Aterpea|ah||2|Karmen kalea 18|31001||1p3|1bia|o
+Albergue Novo Porto|ah||1|Rúa Benigno Quiroga 11|27170||1ll|1ew|o
+A Pamplona|h|2||Sancho Ramirez 15|31008||1s5|1bh6||10
+AC Ciudad de Pamplona|h|4||Iturrama 21|31007|||||10
+AZZ Pamplona Norte|h|4||Agustinos, Comarca 1 Calle B|31013|||||10
+Abodi II|h|||Sancho Ramírez 31 Esc. Dcha 1ºC|31008|||||10
+Acella 4|h|||Pintor Paret 2 2º E|31008|||||10
+Acella II|pe|2||Acella 3 6º A|31008|||||10
+Acella III|pe|1||Acella 3 6º B|31008|||||10
+Albergue de Jesús y María|ah|||Calle Compañía 4|31001||1ou|1bim|o
+Aloha Apartamentos|h||||||1og|1bib|o
+Alojamientos Pamplona|h|||Sancho Ramírez 7 1ºB|31008|||||10
+Aralar|h|||San Nicolás 12 2º|31001|||||10
+Arriazu|h|||Comedias 14 1º - 2º|31001||1o3|1bi2||10
+Avenida|h|3||Zaragoza 5|31003|||||10
+Bearán 1|h|||San Nicolás 25|31001|||||10
+Casa Bidaiari|pe|1||San Antón 40|31001|||||10
+Casa Otano|pe|2||San Nicolas 5 1º|31001|||||10
+El Camino Urban Rooms|pe|1||San Gregorio 12|31001|||||10
+Escaray|pe|1||Nueva 24 1º C|31001||1oc|1bhn||10
+Eslava|pe|1||Eslava 13 1º|31001|||||10
+Espoz y Mina|h|||Espoz y Mina 17|31002|||||10
+Estela II|pe|1||Sancho Ramirez 5 1ºA|31008|||||10
+Europa|h|3||Espoz y Mina 11|31002|||||10
+Eurostars Pamplona|h|4||Beloso Bajo 11|31006||1p1|1bnk||10
+Ezkaba|h|||Guipuzcoa 40 Oficina 1|31012|||||10
+Gestión de Alojamientos|pe|1||Pío XII 34 2ª esc, 3º izda|31008||1lc|1bcs||10
+Gestión de Alojamientos I|pe|1||Pío XII 26 6º E|31008|||||10
+Gestión de Alojamientos II|pe|1||Acella 3 esc izda, 1º A|31008|||||10
+Home&Co Pamplona|pe|1||Sadar 20|31006|||||10
+Hostal Acella|mh||||||1lb|1bco|o
+Hostal Rodas|h|2|||||1nh|1bhl|o
+Hotel Pompaelo Urban Spa|h|4||Plaza Consistorial 3|31001||1ok|1bi1|o
+Hotel Restaurante Landaben|h||||||1mf|1b6b|o
+Iriguibel Arrosadía|h|2||Xavier Mina 7|31006||1k4|1bjm||10
+Iruña Palace. Tres Reyes|h|4||de la Taconera 0 S/N|31001|||||10
+Iruña Rooms|h|||San Nicolás 24 1º Izda|31001|||||10
+La Residencia|pe|1||Bergamín 45 4º Dcha|31003|||||10
+La Residencia 2|pe|1||Roncesvalles 2 5º Dcha|31003|||||10
+La Residencia 3|pe|1||Iturralde y Suit, 1 1º centro 0|31004|||||10
+Landaben|h|2||Landaben, c/ L 0 s/n|31012|||||10
+Leyre|h|3||Leyre 7|31002||1nh|1bje||10
+Luzia|pe|1||Pio XII 32 6º Dcha|31008|||||10
+MET Pamplona|h|3||Sancho el Fuerte 28|31008||1mw|1bdd||10
+Mayte|pe|1||Pio XII 34 2ª Esc, 1º Izda|31008|||||10
+Mendi|pe|1||Navas de Tolosa 9 3º Izda|31002|||||10
+Mesón del Barro II|pe|2||Sancho Ramírez 3 5ºA|31008|||||10
+Mesón del Barro III|h|||Sancho Ramirez 13 5º C|31008|||||10
+NH Iruña Park|h|4||Arcadio Larraona 1|31008|||||10
+Navarra|h|||Tudela 9 2ª|31002|||||10
+Occidental Pamplona|h|4||Acella 1|31008||1lx|1bdd||10
+Olga|pe|1||Pio XII 34 Esc 1ª, 2 D|31008|||||10
+Olga II|pe|1||Sancho Ramirez 9 1ºB|31008|||||10
+Pamplona Beds|pe|1||Acella 3 Dcha, 5º D|31008|||||10
+Pasadena|pe|1||Pio XII 32 3º D|31008|||||10
+Payvi II|pe|1||Pio XII 24 3º B|31008|||||10
+Pensión Leire|h||||||1n7|1bim|o
+Residencia Bcome Pamplona|ah||||||1if|1bl0|o
+Residencia Logística Militar (RLM) San Francisco Javier|h||||||1nm|1bgq|o
+Residencia Universitaria Riquelme|ah|||Calle Abejeras 22|31007||1kw|1bh5|o
+Rodas Pamplona|h|||Estella 10 1º dcha|31002|||||10
+San Agustin 5|h|||San Agustín 5|31001|||||10
+Sanfermín Dorm|pe|1||De Javier 2 Bis, 1º|31001|||||10
+Sarasate|pe|2||Sarasate 30 2º dcha|31001||1ns|1bhe||10
+Soroeta Ostatua|ah|||Oinutsen kalea 1|31001||1ot|1bhb|o
+Soto House|ah|||Calle Isabel Garbayo Ayala 29|31006||1kt|1bm7|o
+Spa Pompaelo|h|4||Consistorial 3|31001|||||10
+Txapitela Suites|pe|1||Chapitela 16 1º|31001|||||10
+UB Alojamientos Universitarios|ah||||||1lp|1bdq|o
+Atalaya sobre la Medialuna|ap||4|Plaza Salesianos 2|31002||1nu|1bk1|mo
+Cohousing|ap||||||1la|1bd0|mo
+Kora Kiliki|ap|1||Manuel López González 8|31006||||m|10
+Pamplona Apartments|ap||||||1or|1bid|mo

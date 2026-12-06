@@ -1,0 +1,17 @@
+@es_lhospitaletdellobregat|41.2|2.0|es|l'Hospitalet de Llobregat
+Alexandre Fira Congress|h|4|160|Polígono Industrial de la Pedrosa, C. de José Agustín Goytisolo, 9, 11|08908||16c|zd|o
+Ikonik Lex|h|4|46|Carrer de Buenos Aires 49-51|08902||1a0|10b|o
+Apartamentos Hesperia Fira|h|||Avinguda de la Mare de Déu de Bellvitge 3|08907||14p|u1|o
+Arya Stadium Hotel 3 by Madanis|h|||Carrer de Sants 383|08028||1cq|yp|o
+Casa Barcelo Camp Nou Hostel|ah|||Carrer d'Occident 69|08904||1ca|wn|o
+El Hotelito|h||||||1cj|w5|o
+Hostelfly Fira Barcelona|ah||||||18p|zn|o
+Hyatt Regency Barcelona Tower|h|5||Avinguda de la Mare de Déu de Bellvitge 144|08907||14l|u5|o
+Ola Living Camp Nou|mh|||Carrer del Rosselló 15|08903||1by|yl|o
+Ona Living Barcelona|h|||Carrer de Castelao 206-208|08902||187|z9|o
+Résidence Pierre et Vacances Barcelona Sants|h||||||1cq|yl|o
+easyHotel Barcelona Fira|h|||Avinguda de la Granvia de l'Hospitalet 22|08902||18p|zy|o
+marina esteban|mh|||Rambla de la Marina 248|||16f|uu|o
+Barcelona Modern|ap|||Carrer Modern 50|08902||18w|zq|mo
+Hôtel (nom non renseigné)|h|||Carrer d'Àngel Guimerà 58-60|08902||19o|yp|mo
+Olala Urban Chill Apattments en Barcelona|ap|||Avinguda de Ventura Gassol 6|08901||19i|us|mo

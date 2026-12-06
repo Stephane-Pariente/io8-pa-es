@@ -1,0 +1,3 @@
+@es_cizur|42.6|-1.9|es|Cizur
+Albergue de Maribel Roncal|ah||5|Paseo Beltzeta 1|31190||1gc|1q0|o
+Albergue de Zariquiegui|ah||2|Calle San Andrés 16|31190||152|1db|o

@@ -1,0 +1,12 @@
+@es_ames|42.7|-8.9|es|Ames
+La Calabaza del Peregrino|ah||4||||uj|23j|o
+Albergue de Peregrinos do Faramello|ah||2||||ut|251|o
+A Casa Vella da Rivera|h||||||u0|1yy|o
+Casa Aldea da Pedreira|ah|||90|||zb|28d|o
+Casa de Turismo Soutullos|mh||||||10s|1t0|o
+Casa do Cruceiro|mh|||Raíces 118|15895||11m|29w|o
+Motel Venus Luou|mo||||||sn|2gp|o
+PR Pividal|h|||A Picaraña 10|15980||s9|20u|o
+Parada de Francos|ah||||||w5|258|o
+Pensión Glorioso II|mh|||Aldea Picarana 17|||sm|214|o
+Casa Gasamáns|ch||6||15864||1g8|1fv|mo

@@ -1,0 +1,7 @@
+@es_algemesi|39.0|-0.6|es|Algemesi
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Maxim|pe||8|Calle Ronda De Alzira, 45|46680|||||4
+Albergue municipal de Algemesí|ah||||||1gz|18j|o
+Casa de jessica|mh|||Carretera de València 100|46680||1hi|1a0|o
+Casa novia|mh|||Carrer del Molinet 2|46680||1gs|18d|o
+Mi casa|mh|||Carrer de Santa Ana 4|46680||1hg|1aw|o

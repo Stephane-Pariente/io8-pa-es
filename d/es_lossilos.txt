@@ -1,0 +1,8 @@
+@es_lossilos|28.2|-17.0|es|Los Silos
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Luz Del Mar|h|4|49|Avda.Sibora Núm. 10,|38000||1cf|1ga||2
+Finca La Hacienda|h||9|C/. Nuestra Sra. De Lourdes, 2,|38479|||||2
+Coral Hotel Los Silos|h||||||1ak|1a6|o
+Hotel Rural Casa Amarilla|h||||28470||1c9|1k5|o
+Hotel Rural Finca La Hacienda|h||||||16e|1is|o
+Casa La Ranita|ch|||Plaza de la Luz 4|38470||1a2|1ep|mo

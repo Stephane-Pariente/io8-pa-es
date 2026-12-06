@@ -1,0 +1,4 @@
+@es_carracedodelmonasterio|42.4|-6.9|es|Carracedo del Monasterio
+Albergue Ubaldo Nieto de Alba|ah|||Calle la Roda 1|24544||1bu|1ax|o
+Hotel Rural Lacelo|h||||||1e3|141|o
+Hotel Villamartín|h|2||Carretera Nacional VI-KM 399|24550||1aq|14j|o

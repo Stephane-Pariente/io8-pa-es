@@ -1,0 +1,4 @@
+@es_puentedegenavejaen|38.2|-3.0|es|Puente de Génave (Jaén)
+Casa Paco|h||||||16d|209|o
+Cuesta de la Borracha|h||||||2mo|ut|o
+Hotel Don Juan|h|2|||23350||19b|1m7|o

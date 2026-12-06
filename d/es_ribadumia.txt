@@ -1,0 +1,3 @@
+@es_ribadumia|42.4|-8.9|es|Ribadumia
+Pousada de Ribadumia|h|||Rúa Párroco Valiñas|36636||vw|12p|o
+Santa Baia|h|2|||||vp|137|o

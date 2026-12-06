@@ -1,0 +1,8 @@
+@es_rupitipruit|41.9|2.3|es|Rupit i Pruit
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal La Devesa|h||18|Carretera d'Olot KM 34|08569||15p|1cg||3
+Hostal Estrella|h||15|Plaça del Bisbe 1|08569||yh|19t||3
+Marsal|h||9|Carrer Manyà 3|08569|||||3
+Mas el Coll|mh||||||19s|1ar|o
+el Collell|ah||||||15p|15h|o
+la Cabanya del Vilar|mh||||||16d|1cq|o

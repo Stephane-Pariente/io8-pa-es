@@ -1,0 +1,13 @@
+@es_vilar|42.8|-9.4|es|Vilar
+Albergue San Roque|ah||2|1 km after Corcubion in direction Fisterra|15130||121|1j4|o
+Albergue San Pedro|ah||1||||11v|1h6|o
+A Lume Manso|mh||||||5tf|gor|o
+As Hortensias|h||||||12o|1lz|o
+Hostal O Moderno|ah||||||5px|gq5|o
+Hotel Playa de Sardiñeiro|h|||Rúa da Coruña 68|||13r|1aw|o
+La Finca|h|||Carretera de la Playa 14|27790||5qa|gq4|o
+Malates Slow Boutique Hotel|h|||Rúa dos Estaleiros 7|27780||5vb|gii|o
+Playa de Quenxe|mh||||||11z|1mq|o
+Apartamento Fufú|ap||||||12i|1lv|mo
+Apartamento Vistabella|ap||||||12l|1lw|mo
+Cabanas da Barcela|ap|||51|27790||5sa|gmm|mo

@@ -1,0 +1,6 @@
+@es_puentesviejas|0|0|es|Puentes Viejas
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Capellania De Mendoza|h|||CTRA del Berrueco 9,200|28754|||||9
+Castillo De Maribel|h|||CTRA del Berrueco 9,200|28754|||||9
+El Aprisco|pe|||AVDA del Villar 19|28754|||||9
+Posada Peñaparda De Serrada|pe|||CALLE Real 4|28195|||||9

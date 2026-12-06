@@ -1,0 +1,4 @@
+@es_carcaboso|39.9|-6.4|es|Carcaboso
+Hostal Ciudad de Cáparra|h||5|Avenida de Plasencia 49|10670||15g|1fh|o
+Albergue Turístico Juvenil y del Peregrino Majalavara|ah|||Calle De Albergue 2|||15o|1ft|o
+Albergue turístico y de peregrinos Señora Elena|ah|||Avenida de Placencia 27|||15c|1fo|o

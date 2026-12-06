@@ -1,0 +1,11 @@
+@es_rinconadala|37.3|-6.1|es|Rinconada, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Majaravique|h|2|44|Cr Sevilla Cazalla Km. 5|41300|||||1
+Torre Del Oro|h|2|34|Poligono El Malecón Nº 100|41300|||||1
+El Cruce|h|2|26|Ernesto Barrera, S/n|41300|||||1
+Las Tres Carabelas|h|1|25|Cr Aeropuerto, Km. 531|41300||104|1nb||1
+Castillo|h|1|19|Cr Sevilla-brenes, Km 2|41300|||||1
+Venta El Cruce|h|2|16|Cl San Jose 161|41300||1el|15g||1
+Hostal Santa Ana|h|1|15|Cr Sevilla-brenes, Km 3|41300|||||1
+Hotel Villa Maria|h|2|12|CALLE ANDALUCÍA Nº sn Compl.Dom. CON ESQUINA LUIS BRAILLE|41300|||||1
+Hôtel (nom non renseigné)|h||||||1eb|155|mo

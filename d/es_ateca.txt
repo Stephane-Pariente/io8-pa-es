@@ -1,0 +1,4 @@
+@es_ateca|0|0|es|Ateca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Castillo De Ateca|h|2|11|Castillo, S/n|50200|||||7
+El Bodegon|h||9|Goya, 36|50200|||||7

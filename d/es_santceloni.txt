@@ -1,0 +1,11 @@
+@es_santceloni|27.6|-15.7|es|Sant Celoni
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Suis|h|3|34|Carrer Major 152|08470|||||3
+Sant Celoni|h|3|20|Carrer Girona 68|08470||30q0|3wfa||3
+Cal Batlle|h|4|12|Carretera Sant Martí de Montnegre s/n|08470|||||3
+L'Hotelet|h||10|Carretera C-35 KM 57,2|08470|||||3
+Hostal Els Avets|h||4|Carrer Major 63|08470||3813|3l7e||3
+Copacabana|h||||||16p|zl|o
+Atlàntida|ap|2|17|Carretera C-251 s/n|08470||16m|zn|m|3
+Casal dels Avis|ch||||||30ph|3wce|mo
+Hôtel (nom non renseigné)|h||||||30qp|3wgf|mo

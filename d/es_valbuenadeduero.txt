@@ -1,0 +1,6 @@
+@es_valbuenadeduero|41.5|-4.4|es|Valbuena de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Castilla Termal Valbuena|h|5||Calle MONASTERIO SN|47359|||||8
+Hotel Rural Emina|h||||47359||13p|tq|o
+Posada la Casona de Valbuena|h|||Calle Francisco Carrascal 7|47359||13d|u1|o
+El Legado de la Abuela|ch|||Calle Prolongacion el Coso 7|||13u|uc|mo

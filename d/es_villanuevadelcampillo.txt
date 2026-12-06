@@ -1,0 +1,6 @@
+@es_villanuevadelcampillo|40.3|-5.3|es|Villanueva del Campillo
+Casa Rural El Pradillo|mh||||||1za|1gb|o
+Hotel rural Casa Spa La Villa|mh|3||Plaza de la Constitución|05591||24w|xk|o
+Posada Torre del Mayorazgo|mh||||||1zb|1h2|o
+Ribera del Corneja|h||||||1fx|vp|o
+Albergue Turístico San Antón|ap||11|Calle de San Antón 27|05591||24i|x2|mo

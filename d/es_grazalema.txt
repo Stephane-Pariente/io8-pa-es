@@ -1,0 +1,12 @@
+@es_grazalema|36.6|-5.5|es|Grazalema
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fuerte Grazalema|h|4|77|Paraje Baldio Los Alamillos, S/n|11610||17d|16g||1
+Puerta De La Villa|h|4|28|Pl Pequeña, 8|11610||11pn|mw4||1
+Hospederia Casa De Las Piedras|pe||20|Calle Las Piedras Nº 32|11610|||||1
+Tambor Del Llano|h|2|11|Carretera Los Alamillos- Grazalema (carril Cañada Grande)|11610|||||1
+Casa Montana|h||||||1ce|11u|o
+Casa de las Piedras|ah|||Calle Las Piedras 22|11610||180|10w|o
+Hotel Peñón Grande|mh|2|||||184|117|o
+Restaurant Meson los Alamillos|mo||||||16j|160|o
+Hazuelas (las)|x||9|Finca "las Hazuelas"|11610||||m|1
+Villa Turistica De Grazalema|ap|3||Crtra. Comarcal 344 (acceso)|11610||192|118|m|1

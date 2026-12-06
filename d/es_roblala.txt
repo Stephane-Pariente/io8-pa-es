@@ -1,0 +1,6 @@
+@es_roblala|0|0|es|Robla (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Valle|h|2||Carretera LA ROBLA- ROBLES DE LA VALCUEVA S/N|24648|||||8
+Hospederia La Bogadera|pe|||Plaza CONSTITUCION 16|24640|||||8
+La Milana|pe|||Travesía LA MILANA 26|24640|||||8
+Mundo|pe|||Calle GORDON ORDAS 9|24640|||||8

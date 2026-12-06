@@ -1,0 +1,12 @@
+@es_abejar|41.7|-2.9|es|Abejar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Barrosa|h|4|13|Calle SOMERA S/N|42146||u8|xj|o
+Albergue Cañada Real|ah||10|Don Anselmo de la Orden|42146||tl|vv|o
+Casa Rural El Porche|mh||||||ve|1sa|o
+Hostal Rural Fuenfría|ah|||La soledad|42146||tp|ws|o
+Posada La Vieja Chimenea spa|mh||||||ww|1fi|o
+Puerta Pinares|h|3||Calle ANSELMO DE LA ORDEN, 41|42146||ti|uu||8
+Rural Fuentefria|h|2||La Soledad, 1|42146|||||8
+Casa Rural El viejo Pozo|ch||6|Don Anselmo de la Orden|42146||tl|vj|mo
+Casa Rural El Rincón del Tejo|ch||||||wq|1fc|mo
+Casa rural Apartamento El Chaveto|ap||||||ww|1ff|mo

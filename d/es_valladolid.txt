@@ -1,0 +1,69 @@
+@es_valladolid|37.9|-4.9|es|Valladolid
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Sercotel Valladolid|h|4|138|Calle PUERTO RICO S/N|47014||stn|16h|o
+Barceló Hotels & Resorts - Felipe IV|h|4|134|Calle de Gamazo 16|47004||swm|1c8|o
+Ac Palacio De Santa Ana|h|5|98|Camino de la Flecha s/n|47197||sqk|12b|o
+Vincci Frontaura|h|4|93|Paseo ZORRILLA, Nº 332|47008||spr|164|o
+Hotel Eurostars Valladolid|h|5|75|Calle CONSTITUCION 6|47001||sxw|1bq|o
+Soho Boutique La Harinera|h|4|55|Avenida DE GIJON 1|47009||t0h|19x|o
+Nexus Valladolid Suites Hotel|ap|4|27|Calle C/ SOLANILLA, Nº 13|47003||syv|1da|o
+Hotel Boutique Astorga|mh|2|16|Calle del Ferrocarril 1|47004||swh|1d6|o
+Washington Parquesol Suites Hotel|ap|3|16|Calle MANUEL AZAÑA, Nº 51|47014||stv|12b|o
+Hostal el Portazgo|h|4|8||||sn2|1nc|o
+Argentina|pe|||Calle MACIAS PICAVEA, 7- 1º|47003|||||8
+Astorga|h|2||Calle FERROCARRIL, 1|47004|||||8
+Atrio Catedral|h|4||Calle C/ NÚÑEZ DE ARCE, 5|47002|||||8
+Avenida Salamanca|pe|||Avenida SALAMANCA 108 5|47197|||||8
+Centro Autonómico de Participación Juvenil "El Callejón"|ah|||Calle de Villalba de los Alcores|47008||srj|168|o
+Ceus|pe|||Avenida BURGOS 9 1º D|47009|||||8
+Ciudad de Valladolid|h|||Avenida de Ramón Pradera 10|47009||szk|19e|o
+Colón Plaza|h|4||Acera RECOLETOS 21|47004||sw8|1c3||8
+Conde Ansurez|h|4||Avenida GIJÓN 100|47009||t0o|13n||8
+De La Torre|h|2||Calle ALCALLERES, 1 3|47001|||||8
+Del Val Ii|h|1||Plaza DEL VAL 6 1º|47003|||||8
+El Nogal|h|3||Calle CONDE ANSUREZ 10|47003||syn|1c0||8
+Ele Enara Boutique|h|4||Calle MONTERO CALVO 30|47001||sxh|1cj||8
+Ele Guesthouse Plaza España|h|1||Calle jose maria lacort 2 1|47002||sxf|1ct||8
+Elvira Medina|pe|||Calle ELVIRA MEDINA 1|47197|||||8
+Gareus|h|4||Calle COLMENARES 2|47004||swu|1ca||8
+Home|mh||||||sxv|1cd|o
+Hostal Roma|h|||Calle Héroes de Alcántara 8|47001||sxx|1bg|o
+Hotel Alda Valladolid Sur|h|3||Calle ORO 32A 4|47012||soj|1id||8
+Hotel Atrio|h|4||Calle de Núñez de Arce 5|47002||sy8|1cz|o
+Hotel Barceló Valladolid|h|4||Calle GAMAZO 16|47004|||||8
+Hotel Boutique Catedral|h|3||Calle de Núñez de Arce 11|47002||sy7|1d4|o
+Hotel Dorma Juan De Austria|h|4||Paseo ZORRILLA 108|47006|||||8
+Hotel El Coloquio|h|4||Plaza DE LA UNIVERSIDAD 11|47002|||||8
+Hotel San Cristóbal|h|2|||||snq|1mi|o
+Hotel Topacio|h|||Calle del Plomo 8|47012||smi|1hh|o
+Hotel Zénit El Coloquio|h|4||Plaza de la Universidad 11|47002||syd|1d9|o
+Ibis Valladolid|h|2||Avenida DEL EURO (CENTROLID) 1|47009||t4e|1e7||8
+Imperial|h|4||Calle PESO, 4|47001||sye|1bd||8
+Insidehome|ah|||Calle de José María Lacort 2|47002||sxe|1d7|o
+Lasa Sport|h|4||Carretera RUEDA 187|47008||skj|14y||8
+Lima|h|2||Calle TUDELA 4|47002||sx3|1e7||8
+Maria De Molina|pe|||Maria De Molina, 22|47001||u3|bta||8
+Melia Recoletos|h|4||Calle ACERA DE RECOLETOS 13|47004||swi|1bx||8
+Monaco|h|1||Avenida RAMON Y CAJAL 12 1 FG|47011||100t|kwa||8
+Mozart|h|3||Calle MENENDEZ PELAYO, 7|47001|||||8
+Nh Bálago|h|4||Calle MIESES 28|47009||szt|185||8
+Nh Ciudad De Valladolid|h|4||Avenida RAMON PRADERA, 10-12|47009|||||8
+Olid|h|4||Plaza SAN MIGUEL, PLAZA, 10|47003||sz4|1c8||8
+Paco|h|2||Burgos, Carretera, Km. 117|47009|||||8
+Paris|h|2||Calle ESPECERIA 2|47001||sye|1bx||8
+Polotel|pe|||Calle JUAN GARCÍA HORTELANO 43|47014|||||8
+Ramon Y Cajal|h|1||Avenida RAMON Y CAJAL, AVENIDA, 12, 5º-6º E|47003|||||8
+Regalado Suites|pe|||Calle Regalado 5|47001|||||8
+Residencia Marista Champagnat|h|1||Avenida Madrid, Nº 66|47008||slm|1bl||8
+Río Hortega|h|3||Calle ZANFONA 12|47012||sse|1gr||8
+Silken Juan de Austria|h|4||Paseo de Zorrilla 108|47006||suj|18o|o
+The Book Factory Hostel|h|1||Calle PARAISO 8|47003||syw|1dp||8
+Vianesa|pe|||Calle MONTERO CALVO, 1-1º|47001|||||8
+Zentral Parque|h|3||Paseo HOSPITAL MILITAR 17|47007||svj|1ao||8
+Apartamentos Plaza Mayor|ap|||Calle Calixto Fernández de la Torre 2|47001||sy7|1bb|mo
+Appartement touristique (nom non renseigné)|ap||||||sug|1ae|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||slk|1b5|mo
+Catedral|ap|3||Calle NUÑEZ DE ARCE,11|47002||||m|8
+Rental Room Paseo de Zorrilla 100|ap|||Paseo de Zorrilla 100|47006||sus|18s|mo
+Rental Room Paseo de Zorrilla 4|ap|||Paseo de Zorrilla 4|47006||swx|1av|mo
+Valladolid Centro|ap|||Calle REYES 3|47002||||m|8

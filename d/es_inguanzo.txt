@@ -1,0 +1,11 @@
+@es_inguanzo|43.2|-5.0|es|Inguanzo
+Casa rural El Corral|mh||4||||u5|10z|o
+Cueva del Bosque|mh||4||||ug|10v|o
+Casa Corcedu|mh||3||||ug|11e|o
+Casa rural Ángel Inguanzo|mh||3||||ub|10t|o
+Palacio Rural de Inguanzo de Cabrales|mh||3||||uc|10y|o
+Casa rural Palacio Rubiales|mh||||||u7|10q|o
+La Regoria|mh||||||ud|11c|o
+Madre Pepa|mh||||||ua|10w|o
+Ca Cueva Reximán|ap||2||||uf|112|mo
+Apartamentos la Quintana de Inguanzo|ap||||||u4|10y|mo

@@ -1,0 +1,12 @@
+@es_vilardecanes|40.1|-0.3|es|Vilar de Canes
+Casa Rural Jaraiz|mh||1|13|12162||1v4|1r4|o
+Aldea Roqueta|h||||||1e3|1q6|o
+Casa Rural Dragons|mh||||12162||1v2|1ra|o
+casa rural Relax|mh||||12162||1v3|1r6|o
+Aldea Ecorural|ch|||13|12162||1uy|1r2|mo
+Antiga Escola del Molinell|ch||||||1uv|1fz|mo
+Appartement touristique (nom non renseigné)|ap||||||1zt|1t7|mo
+Casa Rural Antiga Escola del Mas de Sales de Matella|ch||||||1at|1lh|mo
+Casa Rural Casa del Practicant|ch||||||1as|1lf|mo
+Casa Rural Mas de la Segarra|ch||||||21z|1yy|mo
+Ruralco|ap||||||1ut|1i4|mo

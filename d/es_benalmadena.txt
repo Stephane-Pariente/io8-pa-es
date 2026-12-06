@@ -1,0 +1,62 @@
+@es_benalmadena|36.4|-4.7|es|Benalmadena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Triton|h|4|528|Av Antonio Machado 29|29630|||||1
+Bali|h|3|436|Av De La Telefonica 7|29639|||||1
+Siroco|h|4|400|Cr N 340 K 228 0|29639|||||1
+Estival Torrequebrada|h|4|350|Avenida Del Sol 89|29630|||||1
+Benalma Hotel Costa Del Sol|h|4|336|Cr N 340 K 217 0|29630||1dt|123||1
+Hotel San Fermín By Dorobe|h|4|316|Calle San Fermin|29630|||||1
+Globales Los Patos Park|h|4|273|Torrealmádena Nº 1|29630||1fx|19p||1
+Best Benalmadena|h|4|272|Ue-87 L A Verdad|29630||1el|19c||1
+Puerto Marina|h|4|272|Avda. Del Puerto. S/n|29639|||||1
+Palmasol|h|4|269|Av Del Mar 7|29630|||||1
+Alay|h|4|265|Av Alay 5|29630||1ix|1f9||1
+Alba Beach|h|3|210|Cr Nacional Km 227,30 0|29630|||||1
+Riviera|h|4|190|Av Antonio Machado 49|29630||1i5|1dt||1
+Hotel Las Arenas Affiliated By Melia|h|4|164|Cr N 340 K 221 0|29639|||||1
+Palia La Roca|h|3|155|Cr N 340 K 221,5 0|29630||1hg|1cj||1
+Spirit Hotel Benalmádena Beach|h|4|144|AVENIDA ANTONIO MACHADO Nº 51 Compl.Dom. Arroyo de la Miel-Benalmádena Costa|29630|||||1
+Benalmadena Mediterranean Suites & Spa|h|4|138|Camino Gilabert Nº S/n|29630|||||1
+Betania|h|2|51|Carril De Contreras, 12|29630||1gw|1b5||1
+Serramar|pe||49|Cl Las Flores 5|29630||1jj|1ae||1
+Sol Y Miel|h|2|39|Av Blas Infante 14|29630||1j0|19s||1
+Hotel Vincci Seleccion Aleysa Boutique & Spa|h|5|37|Av.antonio Machado Nº 57|29630|||||1
+Vincci Selección Aleysa;Vincci Seleccion Aleysa Boutique & Spa|h|5|37|Avenida Antonio Machado 57|29630||1hl|1da|o
+Hotel La Fonda|h|4|27|Cl Santo Domingo De Guzmán Nº 7|29639|||||1
+Hotel Casa Rosa Benalmádena|h|1|14|Pensamiento, 31|29639|||||1
+La Fuga|h|2|12|Av Antonio Machado 20|29639|||||1
+La Posada|h|1|12|Maestra Ayala 12|29639|||||1
+Pueblo|h|2|10|Avda. Juan Luis Peralta|29639|||||1
+Agata Apartments|h||||||1io|1az|o
+Albergue Forestal Cañada del Lobo|ah||||||1re|15s|o
+Aloha Playa|h||||||1fk|1a3|o
+Apartamentos Benal Beach|h||||||1gw|1bk|o
+Benalmadena Playa|h||||||1fr|19u|o
+Boutique Hotel Pueblo|h|||Avenida Juan Luis Peralta|29639||1ic|za|o
+Boutique X Benalmadena Pueblo|h|||Calle Lirio 5|29639||1hy|yj|o
+First Flatotel International|h|||Ronda del Golf Oeste 75|29630||1ek|15j|o
+Holiday World Village Hotel|h||||||1cy|xh|o
+Hotel Best Siroco|h|4||Carril del Siroco|||1ij|1dr|o
+Hotel Best Triton|h|4|||||1il|1eg|o
+Hotel Marina|h|||Avenida Antonio Machado|||1j2|1eh|o
+Hotel MedPlaya Alba Beach|h||||||1gg|1b1|o
+Hotel Torrequebrada|h|4||Avenida del Sol 89|||1e2|17v|o
+Hotel Vistamar|h|||Camino Gilabert|29630||1fe|19s|o
+Laderas del Mediterráneo|h||||||1go|1ay|o
+Las Arenas|h||||||1gj|1be|o
+MAC Puerto Marina Benalmádena|h|||Avenida Puerto Deportivo|29630||1j8|1ga|o
+Pierre et Vacances Benalmádena Príncipe|h|||Calle Los Girasoles 8|29630||1gf|1a1|o
+Sahara Sunset Club|h||||||1gp|1b8|o
+Zodiac Apartments|h||||||1j0|1b8|o
+Almar Apartment|ap||1|Camino de Doña María 8|29630||1fr|19l|mo
+Apartamentos Pueblo Quinta|ap||||||1hf|1c9|mo
+Benalmadena Palace|ap|4||Camino Gilabert,s/n|29630||1fj|19k|m|1
+Doramar|ap||||||1ir|1dr|mo
+Holiday Polynesia|ap|4||Urb. Benal Beach Gardens|29630||||m|1
+Holiday Riwo|ap|4||C.n.340.km.216.paraje La Perla|29630||||m|1
+Holiday Village|ap|4||Urb. Benal Beach Gardens, Manzana 10, Cn 340, Km 216|29630||||m|1
+Hôtel (nom non renseigné)|h||||||1i1|1dc|mo
+Hôtel (nom non renseigné)|h||||||1ij|1ec|mo
+Jardines De Torrequebrada|ap|1||Poseidon S/nº|29630||||m|1
+Sunset Beach Club|ap|4||Ctra.cadiz, Km. 220|29630||1ep|19u|m|1
+Vista Del Rey|ap|3||C/guadalmedina Y C/ Guadalhorce, S/n|29630||1ek|110|m|1

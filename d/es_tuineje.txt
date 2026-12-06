@@ -1,0 +1,7 @@
+@es_tuineje|0|0|es|Tuineje
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Playitas|h|4|223|P.P. Las Playitas, Parcela R-3/4,|35629|||||2
+Playitas Apt|h|4|210|P.P. Las Playitas, Parcela R-1,|35629|||||2
+R2 Bahia Playa Design Hotel & Spa - Adults Only|h|4|163|Avda. De Las Palmeras, S/N|35627|||||2
+Cala|h|3|7|Los Marineros, Nº 16|35629|||||2
+Tamonante|pe|1|6|Juan Carlos I, 17|35626|||||2

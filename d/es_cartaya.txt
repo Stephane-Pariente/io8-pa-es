@@ -1,0 +1,14 @@
+@es_cartaya|37.1|-7.3|es|Cartaya
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fuerte El Rompido|h|4|299|Urb. Marina El Rompido|21459||xf|1bx||1
+Playacartaya Spa Hotel|h|4|275|Urb. Nuevo Portil, Parcela H12|21459||vx|1qi||1
+Hotel Garden Playa Natural|h|4|230|Paraje San Miguel - El Rompido|21459|||||1
+Precise Resort El Rompido - The Hotel|h|5|196|CARRETERA CARTAYA - EL ROMPIDO Km 7|21459|||||1
+Hotel Nuevo Portil Golf|h|4|69|Avdª. Cristobal Colon, S/n - Nuevo Portil|21459|||||1
+San Miguel|h|2|30|CTRª. CARTAYA - EL ROMPIDO, Km. 6|21450|||||1
+Plaza Chica|h|2|10|C/de La Plaza, Nº. 29|21450|||||1
+Campomar|pe||9|C/san Pedro, Nº 55|21450|||||1
+Hotel La Barca|h||||||1f1|xr|o
+Hotel Nuevo Portil|h||||||vx|1r2|o
+Precise Resort El Rompido - The Club 1d|ap|4||CARRETERA CARTAYA - EL ROMPIDO Km 7|21459||||m|1
+Precise Resort El Rompido - The Club 2d|ap|4||Ctrª. Cartaya-rompido, Km 7|21459||||m|1

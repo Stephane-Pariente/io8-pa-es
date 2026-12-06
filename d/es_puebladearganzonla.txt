@@ -1,0 +1,5 @@
+@es_puebladearganzonla|42.6|-3.0|es|Puebla de Arganzón (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arganzón Plaza|h|3||Plaza Mayor, 1|09294||1a9|1au||8
+Palacios|h|1||Calle Arroyo la Paúl 1|09294|||||8
+Pili|pe|||Calle CL/FRANCISCO DE LONGA, 4|09294|||||8

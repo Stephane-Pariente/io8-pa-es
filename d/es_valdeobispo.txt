@@ -1,0 +1,12 @@
+@es_valdeobispo|39.9|-6.5|es|Valdeobispo
+Alojamiento Rural "Las Pasaeras"|mh||||||1gl|16e|o
+Casa Rural "Casa Queta"|mh||||||2oe|1q7|o
+Hostal "Goya"|h||||||1fv|14m|o
+Hostal "Monte-Rubio"|h||||||1fi|16g|o
+Hostal-Restaurante "Las Minas"|h||||||1eo|1bh|o
+Hotel Rural Ruidioro|h||||||24f|247|o
+Posada del Teso|mh||||||2lj|23p|o
+Complejo Rural Camino de la Ermita|ch||||||1gg|205|mo
+La Atalayuela|ch||||||1gi|20d|mo
+La Fragua|ch|||Calle Francisco Pizarro 51|10672||1f6|1y7|mo
+La Torre del Cordel|ch||||||1ge|204|mo

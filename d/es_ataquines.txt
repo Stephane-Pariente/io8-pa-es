@@ -1,0 +1,4 @@
+@es_ataquines|0|0|es|Ataquines
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Castillo De Juan Ii|pe|||Autovía A-6 Km. 141,500|47210|||||8
+Los Arcos|h|2||Carretera CTRA. N-VI, KM. 141|47210|||||8

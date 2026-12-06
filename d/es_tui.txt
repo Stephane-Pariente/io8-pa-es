@@ -1,0 +1,21 @@
+@es_tui|41.9|-8.9|es|Tui
+Hotel Colón|h|3|66|Rúa Colón 11|36700||15j|1y3|o
+Cruceiro do Monte|h|2|54|Cruceiro 23|36713||15q|1u3|o
+Parador de Tui|h|4|32|Avenida de Portugal|36700||136|1yl|o
+Ideas Peregrinas|ah||7||||14s|1yy|o
+A Torre do Xudeu|h||6|Rúa Tide 3|36700||14y|1zj|o
+Villa San Clemente|ah||3||||161|20b|o
+Albergue Pallanes|ah||2||||16u|1zu|o
+Albergue de Peregrinos de Tui|ah||2||||14l|1z6|o
+Albergue Convento del Camino|ah||||||15g|204|o
+Albergue Santo Domingo|ah||||||15b|201|o
+Hermanos Cuña Restaurante-Pensión|h|||San Salvador de Tebra (Tomiño)|||11l|1bm|o
+Hostal Albergue La Sigrina|h|||Rúa do Foxo 8|36700||155|1yl|o
+Hostal Generosa|mh||||||15d|1z5|o
+Hotel Amoriño|h|||Rúa Arraial 39|36700||179|211|o
+Hotel Balneario de Caldelas|h||||||175|2kf|o
+Jacob's Hostel Tui|ah|||Rúa Bispo Lago 5|||153|1z7|o
+Apartamentos Tui. Mirador de San Telmo y Obispo Lago|ap||4|Rúa San Telmo 42|36700||14h|1z8|mo
+Aloia Nature|ch|||Frinxo|36715||1bc|1r2|mo
+Hôtel (nom non renseigné)|h||||||15t|1zc|mo
+villa33|ap||||||14h|1z9|mo

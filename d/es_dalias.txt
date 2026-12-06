@@ -1,0 +1,3 @@
+@es_dalias|0|0|es|Dalias
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Cortijo De Raul|h|1|12|Ctra. Dalias A Berja, S/n|04750|||||1

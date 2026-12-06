@@ -1,0 +1,9 @@
+@es_ajo|43.3|-3.8|es|Ajo
+Alima Surf & Hotel|h|||Calle Río Medio 594|||1if|1ho|o
+Hotel Brisa de Quintres|h|||Calle Lurcia 73|39170||1ff|1g3|o
+Hotel Costa de Ajo|h|2|||||1i3|1fm|o
+Pensión Arenas|mh||||||1h8|1f1|o
+El Solar de Nené|ch|||Avenida de Trasmiera 754|39170||1cn|1fa|mo
+La Cabaña de la playa|ch||||||1jo|1gs|mo
+La Casona de la playa|ch|||Calle Rucieras 745|39170||1jn|1gv|mo
+Posada de Ajo|ch|||Camino de San Roque 25|39170||1bq|1e6|mo

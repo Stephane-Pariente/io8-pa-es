@@ -1,0 +1,6 @@
+@es_campelles|42.1|2.0|es|Campelles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Terralta|h|2|22|Barri Baell s/n|17534|||||3
+Angelats Hotel|h||20|Ctra. N-260 km. 128|17534||1gf|17e|o
+Mas Angelats|h|2|17|Carretera Nacional 260 KM.128|17534|||||3
+Balneari Montagut|h||||||1cz|18c|o

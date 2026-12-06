@@ -1,0 +1,3 @@
+@es_anora|0|0|es|Añora
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albergue Rural Parque San Martín|x||6|CAMINO Almadenes Hondos Nº SN Compl.Dom. PARQUE SAN MARTIN|14450||||m|1

@@ -1,0 +1,61 @@
+@es_almeria|36.6|-2.6|es|Almería
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cabogata Beach|h|5|257|Avda. Juegos De Casablanca, S/n|04131||1ta|26i||1
+Cabogata Jardin|h|4|243|AVENIDA JUEGOS DE CASABLANCA Compl.Dom. EL TOYO|04131||1tw|254||1
+Barcelo Cabo De Gata|h|4|230|Urb El Toyo - C/ Juegos Casablanca S/n.retamar|04131||1u2|24p||1
+Alegria Cabo De Gata|h|4|210|C/ Juegos De Argel, S/n|08398||1tt|26v||1
+Ohtels Cabo Gata|h|4|149|Avda. Juegos De Argel,, S/n|04131|||||1
+Greathotels Ciudad De Almeria|h|4|139|Cl Jardin De Medina, S/n|04006|||||1
+Hotel NH Ciudad de Almería|h|4|138|Calle Jardín de Medina|04006||1tn|146|o
+Vertice Indalo Almeria|h|4|133|CALLE AVDA. DEL MEDITERRANEO, 310 Compl.Dom. CALLE SAN LUIS 19|04009|||||1
+Gran Hotel Almería|h|4|112|Avenida Reina Regente Nº 8|04001||1t5|11u||1
+Elba Almeria|h|4|100|AV MEDITERRANEO, parcela R-8|04006|||||1
+Hotel Indalico|h|3|100|Cl Dolores R. Sopeña, 4|04004|||||1
+Nuevo Torreluz|h|4|98|Plaza Flores, 3|04001||1uw|11e||1
+Exe Almeria Centro|h|4|97|Plaza Flores, 5|04001|||||1
+AC Almería|h||96|plaza Flores 5|04001||1uw|11j|o
+Gran Fama|h|4|88|Av Mediterraneo, S/n|04006|||||1
+Sercotel Avenida Almeria|h|4|78|Avenida Mediterraneo Nº 281||||||1
+Hotel Embajador|h|2|64|Cl Calzada De Castro, 4|04006||1u0|147||1
+Costasol|h|3|55|Paseo De Almeria, 58|04001|||||1
+La Perla|h|2|44|Plaza Del Carmen, 7|04003|||||1
+Americano|pe||42|Av Estacion, 6|04005|||||1
+Crisol Almeria|h|3|38|C/ Tenor Iribarne, 15 Nº -|04001|||||1
+Sevilla|h|1|37|Cl Granada, 25|04003|||||1
+Blanca Brisa|h|2|34|Cl Las Joricas, 49 (cabo De Gata)|04150||1ea|2sf||1
+Torreluz Centro|h|3|31|Plaza Flores, 1|04001||1uv|11f||1
+Hotel Sanlo|h|2|30|Ctra. De Nijar, 157 - El Alquian|04130|||||1
+Meson El 21|h|2|30|AUTOVIA ALMERIA-MURCIA, salida 471|04130||22w|2uv||1
+Sol Almeria|h|3|24|Ctra. Ronda, 193|04008||1vr|14y||1
+AIRE Hotel & Ancient Baths|h||22||||1up|10x|o
+Aire Ancient Bath|h|4|22|Plaza De La Constitucion, 4|04001|||||1
+Torrecardenas|pe||22|Cr Huercal De Almeria, 13|04009|||||1
+Maribel|h|1|21|Av Federico Garcia Lorca, 153|04008|||||1
+Catedral|h|4|20|Pl De La Catedral, 8|04002|||||1
+Estacion|h|1|18|C/ Calzada De Castro, Nº 37|04006|||||1
+Paris|h|1|16|Camino Del Sol Nº 18|04130|||||1
+Delfin Verde|h|2|14|Cl. Garcia Cañas, 2|04007||1ri|14p||1
+Las Dunas|h|1|14|Cl. Barrio Nuevo, 58 (cabo De Gata)|04150|||||1
+Las Salinas|h|2|14|Almadraba De Monteleva, 20 - Salinas|04150|||||1
+Cabo Mar|h|2|11|Camino De La Botica, Nº 5|04130|||||1
+Manolo Cruz|h|1|11|Cl. Botica-retamar (el Alquian)|04130|||||1
+Murallas De Jayran Hotel Boutique|h|3|6|Calle Antonio Vico Nº 21|04003|||||1
+Navas|pe|3|5|Plaza La Iglesia Nº 3|04150|||||1
+16:9 Los Molinos Suites|h|||Calle Pintor Zabaleta 25|||1xe|19e|o
+Albergue Juvenil de Almería|ah||||||1rz|16f|o
+Apartamentos Dream Suites|ah||||||1vq|125|o
+B & Butik|mh|||Calle San Diego de Alcalá 9|04003||1w5|11r|o
+Balneario de Sierra Alhamilla|h|2|||||2s9|1kf|o
+Elba Almería Business & Convention Hotel|h||||||1yy|16y|o
+HO Puerta de Purchena|ah||||||1v0|11r|o
+Hotel Restaurante Los Arcos|ah||||||1y5|1wo|o
+La Pita Guesthouse|ah||||||1ug|10j|o
+Sercotel Gran Fama|h|4|||||1xz|16k|o
+Torreluz Senior|h|||Calle Tenor Iribarne 15|04001||1v0|11k|o
+Hostel Nixar|x||32|CALLE ANTONIO VICO Nº 24 Plta/Piso 1|04003||||m|1
+Pink Flamingo Vacation Rental|ap||2||||1v4|25f|mo
+16:9 Suites Ciudad|ap|||Calle Ferrocarril 46|04007||1t1|15d|mo
+16:9 Suites Playa|ap|||Calle Jaul 90|04007||1r3|16p|mo
+Casa Retamar|ch||||||1uo|2a1|mo
+Cortijo La Molina Cabo de Gata|ap||||||1ie|2y8|mo
+La Pita Beach House|ap|||Avenida Cabo de Gata 49|04007||1s9|142|mo

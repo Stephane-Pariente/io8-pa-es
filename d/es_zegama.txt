@@ -1,0 +1,7 @@
+@es_zegama|42.8|-2.4|es|Zegama
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Alai Hotela|ah||||||15j|1bv|o
+Albergue camino Santiago|ah||||||1cj|tu|o
+Zegama|pe|||San Martin, 3|20215|||||11
+Zegamako Ostatua|mh|||San Martin kalea 3|20215||1cu|ul|o
+Zegamako erromesen aterpetxea|ah||||||1cw|tr|o

@@ -1,0 +1,7 @@
+@es_branosera|28.3|-16.6|es|Brañosera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Atma-dana Hotel Los Tilos|h|3||Calle REAL S/N|34829|||||8
+Cholo|h|1||Calle CONDE MUNIO NUÑEZ, S/N|34829|||||8
+Hotel Rural Los Tilos|h|3||Calle REAL S/N|34829||zr|1r3||8
+Parque los Patos|mh||||||109|1qr|o
+Villa Paz|ap||||||x0|1g8|mo

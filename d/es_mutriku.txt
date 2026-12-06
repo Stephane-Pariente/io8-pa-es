@@ -1,0 +1,9 @@
+@es_mutriku|43.1|-2.5|es|Mutriku
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Arbe|h|3||Laranga Auzoa, 5-B|20830|||||11
+Haitzalde|h|||Eskimera parajea|20830||1nq|un|o
+Izarbide aterpetxea|ah||||||1hr|vm|o
+Jartxa Etxea|mh||||||1lm|vp|o
+Kofradi Zaharra|pe|||Muelle z.g.|20830|||||11
+Mendi Azpi Rooms|pe|||Mutriku, 17|20830||1lm|tx||11
+Pikua nekazaletxea|mo|||Laranga auzoa 26|20830||1jq|yr|o

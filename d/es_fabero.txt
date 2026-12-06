@@ -1,0 +1,5 @@
+@es_fabero|0|0|es|Fabero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Camelot|h|1||Fornela, 3|24420|||||8
+Hostal Pension La Torre|pe|||Avenida RIO CUA 20 3|24420|||||8
+La Parada|pe|||Alcalde Manuel Orallo, 5|24420|||||8

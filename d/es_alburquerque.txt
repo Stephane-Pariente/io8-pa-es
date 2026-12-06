@@ -1,0 +1,9 @@
+@es_alburquerque|39.0|-7.1|es|Alburquerque
+Casa Rural Molino de Viento|h||||||ul|3ae|o
+Casa Rural Valdevilano|h||||||tv|35x|o
+Castillo de Luna|h||||||1k2|sq|o
+Cortijo Rural Los Cantos|h|||Finca Los Cantos|06510||1fu|1h4|o
+Hostal Hermanos Méndez|mh||||||1cd|3od|o
+Hotel Machaco|h|3||Calle Pozo Concejo 21|06510||1o6|s3|o
+Hotel Rural Sierra de San Pedro|h||||||1wp|2uq|o
+Los Chozos de La Roca|h||||||tq|3cq|o

@@ -1,0 +1,14 @@
+@es_hervas|40.1|-6.0|es|Hervás
+Hospedería Valle del Ambroz|h|4|26||10700||1bz|142|o
+Albergue Valle del Ambroz|ah||10|Camino de Marinejo Km 1.6|10700||1bj|19h|o
+Casa Rural El Jardín del Convento|mh||7|Plaza del Convento 22|10700||1c4|13s|o
+Hotel El Jardín del Convento|h||7|22|10700||1c3|13t|o
+Albergue Vía de la Plata Hervás|ah|||Paseo de la Estación|10700||1ba|130|o
+Apartamentos HervásyPunto|ah|||Calle Gabriel y Galán 42|10700||1cq|12e|o
+Hotel Sinagoga|h|3||Avenida Provincia|10700||1cj|11t|o
+La Platea|ah|2|||||1bf|11b|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1ba|130|mo
+Casa Rural La Judería|ch||||||1cw|13p|mo
+Chalet (nom non renseigné)|ch||||||1bg|xh|mo
+El Apartamento de Hervás|ap|||Calle Convento 14|10700||1c9|13l|mo
+El Canchal de la Gallina|ch||||||1aj|xz|mo

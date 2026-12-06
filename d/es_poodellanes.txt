@@ -1,0 +1,12 @@
+@es_poodellanes|43.3|-4.9|es|Poo de Llanes
+El Camin|h|3|16|Carretera de Ribadesella a Llanes As379|33509||yk|w8|o
+Albergue|mh||||||z6|wm|o
+Albergue de Poo|ah||||||z5|wk|o
+Cuartamenteru|h|2|||||xx|xa|o
+El Requexu|mh||||||xw|wt|o
+La Farola del Mar|h|2|||||zx|we|o
+La Quintana del Cuera|h||||||u2|xi|o
+Llanes International Hostel|ah||||||ym|vw|o
+Villa Miramar|h|1|||||yw|vx|o
+Apartamentos Cueto Mazuga|ap||||||yy|wt|mo
+Casas Rurales Playas de Llanes|ch||||||xq|vs|mo

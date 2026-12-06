@@ -1,0 +1,24 @@
+@es_motril|36.6|-3.7|es|Motril
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Impressive Playa Granada Golf|h|4|398|Calle Rector Pascual Rivas Carrera Nº 1|18613||xh|11n||1
+Elba Motril Beach&business Hotel|h|4|93|Cl Playa De Poniente S/ 0|18600|||||1
+Ele La Perla|h|3|57|Cl Carchuna S/n - Playa De Carchuna|18730|||||1
+Estrella Del Mar|h|1|51|Cl Playa Poniente S/ 0|18600||ye|195||1
+Embarcadero De Calahonda|h|2|35|Cl Acera Del Mar S/ 0|18730||sq|27q||1
+La Campana|h|1|33|Cl Princesa 22|18600||14i|1f7||1
+Costa Andaluza|h|2|30|Cl Islas Bahamas S/ 0|18600||179|1e3||1
+Muñoz|h|1|29|Cr Carretera De Almeria 17|18600||134|1g1||1
+El Ancla|h|1|26|Av Geraneos 1|18730|||||1
+Hostal Alboran|h|2|22|Cl Varadero Carrera Del Mar 1|18600|||||1
+Nuevo Tropical|h|2|21|Av Rodriguez Acosta 23|18600|||||1
+Miguel|h|1|20|Cr Carretera De Almeria 15|18730|||||1
+Pensión Colonia|pe||20|Cl Cerrajon 4|18600||14a|1eg||1
+Cabrera|h|1|13|Cl Bda. Sta. Adela. Varadero S/ 0|18600||yr|1ah||1
+Condor|pe||11|Cl San Antonio 27|18600||16h|1ed||1
+Puerto Beach|h|1|11|Cl Julio Moreno 14|18600||yu|1aq||1
+Hostal Tropical|h|2||Avenida Rodríguez Acosta 23|||13w|1fn|o
+Hotel Elba|h|4||Camino del Pelaillo|18613||ya|18l|o
+Mar de vida|h||||||si|273|o
+Residencia Escolar Federico García Lorca|ah||||||16u|1fc|o
+Mar De Vida, Calahonda Hostel Beach|x||3|CALLE NAUTILUS Nº 1 Compl.Dom. LOCAL COMERCIAL|18730||||m|1
+Plata Granada Beach and Golf|ap||||||x6|15h|mo

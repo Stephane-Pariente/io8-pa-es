@@ -1,0 +1,8 @@
+@es_tiembloel|40.2|-4.6|es|Tiemblo (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Toros De Guisando|h|3|24|Avenida AVDA. MADRID, S/N|05270||1mk|t2|o
+Albergue Indiana|mh||||||1j6|1ew|o
+Don Burguillo|h|4||Carretera ANTIGUA NACIONAL 403 KM. 94|05270|||||8
+El Arca De Noe|h|3||Calle ARCA DE NOE 10|05270|||||8
+Hospederia Benedictina|h|1||Calle DE LA ARENA 52|05270|||||8
+Tigaray|h|1||Calle PASEO DE RECOLETOS, 6|05270|||||8

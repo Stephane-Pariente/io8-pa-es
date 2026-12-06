@@ -1,0 +1,5 @@
+@es_perloracarreno|43.4|-5.9|es|Perlora (Carreño)
+Hotel El Carmen|h|3|||||1do|13c|o
+Hotel Piedra|h||||33491||1e2|14b|o
+Hotel restaurante Casona El Carmen|h|3|||||1dj|13g|o
+Camping Buenavista|ch||||||1ct|175|mo

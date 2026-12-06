@@ -1,0 +1,4 @@
+@es_fines|37.2|-2.4|es|Fines
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Poligono|h|1|10|Poligono Las Cruces|04869|||||1
+Hostal El Encuentro|h|1|7|Carretera Huercal Overa Baza Frente A Estacion Ferrocarril Fines-olula Del Rio Nº Sn|04869||17z|wy||1

@@ -1,0 +1,6 @@
+@es_mariadelasalut|39.5|2.9|es|Maria De La Salut
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Curolla|h|4|11|Carrer ANTONI MONJO, 18. 07519 MARIA DE LA SALUT, Mallorca|07519||1aw|1cy||5
+Casa Girasol|h||||||1ah|1ca|o
+Central Maria|mh|||sa Plaça des Pou 6|||1a8|1co|o
+Hôtel (nom non renseigné)|h||||||1a5|1gt|mo

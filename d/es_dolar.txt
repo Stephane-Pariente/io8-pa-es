@@ -1,0 +1,5 @@
+@es_dolar|37.0|-3.1|es|Dolar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Venta De Dolar|h|1|12|AUTOPISTA AUTOVÍA A-92, KM 318 Km 318 Compl.Dom. AUTOVÍA A-92 KM 318, ÁREA DE SERVICIO DE DOLAR|18512||1ic|w5||1
+Albergue de pereginos|ah|||Calle Barrichillo|||1cf|157|o
+Hotel González|h||||||1g0|136|o

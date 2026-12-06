@@ -1,0 +1,5 @@
+@es_santacruzdelasalceda|41.4|-3.7|es|Santa Cruz de la Salceda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural De la Rosa|mh||||||1i5|t8|o
+Hotel Rural Las Baronas|h|||Calle de la Fuente 2|09471||1i3|t5|o
+Las Baronas|h|4||Calle LA FUENTE 2|09471|||||8

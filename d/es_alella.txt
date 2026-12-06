@@ -1,0 +1,4 @@
+@es_alella|0|0|es|Alella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Arrey Alella|h|4|37|Carrer Charles Rivel 6-8|08328|||||3
+Porta d'Alella|h|4|11|Carrer Sant Mateu 5|08328|||||3

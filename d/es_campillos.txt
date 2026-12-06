@@ -1,0 +1,5 @@
+@es_campillos|36.9|-5.0|es|Campillos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+San Francisco|h|2|25|Cl Real 36|29320||159|12k||1
+Los Chopos|h|2|12|Cr Jerez Cartagena K 140,200 0|29320|||||1
+Hotel Restaurante Bar Meson Los Chopos|h||||||153|y1|o

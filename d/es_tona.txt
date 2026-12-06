@@ -1,0 +1,6 @@
+@es_tona|41.7|2.1|es|Tona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Aloha|h|3|36|Carretera Manresa 6|08551|||||3
+Cuatro Carreteras|h|2|22|Carretera Barcelona-Puigcerdà KM 58|08551|||||3
+hostal restaurant montserrat|h||4|Carrer Antoni Figueras 78|08551|||||3
+Hostal Montserrat|h|||Carrer Antoni Figueras 78|08551||15a|10g|o

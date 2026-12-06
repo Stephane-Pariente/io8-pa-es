@@ -1,0 +1,4 @@
+@es_santvicencdecastellet|0|0|es|Sant Vicenç de Castellet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ca la Irene|h||11|Carrer Creixell 33|08295|||||3
+Fonda Ca la Irene|h||4|Carrer Creixell 29|08295|||||3

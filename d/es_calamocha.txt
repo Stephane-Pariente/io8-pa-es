@@ -1,0 +1,9 @@
+@es_calamocha|40.8|-1.5|es|Calamocha
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Lazaro|h|3|36|Ctra. Sagunto-burgos, Km. 192|44200|||||7
+Calamocha|h|2|22|Ctra. Sagunto-burgos, Km. 190|44200||tt|1j9||7
+Fidalgo|h|2|20|Ctra. Sagunto-burgos, Km. 190|44200|||||7
+Carlos Arguiñano|pe||18|C/ Teruel, 5|44200|||||7
+Lazaro|h||12|Ctra. Sagunto-burgos, Km.192|44200|||||7
+Molina|h||8|Ctra. Sagunto-burgos, Km. 190|44200|||||7
+Rodilla|h||8|C/ Desvio, 15|44200|||||7

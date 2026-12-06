@@ -1,0 +1,7 @@
+@es_pego|38.7|-0.3|es|Pego
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Reig|h|1|21|Calle Sant Miquel, 107|03780|||||4
+La Marsellesa|h|3|19|Calle Poeta Llorente, 1|03780|||||4
+Casa Verònica|mh||5|Plaça Mayorazgo Cendra 10|||13c|1eg|o
+Balcon De Pego B&b|pe||3|Calle Metge Alberto Miralles Peris, 7|03780|||||4
+Casa La Gala|ch||||||151|163|mo

@@ -1,0 +1,5 @@
+@es_tonanes|43.2|-4.3|es|Toñanes
+Hotel Palación de Toñanes|h||||||1hn|t6|o
+Posada San Tirso|h|||El Puente 5|39329||1hx|ts|o
+Posada El Puente Romano|ch||||||1i4|tg|mo
+Posada La Estela Cántabra|ch||||||1hu|tj|mo

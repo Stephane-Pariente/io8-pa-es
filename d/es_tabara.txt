@@ -1,0 +1,14 @@
+@es_tabara|41.6|-6.1|es|Tábara
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Granja de Moreruela|ah||||||1m4|2s6|o
+Albergue de Moreruela|ah||||||1m4|2s7|o
+Albergue de Peregrinos|ah||||||1lu|2s1|o
+Albergue de Tabara 5lit donativo|ah||||||1tn|1mr|o
+Albergue de peregrinos|ah||||||1q0|11d|o
+Albergue de peregrinos Vía de la Plata (Refugio Municipal)|ah||||||116|2h6|o
+Albergue de peregrinos del Camino de Santiago Vía de la Plata|ah|||Calle España 32|||18l|2l5|o
+Bar Hostal Galicia|mh||||||1pd|15d|o
+El Roble|h|2||Calle Prado 12|49141|||||8
+Hotel Restaurante Rural El Roble|h|||Calle Prado 3|49140||1qr|12t|o
+Alojamiento Fama|ap||||||1r1|11k|mo
+La Bodega de Antonio|ch||||||1tq|1ml|mo

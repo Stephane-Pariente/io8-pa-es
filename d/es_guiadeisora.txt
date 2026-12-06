@@ -1,0 +1,11 @@
+@es_guiadeisora|28.0|-17.0|es|Guía de Isora
+Albergue Juvenil|ah||||||1lw|1p2|o
+Las Terrazas de Abama Suites|h||||||1b1|1m7|o
+Los Jardines de Abama Suites & Villas|h|5||Carretera General del Sur|38687||1bk|1n4|o
+Pensión la Vista|h|2|||||1n3|1pm|o
+Appartement touristique (nom non renseigné)|ap||||||1gn|1rs|mo
+Appartement touristique (nom non renseigné)|ap||||||1bh|1n2|mo
+Casa Vidal|ch||||||1ov|1uf|mo
+Chalet (nom non renseigné)|ch|||101|||1bi|1m1|mo
+Finca Delicias|ap||||||1m0|1a5|mo
+Holiday Rural House|ch|||Crt\: General TF-6237 TF-47|38300||1m5|1a5|mo

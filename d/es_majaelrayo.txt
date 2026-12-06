@@ -1,0 +1,4 @@
+@es_majaelrayo|41.0|-3.5|es|Majaelrayo
+Apartamentos Rurales La Plaza|h||||||v5|1j1|o
+Casa rural Beba|ch|||Calle Cardosa 9|19223||v2|1ik|mo
+El Olmo y la Jara|ch|||Calle Cardosa 2|19223||v5|1it|mo

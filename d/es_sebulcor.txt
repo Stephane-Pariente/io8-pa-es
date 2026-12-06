@@ -1,0 +1,6 @@
+@es_sebulcor|41.1|-4.1|es|Sebúlcor
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hoces Del Duraton|h|4||Calle LA MATILLA 1|40320||17r|1gj||8
+Posada del Duratón|h||||||1bn|1of|o
+Puerta Al Duraton|h|3||Camino ALDEONSANCHO 8|40380|||||8
+Chalet (nom non renseigné)|ch||||||17w|1gd|mo

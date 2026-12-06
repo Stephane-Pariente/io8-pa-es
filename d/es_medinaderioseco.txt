@@ -1,0 +1,14 @@
+@es_medinaderioseco|41.7|-5.2|es|Medina de Rioseco
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Vittoria Colonna|h|3|55|Calle SAN JUAN 2|47800||1ey|16y|o
+Albergue Convento de Santa Clara|ah||14|Calle Santa Clara 1|47800||1dc|18j|o
+La Muralla|ah|2|6|Plaza PLAZA SANTO DOMINGO, 4|47800||1ex|174|o
+Albergue del Canal de Castilla|ah||2|Calle Dársena|47800||1fx|16p|o
+Albergue parroquial de peregrinos de Tamariz de Campos|ah||||||24v|1cl|o
+Castilla|h|2||Juan Carlos I, 10|47800||1ek|16z||8
+Hostal Duque De Osuna|h|2||Calle CASTILVIEJO 16|47800||1ej|16m||8
+La Posada del Canal|mh||||||1rh|1fw|o
+Parillada La Encina|h|2|||||1de|19c|o
+Apartamentos Turísticos Ribera del Canal|ch|3|6|Camino Viejo de Villalón 5|47800||1gr|176|mo
+Casa Rústica Rioseco|ch|3||Calle Doctrina 17|47800||1ey|18k|mo
+Rental Room Rioseco|ap|||Calle San Juan 36|47800||1fe|16h|mo

@@ -1,0 +1,3 @@
+@es_torres|0|0|es|Torres
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+HOTEL RURAL PUERTO MAGINA (complejo)|h|3|27|C/ Baltasar Garzón Real, 40|23540|||||1

@@ -1,0 +1,30 @@
+@es_velezmalaga|36.6|-4.6|es|Velez-malaga
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Bq Andalucia Beach|h|4|161|Paseo Maritimo|29740|||||1
+Torremar|h|4|83|Saladero Viejo, 15|29740||130|3ww||1
+El Paraiso|h|2|40|Av Andalucia, 139|29751|||||1
+Mainake|h|4|40|Avenida Fenicios Nº 12|29740||11q|3vf||1
+Villa Reina|pe||40|Cl Princesa 8 0|29740|||||1
+Esperanza|h|1|35|Cl Ctra. N. 340 Km. 261 0|29790|||||1
+Avenida|h|3|32|Av. Vivar Tellez, 85|29700|||||1
+Cortijo Bravo|h|4|21|Finca Cortijo Bravo.ctra. Ma.135. Km,1,5|29700|||||1
+Loimar|pe||21|Cl Sta. Margarita 7 0|29740|||||1
+Miraya|h|2|21|Cl Patron Veneno 6|29740|||||1
+Santillan Retreat|h|2|20|CR DE MACHARAVIAYA 3 Compl.Dom. Diseminado Chilches|29700|||||1
+Dila|h|2|18|Av Vivar Tellez 3|29700|||||1
+Mediterráneo|h|2|18|Cl Bernabe Fernandez 2|29740|||||1
+Cortijo Loyola|pe||16|Cortijo Loyola, S/n|00000|||||1
+El Cañizo|pe||16|Av Vivar Tellez 11|29700|||||1
+Las Americas|h|2|15|Acera De La Marina, 10|29740||v7|1b7||1
+Don Juan|h|2|13|Patron Veneno, 14|29740|||||1
+El Puerto|h|2|10|Real, 23|29751|||||1
+Palacio Blanco|h|1|10|Felix Lomas, 4|29700|||||1
+Rincon 13|h|1|10|Pasaje Manuel Rincon Nº 5|29740|||||1
+La Estacion|h|1|8|Cn.340.km 152.|29700|||||1
+La Estación|h|1|8|CARRETERA MÁLAGA - ALMERÍA Km 152|29740|||||1
+La Palmera|pe||8|Cr Nacional 340-pk.266.200 0|29749|||||1
+Luna Y Sol|h|2|8|Finca La Minda, S/n|29792|||||1
+Cafe Del Mar|pe||7|Cl Finca La Laguna 68|29740|||||1
+Generalife|pe||6|Cl Patron Veneno 22|29740|||||1
+Casa Jutta|pe||1|Del Agua, 2|29700|||||1
+BQ Andalucia|h||||||117|3vb|o

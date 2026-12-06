@@ -1,0 +1,4 @@
+@es_bustuvaldes|43.4|-6.6|es|Bustu (Valdés)
+La Casa de las Camelias|h||25|Carretera del Faro|33789||17i|11u|o
+Apartamentos Jesús|ap||||||15s|17j|mo
+Apartamentos La Casina|ap||||||17b|11p|mo

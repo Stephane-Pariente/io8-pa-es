@@ -1,0 +1,4 @@
+@es_elmocanal|27.7|-18.1|es|El Mocanal
+7 Calcosas|ah||2|Calle Tancajote 13|||12l|16d|o
+Casa Rural El Almendro|mh|||Calle los Almendreros 6|||xu|17f|o
+Barlovento 41B|ap||||||xe|16x|mo

@@ -1,0 +1,3 @@
+@es_caniles|0|0|es|Caniles
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel-boutique Molino Candeal|h|2|11|PARAJE DE LA VEGA Nº 62 Compl.Dom. JUNTO A PUENTE|18810|||||1

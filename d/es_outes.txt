@@ -1,0 +1,29 @@
+@es_outes|42.6|-9.1|es|Outes
+As Brisas|h|2|||||1ht|16s|o
+Casa Peto|h||||||1p2|1cb|o
+Casa da Roncha|mh||||||19w|1jj|o
+Casa de Roque|h||||||1yu|1ip|o
+Casa do Fieiro|h||||||1by|1bn|o
+Casa do Tarela|h||||||17g|1vr|o
+Casa do Torno|h||||||1cd|1le|o
+Casa do Zuleiro|h||||||1sr|1dr|o
+Hostal Valadares|mh||||||1fx|1mt|o
+Hostal Viña|mh||||||1p6|1ci|o
+Hotel Boutique Atmos|h|||Pumar 7|15286||1t9|1v4|o
+Hotel Elisardo|h||||||1f1|1mj|o
+Hotel Mar da Vila|h||||||1f4|1n3|o
+Hotel Noia|h|1|||||1dt|1n1|o
+Hotel Park|h|3|||||1i2|1kw|o
+Hotel de Natureza La Pesquería del Tambre|h||||||1tj|1xn|o
+Hotel-Restaurante O Noso Bar|h||||||18d|170|o
+Kukia|mh|||Rúa Oviedo Arce 24|||1ey|1n7|o
+La Perla|mh||||||1f2|1mm|o
+Pensión Montreal|mh||||||1ps|1cz|o
+Restaurante-Hostal F. Vives|h||||||1vg|1hp|o
+Rústico Punta Uía|h||||||1ej|11m|o
+Singapore|h||||||1dc|1bb|o
+Tío Manolo|h||||||1ge|1nj|o
+Albergue de peregrinos de Noia - Portus Apostoli|ch||||||1e0|1l7|mo
+Appartement touristique (nom non renseigné)|ap||||||13u|12j|mo
+Cabanas de Broña|ap||||15287||1kt|1ce|mo
+Fogar das Gaivotas|ap||||||1a2|18q|mo

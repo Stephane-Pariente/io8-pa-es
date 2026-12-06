@@ -1,0 +1,2 @@
+@es_elastillero|43.3|-4.0|es|El Astillero
+Hotel Las Anclas|h|2||Calle de San José 11|39610||rx|1em|o

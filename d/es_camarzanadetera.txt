@@ -1,0 +1,6 @@
+@es_camarzanadetera|41.8|-6.3|es|Camarzana de Tera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Calzadilla|ah||||||1d8|1ou|o
+Albergue de Peregrinos|ah||||||1fg|1iy|o
+Albergue juvenil municipal|ah||||||23o|28o|o
+Juan Manuel|h|1||Calle Carretera 2C|49332||1ih|243||8

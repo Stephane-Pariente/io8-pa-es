@@ -1,0 +1,4 @@
+@es_fuentesaucodefuentiduena|0|0|es|Fuentesaúco de Fuentidueña
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hospederia D. Luis|pe|||Pza. Del Mercado, 23|40355|||||8
+Valdecarros|h|2||C/ Valdecarros, 20|40355|||||8

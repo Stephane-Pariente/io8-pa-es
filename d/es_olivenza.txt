@@ -1,0 +1,9 @@
+@es_olivenza|38.4|-7.4|es|Olivenza
+Albergue Municipal Antigua Casa de los Maestros|ah||||||wm|2jk|o
+Albergue municipal|ah||||||275|2bf|o
+Dosca|h|||Plaza de la Constitución 15|06100||27f|2b4|o
+Hostal "La Casa Verde"|ah||||||vb|wz|o
+Hostal-Restaurante "El Chiringuito"|h||||||228|39a|o
+Hostal-Restaurante "Los Hermanos"|h||||||225|394|o
+Hotel Heredero|h||||||28t|2d2|o
+Lusitania|h||||||vp|2jv|o

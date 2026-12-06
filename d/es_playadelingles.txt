@@ -1,0 +1,74 @@
+@es_playadelingles|27.6|-15.7|es|Playa del Inglés
+Relaxia Beverly Park|h|3|469|Calle Hamburgo 10|35100||19s|13b|o
+MUR Bungalows Parque Romántico|h|2|80|Avenida de Dinamarca 4|35100||15l|yo|o
+Roca Verde|h|3|67|Avenida de Madrid 24|35100||18p|11k|o
+Relaxia Beverly Suites|h||8|Calle Hamburgo 33|35100||19j|139|o
+Abora Buenaventura|h|3||Calle Ganigo 6|35100||19h|10l|o
+Apartamentos Africana|h||||||18s|11p|o
+Apartamentos Barbados|h||||||17m|xk|o
+Apartamentos Don Pedro|h|||Avenida Estados Unidos 5|35100||177|101|o
+Apartamentos Las Camelias|h||||||17f|xl|o
+Apartamentos Los Angeles|h|||Avenida de Madrid 13|||18w|11z|o
+Apartamentos Marivista|h||||||190|11x|o
+Apartamentos Miramar|h||||||18z|123|o
+Apartamentos Taboga|h|||Calle Milan 19|35100||162|zg|o
+Aparthotel il Rondo|h|3|||||18z|xr|o
+Arco Iris 4|h||||||16c|zr|o
+Arco Iris 5|h||||||16h|zs|o
+Atlantic Beach Club|h||||||17v|111|o
+Avenida|h||||||18r|xi|o
+Barbacan|h||||||18j|xj|o
+Basement Studios|h|||Avenida de EE. UU. 37|||17q|y9|o
+Biarritz|h||||||17j|yw|o
+Birdcage Resort|h||||||18v|yw|o
+Bronce Playa|h||||||18u|118|o
+Bronze Playa|h||||||18x|11c|o
+Bungalows Artemisa|h|||Calle Timble 5|||18l|xz|o
+Bungalows Betancuria|h||||||184|zc|o
+Bungalows Santa Barbara|h|||Calle Barcelona 1|35100||17f|x6|o
+Club Primavera|h|||Avenida de Alemania 45|||153|yt|o
+Doña Rosa|h|||Avenida de Alemania 23|||15y|z2|o
+Dragon Club|h||||||17i|yj|o
+Edificio Montemayor|h|||Avenida de Madrid 16|||18w|11u|o
+El Paseo|h|4||Calle la Luna 5|||172|109|o
+Galapagos|h||||||187|114|o
+Hotel Axel Beach Maspalomas|h|||Avenida de Tirajana 32|35100||18r|xq|o
+Hotel Nayra|h||||||17l|y8|o
+Islas Paraiso|h||||||15v|yl|o
+Karina|h||||||189|115|o
+Laila|h||||||15l|z8|o
+Las Afortunadas|h||||||16y|zr|o
+Las Arenas|h||||||185|10l|o
+Las Gacelas|h||||||18c|yr|o
+Las Gargolas|mh||||||17x|10u|o
+Las Perlas|h||||||18c|115|o
+Los Almendros|h|||Avenida de Francia|||161|yl|o
+Los Cactus|h||||||18l|119|o
+Los Ficus|h||||||18o|11d|o
+Los Nardos|mh||||||184|10x|o
+Los Tilos|h|2|||||180|yt|o
+MUR Apartamentos Buenos Aires|h|3||Avenida 8 de Marzo 27|35100||187|yn|o
+Miraflor Park|h||||||18x|xy|o
+Montemar|h||||||18i|11d|o
+Parque Paraiso II|h||||||19a|10f|o
+Playamar Bungalows|h|||Avenida Estados Unidos 3|35100||173|zy|o
+Rebbeca Park|h||||||191|yc|o
+Romandie|h||||||18j|yv|o
+Sahara Beach Club|h||||||14w|yo|o
+Sahara Mar|h||||||157|yr|o
+Santa Clara|h||||||194|ys|o
+Suite Hotel Playa del Inglés|h|||Avenida de Italia 21|35100||18a|10u|o
+Sunny Village|h|||Avenida de EE. UU.|||17p|yv|o
+Teneguia|h||||||174|xn|o
+Tinache|h||||||175|y2|o
+Apartamentos Don Palomón|ap||15|Calle Milan 7|35100||16e|zs|mo
+Casa LEX|ap||4|Avenida de Tirajana 10|35100||15u|yb|mo
+Apartamentos Australia|ap|||Avenida 8 de Marzo|35100||17y|z1|mo
+Apartamentos Casas Carmen|ap|||Avenida de Madrid 31|||18d|11e|mo
+Apartamentos Europa|ap|||Avenida 8 de Marzo|35100||17w|z9|mo
+Apartamentos Guatiza|ap|2||Calle Roma 11|35100||16f|zj|mo
+Apartamentos Tirajana|ap|||Avenida Alfereces Provisionales 20|||18f|yl|mo
+Appartement touristique (nom non renseigné)|ap||||||18z|y3|mo
+Caribe 1|ap||||||18e|11h|mo
+Relaxia Los Girasoles|ap|||Avenida del Arquitecto Manuel de la Peña Suárez 25|35100||18o|yi|mo
+Walhalla|ap||||||17u|ze|mo

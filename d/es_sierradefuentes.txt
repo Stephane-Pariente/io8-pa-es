@@ -1,0 +1,5 @@
+@es_sierradefuentes|39.2|-6.4|es|Sierra de Fuentes
+Casa Rural Las Candelas|mh||||||2ed|2bg|o
+Parador de los Llanos|mh|2|||||1f2|16c|o
+Alojamientos Rurales Los Llanos|ch|2||Avenida de Cáceres 48A|10181||1un|yz|mo
+Ría Vale 2|ap||||||2eq|2b2|mo

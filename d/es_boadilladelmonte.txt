@@ -1,0 +1,10 @@
+@es_boadilladelmonte|40.2|-4.0|es|Boadilla del Monte
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Antiguo Convento De Boadilla Del Monte|h|4||CALLE de las Monjas S/N|28660|||||9
+Antiguo Hotel Convento de Boadilla|h||||||1lp|ym|o
+ByB Madrid Boadilla|h|2||CALLE Carpinteros 13|28660|||||9
+H Skyline|h|2|||||1i1|19v|o
+Hotel - Residencia|h||||||1hb|13u|o
+Th Boadilla|h|3||CALLE Labradores 2|28660||1i0|15c||9
+Chalet (nom non renseigné)|ch||||||1oy|12d|mo
+Nicolas|x|||CALLE del Álamo 4|28660||||m|9

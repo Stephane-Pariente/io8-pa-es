@@ -1,0 +1,10 @@
+@es_plentzia|43.3|-3.1|es|Plentzia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Bahia De Plentzia|h|2|14|Erribera, 29|48620||sw|15s|o
+Restaurante - Alojamiento - Casa de Marinos|h||8||||ss|16e|o
+Arrarte|pe|||Erribera 27|48620|||||11
+Kaian|h|3||Areatza, 38|48620|||||11
+Kaian Maitea|h|||Areatza hiribidea 38|48620||tq|16z|o
+Troka Abentura|ah|2||Itsasbide kalea 58|||vj|17m|o
+Uribe|pe|||Erribera,13|48620|||||11
+Zearreta-Barri|ap||||||t2|10p|mo

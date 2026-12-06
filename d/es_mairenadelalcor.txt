@@ -1,0 +1,6 @@
+@es_mairenadelalcor|0|0|es|Mairena Del Alcor
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mairena|h|2|39|Cl Antonio Machado 37|41510|||||1
+San Pedro|h|1|14|San Pedro, 4|41510|||||1
+San Vicente|h|1|10|Ctra. Mairena-torreblanca, S/n|41510|||||1
+Larra|pe||3|Cl Mariano Jose De Larra 12|41510|||||1

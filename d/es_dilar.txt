@@ -1,0 +1,7 @@
+@es_dilar|36.9|-3.8|es|Dilar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Zerbinetta|h|3|27|Pago De La Laguna, S/n|18152||1b1|1l7||1
+Aula De Naturaleza Ermita Vieja|pe||8|Ctra. Central Hidroelectrica, Km. 2|18152|||||1
+Casa Pilatos|h|1|4|CALLE Iglesia Nº 5|18152|||||1
+Chalet Trolio bed & breakfast|h|||Chalet Trolio bed & breakfast Calle Rosalía de Castro 13|||1iw|14e|o
+VacacionesPadul|mh||||||12b|1a8|o

@@ -1,0 +1,54 @@
+@es_vallegranrey|27.9|-17.5|es|Valle Gran Rey
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Gran Rey|h|3|99|La Puntilla,|38600|||||2
+Hotel Playa Calera|h|4|63|Playa Calera, 2|38870||1i8|17e||2
+Paraiso del Conde|h||12|Avenida Marítima Charco de Conde 20|38870||1fr|18t|o
+Playamar|pe|2|12|La Playa,|38600||2ex8|3p5l||2
+Jardin Concha|h|1|7|La Hurona, S/N|38870||1ib|19l||2
+Las Jornadas|pe|1|3|Playa La Calera,|38600|||||2
+Parada|pe|1|3|El Caidero, E|38600|||||2
+Ramón|pe|1|3|La Calera,|38600|||||2
+Villa Aurora|pe|1|3|Borbalán,|38600|||||2
+Candelaria|pe|1|2|Vueltas,|38600|||||2
+Las Vueltas|pe|1|2|Vueltas,|38600|||||2
+AP Villa Aurora|h||||||1gj|19n|o
+Apartamentos Casa Humberto|h|||Calle La Rodadera 7|38870||1f2|1a2|o
+Apartamentos Maria Isabel|mh||||||1ey|1am|o
+Apartmentos Charco del Conde|h|||Avenida Marítima Charco de Conde 7|38870||1fs|193|o
+Erasmo|mh||||||1ex|1ac|o
+Faro del Inglés|h||||||1in|16x|o
+Hotel Tres Palmeras|h|||Carretera Playa de Inglés 5|38870||1if|17f|o
+Pension Carmen|h||||||2ex6|3p5e|o
+Punta Marina|h||||||1fv|18r|o
+Tison Dea|h||||||2ewu|3p5x|o
+Laurisilva|ap|2|50||||1g4|19l|mo
+Apartamento Efigenia vista Mar|ap|||Calle La Ciuadadela|38870||1ex|19u|mo
+Apartamentos Baja del Secreto|ap||||||1fo|19b|mo
+Apartamentos Borbalán|ap||||||1gr|19r|mo
+Apartamentos Canario|ap||||||1gi|19q|mo
+Apartamentos El Guirre|ap||||||1il|171|mo
+Apartamentos Eladio|ap||||||1ij|17p|mo
+Apartamentos Genaro|ap||||||1ic|17s|mo
+Apartamentos Goyo i Nayara|ap|||Calle La Pasadita 9|||1ls|1cq|mo
+Apartamentos Juana|ap||||||1eu|1ac|mo
+Apartamentos La Casita de la Condesa|ap||||||1f7|19g|mo
+Apartamentos Lola|ap||||||1ii|17n|mo
+Apartamentos Miguel|ap||||||1ev|19x|mo
+Apartamentos Mussa|ap|||Calle el Chorro n° 5|38870||1ip|19z|mo
+Apartamentos Nelly|ap|||Carretera General Valle Gran Rey 175|||1kz|1c6|mo
+Apartamentos Orijama|ap||||||1jd|1b0|mo
+Apartamentos Otilia|ap||||||1f9|1a7|mo
+Apartamentos Rivas|ap||||||1ie|19l|mo
+Apartamentos San Jose|ap||||||1ig|17r|mo
+Apartamentos Sansofe|ap||||||1g2|18p|mo
+Apartamentos Yuremar|ap||||||1et|1a9|mo
+Apartamientos la Trocha|ap|||Calle La Alameda 36|||1ix|1a9|mo
+Appartement touristique (nom non renseigné)|ap||||||17p|1jh|mo
+Appartement touristique (nom non renseigné)|ap||||||1lw|1en|mo
+Appartement touristique (nom non renseigné)|ap||||||1il|19u|mo
+Casa Perla & Casa Maribel|ch|||Calle La Pasadita|||1ls|1cp|mo
+Finca La Roseta|ap|||Calle Borbalán 13B|38870||1gu|19r|mo
+Gomera Lounge|ap||||||1i6|17m|mo
+La Galeria|ap|||Calle la Alameda 68|||1in|19s|mo
+Los Tarajales|ap|||Carretera Playa del Inglés 9|||1ik|176|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1li|1bz|mo

@@ -1,0 +1,8 @@
+@es_parla|40.1|-3.9|es|Parla
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Checkin Madrid Parla|h|4||CTRA M-408 (Parla-Pinto) 0,15|28983||14r|11b||9
+Los Planetas|h|2||CALLE Planeta Venus 12|28983|||||9
+Modo|h|2||CALLE Carolina Coronado 15|28982|||||9
+NH Parla|h|3||Avenida del Leguario 2|28980||z6|xr|o
+Palace Parla, S.l|h|3||AVDA del Leguario 2|28981|||||9
+Sin determinar|x|||CALLE Esperanza 9|28982||||m|9

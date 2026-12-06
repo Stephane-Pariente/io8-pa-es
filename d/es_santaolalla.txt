@@ -1,0 +1,5 @@
+@es_santaolalla|43.0|-4.2|es|Santa Olalla
+La Finca del Monasterio|h||||||153|1f2|o
+Posada Los Avellanos|mh||||||14z|1et|o
+Apartamentos Lares|ap|||Barrio Santa Olalla 23|39430||122|16c|mo
+La Casa Vieja de Silió|ch||||||14z|1cu|mo

@@ -1,0 +1,8 @@
+@es_cornudellademontsant|41.1|0.8|es|Cornudella de Montsant
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Siuranella|h|1|6|Carrer Rentadors s/n|43362||17w|10o||3
+Mirador de Siurana|h|4|6|Carretera Siurana KM 7|43362|||||3
+Casa Estivill|mh|||Plaça de la Vila 10|43360||1a1|tg|o
+Hostal Bar Restaurante|h|2|||||13j|15d|o
+Lo Refugio|ah|||Carrer Major 37|43360||19u|t3|o
+Mas del Salín|ap||||||163|14m|mo

@@ -1,0 +1,7 @@
+@es_bocadehuergano|42.8|-5.1|es|Boca de Huérgano
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa San Besande|pe|||Carretera BESANDE 23|24911|||||8
+Crescente|pe|||Avenida BOCA DE HUERGANO|24911||1ca|1cl||8
+San Glorio|h|2||Carretera LLANAVES DE LA REINA|24912|||||8
+Tierra De La Reina|h|3||Carretera LEON SANTANDER, S/N|24911||1c3|1bw||8
+Antiguas escuelas de Siero|ch||||||121|1l2|mo

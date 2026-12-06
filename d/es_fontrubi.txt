@@ -1,0 +1,3 @@
+@es_fontrubi|0|0|es|Font-rubí
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Montrubi 1771|h|5|8|Carrer Avellà 11-13|08736|||||3

@@ -1,0 +1,7 @@
+@es_elcampu|43.0|-5.5|es|El Campu
+Hotel Restaurante Arniciu|h||||||1ei|16f|o
+Hotel Rural Reciegos|h|3||Reciegos|33990||1ej|18l|o
+Hotel Rural la Plaza|h||||||1ep|174|o
+La Carasca|h|2|||||1iq|1c1|o
+La Seronda|h||||||1m7|15e|o
+Casa rural Los Cascayos|ch||||||1km|up|mo

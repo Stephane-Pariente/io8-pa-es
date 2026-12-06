@@ -1,0 +1,11 @@
+@es_burgohondo|38.4|-5.0|es|Burgohondo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Mini-Albergue Municipal de Navarrevisca|ah||1||||f6p|v7|o
+El Alberche|h|3||Carretera AVILA-CASAVIEJA 39|05113|||||8
+Hostal Almenara|h||||||1jc|kih|o
+Hostal El Mirador|h||||||1if|kgk|o
+Hotel Felipe II|h||||||177|mkh|o
+Miralmundo|ah|2||Calle Guardia Civil 36|02125||17a|mkw|o
+San Cristobal|h|2||Paraje SAN CRISTOBAL - POLIGONO 19 - PARCELA 97|05113|||||8
+Sierra Del Agua|h|3||Paraje LA VIÑUELA - POLIGONO 25 - PARCELA 44|05113||1gh|kr1||8
+Casa rural La Alberchina|ch||||05113||ff3|1kk|mo

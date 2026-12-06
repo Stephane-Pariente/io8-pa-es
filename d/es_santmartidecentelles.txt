@@ -1,0 +1,7 @@
+@es_santmartidecentelles|41.3|1.9|es|Sant Martí de Centelles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Blanc|h||6|Carretera C-1413-B 10|08592||107|1ki||3
+INOUT Hostel|ah||||||y1|1is|o
+METT Barcelona|h|5||Carretera del Tibidabo 83|||yu|1pb|o
+Appartement touristique (nom non renseigné)|ap||||||13j|17z|mo
+Dieter BCN|ap||||||14n|1fx|mo

@@ -1,0 +1,4 @@
+@es_jubrique|36.4|-5.4|es|Jubrique
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural Mirador De Jubrique|h|2|14|Calle Algatocin Nº 2|29492|||||1
+Hotel Posada Mirador deJubrique|h|2||Calle Algatocín 1|29492||19r|1ek|o

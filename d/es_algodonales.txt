@@ -1,0 +1,16 @@
+@es_algodonales|36.7|-5.8|es|Algodonales
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo (el)|h|1|11|Crtra. A-382, Jerez-antequera, Km. 84|11680|||||1
+Sierra De Lijar|pe||6|Cl Ronda, 5|11680|||||1
+Casa Brigida|h||||||1dc|30e|o
+Casa la Parra|mh|||Calle de Alcalá del Valle 51|11680||1dc|32f|o
+El Cortijo|ah||||||1d6|2w2|o
+Hospederia Sierra de Lijar|mh||||||1e3|31n|o
+Hostal Alameda|mo||||||1ea|31k|o
+Hotel La Posada|h||||||2av|1q6|o
+Hotel-Restaurante Sierra de Líjar|h||||||1ds|31q|o
+La Carrihuela|mh||||||1f4|31i|o
+Al-qutun|x||9|Zahara, 13|11680||||m|1
+Casa Antonio Vía Verde|ch||||||1qf|1wh|mo
+Chalet (nom non renseigné)|ch||||||1qe|1wd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||23s|144|mo

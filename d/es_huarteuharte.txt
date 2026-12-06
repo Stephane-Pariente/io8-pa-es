@@ -1,0 +1,4 @@
+@es_huarteuharte|42.7|-1.7|es|Huarte / Uharte
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Iriguibel|h|3|37|Intxaurdia 4|31620||10l|vp|o
+Don Carlos|h|2||Dorraburu 0 S/N|31620|||||10

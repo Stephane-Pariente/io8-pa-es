@@ -1,0 +1,13 @@
+@es_zafra|38.2|-6.6|es|Zafra
+Albergue Convento De San Francisco|ah|||Avenida Fuente del Maestre 2|06300||1r4|1eq|o
+Albergue de Peregrinos Vincent van Gogh Zafra|ah|||Avenida de la Estación 17|06300||1pg|1fn|o
+Arias|ah||||||1rz|1ez|o
+Casa Ernestina|h|||Calle Badajoz 18|06300||1r2|1e1|o
+Conde de la Corte|h||||||1qw|1ek|o
+Don Quijote|h||||||1qn|1ec|o
+El Monte|ah||||||1hz|1kf|o
+Hostal Carmen|ah|2||Avenida de la Estación 9|||1pk|1fi|o
+Huerta Honda|h||||||1qf|1ew|o
+La Muralla|h||||||1re|1dq|o
+Los Balcones de Zafra|h||||||1qh|1e6|o
+Parador Nacional Duques de Feria|h|||Plaza Corazón de María 7|||1q9|1ev|o

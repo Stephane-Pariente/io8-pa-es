@@ -1,0 +1,3 @@
+@es_herrera|0|0|es|Herrera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cora|h|1|7|Doctor Marañón, 25|41567|||||1

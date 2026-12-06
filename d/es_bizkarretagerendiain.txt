@@ -1,0 +1,17 @@
+@es_bizkarretagerendiain|42.8|-1.6|es|Bizkarreta-Gerendiain
+La Posada Nueva|mh||7|San Pedro Kalea 28|31695||1ao|1ep|o
+Corazón Puro|mh||5|San Pedro Kalea 19|31695||1aq|1ev|o
+Amatxi Elsa|mh||||||1b0|1ex|o
+Artegia landetxea|mh||||||1a0|1kf|o
+Batit|mh||||||1ay|1eu|o
+Ekain|mh||||||18q|18x|o
+El Camino|ah|||Done Saturdi karrika 46|||192|191|o
+Etxeberria I & II|mh||||||195|191|o
+Lastur|mh||||||1b1|1f2|o
+Lazkotzenea|mh||||||1am|1kg|o
+Maitetxu Habitacion|h|||Callens San Pedro 58|31695||1ai|1ed|o
+Motxaña II|mh||||||18s|193|o
+Navarra|mh||||||1ai|1ew|o
+Primorena Txiki|mh||||||198|19d|o
+Sorogain|mh|||Sorogaingo bidea|31695||1l8|1h3|o
+Motxana|ch||||||18s|194|mo

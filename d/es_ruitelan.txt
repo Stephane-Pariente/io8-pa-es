@@ -1,0 +1,3 @@
+@es_ruitelan|42.5|-7.1|es|Ruitelán
+Albergue Pequeño Potala|ah|||Carretera Madrid a A Coruña 22|24520||1c2|10v|o
+Albergue San Froilán|ah||||||1bs|11m|o

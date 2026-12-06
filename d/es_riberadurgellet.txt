@@ -1,0 +1,4 @@
+@es_riberadurgellet|0|0|es|Ribera d'Urgellet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Pensió Les Flors S.l.|h|1|17|Cases PERE JOAN s/n|25795|||||3
+Rito-Sol|h||8|Carretera Sort s/n|25797|||||3

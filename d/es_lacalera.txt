@@ -1,0 +1,8 @@
+@es_lacalera|27.9|-17.5|es|La Calera
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Escuela|h|3|21|Urbanizacion Mas De Pastores,|44480||1ib|19r||7
+Studio El Sol|ap||1||38870||1ih|19l|mo
+Apartamentos Eva + Lola|ap||||||1ia|19t|mo
+Casa David|ap||||||1ih|19u|mo
+Casa Isabel|ap||||38870||1ij|19s|mo
+Casa Juan Rejón|ap||||||1ij|19m|mo

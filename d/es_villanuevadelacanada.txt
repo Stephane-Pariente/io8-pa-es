@@ -1,0 +1,7 @@
+@es_villanuevadelacanada|40.3|-4.2|es|Villanueva de la Cañada
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Don Angel|h|1||CALLE Comadre 1|28691|||||9
+Don Angel Ii|h|||CALLE Benjamín Palencia 8|28691||14s|1ip||9
+El Ancla|h||||||15o|1hg|o
+La Perla|h|||CALLE Luna 12|28691|||||9
+Sth Hotel|h|1||CALLE Camargo 7|28691|||||9

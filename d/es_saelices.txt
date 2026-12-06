@@ -1,0 +1,11 @@
+@es_saelices|39.6|-3.0|es|Saelices
+Hostal Casa Rural La Ermita|ah||7||||1f7|18l|o
+Casas de Luján|h||||||205|19e|o
+Hostal Bustos|h||||||2o2|ts|o
+Hostal El Rico|ah|||Avenida Madrid - Valencia|16430||2gq|1ih|o
+Hostal Imaginatelo|h||||||3cz|21q|o
+Hotel Casa Palacio Uclés|h||||||2xs|12i|o
+Hotel El Prado|h|||Avenida José Antonio|||3cz|22v|o
+Bungalows de Casas de Luján|ch||||||1z8|19g|mo
+Casa Rural Lapis Specularis|ap|||Calle los Huertos 13|||2gu|1hm|mo
+Casa Rural Villa Segóbriga|ch|||Calle Cuesta de Emerencia 5|16430||2hg|1hl|mo

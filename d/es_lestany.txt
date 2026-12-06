@@ -1,0 +1,4 @@
+@es_lestany|41.7|2.0|es|l'Estany
+Cal Sabata|h|||Carrer Major, 15|||1av|v1|o
+Mas Postius|mh||||||1ez|10s|o
+Magadins Nou|ch||||||12x|sx|mo

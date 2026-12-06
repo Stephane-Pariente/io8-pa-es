@@ -1,0 +1,8 @@
+@es_jumilla|38.3|-1.5|es|Jumilla
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Casa Del Mar|mh||||||1nl|1pb|o
+Casa Luzón|h|||Jumilla-Ontur, km 17|30520|||||12
+Los Badenes|pe|||N-344, km 79|30520||1x6|1o0||14
+Monreal|h|||Dr. Fleming|30520||1c0|1b2||12
+Pío Xii|h|2||Ortega y Gasset|30520||1dm|1dn||12

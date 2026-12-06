@@ -1,0 +1,7 @@
+@es_santsadurnidanoia|41.2|1.6|es|Sant Sadurní d'Anoia
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Neus 2|h|1|10|Carrer Pelegrí Torelló 1|08770|||||3
+Hostal Sant Sadurní|h||10|Carrer Sant Antoni 99|08770|||||3
+Fonda Neus|h||7|Carrer Marc Mir 14-16|08770||1q9|1gj||3
+Casa Gran de Can Rial|mh||||||1iq|1wi|o
+Casa chele sant sadurni|mh||||||1pw|1f7|o

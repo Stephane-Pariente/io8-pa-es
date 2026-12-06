@@ -1,0 +1,13 @@
+@es_meano|42.3|-9.0|es|Meaño
+Hotel rústico Eirado do Pino|h||5|Lugar Quintans 8|36969||11r|1q8|o
+Albergue de Armenteira|ah||||||1aq|1zu|o
+Caraballo De Prado|h|||Valboa 34|36192||16s|1wg|o
+Caroi Hostel|h||||||19o|205|o
+Casa Carballo de Prado|h|||Lugar Valboa 34|36192||16v|1wf|o
+Casa Manuel y Sofia|mh|||Vilar 47|36192||1ad|20l|o
+Hostal Os Castaños|h|1|||||1hv|1qp|o
+Hotel Cruceiro|h||||||1eq|1ic|o
+Hotel Quinta de San Amaro|h||||||14t|1n5|o
+O Lar da Avoa|mh||||||1ep|1i9|o
+Pousada de Armenteira|h|||Caroi-Armenteira|36637||19u|209|o
+Pousada de Meaño|h|||Outeiro-Covas|36638||1cr|1ql|o

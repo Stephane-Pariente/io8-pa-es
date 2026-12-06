@@ -1,0 +1,3 @@
+@es_ligonde|42.7|-7.9|es|Ligonde
+Albergue La Fuente del Peregrino|ah|||Ligonde 4|27568||18h|wx|o
+Albergue de Peregrinos Escuela de Ligonde|ah|||Camino de Santiago|27568||18v|wn|o

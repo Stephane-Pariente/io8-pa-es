@@ -1,0 +1,10 @@
+@es_ceuta|35.7|-5.5|es|Ceuta
+Centro de Menores La Esperanza|ah||||||1fd|19t|o
+Centro de Menores Mar Mediterráneo|ah||||||1gx|19q|o
+Hostal Gutiérrez|h|||Pasaje Recreo bajo 65|||1gf|1jf|o
+Hostal Plaza Ruiz|h|2||Plaza Teniente Ruiz 3|51001||1g4|1gq|o
+Hotel Ceuta Puerta de África|h|||Paseo Alcalde Sánchez Prado|||1gc|1fb|o
+Hotel Parador La Muralla|h|4|||||1gb|1er|o
+Pensión Puntilla|mh||||||1ia|1bc|o
+Ulises|h||||||1g2|1gt|o
+Complejo Rural Miguel de Luque|ap||||||1hr|15z|mo

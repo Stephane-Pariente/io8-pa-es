@@ -1,0 +1,11 @@
+@es_alcaniz|40.9|-0.3|es|Alcañiz
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Parador De Alcañiz|h|4|37|Castillo Calatravos, S/n|44600||157|1ai||7
+Guadalope|h|2|25|Pza. España, 8|44500||15w|1ao||7
+Epsilon|h||24|Pza. Santo Domingo, 6|44600||164|192||7
+Villa Monter|h|3|19|Camino Los Sifones, S/n|44600|||||7
+Ciudad De Alcañiz|h|2|16|Avda. Zaragoza, 88|44600||16h|14o||7
+Los Calatravos|h||11|Paseo Andrade, 23|44600|||||7
+El Trillero|h||9|Pza. Santo Domingo, 1|44600|||||7
+Torre Alta De Ram|h||9|C/ Val De Zafan, S/n|44600||18c|18l||7
+Meseguer|h|2||Av Maestrazgo 9|44600|||||7

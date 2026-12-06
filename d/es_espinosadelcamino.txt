@@ -1,0 +1,4 @@
+@es_espinosadelcamino|42.3|-3.4|es|Espinosa del Camino
+Albergue Espinosa del Camino|ah||4||||tc|xh|o
+Albergue la Taberna de Espinosa|ah||4||||tb|xf|o
+Albergue La Campana|ah||2||09258||tf|wp|o

@@ -1,0 +1,20 @@
+@es_orpesaoropesadelmar|39.9|0.0|es|Orpesa/oropesa Del Mar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hotel Magic Sports|h|4|561|Avenida Barcelona, 8|12594||1ma|15c||4
+Hotel Magic Games|h|4|225|Avenida Barcelona, 8|12594||1lr|161||4
+Hotel Koral Beach|h|4|224|Paseo Mar Mediterraneo, 43|12594|||||4
+Pontiana Thalasso Hotel|h|5|192|Urbanización Marina D'or, S/n|12594|||||4
+Hotel Fantasy|h|4|144|Urbanización Marina D'or - C/ L'antina, S/n|12594|||||4
+Neptuno Playa|h|3|88|Paseo De La Concha, 1|12594|||||4
+Hotel Masia Bellver|h|4|63|Urbanización Playetas, 100|12594|||||4
+Hotel Magic Inn|h|3|51|Calle L`antina Con Esquina C/ Galeón Y Esquina Avda. Bar|12594||1lu|15o||4
+Jardin|h|2|46|Avenida Del Faro, 97|12594|||||4
+Ancla, El|h|1|27|Calle Teruel, 5|12594|||||4
+Marina|h|2|17|Paseo De La Concha, 12 Y 13|12594|||||4
+L'escaleta|h|1|10|Calle Ronda Mar, 22|12594|||||4
+Casa Arizo|h|1|5|Calle Ramón Y Cajal, 50|12594|||||4
+Hotel Balenario|h|5|||||1ll|164|o
+Hotel Magic Fantasy|h|4|||||1lf|16e|o
+Hotel Servigroup Koral Beach|h||||||1ie|14s|o
+Apartamentos Palmavera|ap|||Carrer de Dunkerque 18|||1fg|134|mo
+Playa Coral I|ap||||||1o1|161|mo

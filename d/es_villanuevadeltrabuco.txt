@@ -1,0 +1,5 @@
+@es_villanuevadeltrabuco|0|0|es|Villanueva Del Trabuco
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Capricho|h|2|21|CARRETERA A-7203, P.K. 0, MARGEN IZQUIERDO Compl.Dom. AUTOVIA MALAGA-GRANADA A92-M, SALIDA 7|29323|||||1
+Paneque Ruiz|h|1|21|Ctra.granada-malaga. 509|29313|||||1
+Complejo Turístico Deportivo Cien Caños|x||8|Calle Almendros Nº 1|29313||||m|1

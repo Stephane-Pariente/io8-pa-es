@@ -1,0 +1,4 @@
+@es_sanjuandemozarrifar|0|0|es|San Juan De Mozarrifar
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Real Ciudad De Zaragoza|h|4|120|Ctra. Huesca, Km7, Pol 69a|50820|||||7
+Centro Del Conductor|pe||5|Ciudad Del Transporte, C/pb,|50820|||||7

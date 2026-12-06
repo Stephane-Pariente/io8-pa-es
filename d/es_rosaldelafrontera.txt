@@ -1,0 +1,4 @@
+@es_rosaldelafrontera|0|0|es|Rosal De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Frontera|pe||11|Avdª. De Portugal, Nº 109|21250|||||1
+El Gallego|pe||8|C/romoseco, Nº 12|21250|||||1

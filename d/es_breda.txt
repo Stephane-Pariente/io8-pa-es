@@ -1,0 +1,4 @@
+@es_breda|41.9|3.1|es|Breda
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Santa Anna|h||10|Carretera Arbúcies s/n|17400||172|s0||3
+Fonda Montseny|ap|3|22|Plaça Trunes 1|17400||||m|3

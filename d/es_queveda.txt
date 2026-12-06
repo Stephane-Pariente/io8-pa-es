@@ -1,0 +1,6 @@
+@es_queveda|43.2|-4.2|es|Queveda
+Osa de Andara|ah||2|Barrio Las Quintas 35|39314||1ea|xl|o
+Casa Amalia|mh|||Calle La Fontana|39314||1dh|zh|o
+Pension Lydia|mh||||||1gc|122|o
+Posada los Cántabros|mh|||Calle La Fontana 39|39317||1du|zx|o
+Posada El Iso Queveda|ch|||Barrio El Iso 18|||1g5|yr|mo

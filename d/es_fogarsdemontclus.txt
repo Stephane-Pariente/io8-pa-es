@@ -1,0 +1,6 @@
+@es_fogarsdemontclus|0|0|es|Fogars de Montclús
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel La Cartoixa|h||15|Carretera de Palautordera/Seva PK 9.2|08479|||||3
+Santa Fe|h||10|Carrer Santa Fe de Montseny s/n|08470|||||3
+L'Avet Blau|h||9|Carretera Sant Celoni-Sant Marçal KM 21|08470|||||3
+L'Ou de Reig|h||7|Carretera Palautordera-Montseny KM 11,2|08479|||||3

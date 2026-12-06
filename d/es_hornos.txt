@@ -1,0 +1,4 @@
+@es_hornos|0|0|es|Hornos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Casa De Huespedes Hornos|pe||5|Cl Puerta Nueva 11|23292|||||1
+Raisa|pe||5|C/ Puerta Nueva, Nº 35|23292|||||1

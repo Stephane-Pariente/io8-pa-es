@@ -1,0 +1,4 @@
+@es_batea|0|0|es|Batea
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal de l'Anton|h|1|14|Carrer Terra Alta 41|43786|||||3
+Cals Avis|ap|2|3|Carrer del Laberint 7|43786||||m|3

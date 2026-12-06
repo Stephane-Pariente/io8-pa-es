@@ -1,0 +1,4 @@
+@es_sansol|42.4|-2.4|es|Sansol
+Hospital de Peregrinos Sansol|ah||2|Calle Taconera 10|31220||16m|10x|o
+Albergue Sansol|ah||1|Barrio Nuevo 4|31220||16p|11d|o
+Albergue Restaurante Codés|ah|||Los Bodegones|31220||174|112|o

@@ -1,0 +1,4 @@
+@es_monda|36.5|-5.0|es|Monda
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Castillo De Monda|h|4|34|Calle La Villeta Nº 6|29110||10a|19v||1
+Shanti-som Wellbeing Retreat|h|2|15|Ctra.monda, Km. 27|29110|||||1

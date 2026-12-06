@@ -1,0 +1,8 @@
+@es_vadocondes|41.5|-3.7|es|Vadocondes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Area Duero|h||||||117|x7|o
+Hotel Area Duero Sl|h|1||Carretera n122 km 260 260|09491|||||8
+Casa Rural La Casona de Vadocondes|ch||8||||130|10c|mo
+Casa Rural Rafaél|ch||7||||118|wy|mo
+Apartamentos Turísticos Las Escuelas|ch||||||12l|z1|mo
+la Ren Lecrés|ch|||Calle San Sebastián 37|09491||12u|100|mo

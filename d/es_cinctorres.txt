@@ -1,0 +1,4 @@
+@es_cinctorres|0|0|es|Cinctorres
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Faixero|h|3|13|Calle San Luis, 59-63|12318|||||4
+El Faixero Tradicional|h|2|12|Carretera Iglesuela, 7|12318|||||4

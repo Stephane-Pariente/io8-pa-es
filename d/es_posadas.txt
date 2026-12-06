@@ -1,0 +1,15 @@
+@es_posadas|37.6|-5.4|es|Posadas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Los Molinillos|h|3|45|Ctra. Palma Del Rio, Km. 31,5|14730|||||1
+Hotel Corbella|h|5|23|POLIGONO 3 Nº PAR Calif.Nº 50 Compl.Dom. CORTIJO LA EMPAREDADA|14730|||||1
+La Melchora|pe||15|Avda. De Maria Auxiliadora, S/n|14730||1kw|29o||1
+Albergue Río Secreto|ah||||||1po|185|o
+Casa Rural "Al-Mudawar"|h||||||1lz|2xt|o
+Casa Rural "De Luna"|h||||||1oc|2za|o
+Hostal "Joki"|h||||||1mc|2y6|o
+Hostal "San Luis"|h||||||1pl|318|o
+Hostal La Fonda|mo||||||1ki|29e|o
+Mi casa|mh|||Calle Portales 136|14120||ss|2cd|o
+Casas Rurales el Balcón de la Breña|ch||||||1wd|2m3|mo
+Casas de Alisné|ap||||||1xn|2wi|mo
+Motel (nom non renseigné)|mo||||||1le|2bo|mo

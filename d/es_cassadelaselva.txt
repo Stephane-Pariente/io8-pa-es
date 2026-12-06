@@ -1,0 +1,6 @@
+@es_cassadelaselva|0|0|es|Cassà de la Selva
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Ros|h|3|9|Carretera Girona-Sant Feliu KM 15,9|17244|||||3
+Mas Vilalonga Petit|h|4|9|Camí Veïnat Verneda 21|17244|||||3
+Hostal Cassà|h||6|Carrer Provincial 261|17244|||||3
+Can Deu del Firal - BB|h||2|Carrer Migdia 30|17244|||||3

@@ -1,0 +1,19 @@
+@es_vandellosilhospitaletdel|40.2|-3.8|es|Vandellòs i l'Hospitalet de l'Infant
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+4r Meridia Mar, S.l.|h|3|92|Carrer CESAR GIMENO 29|43890|||||3
+Vistamar|h|3|72|Carrer Mar 22|43890|||||3
+Figuerola Resort Spa|h|4|65|Carretera C-44 Hospitalet de l'Infant-Mora la Nova KM 11,4|43891||6ek|zla||3
+Alas Hotel|h|4|27|Carrer de Joan Oró 0|43890||689|10c8||3
+Llorca|h|2|15|Lloc Almadrava 8|43891|||||3
+Sancho|h|2|14|Via Augusta 12-14|43890||1jl|te||3
+Villaclara|h|2|14|Carretera N-340, km. 1127 s/n|43890||61i|10a5||3
+Cala d'Oques|h||11|Via Augusta s/n KM 244,3|43890|||||3
+Can Moquet|h||||||6bq|zqy|o
+Hostal Asturias|mh||||||1j7|tb|o
+Hostal Braseria Tivissa|h||||||6i0|z0r|o
+Hotel Vistamar Costa Dorada|h|3||Carrer del Mar 22|43890||636|10fw|o
+Sun Dore|ap|3|12|Via Augusta 122|43890||||m|3
+Apartamento Sant Roc|ap||2|Via Augusta 63|43890||63g|10ej|mo
+Bungalow Park Las dos tartanas|ap||||||620|10bu|mo
+L & G|ap||||||1jg|s2|mo
+la Margarita|ch||||||626|10c7|mo

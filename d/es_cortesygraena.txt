@@ -1,0 +1,6 @@
+@es_cortesygraena|0|0|es|Cortes Y Graena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Montual "|h|2|27|Cr Carretera De La Peza S/ 0|18517|||||1
+El Mirador|h|1|25|Cr Ctra. Granada S/ 0|18517|||||1
+" Mari "|pe||11|Cl San Antonio 23|18517|||||1
+Gloria|h|2|8|Cl San Antonio, 23|18517|||||1

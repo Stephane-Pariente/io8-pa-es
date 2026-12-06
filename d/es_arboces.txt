@@ -1,0 +1,5 @@
+@es_arboces|43.4|-7.0|es|Arboces
+Albergue de peregrinos de Arboces|ah||34||||152|1g0|o
+Hostal Lombó|mh||||||14v|1hr|o
+Hotel Casa de Castro|h|3|||||146|1nu|o
+Hotel Restaurante Mayce|h||||||14c|1mx|o

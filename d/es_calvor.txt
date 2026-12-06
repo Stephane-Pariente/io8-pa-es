@@ -1,0 +1,3 @@
+@es_calvor|42.6|-7.5|es|Calvor
+Albergue de peregrinos de Calvor|ah||2|Antiguas escuelas|27619||1c9|145|o
+A Fonte das Bodas|mh||||||194|156|o

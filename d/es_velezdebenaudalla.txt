@@ -1,0 +1,4 @@
+@es_velezdebenaudalla|36.7|-3.7|es|Velez De Benaudalla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Granada|pe||25|Cl Martires 4|18670|||||1
+La Brasa|h|2|14|Cr Ctra. Bailen-motril Km 195|18670||zv|1eb||1

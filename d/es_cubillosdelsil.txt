@@ -1,0 +1,4 @@
+@es_cubillosdelsil|0|0|es|Cubillos del Sil
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Bayo|h|1||Calle C/CACHON, S/N.|24492|||||8
+Las Eras|h|1||Avenida DEL PANTANO 57 1º|24492|||||8

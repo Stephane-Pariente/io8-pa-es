@@ -1,0 +1,8 @@
+@es_bujaraloz|41.3|-0.3|es|Bujaraloz
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Español|h||11|Ctra N-ii, Km. 390|50177||1ip|13i||7
+La Parrilla|h||6|Crta.nacional Ii, Km. 391|50177|||||7
+Las Sabinas|h||6|Santa Ana, 6-8|50177||1iz|14z||7
+Monegros Iii|h||6|La Luna, 9|50177||1ij|14n||7
+Hostal La Parilla Monegros II|h||||||1ib|14x|o
+Hostal Pilar|h||||||1k8|2s3|o

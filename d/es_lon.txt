@@ -1,0 +1,3 @@
+@es_lon|43.0|-4.8|es|Lon
+Posada Restaurante Peñas Arriba|h||15||39587||1aa|wm|o
+Las Espedillas|h||||||1ao|wx|o

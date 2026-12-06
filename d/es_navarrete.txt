@@ -1,0 +1,14 @@
+@es_navarrete|42.3|-2.7|es|Navarrete
+El Cantaro|ah||8|Calle Herrerías 16|26370||108|11t|o
+Hostal Villa de Navarrete|ah||8|Calle La Cruz 2|26370||zu|12n|o
+Albergue Turístico la Iglesia|ah||7|Calle Mayor Alta 2|26370||100|12f|o
+Albergue Pilgrim's|ah||6|Calle Abadía 1|26370||zw|123|o
+Albergue El Camino de las Estrellas|ah||4|Calle Carretera de Burgos 9|26370||10m|13d|o
+Albergue Municipal de Navarrete|ah||4|Calle San Juan 2|26370||zw|12r|o
+Albergue Buen Camino|ah||3|Calle La Cruz 2|26370||zu|12i|o
+Albergue la Casa del Peregrino Ángel|ah||2|Calle Las Huertas 3|26370||10g|131|o
+Casa Rural Saleros|ah|||Calle Iregua 5|26370||zp|13q|o
+Hotel Restaurante Rey Sancho|h|||Calle Cal Nueva|26370||zy|12b|o
+Hotel Rural Peregrinando|h|||Calle Mayor Alta 34|26370||107|125|o
+Hotel San Camilo|h||||||115|110|o
+Posada Ignatius|ah|||4|26370||109|122|o

@@ -1,0 +1,5 @@
+@es_sieteaguas|0|0|es|Siete Aguas
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Salida 306|h|1|18|Carretera Madrid-valencia, Km306|46392|||||4
+Siete Aguas|h|1|9|Avenida De La Fuente, 9 A|46392|||||4
+Casa Rosa|pe||5|Calle Victorino Sanchez, 7|46392|||||4

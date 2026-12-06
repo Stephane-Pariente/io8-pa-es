@@ -1,0 +1,5 @@
+@es_cobreros|41.9|-6.9|es|Cobreros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Los Perales|h||||||18i|201|o
+Meleiros|h|3||Ctra. N-525, Km. 84,300|49396||18r|1zm||8
+Casa Rural Hospedería El Pico del Fraile|ch|||Carretera de Santa Colomba 1|49396||1b1|1iz|mo

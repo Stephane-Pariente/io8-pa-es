@@ -1,0 +1,4 @@
+@es_santllorencdelamuga|0|0|es|Sant Llorenç de la Muga
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Torre Laurentii|h|4|7|Plaça Paula Armet 2|17732|||||3
+L'Hostal de l'Aigua|h|2|4|Carrer de les Alzines 2|17732|||||3

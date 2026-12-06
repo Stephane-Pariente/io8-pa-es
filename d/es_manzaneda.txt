@@ -1,0 +1,8 @@
+@es_manzaneda|42.1|-7.4|es|Manzaneda
+Albergue Porta da Vila|ah|2|14|Praza do Concello 1|32781||1mb|1a1|o
+A Dormiñona|h||||||1hd|20s|o
+Estación Invernal Cabeza de Manzaneda|h||||32786||1dl|sb|o
+Manzaneda Estación de Montaña|h||||32786||1cf|ua|o
+Pazo da Pena|h|||A Pena, Rozavales|32782||1kl|18x|o
+Auberge de jeunesse (nom non renseigné)|ah||||||18a|s8|mo
+Chalet (nom non renseigné)|ch||||||1dk|sm|mo

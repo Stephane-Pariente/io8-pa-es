@@ -1,0 +1,6 @@
+@es_casinos|0|0|es|Casinos
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Niu|pe||8|Plaza Juan Rocher, 1|46171|||||4
+Dani|pe||5|Calle Santa Ursula, 18|46717|||||4
+Lucia|pe||5|Avenida Pedralba, 5|46171|||||4
+M&m|pe||5|Calle Santa Ursula, 42|46171|||||4

@@ -1,0 +1,6 @@
+@es_asturias|43.4|-6.0|es|Asturias
+Casa Jesusa|mh|||Carretera de Perán a Tabaza nº4|33438||17k|1eo|o
+Casa Pradina I y II|ch||||||1ds|1cg|mo
+Casa Rural Capilla San Clemente|ch||||||1cs|19u|mo
+Casa Rural María la Carbayeda|ch||||||1d9|1aq|mo
+Pension Tabaza|ap||||||11n|1ac|mo

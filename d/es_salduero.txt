@@ -1,0 +1,5 @@
+@es_salduero|41.7|-2.9|es|Salduero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Sal del Duero|mh|||Calle José Carrascosa 5|42156||1gj|sq|o
+Hostal Jj|h|2||Calle JOSE CARRASCOSA 2|42153|||||8
+Hostal Las Nieves|h|2||Calle RAFAEL GARCIA 20|42156|||||8

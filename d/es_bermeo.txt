@@ -1,0 +1,17 @@
+@es_bermeo|43.2|-2.9|es|Bermeo
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Hotel Apartamento Rural Atxurra|ch||12|Arranotegi auzoa 14|48370||1gi|12u|o
+Hotel Txaraka|h||11|Bº Almike|48370||1nq|1bn|o
+Aldatzeta|pe|||Erremedio, 24|48370|||||11
+Aldatzeta ostatua|h||||||1p2|1cw|o
+Atxurra|h|3||Arranotegi Auzoa 14|48370|||||11
+Bermeo|h|2||Almika, 7|48370|||||11
+Hotel Nafarrola|h|4||Caserio Nafarrola Erdikoa, 45|48370|||||11
+Hotel Rural Nafarrola|h|||Artika auzoa 45|48370||1ho|19l|o
+Mañuko Benta|mh||||||1jc|138|o
+Mañuko aterpetxea|ah||||||1jh|13c|o
+Pension Gaztelugatxe|pe|||Adubidxe, 1|48370|||||11
+Torre Ercilla|pe|||Talaranzko, 14|||1pb|1dj||11
+Lurdeia|ch||8|Artike bidea 60|48370||1ey|190|mo
+Andra Mari Apartamentu Turistikoak|ap||||||1pb|1dr|mo
+Casa Rural Arrizurieta Landetxea|ch|||Mañu auzoa 43|48370||1hm|zt|mo

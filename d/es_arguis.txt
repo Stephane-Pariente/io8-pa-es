@@ -1,0 +1,6 @@
+@es_arguis|42.1|-0.6|es|Arguis
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel El Capricho De Arguis|h|2|8|Ctra.huesca-sabiñanigo, 121|22150||1lh|1by||7
+Hotel-apartamento El Capricho De Arguis|h|2|4|Ctra.huesca-sabiñanigo, 121|22150|||||7
+Albergue Salto de Roldán|ah||||||14x|1dx|o
+Monrepós|h||||||14b|172|o

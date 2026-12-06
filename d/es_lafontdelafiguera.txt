@@ -1,0 +1,7 @@
+@es_lafontdelafiguera|38.6|-1.0|es|La Font De La Figuera
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Area Se Servicio Fuente La Higuera Norte|pe||12|Carretera Nacional 430, Km.11,300|46630|||||4
+Amable|h|1|8|Calle Les Eres, 36|46630||1kp|x6||4
+Area De Servicio Fuente La Higuera Sur|pe||7|Carretera Nacional 430, Km. 11,300|46630|||||4
+Ca La Iaia|ah||||||1el|1nh|o
+La Fabriqueta|h||||||1fd|1nj|o

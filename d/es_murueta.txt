@@ -1,0 +1,5 @@
+@es_murueta|43.2|-2.8|es|Murueta
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Ibaigune Hotela|h||20|Larrabe|48394||1a3|tl|o
+Hotel Kamiñoko|h|1||Barrio Goierria, 3|48394|||||11
+Ibaigune|h|1||Larrabe, 48|48394|||||11

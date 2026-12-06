@@ -1,0 +1,6 @@
+@es_colmenarviejo|0|0|es|Colmenar Viejo
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Casa Juaneca|h|||CTRA Nacional I 30,500|28707|||||9
+El Chiscon|h|||CALLE de los Frailes 91|28770|||||9
+Hosteleria Hc|pe|||CALLE de Boteros 6|28770|||||9
+Hospederia Goroca. C/ Juan Miro, 6-1º A|x|||CALLE de Juan Miró 6|28770||||m|9

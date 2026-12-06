@@ -1,0 +1,6 @@
+@es_aveiga|42.1|-7.2|es|A Veiga
+As Chairas|h|2|16|Estrada Alto do Covelo - A Veiga|32360||149|1a4|o
+Montañas de Trevinca|ah|||Estrada Alto do Covelo - A Veiga|32360||14r|1cu|o
+O Trisquel|mh||||32366||1a7|2cm|o
+Río Xares|h||||||153|1dd|o
+O Porto do Carro|ch|||40|32369||xv|1f0|mo

@@ -1,0 +1,7 @@
+@es_tineo|43.2|-6.6|es|Tineo
+Albergue Palacio de Merás|h||29|Calle Pio Cuervo 3|33870||116|1eu|o
+Hotel Don Miguel|h||24|Avenida de Oviedo 6|33870||11n|1hr|o
+Pension la Posada|h||5|Av González Mayo 25|33870||11t|1f1|o
+Albergue Municipal Mather Christi de Tineo|ah||1|Calle Cabezas de San Juan|33870||11u|1he|o
+Albergue La Plaza|ah||||||115|1f2|o
+Pension Bar Tineo|mh|||Avenida de Gonzalez Mayo|||121|1f5|o

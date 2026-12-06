@@ -1,0 +1,4 @@
+@es_reinosa|42.8|-4.3|es|Reinosa
+Hotel El Golobar|h|||Calle Embutición 68|39200||1ib|1an|o
+Hotel Restaurante San Roque|h|||Avenida de Cantabria|39200||1k7|19s|o
+Hotel Vejo|h|3||Avenida de Cantabria 83|39200||1l4|1az|o

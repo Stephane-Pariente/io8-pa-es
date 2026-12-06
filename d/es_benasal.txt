@@ -1,0 +1,9 @@
+@es_benasal|40.2|-0.3|es|Benasal
+Hotel La Castellana + Apartaments|h||7|Av. Doctor Puigvert|12160||1ah|18y|o
+Aparthotel de Castellfort|ap||||||2bo|ul|o
+Hotel Los Pinos|h||||||1an|197|o
+Hotel Roig (+ Apartaments)|h||||12160||1am|191|o
+Hotel de Montaña Novella|h||||||1ai|17q|o
+Meson la Piqueta. Restaurant i hotel.|h|||Carretera de Villafranca|12160||1ec|17k|o
+Casa Rural Fulla|ch||||||2bw|ub|mo
+Turisme Rural Mare de Déu de la Font|ch||||||24v|z9|mo

@@ -1,0 +1,53 @@
+@es_denia|38.6|-0.1|es|Dénia
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Port Denia|h|3|280|Carretera Denia-jávea, 47|03700||1t4|1p3||4
+Denia Marriott La Sella Golf Resort & Spa|h|5|183|Alquería De Ferrando, -ctra. La Xara- Jesús Pobre-, S/n|03749|||||4
+Ona Ogisaka Garden|h||150|Carrer Aquari 3|03700||1si|1p8|o
+Daniya Denia|h|4|121|Calle Sardina, 11|03700||1wj|1jc||4
+Los Angeles|h|4|82|Carretera Marinas, Km. 4 - Partida Bovetes Nord, A-118, 118|03700|||||4
+Costa Blanca|h|3|50|Calle Pintor Llorens, 3|03700|||||4
+Adsubia|h|2|46|Avenida Miguel Hernández, 35|03700||1vh|1k3||4
+Loreto|h|1|43|Calle Loreto, 12|03700||1uv|1kz||4
+Comercio|h|1|40|Calle La Via, 43|03700||1uj|1lx||4
+Les Rotes|h|4|33|Carretera Les Rotes, 85|03700|||||4
+Nomada House By Sh Hoteles|h|4|26|Calle Temple De Sant Telm, 3|03700|||||4
+La Posada Del Mar|h|4|24|Plaza Drassanes, 2|03700|||||4
+Villamor|h|2|22|Camino Entrador De Llobell, 1|03700|||||4
+L'anfora|h|1|21|Calle Explanada De Cervantes, 8|03700|||||4
+Cristina|h|1|20|Avenida Del Cid, 5|03700|||||4
+El Raset|h|3|20|Calle Pont, 33|03700||1vw|1me||4
+Noguera Mar|h|3|20|Calle Llac Major, S/n - Les Marines|03700|||||4
+Maison Marineta|h|3|18|Calle Marqués Del Campo, 68-70|03700||1v1|1my||4
+Palau Verd|h|3|16|Calle Io -las Rotas-, 1|03700||1s0|1tk||4
+Aquahouse|pe||15|Calle Riu Bellcaire, 18|03700|||||4
+Chamarel|h|3|15|Calle Cavallers, 13|03700|||||4
+Marina Beach 38|pe||12|Carretera Las Marinas, 38|03700|||||4
+Oasis|h|1|12|Calle Boga, 5|03700|||||4
+Café Soles|pe||11|Calle Assagador De La Marjal, 13 B|03700|||||4
+Boho Suites|h||10|Camí del Pou de la Muntanya 8|03700||1s2|1k6|o
+Boho Suites Denia|pe||10|Camino Pou De La Muntanya, 8|03700|||||4
+L'hotelet De La Raconá|h|3|10|Camino Ample - Las Rotas, 19|03700||1s9|1uv||4
+Mi Campaña|h|2|9|Carretera Las Marinas, Km.4, 188|03700|||||4
+Tres Molins|h|1|8|Calle Pare Pere- Jesús Pobre, 7|03749||1jb|1fk||4
+Nou Romà|h|3|7|Calle Nueva, 28|03700|||||4
+Boutique Algarrobo|pe||6|Carretera Denia-javea, 67|03700|||||4
+Pink Flamingo|pe||5|Calle Rapallengua, 48|03700||1o0|1p8||4
+Room Boutique 32|pe||5|Calle Sandunga, 32, 1º|03700|||||4
+Atalaya Boutique|pe||4|Calle Encelado, 28|03700|||||4
+La Posada Del Centro|pe||3|Calle Caldera Del Gas, 6 1ºb|03700|||||4
+Apartamentos El Trampoli|h||||||1se|1v1|o
+Atalaya Boutique Dénia|h|||Carrer Encelado 28|03700||1rx|1rr|o
+Hostal Oasis Denia|h||||||1xd|1jg|o
+Hotel Marriott La Sella|h||||||1lo|1cj|o
+Hotel Rosa Dénia|h|||Carrer del Congre 3|03700||1xr|1ih|o
+Luz del Mar|h|||Carretera de Dénia a Xàbia 10|03700||1ts|1o5|o
+MR Hotel Costa Blanca|h|||Carrer del Pintor Llorens 3|03700||1uo|1mt|o
+MR Hotel Les Rotes|h|||Carretera de Les Rotes 85|||1qo|1x9|o
+Open Sky Villa|mh||||||1rs|1v6|o
+Rosa|ap|3|38|Calle Congre, 3|03700||||m|4
+Apartamentos Seaside y Noche|ap||||||1w1|1ka|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1zr|19c|mo
+Casa Ribes, de campo y playa.|ap|||carrer Llac Ontari 2|||1zf|10c|mo
+Chalet (nom non renseigné)|ch||||||1lb|193|mo
+H3 Belman|ap||||||1xj|1hb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer Assagador de Sant Pere 3|||1yx|1cc|mo

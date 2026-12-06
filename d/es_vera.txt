@@ -1,0 +1,17 @@
+@es_vera|37.1|-3.8|es|Vera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Playavera|h|4|281|Avenida Ciudad De Barcelona|04620|||||1
+Playazimbali|h|4|242|Avda. Ciudad De Alicante, S/n (el Playazo)|04620|||||1
+Valle Del Este Golf Spa Beach|h|4|142|Urb. Valle Del Este (autovía E-15, Salida 529)|04620||se|epq||1
+Adaria Vera|h|4|75|Calle Sotavento, 7|04620|||||1
+Terraza Carmona|h|3|38|C/ Del Mar, Nº 1|04620||15d|ew8||1
+Avent Verahotel|h|4|24|Ctra. Vera-garrucha, Km. 2|04620||11h|f1c||1
+Hostal Austral|h|1|17|Calle Ancha Nº 6|04620||ulf|11nb||1
+La Brasa|pe||8|Ctra. Nal.340 - Real De Vera|04620|||||1
+Hostal Regio|ah||||||155|evh|o
+Hostal mi casa|h||||||197|ejr|o
+La Marinada|mh||||||un2|11nw|o
+Advise Reina|ap|4||Avda. Del Descubrimiento, Nº 26 (urb. Puerto Rey)|04620||||m|1
+Hôtel (nom non renseigné)|h||||||se|epr|mo
+Hôtel (nom non renseigné)|h|1|||||154|evi|mo
+Mexico|ap|4||Ctra. Garrucha-villaricos (urb. Puerto Rey)|04620||pju|td|m|1

@@ -1,0 +1,6 @@
+@es_burela|43.5|-7.5|es|Burela
+Hostal Mesón da Pedra|mh|||Rúa da Lamestra 22|27880||19g|13e|o
+Hotel Spa Galatea|h||||||186|12g|o
+Nordés|h||||||19w|13a|o
+Palacio de Cristal|h|||Avenida Arcadio Pardiñas 154|27880||16v|13q|o
+Sargo|h||||||18f|135|o

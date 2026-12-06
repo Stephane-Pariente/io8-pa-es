@@ -1,0 +1,6 @@
+@es_zahara|36.7|-5.6|es|Zahara
+La Casa del Risco Zahara|mh||2|Calle Alta 25 D|11688||12v|1m1|o
+Alojamiento Rural "El Pinsapo"|mh|||Calle Boquete de San Juan 12|||12l|1lo|o
+Finca Paquita|mh|||Sendero Embalse Zahara|||15i|1gm|o
+Finca Vegana|mh|||Sendero Embalse Zahara|||172|1hv|o
+Hotel Los Tadeos|h||||||12d|1l1|o

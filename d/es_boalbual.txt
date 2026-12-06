@@ -1,0 +1,5 @@
+@es_boalbual|43.3|-7.0|es|Boal/Bual
+Hotel El Zángano|h||20|A Granxa|33720||y4|1f3|o
+El Acougo de Pitasana|mh|||Calle Everardo Villamil 15|33720||zx|1eo|o
+Palacio de Prelo|h||||||ty|1hu|o
+Apartamentos Helenias|ap|||Calle Rosalía de la Cruz|33720||z6|1e5|mo

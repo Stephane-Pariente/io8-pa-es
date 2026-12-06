@@ -1,0 +1,8 @@
+@es_santjaumedelsdomenys|41.1|1.4|es|Sant Jaume dels Domenys
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Sport|h||11|Carrer Sant Francesc 8|43713|||||3
+Archs Hotel Rural|h|2|7|Carrer Major 7|43713||1hx|1df||3
+Masia Vallfort|h|1|6|Carrer La Pujada s/n|43713|||||3
+Fonda Sport|h||5|Carrer Prat de la Riba 10|43713|||||3
+Castell de Gimenelles|mo||||||1kb|135|o
+Empalme|ch||||||1fv|174|mo

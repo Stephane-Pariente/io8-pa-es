@@ -1,0 +1,17 @@
+@es_santcugatdelvalles|41.3|1.9|es|Sant Cugat del Vallès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Be Casa Sant Cugat|h|3|400|Carrer RAMON LLULL 45|08173|||||3
+Holiday Inn Barcelona - Sant Cugat|h|4|208|Avinguda d' Europa 25|08174||1fu|15v||3
+Novotel Barcelona Sant Cugat|h|4|150|Plaça Xavier Cugat s/n|08190|||||3
+Hotel Sant Cugat|h|4|97|Carrer de Cèsar Martinell 2|08172|||||3
+Hotel B&b Barcelona Sant Cugat|h|4|96|Camí Can Camps 11|08174||1jc|1bw||3
+Hotel Venture Sant Cugat|h|3|83|Carrer de Vic 19|08173||1dj|1b3||3
+Golf Apart-Hotel|ap|3|47|Carrer Eduard M. Ballcells 43|08172|||||3
+QGAT Suites & Events|h|4|30|Via Augusta 51|08174||1fl|16x|o
+Torre Barcelona|h||9|Avinguda de Ramon Escayola 45|08197|||||3
+Villa Naranja|h||7|Carrer de la Llebre 5|08197|||||3
+B&B Inés|mh|||Carrer Mercé Capsir 6|||16n|16z|o
+STC Hotel|h||||||1bh|1fm|o
+Covelocals|ap|4|48|Carrer Victor Hugo 6|08172||||m|3
+QGAT Vallès|ap|4|33|Via Augusta-La Guinardera 51|08174||||m|3
+Hôtel (nom non renseigné)|h||||||1k2|12i|mo

@@ -1,0 +1,6 @@
+@es_lespreses|42.0|2.3|es|les Preses
+El Perer del Corb|mh||3||||144|1j8|o
+Can Roure|mh||||||144|1k3|o
+Les Tretes|mh|||Carretera de Sant Miquel del Corb 15|17178||171|1bl|o
+el Masnou|mh|||Carretera de Sant Miquel del Corb 27|17178||167|1h1|o
+Les Voltes. Apartaments|ap||||||18h|18w|mo

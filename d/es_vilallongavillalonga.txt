@@ -1,0 +1,4 @@
+@es_vilallongavillalonga|0|0|es|Vilallonga/villalonga
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Casa Babel|h|3|8|Calle Tarrasó, 22|46720|||||4
+Bonestar|h|1|6|Partida La Llacuna,, S/n|46720|||||4

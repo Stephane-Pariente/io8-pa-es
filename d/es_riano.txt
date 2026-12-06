@@ -1,0 +1,8 @@
+@es_riano|42.8|-5.2|es|Riaño
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Presa|h|2|33|Avenida AVDA. VALCAYO, 12 ESQUINA PLAZA DEL AYUNTAMIENTO.|24900||1cv|1i2|o
+Buenavista|h|1||Calle SOLASIERRA, 10|24900|||||8
+Hostal Tanis|ah|||Calle Resejo 8|||1d0|1if|o
+Riaño|h|1||PLAZA LA REDONDA, s/n|24900|||||8
+Sainz|h|2||Avenida VALCAYO 14|24900||1cx|1i1||8
+Los Casares Apartamentos|ap|||Calle Solasierra 57|||1cu|1j8|mo

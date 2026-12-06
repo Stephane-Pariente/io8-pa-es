@@ -1,0 +1,13 @@
+@es_poodecabrales|43.2|-5.0|es|Poo de Cabrales
+Pelayo II|mh||5||||u0|19p|o
+Casa de Aldea El Sol|mh||4|Called el Sol|33555||ty|19n|o
+Pelayo|mh||4||||u4|195|o
+Casa rural el Camino Real II|mh||3||||tz|19l|o
+Casa rural la Regenta|mh||3||||u2|19n|o
+La Indiana|mh||3||||u5|197|o
+Casa la Peña del Alba|mh||2||||u0|19l|o
+La Gesta|mh||2||||ty|19q|o
+Hotel Principado de Europa|h|3|||||uh|19n|o
+Apartamentos Mirador de Urriellu|ap||||||ub|19x|mo
+Apartamentos rurales Cumbres de los Picos|ap||||||ty|19v|mo
+El Nozalón Picos de Europa|ap||||||u1|19j|mo

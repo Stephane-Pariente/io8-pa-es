@@ -1,0 +1,42 @@
+@es_palafrugell|41.1|1.7|es|Palafrugell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostalillo|h|3|70|Carrer Bella Vista 22|17212||6b2|bmj||3
+Alga|h|4|59|Avinguda Joan Pericot Garcia 55|17210|||||3
+Sant Roc|h|3|54|Plaça Atlàntic 2|17210|||||3
+Terramar|h|3|53|Passeig Cipsela 1|17211|||||3
+Port Bo|h|3|46|Carrer August Pi i Sunyer 6|17210||63k|bgd||3
+Mediterrani|h|3|43|Carrer Lladó 55|17210||62u|bfp||3
+Garbí|h|3|30|Avinguda Baldomer Gili i Roig 20|17210|||||3
+La Torre|h|2|28|Passeig La Torre 26-28|17210|||||3
+Llafranch|h|3|26|Passeig Cipsela 16|17211||64n|bjb||3
+Llevant|h|3|26|Carrer Francesc de Blanes 5|17211|||||3
+Casamar|h|2|20|Carrer Nero 3|17211||649|bij||3
+Hotel La Caleta De Tamariu|h|3|20|Carrer dels Pescadors 13|17212|||||3
+Montecarlo|h|1|20|Carrer Cesàrea 14|17211|||||3
+Blaumar Llafranc|h|4|17|Carrer Farena 36|17211||65f|bi0||3
+Tamariu|h|3|17|Passeig Mar 2|17212||6bc|bmq||3
+Hostal Plaja|h||16|Carrer Sant Sebastià 34|17200||6at|bbd||3
+Mas Pastora|h|3|16|Carrer Clara Campoamor s/n|17211|||||3
+Eco Hotel Can Mascort|h|3|15|Carrer del Raval Inferior 23|17200|||||3
+Celimar|h||14|Carrer Carudo 12-14|17211||11j|ub||3
+Hotel Calella de Palafrugell|h|3|13|Carrer Costa Verda 19-29|17210|||||3
+La Llagosta|h||13|Carrer Francesc de Blanes 26|17211||64g|bio||3
+Hostal L' Estrella|h||10|Carrer Quatre Cases 13-17|17200|||||3
+Hotel Ses Terrisses|h|2|10|Carrer Sant Sebastià 21|17200|||||3
+La Muntanya|h|3|10|Carrer Cesàrea 2|17211|||||3
+Casa Peya|h|3|9|Carrer Cavallers 2|17200|||||3
+El Far de Sant Sebastià|h|4|9|Lloc Llafranc s/n|17211|||||3
+Hotel Can Liret|h|4|9|Carrer Sant Joan 22|17200|||||3
+Es Furió|h|2|8|Carrer Foraio 5-7|17212||6bd|bmr||3
+La Barraca|h||7|Carrer Santa Rosa 9|17211|||||3
+CASA DOS TORRES (Hostal o Pensió 2 estrellas)|h||5|Carrer CHOPITEA 59|17210|||||3
+Aparthotel Calella de Palafrugell|ap|2|4|Carrer Chopitea 110|17210|||||3
+Casa Calella|h|1|4|Carrer Codina 14|17210|||||3
+Alberg Solidança|ah|||Carrer de la Garriga 75|||6by|bb6|o
+Bed&Breakfast|mh||||||69z|b9i|o
+Hostal Sa Teula|ah|||Carrer de Carudo 12-14|17211||64v|bjg|o
+Arrels d'Empordà|ap|4|49|Carrer Torroella 3|17200||6au|b8p|m|3
+Apartaments Es Niu|ch|||Carrer d'Aiguablava|||6bp|bml|mo
+Apt. Bonet Pl|ap||||||64m|bjp|mo
+Casa Rural de Llofriu|ch||||||6ey|b29|mo
+Motel (nom non renseigné)|mo|||Passeig de la Torre 23|||63h|bhv|mo

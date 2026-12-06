@@ -1,0 +1,8 @@
+@es_garrigala|41.5|2.1|es|Garriga, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gran Hotel Balneari Blancafort|h|4|155|Carrer Mina 7|08530||1ei|1fx||3
+Termes La Garriga|h|4|22|Carrer dels Banys 23|08530||1f1|1fn||3
+Calabria|h|2|7|Carrer Calabria 56|08530||1g0|1fp||3
+Edelweis|h|3|4|Carrer Roselló d'Amunt 9|08530|||||3
+Sono House|h||4|Carrer Torrent dels Murris 2|08530|||||3
+LGSono|ap|2|19|Avinguda Tremolencs 34|08530||||m|3

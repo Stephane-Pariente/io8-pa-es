@@ -1,0 +1,20 @@
+@es_puntagorda|28.6|-18.1|es|Puntagorda
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Mar Y Monte|pe|1|4|Pino De La Virgen, 7 B|38789|||||2
+Albergue Puntagorda|ah||||||1c8|xy|o
+Casa Fagundo|mh||||||19c|vv|o
+Villa Alpalma|mh|||Camino de Pinto 16|38789||1dz|vr|o
+ATHOS Star Campus|ch||||||1de|138|mo
+Casa Erel|ch||||||1ck|wp|mo
+Casa Noroeste|ch||||||19g|wq|mo
+Casa rural El Tendal|ch||||||1db|wy|mo
+Chalet (nom non renseigné)|ch||||||190|y5|mo
+Chalet (nom non renseigné)|ch||||||17q|ya|mo
+Finca Garome Casa Musica-Romantica|ch|||Pista del Barranco 1|38789||165|zc|mo
+Finca Garome Casa Sinfonia|ch|||Pista del Barranco 1|38789||167|zd|mo
+Hacienda La Palma|ap||||||1bg|1ac|mo
+La Lagarta|ch||||||17k|v5|mo
+La Somadita|ch||||||131|z6|mo
+Los Pinos|ap|||Camino la Barquita 2a|38789||1ao|ys|mo
+Pequeño Estudio Pinar 2|ap|||Camino del Pinar 2|38789||1a1|xn|mo
+Villa Servanda|ap|||Pista de Fagunda 25|||177|vd|mo

@@ -1,0 +1,3 @@
+@es_ventadebanos|41.8|-4.6|es|Venta de Baños
+La Basilica|h|1|44|Avenida DE BURGOS 19|34200||zc|ui|o
+Aparthotel Plata|h||||34200||z3|ue|o

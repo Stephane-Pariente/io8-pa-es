@@ -1,0 +1,11 @@
+@es_linares|37.9|-7.2|es|Linares
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rl Anibal|h|4|126|Cl Cid Campeador 11|23700||1hc|rgw||1
+Hotel Santiago|h|4|66|C/ Santiago, 3|23700||1hw|rhu||1
+Cervantes|h|3|59|Cl Cervantes 23|23700|||||1
+Hotel Victoria|h|3|53|Calle Cervantes Nº 7-9|23700|||||1
+Las Palmeras|pe||28|Pl De Las Palmeras (linarejos) 3|23490||1b2|rut||1
+Baviera|h|1|15|Cl Virgen 25|23700|||||1
+Pension Ruiz|pe||6|Cl Huarte San Juan 11|23700|||||1
+Hotel Casablanca Boutique|h|2|5|Plaza Alfonso Xii Nº 001|23700|||||1
+Albergue Linar do Rei|ah||||27671||1114|z1|o

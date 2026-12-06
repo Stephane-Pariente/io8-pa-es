@@ -1,0 +1,9 @@
+@es_ager|41.8|0.6|es|Àger
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Port d'Àger|h|2|14|Carretera C-12 KM 195|25691||1dm|15r||3
+Molí|h||8|Carrer Santes Creus s/n|25691|||||3
+Masia Serret|h||4|C-12|25691||1km|14t|o
+Alberg Vall d'Àger|ah|||Carrer de la Font 19|25691||1jy|195|o
+Casa Portola|mh|||Carrer de l'Enginyer Cabezas 12|25691||1k7|18r|o
+Cal Maciarol|ap|1|13|Camí de lObservatori s/n|25691||1oh|142|m|3
+Apartaments Montsec|ap|||Carrer de la Font 7|25691||1ju|197|mo

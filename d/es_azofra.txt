@@ -1,0 +1,5 @@
+@es_azofra|42.3|-3.0|es|Azofra
+Albergue Municipal de Azofra|ah||30|Camino de las Parras 7|26323||yq|1jg|o
+Hotel Real Casona de las Amas|h||16|Calle Mayor 5|26323||ym|1j3|o
+Albergue Parroquial Herbert Simon|ah||2|Calle del Sol|26323||y9|1jc|o
+Pensión Jauja|mh||||||we|1dz|o

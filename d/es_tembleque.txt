@@ -1,0 +1,7 @@
+@es_tembleque|39.5|-3.8|es|Tembleque
+Hotel A Posada|h|3|26|Avenida de Andalucía|45780||1gz|2b2|o
+Albergue de peregrinos|ah||||||1px|14l|o
+Alojamiento Turismo Rural|ah||||||1n9|yi|o
+Casa Rural Mirador de La Mancha|h|||Plaza de la Orden 8|45780||1ix|2ag|o
+El Queso|h||||||vv|24n|o
+Hôtel (nom non renseigné)|h||||||221|2h2|mo

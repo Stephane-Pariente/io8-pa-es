@@ -1,0 +1,11 @@
+@es_gratallops|41.0|0.6|es|Gratallops
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Llop|h|3|9|Carrer Dalt 21|43737||1hs|1dd||3
+Trossos del Priorat|h|1|7|Carretera Gratallops-Vilella Baixa KM 10,6|43737|||||3
+Hostal Elvira|h||6|Carrer Piró 47|43737||1hg|1cu||3
+Hostal La Font|h||6|Carrer Consolació 2|43737|||||3
+Clos Figueras|h|1|4|Carrer Font 38|43737|||||3
+Celler BuilGine|h|4|3|Carretera Gratallops-Vilella Baixa KM 11,T710|43737|||||3
+Apartaments Ca la Victoria|mh||||||1ow|19f|o
+Ca la Victoria|mh||||||1oz|19b|o
+Cal Salut|mh|||Carrer Major 44|43737||1hs|1dk|o

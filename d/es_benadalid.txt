@@ -1,0 +1,3 @@
+@es_benadalid|0|0|es|Benadalid
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Venta Aguayar|pe||5|Cl Venta Aguayar 5|29493|||||1

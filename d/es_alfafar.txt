@@ -1,0 +1,6 @@
+@es_alfafar|39.3|-0.5|es|Alfafar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Igsa Albufera|h|4|97|Plaza Alqueria De La Culla, 1|46910|||||4
+Ibis Alfafar|h|1|87|Calle Alcalde Jose Puertes, 31|46910|||||4
+Hotel ibis Valencia Alfafar|h||||||vf|ww|o
+Albufera|ap|4|111|Plaza Alquería De La Culla, 1|46910||wd|xw|m|4

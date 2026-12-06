@@ -1,0 +1,14 @@
+@es_saguntsagunto|39.5|-0.5|es|Sagunt/sagunto
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Exe Puerto De Sagunto|h|4|98|Avenida Ojos Negros, 55|46520||17n|23x||4
+Vent De Mar|h|3|86|Calle Isla De Corcega, 61|46520|||||4
+Ruta Romana|h|3|62|Carretera Nacional 340, Km 19, Km 19|46500|||||4
+Baru|h|4|55|Calle Felisa Longas, 1|46500|||||4
+Teide|h|2|23|Avenida 9 De Octubre, 53|46520|||||4
+Austria 76|h|2|22|Avenida Juan De Austria, 76|46520||19b|20h||4
+Avenida|pe||16|Avenida Pais Valenciano, 20|46500|||||4
+Albahicin|pe||12|Calle Buenavista, 4|46520|||||4
+B&b Domus Atilia|pe||6|Calle La Rosa, 14|46500|||||4
+Complejo turístico La Pinada|h||||||1br|1gq|o
+L'estacio|ap|2|17|Avenida Pais Valencia Esq. Metge Gabriel Flors, 14|46500||||m|4
+Pinada, La|ap|2|14|Carretera Nacional Sagunto-burgos, Km.3|46500||||m|4

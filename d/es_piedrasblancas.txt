@@ -1,0 +1,4 @@
+@es_piedrasblancas|43.3|-6.1|es|Piedrasblancas
+Apartamentos El Casal|ap||||||1jf|10l|mo
+Apartamentos El Río|ap||||||1fv|vl|mo
+Hôtel (nom non renseigné)|h||||||1zt|wv|mo

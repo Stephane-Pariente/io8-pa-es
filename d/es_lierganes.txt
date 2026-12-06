@@ -1,0 +1,15 @@
+@es_lierganes|43.2|-3.9|es|Liérganes
+Hotel Miera|h|3|27|Camino Real 7|39722||14e|171|o
+Albergue El Musgoso|ah|1||Barrio La Rañada 7|39722||128|17c|o
+Hotel Balneario de Liérganes|h||||||14x|172|o
+Hotel Casona El Arral|h|3||Calle de El Convento 1|39722||133|17r|o
+Hotel Termas Liérganes|h|||Calle Deán Martínez Mazas|39722||14w|17k|o
+La Casona de Hermosa|h||||||198|1a1|o
+La Giraldilla|h|||Calle de Jean Curtius 8|39722||13e|17d|o
+Liérganes Fluviarium Rooms|mh|||Paseo de Velasco|39722||14b|170|o
+Villa Matilde|h|||Barrio La Rañada|39722||12c|178|o
+Vivienda Rural La Casa de Salvador|h||||||19a|1aw|o
+Apartamentos Leyenda de Liérganes|ap|||Paseo de Velasco|39722||14c|17b|mo
+Apartamentos Liérganes Centro|ap|||Paseo de Velasco 37|39722||14d|18a|mo
+Casa Langre|ch||||||134|17i|mo
+Miraverde|ch|||Barrio Mazas 1|||16g|17g|mo

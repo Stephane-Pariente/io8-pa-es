@@ -1,0 +1,9 @@
+@es_comailapedrala|42.0|1.4|es|Coma i la Pedra, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Port 1730|h|2|35|Carrer Urbanització Port del comte s/n|25284||1c1|18z||3
+Hotel Les Fonts de Cardener|h|1|18|Carretera Tuixén 18|25284||1ed|1f0||3
+L' Avet|h|1|9|Carrer Avet 13-15|25284|||||3
+Casa Nin|h||8|Carretera Tuixén 10|25284|||||3
+Cal Joan del Batlle|h|1|6|Carretera Tuixent KM 34|25284||1i4|1bk||3
+Centre de vacances El Mirador Port del Comte, ESPORTEC|ah||||||1bt|19g|o
+Golf Natura|h||||||1cq|17d|o

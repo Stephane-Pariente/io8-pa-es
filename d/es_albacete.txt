@@ -1,0 +1,17 @@
+@es_albacete|38.8|-2.0|es|Albacete
+Apartamentos Massó|mh|||Pasaje Massó 8|||1i0|13w|o
+B&B Hotel Albacete|h||||||1lp|wi|o
+Cardinal|h||||||1i1|12o|o
+Europa|h||||||1iz|14p|o
+Gran Hotel|h|||Calle Marqués de Molins 1|02001||1hz|14m|o
+Hostal Atienzar|mh||||||1jf|145|o
+Hotel Bossh Alicia|h||||||1q9|ux|o
+Hotel Castilla|h|2|||||1ir|14w|o
+Hotel Florida|h||||||1is|12g|o
+Hotel Palacio Albacete & Spa|h||||||1n9|106|o
+Hotel San Antonio|h||||||1ih|14e|o
+Pensión Victoria|mh||||||1gb|15g|o
+Príncipe|h|||Calle Carmen|||1jd|147|o
+Sercotel Los Llanos|h||||||1gc|14d|o
+Apartamentos La Estación m&s|ap|||Calle Valladolid 5|||1jw|158|mo
+Apartamentos Turísticos San José|ap|||Calle San José de Calasanz 12|02002||1gr|14b|mo

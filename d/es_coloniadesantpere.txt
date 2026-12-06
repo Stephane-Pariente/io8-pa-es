@@ -1,0 +1,9 @@
+@es_coloniadesantpere|39.6|3.1|es|Colonia de Sant Pere
+Colonia de Sant Pere|mh||2|Carrer del Gessamí 27|07579||11a|1c3|o
+Sant Guillem i Sant Antoni|ah||||||116|1d3|o
+Ses Minyones|ah||||||11z|1et|o
+Solimar|h||||||10m|1cd|o
+Cas Peu|ch||||||13j|1ge|mo
+Cas Peu Petit|ch||||||13l|1g3|mo
+Chalet (nom non renseigné)|ch||||||11v|1cx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11g|1by|mo

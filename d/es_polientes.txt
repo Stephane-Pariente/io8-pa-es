@@ -1,0 +1,7 @@
+@es_polientes|42.6|-4.1|es|Polientes
+Albergue Padre Manjón|ah||||||1ap|1qu|o
+Centro de Educación Ambiental|ah||||||1l5|1ai|o
+El Cuartelillo Viejo|ah|||Calle Real 11|39220||1l6|18j|o
+Molino Tejada|h|||Valdeperal 1|39220||1k9|1bf|o
+Posada La Olma|mh|||Plaza Valderredible 15|39220||1l5|181|o
+Sampatiel|mh|||Calle Real 32|39220||1l6|194|o

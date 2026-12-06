@@ -1,0 +1,4 @@
+@es_yesa|0|0|es|Yesa
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Arangoiti|h|||René Petit 0 S/N|31410|||||10
+Hospedería de Leyre|h|2||Mº S. Salvador de Leyre 0|31410|||||10

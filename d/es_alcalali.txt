@@ -1,0 +1,5 @@
+@es_alcalali|38.6|-0.2|es|Alcalalí
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Castell De La Solana|h|3|7|Partida La Coma|03728|||||4
+Ca La Vall|mh||6|Carrer Major 18|03728||15k|18a|o
+Hotel Rural Castell de Solana|ch||||||17u|1ai|o

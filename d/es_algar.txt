@@ -1,0 +1,3 @@
+@es_algar|0|0|es|Algar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Villa De Algar|h|3|20|Calle Arroyo Vinatero Nº S/n|11639|||||1

@@ -1,0 +1,6 @@
+@es_algerri|41.6|0.3|es|Algerri
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Terraferma|h|2|4|Carretera Balaguer s/n|25130||1nm|2l2||3
+Albergue Municipal|ah|||Residencia 12|22550||21y|xy|o
+Maison d'hôtes (nom non renseigné)|mh||||||1tw|23t|mo
+Masia Sol Blanc|ap||||||14r|259|mo

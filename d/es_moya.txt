@@ -1,0 +1,9 @@
+@es_moya|27.9|-15.8|es|Moya
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Cortijo De Los Nardos (El)|pe|1|6|Hoyas Del Cavadero, 11|35420|||||2
+Casa Rural Los Escobones|mh||||||1aw|1f6|o
+La Burbuja|mh|||Camino La Jurada|||18s|1jg|o
+Poshada Rural El Buho|h||||||17u|1fu|o
+Finca Casa Nanita|ch|||Camino La Jurada 8|35421||195|1jk|mo
+Hôtel (nom non renseigné)|h||||||151|1ny|mo
+La Alpispa|ch||||||1cg|1s0|mo

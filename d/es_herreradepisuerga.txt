@@ -1,0 +1,7 @@
+@es_herreradepisuerga|42.4|-4.5|es|Herrera de Pisuerga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Albergue de Herrera|ah||38|Avenida Eusebio Salvador Merino 59|34400||1hd|1az|o
+Casa Rural El Sembrador|mh||||||w7|20o|o
+El Canal y la Cuarta|ah|||Calle La 4ª Esclusa|34400||1l2|1fc|o
+La Piedad|h|2||Avenida EUSEBIO SALVADOR 88|34400||1g2|1bs||8
+Rigon|pe|||Calle EUSEBIO SALVADOR, 3|34400|||||8

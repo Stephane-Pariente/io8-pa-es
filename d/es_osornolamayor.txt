@@ -1,0 +1,7 @@
+@es_osornolamayor|28.1|-17.0|es|Osorno la Mayor
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Tierra De Campos|h|2|30|Calle DE LA FUENTE, 1|34460||32f7|2pig|o
+El Navio|h|2||Carretera CTRA. SANTANDER, KM. 57|34460||uz|1bo||8
+Hotel Área de Servicio Los Chopos|h||||||329y|2ona|o
+Los Chopos|h|1||Carretera CN611,(PALENCIA-SANTANDER)KM.59 DER|34460|||||8
+El Pósito 4 y 5|ch||||||32fe|2pj2|mo

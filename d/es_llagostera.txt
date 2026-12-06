@@ -1,0 +1,12 @@
+@es_llagostera|41.7|2.7|es|Llagostera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Masia Serena|h|3|14|Barri Penedès 43|17240|||||3
+Can Bufí|h||7|Carretera TOSSA DE MAR s/n|17240||su|1cp||3
+Hostal El Carril|h|4|4|Passeig Romeu 2|17240|||||3
+Can Carreres|h|||32|17240||15x|1hv|o
+Can Cateura|h|||11|17240||zj|1k3|o
+Can Gascons|h|||6|17240||yj|188|o
+Can Guinó|h|||3|17240||uv|1jq|o
+Can Llorenç|h|||48|17240||130|1x2|o
+Mas Raurich|h|||2|17240||yu|1nj|o
+Can Darder|ap|3|13|Carrer CAN DARDER s/n|17240||||m|3

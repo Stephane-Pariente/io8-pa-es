@@ -1,0 +1,15 @@
+@es_carballo|43.0|-8.9|es|Carballo
+Hotel Balneario de Carballo|h|2|60|Rúa Estrela 10|15100||1nj|1lx|o
+Alda Carballo|h|3|48|Avenida de Malpica 125|15100||1ps|1hq|o
+Pazo do Souto|h|4|13|A Torre 1|15106||1ni|1d9|o
+Alaska|mh||||||1h0|1b2|o
+Hospedal Cerqueira|h||||||1y1|2a4|o
+Hotel Moncarsol|h|2||Avenida de Fisterra|15100||1m7|1lf|o
+La Wave Surf A Coruña|mh||||||2b9|1wn|o
+Nautico de Razo|h|||Paseo da Praia 14|15107||289|1h5|o
+Pensión A Revolta|h|2||Avenida da Revolta 98|15100||1ka|1hy|o
+Pensión Rama|h|2||Avenida de Fisterra|15100||1m4|1ld|o
+Pazo de Lemaio|ch||5||||1zn|1zx|mo
+Chalet (nom non renseigné)|ch|||Rúa Oliveiras 24|||1pm|1ju|mo
+Hôtel (nom non renseigné)|h||||||1wk|2gz|mo
+RIBAdoMAR Caión|ap||||||2gb|29s|mo

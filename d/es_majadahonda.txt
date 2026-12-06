@@ -1,0 +1,7 @@
+@es_majadahonda|40.3|-4.0|es|Majadahonda
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Doña Isabel|h|||CALLE Viento 15|28220||1c8|yk||9
+Majadahonda|h|4||CTRA Boadilla 7,300|28220||182|zc||9
+TH Aparthotel Las Rozas|h|||Camino Viejo de Madrid 38|||1f6|13v|o
+Woohoo Rooms Chueca|x|||Calle Barbieri 3|28004||||m|9
+casa de Monca|ap||||||18m|yp|mo

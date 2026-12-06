@@ -1,0 +1,4 @@
+@es_escorca|39.7|2.7|es|Escorca
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Santuari de Lluc|h|||Plaça dels Peregrins 1|07315||y2|1f8|o
+Hospederia Santuari de Lluc|x||115|Plaça Pelegrins, 1. 07315 Lluc, ESCORCA, Mallorca|07315||||m|5

@@ -1,0 +1,4 @@
+@es_geria|0|0|es|Geria
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Colina|h|2||Ctra. Burgos-portugal, 138,800|47131|||||8
+Vista Alegre|h|2||Carretera CTRA. NACIONAL,620,KM.140|47131|||||8

@@ -1,0 +1,50 @@
+@es_cartagena|36.5|-4.6|es|Cartagena
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#13|Instituto de Turismo de la Región de Murcia, Hotel-apartamento (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+#15|Instituto de Turismo de la Región de Murcia, Hostal (14/02/2024)
+Albergue Casa Roja|ah||||||8hu|tht|o
+Alfonso Xiii|h|||Alfonso XIII|30203|||||12
+Aparthotel La Mirage|h|||Urbanización Copacabana II|30380||8x2|txt|o
+B&b Hotel Cartagena Cartagonova|h|||Marcos Redondo|30201|||||12
+Balcones Azules|pe|||Balcones Azules|30201||8i5|rw7||14
+Best Western Alfonso XIII|h||||||8jd|rwu|o
+Campomar|h|||Autovía de La Manga, km 17|30366|||||12
+Carlos Iii|h|||Carlos III|30203|||||12
+Cartagenera|h|||Calle Jara, 32|30201||8i1|rvs||12
+Finca La Manchica Bed And Breakfast|h|||Los Díaz. Carretera La Manchica-tallante|30398|||||15
+Hotel B&B Cartagonova|h||||||8iq|ruk|o
+Hotel Cavanna|h||||||8x4|tx2|o
+Hotel La Manga Club Príncipe Felipe|h|5|||30389||8ix|tar|o
+L'azohía|h|||la Azohía|30868|||||12
+La Chara|pe|||Mayor|30868|||||14
+La Posada|h|||Diego González|30593|||||12
+La Purísima|pe|1||Hermanos Pinzón|30205|||||14
+Las Lomas Village & Spa|h|4||Campo de Golf, s/n|30389||8l0|t9c||12
+Loop INN|ah||||||8id|rxt|o
+Los Habaneros|h|||San Diego|30202||8ii|rxx||12
+Makuna Matata|pe|||Calle La Manchica. Campo Nubla, 14|30398|||||14
+Manolo|h|||Juan Carlos I|30310|||||12
+Manolo Ii|pe|||Juan Carlos I|30310|||||14
+Mar Menor Beachclub|h|||Calle Ria de Noia|30368|||||12
+Micaela|pe|||Las Amoladeras|30370||y1|st||14
+Nh Campo Cartagena|h|||Ciudadela|30203||8ky|ryk||12
+Nh Cartagena|h|||Calle Real, 2|30201||8ha|rvs||12
+Oriente|pe|||Jara|30201|||||14
+Peninsular|h|||Cuatro Santos|30202|||||12
+Pensión Isabelita|mh||||||8hd|rvp|o
+Posadas De España|h|||Avenida Luxemburgo, Pol. Ind. Cabezo Beaza, s/n|30395||8mc|s4e||12
+Residencia Universitaria Calle Caballero|mh||||||8i7|rws|o
+Sercotel Carlos III|h||||||8j9|rwu|o
+Sol Y Mar|h|||Valdivia|30368|||||12
+Subup|pe|||Las Amoladeras|30370|||||14
+Alojamientos logísticos de la Armada de marinería y tropa “Galera”|ap||||||8il|ru1|mo
+Apartamentos Mariola|ap|||Calle de la Seña 3|30201||8i5|rvd|mo
+Appartement touristique (nom non renseigné)|ap||||||8hv|rte|mo
+Cartagena Spain|ap|||Calle Comedias|||8ho|rvn|mo
+Carthago Suites|ap||||||8iy|ryj|mo
+Hôtel (nom non renseigné)|h||||||8ow|rin|mo
+Hôtel (nom non renseigné)|h||||||8n8|spo|mo
+La Casona de Piedra|ch||||||8sb|quj|mo
+Las Lomas|ap|||La Manga Club|30389||||m|13
+San Sebastián Suites|ap|||Plaza de San Sebastián 8|||8hy|rvp|mo

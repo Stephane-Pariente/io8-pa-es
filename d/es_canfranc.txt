@@ -1,0 +1,7 @@
+@es_canfranc|42.6|-0.7|es|Canfranc
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Apartahotel Canfranc|h|1|7|C/. Albareda, 17|22888||wg|1ch||7
+Casa Marieta|h||3|Plaza Aragón, 4|22880||171|1fk||7
+Albergue-Refugio Sargantana|ah|||Calle Albareda 19|||wi|1ch|o
+Hotel Los Arañones|h||||||177|1fd|o
+Hotel Petit Spa Santa Cristina|h|3|||||1at|1gh|o

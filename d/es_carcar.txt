@@ -1,0 +1,4 @@
+@es_carcar|42.2|-2.1|es|Cárcar
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Villa de Cárcar|h|2||El Mallatón, C/ A 1 BJ|31579||1il|vo||10
+Casa rural La Tahona|ch|||Calle Tahona 27|||26k|zs|mo

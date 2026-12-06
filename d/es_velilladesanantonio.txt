@@ -1,0 +1,5 @@
+@es_velilladesanantonio|36.6|-3.8|es|Velilla de San Antonio
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+D - S|h|||CALLE Jarama 26|28891|||||9
+Hotel Velilla|h|2||CALLE del Doctor Enrique Alcorta 34|28891||12r|10g||9
+Mirador Del Rio|h|2||CALLE de los Ebanistas 9|28891|||||9

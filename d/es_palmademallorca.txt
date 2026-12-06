@@ -1,0 +1,23 @@
+@es_palmademallorca|39.4|2.4|es|Palma de Mallorca
+FERGUS Marivent|h||126|Carrer de la Gavina 9|07015||16f|1le|o
+Posada Terra Santa|h|5|26|Carrer de la Posada de Terra Santa 5|07001||1b8|1ye|o
+Samaritana Suites|h|4|9|Carrer del Pes de la Farina 2|07001||1ba|1yc|o
+Apuntadors|h|||Carrer dels Apuntadors 8|07012||1ay|1w9|o
+Art Hotel|h||||||1bw|1xr|o
+Ca la Galesa|h||||||1af|1xf|o
+Ca sa Padrina|h||||||1c5|1xv|o
+Can Rubí Apartments TI|mh|||Carrer d'en Rubí 14|||1bn|1y5|o
+Costa Palma|h|||Carrer Guillem Díaz-Plaja 2|07015||16g|1l0|o
+Dalt Murada|h|||Carrer de l'Almudaina 6A|||1au|1xf|o
+Es Burotell|ah||||||1g5|14i|o
+Hostal Apuntadores|h||||||1ay|1w9|o
+Lis|h||||||16h|1k3|o
+Palma Suites|h||||||1bc|1yi|o
+Petit Palace Hotel Tres|h|4||Carrer dels Apuntadors 3|07012||1ax|1w9|o
+Remus Vital Finca|h||||||1hm|1g7|o
+Son Espases Nou|h||||||1mi|1vf|o
+Ca'n Fabrilo|ch|||Camí de sa Pleta 57|07010||1sp|1pt|mo
+Chalet (nom non renseigné)|ch||||||1is|1ix|mo
+Confraria Singular Suites|ap|||Carrer de la Confraria de Sant Miquel 8|||1by|1xy|mo
+Remus|ch|||Carrer de Cosconar 3|||1hr|1hr|mo
+Son Blai|ch|||Carretera de Valldemossa 151|||1pi|1wd|mo

@@ -1,0 +1,4 @@
+@es_santgregori|41.8|2.6|es|Sant Gregori
+Hostal de la Nuri|h||||||1h5|186|o
+Hostal i Bar del Forn|h||||||1gz|17c|o
+Mas la Casassa|mh||||||1gi|1c1|o

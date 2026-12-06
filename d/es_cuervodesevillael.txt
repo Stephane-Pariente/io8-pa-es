@@ -1,0 +1,5 @@
+@es_cuervodesevillael|0|0|es|Cuervo De Sevilla, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Vía Sevilla-cádiz|h|1|20|Avenida De Jerez Nº 73|41749|||||1
+Santa Ana|pe||14|Av De Jerez 47|41749|||||1
+Énfasis|h|3|13|Avda. 19 De Diciembre, 7|41749|||||1

@@ -1,0 +1,29 @@
+@es_alora|36.6|-4.9|es|Alora
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Garganta|h|3|28|BARRIADA EL CHORRO Nº S/N Compl.Dom. ESTACION EL CHORRO|29552||2d2|133||1
+Macias El Rey Del Sol|pe||16|Ctra.alora Malaga, Km. 37|29500|||||1
+Delia|h|2|14|Calle La Paz Nº 35|29500|||||1
+Duran|h|2|14|Cl La Parra 9|29500||1pp|1hm||1
+Caminito Del Rey|h|1|11|Calle Alegría Nº 4|29500|||||1
+Don Pero|h|2|9|Veracruz, 39|29500|||||1
+Casa Rural La Teja|mh||7||||2d5|1ac|o
+El Azul|pe||6|Cl Callejon De D.pedro Vila S/n 0|29510|||||1
+Hostal Zentral|h|1|6|Plaza Fuente Arriba Nº 4|29500|||||1
+Casa Rural Las Angosturas|mh||5||||2db|1a7|o
+El Cielo Azul|h|2|5|Calle Los Callejones Nº 5|29510|||||1
+Valle Del Sol|h|1|5|Carambuco, 27|29500|||||1
+Alojamiento Rural Caminito del Rey|mh||3||||2dm|18j|o
+Encinasola Turismo Rural|mh||3|Aventur El Chorro 6|29500||2ca|18r|o
+Casita Naranja|mh||||||20n|1ca|o
+Climbing Lodge|mh||||||2dd|1al|o
+Domos del Agua|mh|||Laja Prieta 24|29500||29z|1wd|o
+La Fabrica de Juan|h||||||2kc|24q|o
+Olive Branch, El Chorro|mh||||||2da|155|o
+Chozuela casa de viajeros|x||4|CALLE Carmona Nº 24 Plta/Piso bajo|29500||||m|1
+Aromas de Azahar|ch||||||1q2|1kz|mo
+Casa Alora|ap||||||1nd|1nt|mo
+Casa Patricia|ch||||||1gt|1pw|mo
+Casa Rural El Chorro|ch||||||2bd|16y|mo
+Finca la Campana|ch||||||2cr|164|mo
+Hôtel (nom non renseigné)|h||||||2ex|1gp|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ka|1lr|mo

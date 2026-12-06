@@ -1,0 +1,4 @@
+@es_sotillodelrincon|0|0|es|Sotillo del Rincón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Valle Hotel Rural|h|4||Calle CAMPILLAR 5|42165|||||8
+Remanso Del Rio Razon|h|4||Calle ERAS DE ARRIBA S/N|42165|||||8

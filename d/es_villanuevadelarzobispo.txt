@@ -1,0 +1,13 @@
+@es_villanuevadelarzobispo|38.0|-3.2|es|Villanueva Del Arzobispo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Torres I|h|3|45|Av De Valencia 126|23330|||||1
+Hotel Plaza Manjon|h|2|36|Calle Fuensanta Nº 123|23330||198|1hr||1
+Los Chiles|h|3|35|Av. De Valencia, 110|23330|||||1
+La Moraleda|h|2|32|Alameda Fuensanta, 73|23330||19x|1i9||1
+Hospederia Las Cañadillas|h|1|8|CR PANTANO DEL TRANCO 0 Compl.Dom. FINCA LAS CAÑADILLAS|23330|||||1
+Casa Rural "La Teja"|mh||||||29j|1w6|o
+Complejo "La Veguilla"|h||||||26r|1wv|o
+Hotel Avenida|h||||||1yr|2bn|o
+Torres II|h||||||1bz|1iw|o
+Vivienda rural los Dos Reales|ch||11||||129|20h|mo
+Vivienda rural Natao|ch||8||||1h3|2kj|mo

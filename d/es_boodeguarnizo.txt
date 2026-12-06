@@ -1,0 +1,5 @@
+@es_boodeguarnizo|43.2|-4.0|es|Boo de Guarnizo
+Albergue de peregrinos Nuestra Señora de Muslera|ah||||||1j1|1bg|o
+Hostal Golf|h|2|||||1mx|19f|o
+Hotel Los Ángeles|h|3||Calle de San Camilo 1|39613||1lk|17u|o
+Bahía de Boo|ap|||Calle de La Prosperidad 36A y B|39611||1ki|1b1|mo

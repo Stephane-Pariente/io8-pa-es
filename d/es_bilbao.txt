@@ -1,0 +1,173 @@
+@es_bilbao|42.8|-3.3|es|Bilbao
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Ilunion Bilbao|h|3|176|Rodríguez Arias, 66|48013||3ky|2qr|o
+Ilunion San Mamés|h|4|167|Pérez Galdós, 56|48010||3jx|2pq|o
+Hotel Tayko|h|4|54|Erribera kalea 13|48005||3j8|2vt|o
+Goien Boutique|pe|3|18|Somera, 1|48005||3ik|2wn|o
+All Iron|ah||10||||3jn|2zn|o
+Uri Hostel Bilbao|ah||7|Trauko zeharkalea 5|48007||3lz|2xc|o
+7 Kale|mh|||Andra Maria kalea 13|48005||3j6|2w2|o
+7kale Bed & Breakfast|pe|||Santa María, 13|48005|||||11
+Abando|h|||Kolon Larreategi kalea 9|48001||3ke|2vl|o
+Abba Euskalduna Bilbao|h|4||Camino Ventosa 34|48013|||||11
+AirBnB Fika|mh||||||3iv|2y4|o
+Akelarre|ah||||||3m8|2nz|o
+Albergue Claret Enea Aterpea|ah|||San Frantzisko kalea 12c|||3im|2vc|o
+Albergue de Peregrinos Santa Cruz de Begoña|ah||||||3jm|2xu|o
+Albergue de peregrinos|ah||||||3j8|308|o
+Albino|pe|||Pablo Zamarripa, 10|48006|||||11
+Alicia Zzz B&b|pe|||Sombrerería, 1|48005|||||11
+Aliciazzz Bed And Breakfast|mh|||Kapelagile kalea 1|48005||3je|2wm|o
+Alojamiento Begoña|h|||Adiskidetasun kalea 2|48001||3k3|2vz|o
+Ama Bilbao|pe|||Loteria 3, 1D|48005||3j7|2wj||11
+Amari By Pillow|h|2||Alameda Rekalde, 12|48009|||||11
+Arenal|pe|||María Muñoz, 6|48005|||||11
+Arenal|h|3||Fueros, 2|48005|||||11
+Arias|pe|||Pablo de Alzola, 13|48012|||||11
+Arriaga|h|1||Ribera, 3|48005||3jj|2w3||11
+Art Gallery|mh|||Juan Ajuriaguerra kalea|48009||3lg|2tm|o
+Artetxe|pe|||Berrizbidea, 95|48015||3oz|2q9||11
+Artetxe|h|2||Enekuri-Artxanda Errepidea 7|48015||3oz|2q9||11
+Artxanda|h|1||Carretera Artxanda-Santo Domingo, 3|48015|||||11
+Axel Hotel Bilbao|h|4||La Merced, 3|48003||3iw|2vn||11
+B4r|mh||||||3gg|2zz|o
+BBK Bilbao Good Hostel|ah||||||3g2|30d|o
+BYPILLOW San Mames|pe|||Luis Briñas, 15|48013|||||11
+Baps Apartments|mh|||Hernani kalea 9|48003||3iv|2v8|o
+Barcelo Bilbao Nervion|h|4||Campo Volantín11|48007|||||11
+Barceló Nervión|h|3|||||3lb|2w7|o
+Basque Boutique|pe|||La Torre, 2|48005||3j3|2w2||11
+Batimont Suites|h|||Kolon Larreategi kalea 13|48001||3ki|2v6|o
+Bed4u|h|3||Avenida Kirikiño, 1|48012|||||11
+Begoña|pe|||Amistad 2|48001||142|14v||11
+Bilbao|pe|||Amistad 2|48001|||||11
+Bilbao Art Lodge|pe|||Iturriza, 3|48003|||||11
+Bilbao Central Hostel|mh|||Fernández del Campo kalea 24|48010||3jg|2ti|o
+Bilbao City Rooms|pe|||Alameda Recalde, 24|48009||3l6|2tl||11
+Bilbao Plaza|h|2|||||3l1|2we|o
+Bilbao ROOMS Miribilla|pe|||Gernika, 14|48003|||||11
+Bilbao Rooms & Kitchen Santutxu|pe|||Sagarminaga, 28|48004|||||11
+Bilbao Rooms & Kitchen Zabalburu|pe|||Juan de Garay, 29|48003|||||11
+Bilbao Rooms & Kitchen Zorroza|pe|||Astillero, 3|48013|||||11
+Bilbao Rooms & Kitchen Zurbaran|pe|||Zumaia, 29|48007|||||11
+Bilbao Rooms Etxebarria|pe|||Médico Municipal Pedro Cortes, 8|48006|||||11
+Bilbao Rooms Lidon|pe|||Jose María Lidón, 7|48004|||||11
+Bilbi|h|2||Miribilla 8|48003||3ib|2vw||11
+Bilborooms|mh|||Viktor kalea 3|48005||3jd|2wf|o
+Bilder Boutique|h|2||Correo, 3|48005||3jn|2wm||11
+Blue Bilbao|mh|||Banco España kalea 3|48005||3j7|2wq|o
+Caravan Cinema|pe|||Correo 11|48005||3jf|2wm||11
+Carballo|pe|||Bailén 33|48003|||||11
+Carlton|h|5||Federico Moyua Plaza, 2|48009||3kg|2tf||11
+Casual Arriaga|pe|||Bidebarrieta 3|48005|||||11
+Casual Blue|pe|||Banco España 3, <br/>|48005|||||11
+Casual Fuentes|pe|||Sombrerería, 2|48005|||||11
+Casual Gurea|pe|2||Bidebarrieta, 14|48005||3j7|2wc||11
+Casual Mardones|pe|||Jardines 4|48005||3ja|2w5||11
+Casual Serantes|pe|||Somera 14|48005||3it|2wt||11
+Catalonia Gran Via Bilbao|h|4||Gran Vía Don Diego López de Haro, 73|48009||3ky|2rg||11
+Conde Duque Bilbao|h|3||Campo Volantín 22|48007|||||11
+Conde Duque Bilbao Hotela|h|3||Campo Volantin pasealekua 22|||3ln|2vo|o
+Cosmov Bilbao Hotel|h|||Recalde zumarkalea 12-14|48009||3lj|2tq|o
+Cynthia|mh|||Camino Errota|48810||3f9|2ee|o
+Diputación|mh|||Diputazio kalea 4|||3ko|2u7|o
+Don Claudio|pe|||Clara Campoamor, 10|48013|||||11
+Edificio Santiago|mh|||Poza lizentziatuaren kalea 12|48011||3k4|2t0|o
+Ekoos Hostel Bilbao|ah|||Bruno Mauricio Zabala kalea 15|48003||3ik|2uc|o
+Enea Living|h||||||3i8|2wi|o
+Ercilla|h|4||Ercilla, 37-A|48011||3ka|2sd||11
+Estadio|h||||||3k6|2pu|o
+Eurostars Indautxu|h|4||Plaza del Bombero Echániz, s/n|48010|||||11
+Fliphouse Rooms|pe|||Gordóniz 66|48002|||||11
+Ganbara hostel|ah|||Prim plaza 13|48006||3jc|2xy|o
+Gardoki|mh|||Gardoki kardenalaren kalea|48008||3k3|2uh|o
+Guggenheim Riverview 5 Bedrooms|pe|||Paseo Campo Volantín, 33|48003|||||11
+Guitar Hostel|ah||||||3je|2tw|o
+H30 Tiboli|pe|||Tiboli, 8|48007|||||11
+HGB Hotel Gran Bilbao|h|4||Indalecio Prietoren bulebarra 1|48004||3gr|2xn|o
+Hesperia Bilbao|h|4||Fontecha y Salazar 2-A|48007||3ly|2v9||11
+Hostal Central|ah|||Recalde zumarkalea 35A|48011||3k8|2ta|o
+Hostel Optimi Rooms|ah|||Areiltza doktorearen zumarkalea 58|48010||3ja|2qw|o
+Hotel Abba Euskalduna|h|4|||||3l8|2po|o
+Hotel Nyx|h|4|||||3jm|2wj|o
+Hotel Photo Zabalburu|h|2||Pedro Martínez Artola 8|48012|||||11
+Ibis Bilbao Centro|h|1||General Concha, 28|48010||3j6|2t7||11
+Ibis Budget Bilbao City|pe|||Zankoeta 9|48013||3jc|2q4||11
+Illunion Bilbao|h|3||Rodriguez Arias kalea 66|48013||3kw|2qt|o
+Ilunion Abando|h|4||Colón de Larreategui, 9|48001|||||11
+Irala By Pillow|h|2||Pablo Picasso 13 (Bilbao).|48012|||||11
+Iturriaga Ostatua|pe|||Iturriaga, 10|48004|||||11
+Iturrienea|pe|||Santa María 14|48005|||||11
+Iturrienea Ostatua|h|||Andra Maria kalea 14|48005||3j7|2vy|o
+Jan&Joan Apartment|mh|||Maximo Aguirre kalea 16|48011||3ko|2sm|o
+Joseba Airbnb|mh|||Juan Ajuriaguerra kalea|||3lj|2t0|o
+La Fuente|mh||||||3jd|2wx|o
+La Salve|pe|||Artatzamina 16|48007|||||11
+Lamia Women Hostel|ah||||||3hi|2q3|o
+Latroupe La Granja|ah|||Plaza Biribila 3|48001||3k8|2vl|o
+Lersundi|mh|||Lersundi kalea 11|48009||3lp|2u2|o
+Letoh Letoh Bilbao|h|2||Correo, 14 (Bilbao)|48005||3jc|2wj||11
+Lidar|h|2||Pablo Picasso, 4|48012|||||11
+Luxury Lo Bilbao|pe|||Cuevas Ekain Kalea, 3|48005|||||11
+López de Haro|h|||Orueta apezpikuaren kalea 2|48009||3l4|2uo|o
+Manoli|pe|||Libertad, 2 - 4º IZQ|48005|||||11
+Martinez|pe|||Villarias 8|48001|||||11
+Matilde|pe|||Askao 27, 4º, izq.|48005|||||11
+Melia Bilbao|h|5||Lehendakari Leizaola 29|48011||3lu|2rh||11
+Mercure Bilbao Jardines De Albia|h|4||San Vicente 6|48001|||||11
+Mercure Jardines de Albia|h|4|||||3kv|2vh|o
+Mirasol Apartments|mh|||Calle Conde Mirasol 4|48003||3ig|2vl|o
+Miribilla|pe|||Juan de Garay, 35 - 1º|48003|||||11
+Miro|h|4||Mazarredo Zumardia, 77|48009|||||11
+Moon Hostel Bio|ah||||||3n7|2q4|o
+Nh Deusto|h|3||Francesc Maciá 9|48014||3mr|2rd||11
+Nh Villa De Bilbao|h|4||Gran Vía Don Diego López de Haro, 87|48011|||||11
+North Hemp|ah||||||3il|2ws|o
+Occidental Bilbao|h|4||Zumalacárregui, 40|48006||3j3|2zf||11
+Pension H30 Bilbao|pe|||Huertas de la Villa, 30|48007|||||11
+Pension H30 Salces|pe|||Anselma de Salces, 18|48007|||||11
+Pensión lo Bilbao|h||||||3jm|2wx|o
+Petit Palace Arana|h|3||Bidebarrieta 2|48005||3ji|2w9||11
+Place|pe|||Artatzamina, 1|48007|||||11
+Plaza Nueva|pe|||Plaza Nueva, 1||||||11
+Poshtel Bilbao|ah|||Heros kalea 7|48009||3lq|2uc|o
+Quartier Hostel Bilbao|mh|||Artekale 15|48005||3iq|2wl|o
+Radisson Collection Hotel, Gran Via Bilbao|h|5||Gran Vía Don Diego López de Haro, 4|48001||3k8|2vf||11
+Ria De Bilbao|h|1||Deustu Ibaiertza 32|48014||3lh|2mt||11
+Ripa|h|1||Ripa 3|48001||3k2|2w3||11
+Rock And Rooms|pe|||Tendería, 19|48005|||||11
+Room Select Bilbao|h|2||Jardines, 9|48005||3jc|2w7||11
+Rooms & Kitchen Altube|pe|||Altube, 1, B|48002|||||11
+Rooms & Kitchen Rekalde|pe|||León de Uruñuela, 2|48002|||||11
+Roquefer|pe|||Lotería, 2|48005||3j6|2wg||11
+Santimami|pe|||San Mamés Zumardia, 26|48010|||||11
+Sercotel Arenal Bilbao|h|3||Foru kalea 2|48008||3jo|2wn|o
+Sercotel Ayala|h|4|||||3k0|2ux|o
+Sercotel Ayala Bilbao|h|4||Canciller Ayala, 3|48008|||||11
+Sercotel Coliseo|h|4||Urquijo Zumardia 13|48001||3ju|2uj||11
+Silken Indautxu|h|4|||||3je|2s4|o
+Sirimiri|h|3||Encarnación 3|48006||3i8|2xc||11
+Spirit Hotel Gran Bilbao|h|4||Indalecio Prieto Etorbidea, 1|48006|||||11
+Students Residence Micampus San Mames|h|||Garellano plaza 4|48013||3jn|2ov|o
+Tayko Bilbao|h|4||Ribera, 13|48005|||||11
+The Artist Grand Hotel Of Art|h|5||Mazarredo Zumardia, 61|48009||3lu|2tq||11
+Torre Urizar|pe|||Monasterio 5|48012|||||11
+Urquijo|h|||Urkixo zumarkalea 30|48008||3js|2ta|o
+Victorooms|pe|||Victor, 3|48005|||||11
+Vincci Consulado De Bilbao|h|4||Mazarredo, 22|||3lx|2uj||11
+Vista Alegre|pe|||Doctores Carmelo Gil, 12|48012|||||11
+Zabalburu|h|||Pedro Martinez Artola kalea 8|48012||3iu|2t9|o
+Zenit Bilbao|h|4||Autonomía, 58|48012||3j7|2qs||11
+Zorroza|pe|||Hermogenes Rojo, 6|48013|||||11
+Zorroza 1|pe|||Cordelería 11|48013|||||11
+Zubia Urban Rooms|pe|1||Amistad, 5|48001||3k6|2vz||11
+Agroturismo Ordaola|ch||6||||39t|2l2|mo
+Aginakoenea|ap||2||||3ji|2np|mo
+Apartamento Guggenheim|ap|||Mazarredo zumarkalea 49|48009||3lx|2u6|mo
+Apartamento en el Centro de Bilbao|ap|||Bertendona kalea 1-1 Dcha|48008||3jl|2uh|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||3ii|2tb|mo
+City Hall Apartment|ap|||Matiko kalea 14|||3lu|2wi|mo
+Habitaciones Arrisal|ap|||Kanariar Uharteen kalea 26|||3pi|2lb|mo
+Hôtel (nom non renseigné)|h|||Ercilla kalea 37-39|48011||3kr|2tl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Libertate kalea 2|48005||3je|2wy|mo
+Villarías|ap|||Villarias kalea 4|48001||3k8|2w4|mo

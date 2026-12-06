@@ -1,0 +1,12 @@
+@es_lapobladebenifassa|40.5|0.0|es|la Pobla de Benifassà
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Tinença De Benifassa|h|1|10|Calle Mayor, 46|12599|||||4
+Hostatgeria Sant Jaume|h|2|8|Plaza Mayor (coratxa), 6|12599|||||4
+Moli L'abad|h|1|7|Carretera La Sénia A Pobla De Benifassa Km, 5|12599|||||4
+Mesón Molí L'abad Ii|h|1|5|Carretera Pobla De Benifassà, Km. 5|12599|||||4
+Hotel La Tinença|h||||||17e|17f|o
+Hotel Restaurant La Tinença|h|||Carrer Major 46|12599||17e|17f|o
+Auberge de jeunesse (nom non renseigné)|ah|||Camí de la Font Lluny|12599||17t|16v|mo
+Can Joan|ap||||||ww|1qj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1b3|1xx|mo
+Molí Hospital|ch||||||yg|2b2|mo

@@ -1,0 +1,5 @@
+@es_gines|0|0|es|Gines
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Virgen De Belen|h|1|28|Avda De Europa, 33|41960|||||1
+Gines|h|1|22|Cl El Vicario 2|41550|||||1
+Nakshatra|x||3|Calle Juan Maldonado Varela Nº 3|41960||||m|1

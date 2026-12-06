@@ -1,0 +1,8 @@
+@es_lires|42.8|-9.4|es|Lires
+Pensión As Eiras|ah||22||15270||1j2|17l|o
+Casa Lourido|mh||7||15270||1iw|171|o
+Casa Jesús|mh||6|Lires, Lires|15270||1iq|180|o
+Casa Raúl|mh||6||15270||1is|16m|o
+Casa Luz|mh||5||15139||1iy|178|o
+Fragas da Canteira|h||||||1iu|17r|o
+Cabanas da Ría|ch||||15270||1jd|171|mo

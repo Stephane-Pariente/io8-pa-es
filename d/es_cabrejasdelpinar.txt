@@ -1,0 +1,5 @@
+@es_cabrejasdelpinar|41.6|-3.1|es|Cabrejas del Pinar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+C.T.R. Camino de La Fuentona|h|||Calle Real 34|42146||1i4|1x4|o
+Camino De La Fuentona|h|3||Calle REAL 36|42146|||||8
+Hotel - Restaurante con encanto Starlight El Cielo de Muriel Astroturismo y naturaleza|h||||||1eb|1ez|o

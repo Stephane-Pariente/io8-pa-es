@@ -1,0 +1,9 @@
+@es_arroyomolinos|43.4|-6.0|es|Arroyomolinos
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue de la Naturaleza Cabo Peñas|ah||||||1l7|1d2|o
+Hostal el Gaitero|h|||CALLE Carcavillas 3|28939||1mc|192||9
+Vhotel|h|1||CALLE de Fresadores 43|28939|||||9
+Casa rural Casona la Huerta|ch||||||1ip|193|mo
+El Gaitero 2|x|||CALLE de Logroño 6|28939||||m|9
+La Llosa de Fombona|ch||||||1mc|19e|mo
+Los Apartamentos de Herminia|ap||||||1ko|y5|mo

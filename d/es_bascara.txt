@@ -1,0 +1,8 @@
+@es_bascara|42.0|2.7|es|Bàscara
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fluvià|h||14|Carretera Girona 27|17483||182|1mk||3
+Hotel Les Roques|h|1|12|Avinguda de l' Empordà 27|17483|||||3
+L'Odissea de l'Empordà|h|4|5|Carrer Castell 6|17468||yp|1lj||3
+Ca n'Oliver|ah||||||1fw|1ok|o
+Mas Torrent|h||||||1ak|1gv|o
+Can Gat Vell Turisme Rural|ch||||||ye|1tl|mo

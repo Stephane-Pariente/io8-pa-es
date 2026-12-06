@@ -1,0 +1,5 @@
+@es_cabezondeliebana|43.0|-4.8|es|Cabezón de Liébana
+El Covaju|h|||Poblado Aceñaba|39573||102|1nf|o
+Apartamentos La Montaña|ch||||||14v|1m3|mo
+Casa de las Chimineas|ch||||||xk|1gp|mo
+Viviendas El Barrio|ap|||Barrio Cabariezo|||136|1m6|mo

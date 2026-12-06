@@ -1,0 +1,4 @@
+@es_prellezo|43.2|-4.6|es|Prellezo
+Mello Yello|mh|||Barrio el Lugar 53|39548||1g2|15v|o
+Pension Restaurante Quintana|mh||||||1fw|168|o
+Valle de Arco|h|||Barrio Arco 26|39548||1ej|192|o

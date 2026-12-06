@@ -1,0 +1,4 @@
+@es_gradodelpico|41.1|-3.4|es|Grado del Pico
+Hotel Rural Grado del Pico|h|||Calle del Medio 19|40512||1kk|16a|o
+La Senda de los Caracoles|mo||||||1h4|185|o
+Posada del Café|h|||Calle del Medio 19|40512||1kc|166|o

@@ -1,0 +1,91 @@
+@es_sitges|39.4|1.1|es|Sitges
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Melià Sitges|h|4|307|Carrer Joan Salvat Papasseit 38|08870||e67|5l3||3
+Hotel Eurostars Sitges|h|5|263|Camí MIRALPEIX 12|08870||e3s|573||3
+Me Sitges Terramar|h|5|213|Passeig Marítim 80|08870|||||3
+Calípolis|h|4|170|Avinguda Sofia 2|08870||e5h|5fn||3
+Hotel Ibersol Antemare|h|4|117|Carrer d' Enric Morera 16|08870|||||3
+Subur|h|3|95|Passeig Ribera s/n|08870|||||3
+Sabàtic Sitges Hotel|h|4|90|Avinguda de Sofia 56|08870|||||3
+Medium Sitges Park|h|3|85|Carrer Jesús 16|08870|||||3
+Mim Sitges Hotel Boutique Spa|h|4|77|Avinguda Sofia 12|08870|||||3
+El Cid|h|1|76|Carrer Sant Josep 39 Bis|08870|||||3
+Platjador|h|3|59|Passeig de la Ribera 35|08870||e5q|5gl||3
+Estela Barcelona-Hotel del Arte|h|4|57|Avinguda Port d'Aiguadolç 8|08870|||||3
+San Sebastián Playa|h|4|51|Carrer Port Alegre 53|08870||e66|5ii||3
+Galeón|h|3|47|Carrer Sant Francesc 44-48|08870|||||3
+Kalma Sitges Hotel|h|4|46|Passeig DE LA RIBERA 65-68|08870|||||3
+Subur Maritim|h|4|46|Passeig Marítim s/n|08870||e4b|5cv||3
+Casa Mett Sitges|h|5|38|Avinguda Sofia 13|08870|||||3
+Hotel Utopia|h|2|38|Carrer de Socias 22|08870|||||3
+La Santa Maria|h|3|36|Passeig de la Ribera 52|08870|||||3
+Medium Romàntic|h|2|36|Carrer Sant Isidre 33|08870|||||3
+Sitges|h|1|31|Avinguda Nostra Senyora del Vinyet 63|08870||e54|5d6||3
+Montserrat|h|2|28|Carrer Espalter 27|08870|||||3
+Piccadilly|h|3|28|Carrer Espalter 29|08870|||||3
+Galeón Pavillón|h|3|27|Carrer Sant Bartomeu 56|08870|||||3
+Parrots|h|3|27|Carrer Joan Tarrida, 16 16|08870||e5x|5gg||3
+Madison Bahia|h|2|25|Carrer Parellades 31-33|08870|||||3
+Celimar|h|3|24|Passeig Ribera 20|08870||e5r|5gz||3
+Central|h|1|23|Carrer Sant Bartomeu 22|08870|||||3
+Hotel Alenti Sitges|h|4|23|Carrer del Primer de Maig 19|08870|||||3
+Little Beach House Barcelona|h|2|21|Avinguda de Josep Llorach 1|08871||eb6|67j||3
+Ibiza|h|1|20|Carrer Sant Bartomeu 11|08870|||||3
+La Pinta|h|3|17|Passeig Ribera 58-59|08870|||||3
+Alexandra|h|1|16|Carrer Rafael Termes 20|08870||d8o|16b||3
+Espalter|h||16|Carrer Espalter 11|08870|||||3
+Normandie|h|1|16|Carrer Sant Bartomeu 20|08870|||||3
+Casa Vilella|h|4|14|Passeig Marítim 21|08870|||||3
+Liberty|h|2|14|Carrer Illa de Cuba 45|08870||e6p|5gw||3
+Gemini|h||12|Carrer Mare de Déu de Montserrat 4|08870|||||3
+Hostal Termes S.l.|h||12|Carrer de Rafael Termes i Junyent 9|08870|||||3
+Madison|h||12|Carrer de Sant Bartomeu 9|08870||e6b|5h2||3
+El Xalet|h|2|11|Carrer Illa de Cuba 33-35|08870||e6n|5gz||3
+Hotel Noucentista|h|2|11|Carrer de l Illa de Cuba 21|08870||e6i|5h3||3
+Hostal Maricel|h||10|Carrer Tacó 13|08870||150|bjl||3
+Hotel Boutique Casa Vidal|h|2|9|Carrer Bonaire 23|08870|||||3
+Hostal Parellades|h||8|Carrer de les Parellades 11|08870|||||3
+Medium Renaixença|h|1|8|Carrer Illa de Cuba 13|08870|||||3
+Sitges Royal Rooms|h|2|8|Carrer Francesc Gumà 17|08870|||||3
+Hostal Bonanza|h||6|Plaça Doctor Robert 2|08870||e6a|5jc||3
+Led Sitges|h|3|6|Carrer Sant Pere 17|08870|||||3
+Sitges Beach Hotels|h||5|Carrer del Doctor Bartomeu Robert 1|08870|||||3
+B & B Hotel Tarragona|h|||Plaça Corsini 10|||d8f|15l|o
+Capri|h||||||e5q|5fd|o
+Estela Barcelona|h|4|||||e5x|5lt|o
+Hotel Antemare|h||||||e4u|5df|o
+Hotel MiM Sitges|h|4||Avinguda de Sofia 12|08870||e5o|5fl|o
+Hotel Restaurante Alenti|h|||Carrer del Primer de Maig de 1838 19|08870||e5u|5gd|o
+Hotel Sitges 1883|h|||Carrer de Sant Isidre 7|08870||e6i|5h5|o
+Hotel Terramar|h|||Passeig Marítim 80|08870||e31|5ax|o
+Hotel piccadilly sitges|h|||Carrer d'Espalter 29|08870||e69|5g9|o
+Little BeachHouse Barcelona|h|||Avinguda del Port de Garraf|||eaz|671|o
+Mediterráneo Sitges Hotel & Apartments|h|||Avinguda de Sofia 3|08870||e5i|5fg|o
+Port Sitges|h||||||e5q|5kk|o
+Tarragona Hostel|ah|||Carrer Unió 26|||d88|165|o
+Utopia Beach House|ah|2||Carrer de Socias 22|||e4z|5d2|o
+Sunway Playa Golf|ap|4|122|Passeig Marítim 92-94|08870||e2s|59z|m|3
+Can Mila Apartaments|ap|4|80|Carrer LOLA ANGLADA 10|08870||||m|3
+Montroig 5|ap|2|4|Carrer Marquès de Montroig 5|08870||||m|3
+Antonio's Sitges|ap||||||e66|5eq|mo
+Apartament Tecla|ap|||Carrer de Santa Tecla 7|||e5r|5ga|mo
+Apartamentos Apollo|ap||||||e52|5dz|mo
+Electrodo rapid|ch||||||e8p|5gl|mo
+Hôtel (nom non renseigné)|h||||||ecw|56w|mo
+Lucas House by Sitges Group Apartments|ap|||Carrer de Sant Bonaventura 31|08870||e69|5gf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||e6m|5kj|mo
+Orión 01|ch||||||e4t|595|mo
+Orión 02|ch||||||e4s|595|mo
+Orión 03|ch||||||e4r|595|mo
+Orión 04|ch||||||e4q|595|mo
+Orión 05|ch||||||e4p|594|mo
+Orión 06|ch||||||e4o|594|mo
+Orión 07|ch||||||e4o|593|mo
+Orión 08|ch||||||e4n|591|mo
+Orión 09|ch||||||e4m|592|mo
+Orión 10|ch||||||e4m|593|mo
+Orión 11|ch||||||e4l|594|mo
+Orión 12|ch||||||e4l|595|mo
+Orión 13|ch||||||e4k|597|mo
+Orión 14|ch||||||e4k|598|mo
+Orión 15|ch||||||e4l|599|mo

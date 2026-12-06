@@ -1,0 +1,5 @@
+@es_lagunilla|40.2|-6.1|es|Lagunilla
+Casa Rural Alcalá|mh|||Calle José Luis Sánchez Paraíso 1|37724||yn|zq|o
+Casa Rural Anida|mh|||Calle Viñas 41|37724||1az|ux|o
+Casa Rural La Rosancha|mh|||Calle Guardia Civil 18|37724||z2|11x|o
+Casa Rural Mario|mh|||Calle Iglesia 9|37724||yz|zs|o

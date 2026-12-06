@@ -1,0 +1,15 @@
+@es_panticosa|42.6|-0.5|es|Panticosa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Continental|h|4|250|Ctra. Del Balneario Km.10|22650|||||7
+Gran Hotel|h|4|42|Ctra. Del Balneario, S/n|22661|||||7
+Escalar|h|2|32|C/ La Cruz, 9|22661||yf|1ng||7
+Morlans|h|2|25|C/ La Laguna, 15|22661||yb|1nq||7
+Sabocos|h|3|25|C/. Fondon, 1|22661||y2|1op||7
+Arruebo|h|2|18|C/ La Cruz, S/n|22661||yg|1na||7
+Navarro|h|2|17|C/. San Miguel, 12|22661||yc|1nz||7
+Vicente|h|1|16|Carretera Balneario, 12|22650||yp|1ny||7
+Panticosa|pe||7|C/ San Salvador, 3|22661||y8|1mn||7
+ApartHotel Búbal|h|4||Carretera de Biescas a Francia Km. 11|22663||we|1hr|o
+Apartamentos Ferrando|mh|||Calle El Viero|22661||yi|1o5|o
+Pensión Panticosa|mh|||Calle San Salvador 3|22661||yg|1np|o
+Casa Trato|ap||||||yd|1o8|mo

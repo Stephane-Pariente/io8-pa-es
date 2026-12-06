@@ -1,0 +1,4 @@
+@es_dosaguas|37.0|-2.0|es|Dos Aguas
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Del Olivar|h|1|16|Partida Paridera Roya, S/n|46198||12v|153||4
+Lepanto|h|1|9|Avenida Lepanto, 12|46198|||||4

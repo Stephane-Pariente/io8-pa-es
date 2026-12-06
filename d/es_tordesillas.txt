@@ -1,0 +1,23 @@
+@es_tordesillas|40.9|-5.2|es|Tordesillas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal-Mesón San Antolín|h|2|12||||4mp|1jf|o
+Albergue de los Peregrinos de los Caminos a Santiago|ah||||||4mu|1jn|o
+Doña Carmen|h|3||Carretera CTRA. SALAMANCA, KM. 152|47100|||||8
+El Pardo|h|2||Carretera MADRID-CORUÑA, KM.182|47100|||||8
+El Tratado|h|2||Calle VALDEHUERTOS 8|47100|||||8
+Hotel El Montico|h|4||Autovia A-62 KM. 148|47100||4r6|1zl||8
+Hotel Real De Castilla|h|3||Calle VISTA ALEGRE 2-4|47100|||||8
+Hotel Real de Castilla I|h||||||4nl|1ib|o
+Hotel Real de Castilla II|h|2|||||4nm|1i4|o
+Juarez|pe|||Avenida MADRID CORUÑA, Nº 12|47100|||||8
+La Siesta|mo|1||Ctra. Velliza-villamarciel Km. 0,300|47132||1dl|1cww||8
+Los Toreros|h|1||Avenida AVDA. VALLADOLID, 26|47100||4ng|1k3||8
+Meson Duero|pe|||Ctra. Salamanca-tordesillas, Km.153|47100|||||8
+Motel La Siesta|mo||||||4yg|2ca|o
+Parador De Tordesillas|h|4||Carretera CTRA. SALAMANCA, 5|47100|||||8
+Parador de Turismo de Tordesillas|h||||||4ko|1gr|o
+Puerta La Villa|h|1||Avenida AVDA. VALLADOLID, 54|47100||4j7|kks||8
+Rancho Grande|pe|||Colaboradores,1|47100|||||8
+Roma|h|2||Villamarciel, 16|47100|||||8
+San Antolin|h|2||Calle SAN ANTOLIN 8|47100|||||8
+Torre De Sila|h|3||Carretera MADRID-CORUÑA, KM. 182|47100||4nb|1ie||8

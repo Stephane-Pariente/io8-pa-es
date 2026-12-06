@@ -1,0 +1,3 @@
+@es_canena|37.9|-3.6|es|Canena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Balneario San Andres|h|3|75|CARRETERA CORDOBA-VALENCIA Km 137|23420||151|um||1

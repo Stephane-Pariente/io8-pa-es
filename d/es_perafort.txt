@@ -1,0 +1,3 @@
+@es_perafort|0|0|es|Perafort
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Perafort|h||20|Carretera N-240 KM 7,9|43152|||||3

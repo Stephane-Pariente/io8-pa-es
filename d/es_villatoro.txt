@@ -1,0 +1,4 @@
+@es_villatoro|0|0|es|Villatoro
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Torre Del Mayorazgo|h|5||Calle VADILLO 28|05560|||||8
+El Cuartel|ap|1||Calle EXTRARRADIO 2|05560||||m|8

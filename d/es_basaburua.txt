@@ -1,0 +1,9 @@
+@es_basaburua|42.8|-2.0|es|Basaburua
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Dorrea landetxea|mh||||||1ft|1hq|o
+Iriarteko Borda|mh||||||1sc|1kb|o
+Marako Borda|mh||||||1t5|1kb|o
+Martikonea|mh||||||1jm|1j7|o
+Peruskenea|h|2||Peruskenea 1|31866||1m5|1iw||10
+Venta Udabe|h|||Udabe 0|31869|||||10
+Hôtel (nom non renseigné)|h||||||1m5|1iw|mo

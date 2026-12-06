@@ -1,0 +1,5 @@
+@es_fuentespina|41.5|-3.8|es|Fuentespina
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Spa Tudanca Aranda|h|4||Carretera Madrid-Irún, N-1, km. 153|09471||y2|ve||8
+Tudanca Aranda Ii|h|2||Carretera MADRID-IRUN, KM. 153|09471|||||8
+Casa Rural La Parrala|ch||||||10p|v0|mo

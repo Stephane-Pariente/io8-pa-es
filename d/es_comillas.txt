@@ -1,0 +1,17 @@
+@es_comillas|43.2|-4.5|es|Comillas
+ABBA Comillas Golf Hotel|h||||||1ep|1og|o
+El Tejo de Comillas|h||||||1ez|1jp|o
+Finca María Luisa|ah||||||1dm|1im|o
+Hostal Esmeralda|h||||||1fw|1mn|o
+Hotel Josein|h|||Calle de Manuel Noriega 35|39520||1gd|1nt|o
+Hotel La Casería de la Mar|h||||||1c9|1i4|o
+Hotel Los Abetos|h||||||1g6|1l4|o
+Hotel Mar Comillas|h||||||1fm|1nb|o
+Hotel Paraiso|h||||||1fn|1m8|o
+La Magia del Camino|ah|||Calle de San Jerónimo 30|||1f4|1n0|o
+La Montañesuca Posada|h|||Calle General Piélago 9|||1fd|1mh|o
+Pensión Vega de Pas|mh|||Paseo del Muelle 9|||1h0|1m6|o
+Pensión Villa|mh||||||1fu|1mm|o
+Vivienda Rural Casa Luisa|h||||||1ew|1n0|o
+Pasaje San Jorge|ch|2|||||1fc|1mj|mo
+Posada Torre del Milano|ch||||||18k|1ln|mo

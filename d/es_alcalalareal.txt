@@ -1,0 +1,9 @@
+@es_alcalalareal|37.3|-4.1|es|Alcala La Real
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Torrepalma|h|3|23|Calle Conde De Torrepalma Nº 2|23680||17n|1dl||1
+Hotel Hospederia Zacatin|h|1|14|Calle Pradillo Nº 4|23680|||||1
+Hotel Boutique Palacio De La Veracruz|h|2|8|CALLE VERACRUZ Nº 6 Compl.Dom. ALCALA LA EAL|23680|||||1
+Rio De Oro|h|1|8|Cl Alamos, 4|23680|||||1
+Mirador Tierra de Frontera|ah||5|Calle Santo Domingo de Silos 30|23680||1a2|1dd|o
+Casa Marisa|h||||||19b|1co|o
+Hospedería Locubin|h|||Calle San José 6|23670||1rb|170|o

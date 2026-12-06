@@ -1,0 +1,4 @@
+@es_ruente|43.1|-4.4|es|Ruente
+Posada La Fuentona|mh|||Barrio La Nogalea|39513||188|116|o
+Posada Mantecón|mh|||Barrio Monasterio|39513||18b|11p|o
+Maison d'hôtes (nom non renseigné)|mh|||Bº Monasterio|39513||18b|11f|mo

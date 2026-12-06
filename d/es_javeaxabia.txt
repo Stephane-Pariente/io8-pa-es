@@ -1,0 +1,8 @@
+@es_javeaxabia|38.6|0.0|es|Jávea/Xàbia
+La Casita de Jávea|mh||2|Calle de Pierre Boulez|03738||123|1rs|o
+Aparthotel Bahia Pinosol|h|||Calle Paul Gauguin 4|||17d|1en|o
+Casa Aguilas alquiler|mh|||Camí del Rebaldí 49|03730||19l|18f|o
+Casa David|mh|||Carrer del Nesprer 12|03730||18m|1h7|o
+Ritual de Terra|h||||||188|1j0|o
+El Arenal, Monada|ap||3|1,2,3,4,5|03730||1cb|1g3|mo
+Las Dunas Javea Apartmento Vacacional|ap|||Calle San Rafael|03730||1c7|1g1|mo

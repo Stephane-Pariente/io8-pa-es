@@ -1,0 +1,36 @@
+@es_arzua|42.7|-8.4|es|Arzua
+Albergue Cruce de Caminos|ah||36|Rúa da Cima do Lugar 28|15810||1r2|1uh|o
+Albergue San Francisco|ah||28|Rúa do Carme 7|||1qt|1to|o
+Casa Teodora|h|2|28|Rúa de Lugo 38|15810||1r3|1ug|o
+Pazo Santa María|h||16|O Pazo|15810||1uf|1vc|o
+Albergue Casa do Peregrino|ah||14|Rúa Cima do Lugar 7|15810||1qx|1u1|o
+Albergue Pensión Cima do Lugar|ah||14|Rúa Cima do Lugar 22|15810||1r2|1ui|o
+Albergue Turístico Arzúa|ah||6|Calle Rosalía de Castro, 2 (antigua Rego da Raña) 2|15810||1r2|1uk|o
+Pensión Vilariño Moscoso|mh||6|Calle Calexa 92, 1º|15810||1sn|1uq|o
+Albergue Vía Láctea|ah||5|Rúa de Xosé Neira Vilas 26|15810||1qm|1tk|o
+Albergue da Fonte|ah||5|Rúa do Carme 18|15810||1qv|1tk|o
+Albergue Santiago Apostol|ah||4|Rua do Lugo 107|15810||1ro|1vu|o
+Albergue A Conda|ah||1|Calle Calexa 92|15810||1so|1uq|o
+Albergue Los Caminantes II|ah||1|Rua do Santiago 14|15810||1r3|1t9|o
+Taberna Vella, Albergue - Heidi´s place|ah||1||||1rh|1fj|o
+1930 Boutique Hotel|h|||Rúa das Dores 19|15810||1qp|1to|o
+Albergue Camiño das Ocas|ah|||O Bebedeiro, Burres|15819||1pl|1hn|o
+Albergue De Camino|ah|||avenida Lugo 118|||1rj|1vr|o
+Albergue Municipal de Arzúa|ah|||6|15810||1qv|1tz|o
+Albergue O Santo|ah||||||1qz|1tj|o
+Albergue Ultreia|ah|||Rua do Lugo 126|15810||1rk|1vu|o
+Albergue don Quijote|ah|||Calle de Lugo 130|15810||1rl|1vx|o
+Casa Farruco|mh||||||152|21a|o
+Casa Paula|ah||||||1qv|1u2|o
+Casa da Curiscada|mh||||||1q5|1kq|o
+Hotel Arzúa|h||||||1rn|1w1|o
+Hotel O Parque|ap||||||1rk|1tw|o
+La Casa de Vicenta|ah||||||1pz|1t4|o
+La Casona de Nené|ah||||||1r9|1ud|o
+O Albergue de Selmo|ah|||Avenida de Lugo 133|15810||1ru|1wc|o
+Pensión Casa Cruceiro|mh|||Rúa de Ramón Franco 6|15810||1r2|1tm|o
+Pensión Casa Elena|h||||||1qq|1tu|o
+Pensión Villa de Arzúa|mh|||Camiño do Norte 53|15810||1t0|1u0|o
+Pensión del Peregrino|ah|||Rua Ramon Franco 7|||1r5|1tk|o
+Suíza|h|2||Calle Río Vello|15810||1rw|1rd|o
+Piso da Empegada|ap|||Camiño da Empegada 1|15810||1pp|1t3|mo

@@ -1,0 +1,5 @@
+@es_caboallesdeabajo|42.8|-6.6|es|Caboalles de Abajo
+Albergue de Leitariegos|ah||||||1hs|1g5|o
+El Cordal de Laciana|ah||||||15o|1oy|o
+Yera|ah||||||166|1rh|o
+Hôtel (nom non renseigné)|h||||||16a|1rd|mo

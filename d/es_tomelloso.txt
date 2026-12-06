@@ -1,0 +1,19 @@
+@es_tomelloso|38.9|-3.2|es|Tomelloso
+Hotel Paloma|h|3|44|Calle Campo 12|13700||1zy|1di|o
+Hostal Imperio|h||14|Calle Orense 9|13700||1x6|1em|o
+Hotel Nuñez|h|2|11|Calle Santa Amalia 4|13700||218|1f5|o
+La Posada de Sancho|h||9|Calle Terreras 14|13700||1yu|1gv|o
+Pensión Carlos III|mh||4|Calle Carlos III 82|13700||1z4|1gw|o
+El hostal de Violeta|h|||Calle Méjico 76|13700||217|1hk|o
+Hostal Donaire|h|||Calle Buenos Aires 48|13700||1xq|1ci|o
+Hostal Donaire II;Restaurante Casa Ruiz|h|||Avenida Juan Carlos I 185|13700||22a|1h8|o
+Hotel Altora|h||||||205|1e2|o
+Hotel Boutique Doña Manuela|h|||Calle Coruña 4|13700||1xh|1er|o
+Hotel Doña Manuela|h|||Calle Coruña 4|13700||1xh|1eq|o
+Hotel Dña. Pilar|h|||Carretera de Argamasilla de Alba|13700||20k|196|o
+Hotel Europa|h|1||Calle Doña Crisanta 138|13700||1yh|1fu|o
+Hotel OGAR|h|4||Calle Veracruz 41|13700||1zr|1dz|o
+Hotel Ramomar|h||||||1xl|1cy|o
+Apartamentos Turísticos Don Diego|ap|||Calle Antonio López García 40|13700||1yo|1hi|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Antonio López García 40|13700||1yo|1hi|mo
+Casa Rural Los Cerrillos|ch||||||17q|1d9|mo

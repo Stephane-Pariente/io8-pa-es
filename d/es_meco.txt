@@ -1,0 +1,4 @@
+@es_meco|0|0|es|Meco
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Molino|pe|||CALLE Afrodita 1|28880|||||9
+V Hotel|h|1||CALLE La Venta 27|28880|||||9

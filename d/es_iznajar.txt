@@ -1,0 +1,8 @@
+@es_iznajar|37.1|-4.5|es|Iznajar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Caserio De Iznajar|h|2|18|Paraje Valdearenas, S/n|14970||18f|1ee||1
+El Rincón de Carmen|h||4||||1qs|199|o
+B&B Casa Rural El Olivar|mh||||||180|1n3|o
+Cortijo La Haza|h||||||x9|13r|o
+Hotel María Luisa|h||||||1oi|10m|o
+Albergue Escuela Náutica De Iznájar|x||6|Poligono Parcela 222, Paraje Valdearenas Nº 20|14970||||m|1

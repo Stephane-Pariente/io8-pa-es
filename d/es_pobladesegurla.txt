@@ -1,0 +1,5 @@
+@es_pobladesegurla|0|0|es|Pobla de Segur, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Solé|h|3|33|Avinguda Estació 44|25500|||||3
+Fasersia|h||19|Carrer Major 4|25500|||||3
+Solé|ap|3|16|Avinguda Estació, 48|25500||||m|3

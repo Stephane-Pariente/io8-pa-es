@@ -1,0 +1,6 @@
+@es_torello|41.9|2.1|es|Torelló
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Trèvol|h||6|Carrer Sant Bartomeu 34|08570||14n|1a1||3
+El Molí de la Riera|ah||||||1cm|1k9|o
+Can Tomàs de Pagès|ch||||||1al|136|mo
+Espadamala de Dalt|ch|||Disseminat Mas Espadamala de Dalt|08570||||mo

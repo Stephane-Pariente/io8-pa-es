@@ -1,0 +1,3 @@
+@es_sanlucardeguadiana|0|0|es|Sanlucar De Guadiana
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo De Los Millares|h|2|22|Finca Los Millares , S/n|21595|||||1

@@ -1,0 +1,23 @@
+@es_aranjuez|39.8|-3.8|es|Aranjuez
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Apartahotel Los Olivos|h|3|||||2eb|16v|o
+Casa Rural Mirador de Aranjuez|mh|||Avenida del Valle 190|45224||2ee|1b2|o
+Castilla|h|||CTRA de Andalucía 98|28300|||||9
+El Cocheron 1919|h|2||CALLE de Montesinos 22|28300|||||9
+Equo Aranjuez|h|2||CALLE del Capitán Angosto Gómez Castrillón 147|28300|||||9
+Hostal Más Real|ah|||Calle de las Infantas 4|||1ta|1io|o
+Hotel NH Collection|h|4||Calle de San Antonio 22|28300||1ss|1ha|o
+Jardin De Aranjuez|h|1||CALLE del Príncipe 26|28300||1tg|1jb||9
+La Parada|h||||||1dn|1sm|o
+Mercedes|h|3||CTRA de Andalucía 15|28300|||||9
+Nh Collection Palacio De Aranjuez|h|4||CALLE de San Antonio 22|28300|||||9
+Occidental Aranjuez|h|4||PLAZA de la Unesco 2|28300||1ze|1ic||9
+Real Aranjuez|h|||CALLE de las Infantas 6|28300|||||9
+Real Sitio De Aranjuez|h|||CALLE de las Infantas 15|28300|||||9
+Rusiñol|h|||CALLE de San Antonio 76|28300|||||9
+Casa Aranjuez|ch||||||1s4|1mw|mo
+Casa Balcon del Jarama|ch|||Calle Isla Faisanes 4|45224||2f8|1az|mo
+Casa del valle|ch|||Avenida del Valle 206|45224||2e3|1az|mo
+Hôtel (nom non renseigné)|h||||||1tm|1jx|mo
+Hôtel (nom non renseigné)|h||||||1tf|1ja|mo
+Posada De La Costurera De Aranjuez|x|||CALLE de Abastos 27|28300||||m|9

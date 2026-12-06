@@ -1,0 +1,13 @@
+@es_ribadavia|42.0|-8.5|es|Ribadavia
+Albergue Municipal de Castrelo de Miño|ah||||||29k|334|o
+Casa Rural A Revolta|mh||||||1z1|2tb|o
+Casal de Armán|mh||||||2hb|30t|o
+Casar Rural A Chairiña|mh||||||1z3|2t9|o
+Garden Lodge Evencio|h||||||2a9|2s4|o
+Hotel Balneario Arnoia Caldaria|h|||Villa Termal 1|32417||1zy|2o6|o
+Hotel Balneario Laias Caldaria|h||||||2ik|3mq|o
+Parigueira da Forxa|mh||||||226|16z|o
+Pazo do Carballo|h||||||2cf|2xj|o
+Rectoral de Fofe|h|||Aldea de Arriba|||25u|173|o
+Reitoral de Desteriz|h||||||16k|2f3|o
+Cepas da Cuenga|ap|||Ctra. Antigua N-120 52|32418||2c6|2x9|mo

@@ -1,0 +1,6 @@
+@es_elboixar|40.5|-0.1|es|El Boixar
+Casa Refugi El Boixar|ah|||Carrer Major 28|12599||1e0|1p3|o
+Casa Rural Coratxa|mh||||||1gu|1ff|o
+Hostageria Sant Jaume|h|2|||||1gv|1fb|o
+Casa Rural Nuri|ch||||||1kz|23c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e1|1p4|mo

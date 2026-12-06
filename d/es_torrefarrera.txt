@@ -1,0 +1,4 @@
+@es_torrefarrera|41.5|0.5|es|Torrefarrera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ibis Styles Lleida-Torrefarrera|h|2|46|Carrer Variant s/n|25123||19i|t9||3
+Jardins del Segrià|ah||||||17g|sc|o

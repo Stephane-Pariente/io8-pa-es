@@ -1,0 +1,9 @@
+@es_casalarreina|42.4|-3.1|es|Casalarreina
+Casa rural La Ilera|h|||Hornos 3|26230||15a|1gm|o
+Hospedería Señorío de Casalarreina|h||||||14y|1fp|o
+Hotel Valle del Oja|h||||||12v|1f4|o
+Hotel/Restaurante Entrerraíles|h||||||14w|1hf|o
+Teatrisso|h||||||13d|11s|o
+Appartement touristique (nom non renseigné)|ap||||||14w|1g2|mo
+Chalet (nom non renseigné)|ch||||||11u|1fi|mo
+Palacio de Pobes|ap||||||14z|1g1|mo

@@ -1,0 +1,11 @@
+@es_navata|41.8|2.6|es|Navata
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Torremirona|h|4|49|Carretera N260 Km 46, Urbanització Torremirona s/n|17744||1bb|1c5||3
+Torremirona Golf Resort Hotel|h||48||||3cj|21y|o
+B&B Hotel Girona 2|h|||Carrer Miquel Martí i Pol 11|||1ak|1f0|o
+Can Patiràs (Turisme Rural)|mh||||||3j3|1us|o
+Holyday inn Express|h||||17190||1a4|1ey|o
+Vila Birdie|ap|4|72|Avinguda Josep M. de Ventós s/n|17744||||m|3
+Can Girmas|ch||||||39m|20b|mo
+Can Merlot|ch|||Carrer Gran 12|17744||39p|207|mo
+L'Heura|ch||||||39t|20a|mo

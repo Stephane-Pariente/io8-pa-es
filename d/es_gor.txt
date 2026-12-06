@@ -1,0 +1,4 @@
+@es_gor|41.6|-2.9|es|Gor
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Villa De Gor|h|3|40|Autovia A-92, Km. 307|18870|||||1
+Venta Nueva|h|2|8|Area de Servicio-Autovía A-92, Km. 309|18870||u2|yl||1

@@ -1,0 +1,8 @@
+@es_moncofa|41.8|-5.8|es|Moncofa
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Pension Benavente|pe||6|Calle Jacinto Benavente, 2|12593||1k4|12m||4
+Albergue Las Heras|ah||||||115|11n|o
+Hostal Alameda|h||||||1jx|139|o
+Hostal El Molar|mo||||||12n|1yd|o
+Hostal Jara|h||||||1hi|161|o
+Maison d'hôtes (nom non renseigné)|mh||||||1hn|15m|mo

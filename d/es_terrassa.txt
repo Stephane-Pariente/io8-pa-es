@@ -1,0 +1,22 @@
+@es_terrassa|28.3|-16.7|es|Terrassa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Campus La Mola|h|4|186|Camí DELS PLANS DE CAN BONVILAR s/n|08227|||||3
+Don Cándido|h|4|126|Rambla Pare Alegre 98|08224||un|16s||3
+Terrassa Confort|h|3|74|Avinguda de Santa Eulàlia 236|08223|||||3
+Roc Vallès|h||22|Carrer Bailén 66|08224|||||3
+Tàrrega|h|2|12|Carrer Tàrrega 17|08227|||||3
+Hostal Avenida de Madrid|h||11|Avinguda de Madrid 104|08227|||||3
+Hostal del Carmen|h||11|Carretera Rubí-Terrassa 441|08228|||||3
+Hostal Roc Blanc|h||10|Carrer de la Carretera d'Olesa 0|08224||30aw|3zyf||3
+Hotel Petit Luxe|h|2|9|Carrer del Teatre 3|08221||2ucn|40e1||3
+1900bb|h|1|7|Carrer Pantà 33|08221|||||3
+Lorenzo|h||7|Carrer Girona 199|08226|||||3
+Alberg Vallparadís Terrassa|ah|||Carrer de l'Alcalde Parellada 2|08222||2udg|40fn|o
+BLUESEA Costa Jardin Spa|h|4|||||tc|18j|o
+LTI La Chiripa|h||||||u5|16w|o
+La Chiripa Garden (closed 2010, Ruine)|h||||||u4|16o|o
+La Mola Hotel & Conference Centre|h|4||Camí dels Plans de Can Bonvilar s/n|08227||2ufn|40rf|o
+Parque Vacacional Eden (Esplanade)|h||||||uc|17h|o
+Parque Vacacional Eden (Luz)|h||||||u8|17r|o
+Boada Riera Apartments|ap|1|7|Carrer de Sant Pere 22|08221||||m|3
+1900 B&b|ap|||Carrer del Pantà 33|08221||2ucu|40dc|mo

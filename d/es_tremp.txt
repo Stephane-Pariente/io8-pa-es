@@ -1,0 +1,10 @@
+@es_tremp|42.0|0.7|es|Tremp
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Segle Xx Sl|h|2|45|Plaça de la Creu 9|25620|||||3
+Hotel Alegret|h|1|25|Plaça de la Creu 31|25620||1a9|1ii||3
+La Canonja|h|1|25|Passeig Vall 5|25620||1a7|1if||3
+Hostal Pirineu|h||16|Carrer Creu 10|25620|||||3
+Buenos Aires|h|2|14|Avinguda Pirineus 11|25620||1bv|1ib||3
+Casa Guilla|h||9||||1pg|1ck|o
+Hotel Segle XX|h|2||Plaça de la Creu 8|25620||1al|1if|o
+Can Manuel|ap||||||y9|1pd|mo

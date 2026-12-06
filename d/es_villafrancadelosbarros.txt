@@ -1,0 +1,9 @@
+@es_villafrancadelosbarros|38.4|-6.5|es|Villafranca de los Barros
+Albergue " Las Caballeras"|ah|||Camino Las Caballeras|06220||17f|17w|o
+Albergue "Tierra de Barros|ah|||Calle Nueva 35 B|06220||18p|19d|o
+Albergue Municipal|ah||||||166|1yr|o
+Albergue Turístico La Almazara|ah||||||vr|13s|o
+Alojamientos Extrenatura|ah|||Calle Carvajales 2|06220||18r|18u|o
+El Carmen|ah|||Calle Carmen 26A|||183|18x|o
+Hotel Diana|h|||Avenida del Ejército|06220||18t|17r|o
+Tita Mari|mh||||||18d|17k|o

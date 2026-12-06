@@ -1,0 +1,9 @@
+@es_cortesdelafrontera|36.5|-5.5|es|Cortes De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sol Y Sierra|h|3|26|Cl Camaretas 0|29380||vk|187||1
+Hospedería Las Buitreras|h|1|12|Pista Forestal|29380|||||1
+Hotel Rural Y Restaurante Las Camaretas|h|2|11|LUGAR CIUDAD DEPORTIVA NICOLAS ALONSO Nº s/n|29380||vv|17t||1
+La Sierra|pe||8|Cl Real 53|29380|||||1
+El Gecko|h|2|5|Cañada Del Tesoro, 39|29380|||||1
+Casa El Patio|mh|||Calle Alcantarilla 61|29380||w2|17b|o
+Molino Rodete|ch||||||178|1n2|mo

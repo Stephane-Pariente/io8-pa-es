@@ -1,0 +1,10 @@
+@es_benicarlo|40.3|0.3|es|Benicarló
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Parador De Benicarló|h|4|104|Avenida Papa Luna, 5|12580||v1|zm||4
+Marynton|h|2|32|Paseo Maritimo, 5|12580|||||4
+Hotel Restaurante Rosi|h|2|24|Calle Doctor Fleming, 50|12580|||||4
+Sol|h|1|21|Carretera Nacional 340, S/n|12580|||||4
+Belmonte Ii|pe||20|Calle Pio Xii, 3|12580|||||4
+El Pinche De Oro|h|2|20|Paseo Marítimo, 46|12580|||||4
+Hotel Aigua Oliva|h|2|7|Partida Surrach, Pol. 7, Parcela 202, 186|12580|||||4
+Pension Casa Mika|pe||6|Calle Mayor, 4|12580|||||4

@@ -1,0 +1,5 @@
+@es_hellin|38.2|-1.9|es|Hellín
+Hotel Emilio|h|3|49|Carretera de Jaén 23|02400||2cy|1hi|o
+Bella Hellín|h||||||24t|1l9|o
+EcoCenajo|h||||||19c|z3|o
+Hotel Reina Victoria|h||||||2dx|1jp|o

@@ -1,0 +1,5 @@
+@es_eltoboso|39.2|-3.2|es|El Toboso
+La Casa de la Torre|mh||12|Calle Antonio Machado 16|45820||2f5|1l5|o
+Casa Rural Entre Almendros|mh||6|Carretera Miguel Esteban|45820||2i9|1g8|o
+Casa Rural Santa Anna|mh|||Calle Yelmo de Mambrino 5|||2im|104|o
+Encinar de Haldudo|h||||||1j4|1rm|o

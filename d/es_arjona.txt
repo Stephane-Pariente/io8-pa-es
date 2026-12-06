@@ -1,0 +1,4 @@
+@es_arjona|0|0|es|Arjona
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Desde La Juderia|h|1|8|Calle San Juan Nº 13|23760|||||1
+Hostal Rural Ben-nassar|h|1|5|C/ Arjonilla, S/n|23760|||||1

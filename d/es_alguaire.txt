@@ -1,0 +1,3 @@
+@es_alguaire|0|0|es|Alguaire
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Restaurant la Rosa|h|1|14|Carretera Viella KM 14,5|25125|||||3

@@ -1,0 +1,39 @@
+@es_costaadeje|27.9|-16.9|es|Costa Adeje
+Iberostar Waves Bouganville Playa|h|4|481|Avenida Eugenio Domínguez Alfonso 23|38660||1cf|1ak|o
+Hyatt Ziva Jardín Tropical Tenerife|h|4|390|Calle Gran Bretaña|38660||1cq|1a6|o
+Alexandre Troya|h|4|354|Av. Rafael Puig Lluvina 2|38660||1al|1ar|o
+Laguna Park II|h|2|318||||1ez|1c4|o
+Hilton Vacation Club Royal Sunset Beach Club Tenerife|h|3|126|Calle Londres 6|38660||1g1|1a0|o
+Acapulco|h||||||1bx|1b1|o
+Adeje Nest Hostel|ah|||Calle Francia 21|38660||1bq|1e5|o
+Ahora Tenerife|h||||||1ft|1cj|o
+Apartamentos Borinquen|h|||Calle Venezuela 14|||1bt|1bj|o
+Aparthotel Yucca Park|h|||Calle Londres 8|38670||1g7|19t|o
+BLUESEA Bahía Fañabé & Villas|h|3||Avenida de Bruselas 5-7|||1gc|1a3|o
+CLC Paradise|h|||Calle Galicia 6|38660||1g4|1d5|o
+Endless Summer Vibes|ah|||Avenida San Borondón 8, house 7|||1lb|1bd|o
+H10 Gran Tinerfe|h|||Avenida de Rafael Puig Llivina|38660||1bu|1aq|o
+Hotel Adonis Villas Fañabé|h|3||Avenida Bruselas 5-7|38670||1g7|1ac|o
+Hotel Regency|h|4|||||1fk|1ce|o
+Hotel Tagoro Family & Fun|h|4||Calle Galicia 3|38660||1g6|1c4|o
+Hotel Villa Maria|h||||||1ll|15s|o
+Iberostar Selection Anthelia|h|5||Calle Londres 15|38660||1gn|18s|o
+JOIA Salomé by Iberostar|h|5||Calle Londres 15-A|38660||1ge|18z|o
+La Tortuga|ah|||Calle Reykjavik|38679||1i0|1ao|o
+Lagos de Fañabe|h||||||1fx|19k|o
+Los Olivos|h|||Calle Paris 1|38660||1g5|19g|o
+Olympia Apartments|h|||Calle Venezuela 12|||1bn|1bh|o
+Palm Beach Teneriffe|h||||||1at|1at|o
+Park Hotel Hesperia|h||||||1an|1ao|o
+Parque Royal|h||||||1f6|1al|o
+Playa Olid|h|3|||||1fm|1b7|o
+Royal River Luxury Hotel|h|5||Calle Alcojora|38679||1me|15q|o
+Sol Sun Beach|h||||||1fp|19v|o
+Sunprime Ocean View|h||||||1bj|1bj|o
+Sunset Bay Club|h|3||Calle De Antonio Navarro 1|38660||1ey|1aw|o
+Villa A&R Tenerife|h|||Calle Ceuta 7|38660||1ic|1gy|o
+Villa Maria Suite|h||||||1lj|15m|o
+Villas canarias|h||||||1fq|1cc|o
+Hôtel (nom non renseigné)|h||||||1i2|1bz|mo
+Hôtel (nom non renseigné)|h||||||1kj|13q|mo
+Victoria|ap||||||1be|1ax|mo

@@ -1,0 +1,7 @@
+@es_platjadepalma|39.4|2.6|es|Platja de Palma
+Hotel Copaiba|h|3|80|Carrer de Vilagarcía de Arousa 24|07610||ya|13k|o
+Cabot Tres Torres Apartaments|h|2|40|Carrer dels Trobadors 5|07600||vn|15t|o
+Boreal|h||||||y3|142|o
+Luxor Playa|h||||||yc|13n|o
+Príncipe|h||||||xs|13i|o
+Venus Playa|h||||||yb|13j|o

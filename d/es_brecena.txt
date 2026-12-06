@@ -1,0 +1,5 @@
+@es_brecena|43.3|-5.6|es|Breceña
+Albergue "El Colmado"|ah||||||151|1mx|o
+El Corte de Lugas|h||||||15q|1c2|o
+La Casona de Rales|h|2|||||165|1vg|o
+Hôtel (nom non renseigné)|h||||||15o|1c1|mo

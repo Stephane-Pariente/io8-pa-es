@@ -1,0 +1,4 @@
+@es_corconte|42.9|-4.1|es|Corconte
+Albergue de Corconte|ah|||29|39294||137|1ko|o
+Casa Zarín|h|||Camino de Selviejo|||1i3|1cf|o
+Bungalows Conchita|ch||||||12n|1l6|mo

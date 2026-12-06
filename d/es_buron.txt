@@ -1,0 +1,4 @@
+@es_buron|0|0|es|Burón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Mirva|h|1||Calle MERINDAD 32|24994|||||8
+Rooms La Era|pe|||Calle CARRETERA 39|24995|||||8

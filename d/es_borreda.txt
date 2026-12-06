@@ -1,0 +1,10 @@
+@es_borreda|42.0|1.8|es|Borredà
+Cabanya Boscana|ah|||carrer de Manresa 17|08619||11i|1i1|o
+Cal Marxandó|mh|||Carrer de Baix 7|||1fz|1q4|o
+Casablanca|mh||||||1fu|1ql|o
+Cobert de Puigcerós|mo|1|||||10u|1wa|o
+El Querol Vell|mh||||08619||111|1hu|o
+Cal Barraqué de Baix|ap||1||08619||11u|1ib|mo
+Pirineu Turístic — Borredà|ap||1|Carrer de Manresa 37|08619||11d|1hz|mo
+Cal Barraqué de Dalt|ap||||08619||11u|1ib|mo
+Xoriguera de Salselles|ch||||||t4|1qt|mo

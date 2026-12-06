@@ -1,0 +1,3 @@
+@es_moclinejo|0|0|es|Moclinejo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Moclinejo|h|2|12|Cr Moclinejo Venta El Pilar 0|29738|||||1

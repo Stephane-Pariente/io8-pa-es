@@ -1,0 +1,4 @@
+@es_palazuelosdeeresma|0|0|es|Palazuelos de Eresma
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Faisanera Golf|h|3||Calle CRUZ DE LA GALLEGA 2|40193|||||8
+La Granja|h|2||Calle LA GRANJA 8|40193|||||8

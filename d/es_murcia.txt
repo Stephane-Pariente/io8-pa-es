@@ -1,0 +1,76 @@
+@es_murcia|37.7|-4.9|es|Murcia
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Occidental Murcia Siete Coronas|h|4|156|Paseo de Garay 3|30003||26d|t4u|o
+Agalia Hotel|h|4|126|Avenida Arquitecto Miguel Ángel Beloqui|30006||290|t6p|o
+RH Murcia Centro|h|3|61|Plaza de San Pedro|30004||26y|t29|o
+Sablon's|h|2|38||||185i|151|o
+Ac Hotel Murcia|h|4||Avenida Juan Carlos I|30009||2c8|szq||12
+Albergue Juvenil El Valle|ah||||||1qp|t0g|o
+Albergue de Albudeite|ah||||||2kk|r29|o
+Albergue de Alguazas|ah||||||2pu|s76|o
+Albergue de Campos del Río|ah||||||2mj|rcu|o
+Apartamentos Arrixaca|ah|3|||||1tf|sus|o
+Arco De San Juan|h|||Plaza Ceballos|30003||wvl|bfl||12
+Bcool Murcia|h|||Calle Infantes|30001|||||12
+Campanile Murcia|h|||Avenida Juan Carlos I|30100||2ej|sxl||12
+Campoy|pe|||Diego Hernández|30002||24o|t2q||14
+Campoy Ii|pe|||Mayor|30120||1te|su2||14
+Casa Augusto|pe|||Empalme de Fortuna, 188|30163|||||14
+Casa Emilio|h|||Alameda de Colón|30002|||||12
+Catalonia Conde De Floridablanca|h|4||Calle Princesa|30002||25s|t3l||12
+Cetina|h|||Radio Murcia|30001|||||12
+Churra Vistalegre|h|||Calle Arquitecto Juan José Belmonte, 4|30007|||||12
+Don Paco|h|3|||||185b|13p|o
+El Churra|h|||Marqués de los Vélez|30007||29d|t3n||12
+El Desvio-rincón De Paco|pe|||Calle Cortés, 27|30004|||||14
+Hesperia Murcia|h|||Calle Madre de Dios, 4|30004|||||12
+Hesperia Murcia Centro|h|3||Calle Madre de Dios 4|30004||26z|t2w|o
+Hotel Alcázar|h||||||2jw|q92|o
+Hotel Azarbe|h|||Avenida del Rocío|30007||295|t6y||12
+Hotel Azarbe|h|||Paseo del Rocío, 2|30007||295|t6y||12
+Hotel JC1|h||||||2e0|sy5|o
+Hotel Murcia Rincón de Pepe Affiliated by Meliá|h|4||Calle de los Apóstoles 34|30001||26v|t45|o
+Hotel Palacio de San Juan|h|5||Plaza Ceballos 10|||26n|t45|o
+Hotel-Restaurante Venta el Puerto 1|h||||30155||1b3|t3g|o
+Hotel-Restaurante Villa Ceutí|h||||||2yv|s0r|o
+Ibis Budget Huerta De Murcia|h||||||2bq|sxy|o
+Ibis Murcia|h|||Juan Carlos I|30008||2c1|szn||12
+La Casona del Peregrino|ah|1|||||185d|13s|o
+La Meseguera|h|||Mayor|30150|||||12
+La Paz|h|||Avenida de Lorca, km 647|30835|||||12
+La Pinada|h|||Autovía Almeria-Granada, km 645|30835|||||12
+La Posada del rey|h||||||1852|14j|o
+Legazpi|h|1||Avenida Miguel de Cervantes|30009||29p|szy||12
+Los 36|h||||||277|t46|o
+Los Molinos|h||||||184s|143|o
+Monteagudo|h|2||Avenida de Alicante|30160||2eh|taq||12
+Montemar|h|3|||||185i|13z|o
+Morente|pe|||San Pancracio|30835|||||14
+Murcia|pe|||C/ Vinadel|30004||2k5|sxb||14
+Nelva|h|4||Avenida Primero de Mayo|30006|||||12
+Nh Amistad Murcia|h|||Calle Condestable|30009|||||12
+Niágara|h|||Murcia-Alicante km 3|30160||e0t|1mzz||12
+Novotel Murcia|h|||de Alicante - Las Atalayas|30006|||||12
+Pacoche Murcia|h|||Calle Cartagena|30002||25u|t2q||12
+Pancho|pe|||Benizabel|30835|||||14
+Pension Iberia|mh||||||1852|149|o
+Pensión La Guía|mh|2|||||184t|14b|o
+Plaza|h|||Carretera San Javier, km 1,4 - Urb. Mosa Trajectum|30155|||||12
+Puerto Rico|pe|||Alicante|30160||184x|14k||14
+Pérez Y Navarro|pe|||de Lorca|30835|||||14
+Rincón De Pepe|h|||Calle Apóstoles|30001|||||12
+Segura|pe|||Plaza de Camachos|30002||2t0|se2||14
+Sercotel Amistad|h||||||28a|t1s|o
+Sercotel Jc1 Murcia|h|||Avenida Juan Carlos I|30100|||||12
+Silken 7 Coronas|h|||Paseo de Garay|30003|||||12
+Torrecobijo|pe|||Parcela 3.3.1ª Fase Centro Integrado Transporte|30833||1w6|skq||14
+Universal Pacoche|h|1||Calle Cartagena|30002||25u|t2v||12
+Venta Baños|h|||Autovía del Noroeste, Salida 8 (margen izquierda)|30837||2d6|rhf||12
+Venta El Puerto|h|||Carretera N-301, km 406|30155|||||12
+Zénit Murcia|h|||Plaza de San Pedro|30004|||||12
+Apartamento Puerto de Llanes|ap||||||185a|15b|mo
+Apartamentos Las Nieves Playa|ch||||||185e|15a|mo
+Appartement touristique (nom non renseigné)|ap||||||26d|syl|mo
+La Moria|ch|||Calle la Moria 9|||185f|157|mo
+Piso de Lisette|ap||||||26q|tp3|mo

@@ -1,0 +1,7 @@
+@es_hornachuelos|0|0|es|Hornachuelos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Alamo|h|2|20|Ctra. Comarcal 141, Km. 7'5|14740|||||1
+Las Escalonias|pe||16|Las Escalonias|14740|||||1
+Emi|pe||5|Avda. Guadalquivir, 4|14740|||||1
+Albergue En Parque Multiaventura Hornachuelos "rio Secreto"|x||26|Carretera A-3151 A La Altura De La Enttrada De Hornachuelos Nº 3151|14740||||m|1
+Centro De Naturaleza Cañada Verde|x||12|PARAJE DE LA ALMARJA. CTRA.DE HORNACHUELOS A PALMA DEL RÍO Km 1|14740||||m|1

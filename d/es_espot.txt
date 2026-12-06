@@ -1,0 +1,14 @@
+@es_espot|42.4|0.9|es|Espot
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Or Blanc|h|3|77|Carretera Berrade s/n|25597||19p|1i0||3
+Hotel Saurat|h|3|42|Plaça SANT MARTI 2|25597||1cw|1ge||3
+Roya|h|2|34|Carrer Sant Maurici s/n|25597||1cv|1g1||3
+Roca Blanca|h|3|16|Carrer Esglèsia s/n|25597||1d2|1ga||3
+Els Encantats|h|3|14|Carretera Espot s/n|25597||1cp|1gn||3
+Hotel Casa Palmira|h||7|Carrer PEGUERA 3|25597||1cr|1gc||3
+Apartaments Rural Berrós|mh||6|Carrer Major|25597||1cs|1ye|o
+Casa Rural Casa Colom|mh||||||1cm|1g0|o
+Casa Rural Felip|mh|||Carrer de la Torre 2|25595||1cv|1g0|o
+Les Daines|ah||||||19l|1i4|o
+Les Picardes|ap||7||25597||1dk|1fp|mo
+Chalet (nom non renseigné)|ch||||||1b0|1m0|mo

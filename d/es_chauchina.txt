@@ -1,0 +1,6 @@
+@es_chauchina|36.7|-5.0|es|Chauchina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Marinetto "|h|2|28|Cr Autovia A-92-cruce Chauchina 0|18330||3sf|9fu||1
+Hotel Restaurante El Cruce|h|2|16|Cr Autovia A-92-cruce Chauchina 0|18330||1em|17a||1
+Finca Rural Termas de Santa Fe|mh||||||3l8|9kz|o
+Hôtel (nom non renseigné)|h|||Calle Asturias 39|||3tt|98d|mo

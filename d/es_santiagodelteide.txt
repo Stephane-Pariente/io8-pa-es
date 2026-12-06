@@ -1,0 +1,27 @@
+@es_santiagodelteide|28.1|-17.0|es|Santiago Del Teide
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Landmar Hotel Costa Los Gigantes|h|4|518|C/. Juan Manuel Capdevielle (Playa De La Arena), 8|38683||11a|19a||2
+Landmar Playa La Arena|h|4|432|C/. Lajial, 4|38436|||||2
+Barcelo Santiago|h|4|407|C/. La Hondura, 8|38683||12q|172||2
+Tamaimo Tropical|h|3|372|C/. La Hondura, S/N.,|38683||12o|17i||2
+Servatur Isora Suites|h|4|312|Avda. La Gaviota, 1|38687|||||2
+Gigantes, Los|h|4|225|C/. Flor De Pascua, 12,|38683|||||2
+Royal Sun Resort|h|4|120|Calle Geranio 16|38683||14i|190|o
+BLUESEA Lagos de Cesar|h|4|116|Calle José González González|38683||11b|18b|o
+Lagos De Cesar|h|4|116|C/. Jose Gonzalez Gonzalez, 7|38436|||||2
+Dragos Del Sur|h|3|78|Maritima Avda. Esq. Caleta Del Jurado ,|38436|||||2
+Casona Del Patio, La|h|4|20|Avda. La Iglesia, 72|38683||1j7|1fb||2
+Albergue de Bolico|ah||||||1po|18w|o
+Arena Nest Hostel|ah||||||10v|18c|o
+Hotel Playa La Arena|h|4||Calle Lajial 4|38683||10m|18g|o
+Hotel Rural Caserio Los Partidos|h||||||1o1|1lr|o
+Los Dragos del Sur|h||||||11q|183|o
+SKA Diamond Apartments|h|||Calle Tabaiba 5-7|||14d|18s|o
+Still Los Gigantes|h|4|||||141|17x|o
+Villa Antonio|mh||||||1av|1dv|o
+Casa Morro Catana|ch||||||1l1|184|mo
+Hôtel (nom non renseigné)|h||||||14i|18r|mo
+Hôtel (nom non renseigné)|h||||||1ro|1i5|mo
+Los Gigantes Beach|ap||||||14p|180|mo
+Michal David Beach Apartment|ap||||||14v|186|mo
+apartamentos Raj|ap||||38683||14b|17r|mo

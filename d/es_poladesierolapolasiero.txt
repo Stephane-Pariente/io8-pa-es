@@ -1,0 +1,12 @@
+@es_poladesierolapolasiero|43.2|-5.9|es|Pola de Siero/La Pola Siero
+Casa del Ferreru|mh||3|Roces 25|||1yj|2kt|o
+Albergue de La Carrera|ah||||||1gc|1p0|o
+Albergue de Peregrinos Casona de San Miguel|ah||||||1ho|1sy|o
+Hotel Cabeza|h||||||1ht|1hy|o
+Hotel Cristina|h||||||1ju|1ia|o
+Hotel Cruz de La Victoria|h|4||Calle Don Rodrigo Muñiz Fernández|||1fg|1ic|o
+Hotel Doña Nieves|h||||||1hv|1hu|o
+Hotel La Casona del Conde|h|||Av. Flórez Estrada, 33180 Noreña, Asturias 4|||1hp|1hs|o
+Hotel La Curva|h||||||1hc|25x|o
+Hotel del Nora|h||||||1gv|1j8|o
+La Casa de Orviz|ch||||||1mx|1jp|mo

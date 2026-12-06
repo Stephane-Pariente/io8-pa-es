@@ -1,0 +1,4 @@
+@es_villalangua|42.2|-1.1|es|Villalangua
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Posada De Villalangua|h|1|5|C/ Baja, 4|22822||1ov|2aj||7
+Albergue juvenil|ah|||Calle de la Mina 12|50619||1fz|18f|o

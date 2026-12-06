@@ -1,0 +1,10 @@
+@es_cistierna|41.5|-5.3|es|Cistierna
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+"moderno"|h|1|7|Avenida LA CONSTITUCION 97|24800||a23|1bp|o
+Albergue de peregrinos San Guillermo|ah|||Calle San Guillermo 18|||a2c|1da|o
+Alojamiento Montaña Oriental de León|ah||||||a1e|1br|o
+El Cruce|h|2||Avenida CONSTITUCION, 43|24800||a19|1ce||8
+La Pradera|h||||||8ve|212|o
+La Tejera|h|1||Calle LA TEJERA 1|24816||x3|8ef||8
+Okendo|pe|||Calle DOCTOR RIVAS 10|24800|||||8
+Puerta Vadinia|h|3||Calle ESTEBAN CORRAL 5|24800||a1y|1be||8

@@ -1,0 +1,4 @@
+@es_sequeros|0|0|es|Sequeros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Fita Hotel|h|3||Calle CALZADA 13|37650|||||8
+Hotel Rural Abolengo|h|4||Plaza ELOY BULLON 4|37650|||||8

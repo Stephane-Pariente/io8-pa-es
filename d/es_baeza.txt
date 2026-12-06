@@ -1,0 +1,26 @@
+@es_baeza|37.8|-3.9|es|Baeza
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Trh Ciudad De Baeza|h|4|84|CL CONCEPCION, 3 Compl.Dom. recep.baeza@trhhoteles.com|23440||1hw|3bv||1
+Campos De Baeza|h|4|50|Calle Puerta De Cordoba Nº 57|23440||1h7|39p||1
+Puerta De La Luna|h|4|45|Calle Canonigo Melgares Nº 5|23440||1gq|3bh||1
+Juanito|h|3|35|Avda Alcalde Puche Pardo|23440||1iy|3ey||1
+Hotel Cetina Palacio De Los Salcedo|h|4|30|C/ San Pablo, 18|23440||1ht|3c8||1
+Hotel Caseria Valparaiso|h|3|24|Carretera Antigua De Ibros Nº 1|23440|||||1
+Hostal Aznaitín|h|2|22|Calle Cabreros Nº 2|23440||1gk|3bf||1
+Hacienda La Laguna|h|3|18|Cr Ctra.de Jaen.pte.del Obispo 0|23440||146|2ki||1
+Yit La Casona Del Arco|h|4|18|Calle Sacramento Nº 3|23440|||||1
+Hotel Baeza Monumental|h|3|14|Calle Cuesta Prieto Nº 6|23440||1hh|3cx||1
+Hotel Carmen Boutique|h|4|13|C/ Carmen, 15|23440|||||1
+La Loma|h|1|10|Cr Ubeda, Nal. Km. 321 0|23440|||||1
+Hostal ** Poeta Machado|h|2|5|CALLE BARBACANA Nº 7 Compl.Dom. ES UN EDIFICIO CON DOS CALLES, LA PT BAJA EN PORTALES ALHONDIGA, PERO SE ENTRA AL HOSTAL POR CL BARBACANA|23440|||||1
+Casa Rural El Seise|mh||3|Calle Conde de Romanones 7|23440||1h7|3bo|o
+Albergue Municipal|ah|||Calle Sor Felisa Ancín|23440||1i7|3e4|o
+Alojamiento Los Poetas|mh||||||1i6|39j|o
+Alojamiento rural "La casa del Maestro de música"|h||||||1id|3bg|o
+Casa Rural el Arcediano|ah||||||1gk|3bo|o
+El Palacete de Santa Ana|h||||||1i7|3bq|o
+Fuente Nueva|h|3|||||1hj|3cr|o
+Hotel El Alcázar|h|||Avenida Alcalde Puche Pardo 51|23440||1ix|3er|o
+Hotel La Casona del Arco|h|||Plaza Sacramento 3|23440||1h7|3cg|o
+Auberge de jeunesse (nom non renseigné)|ah||||||13s|1ci|mo
+La Azacaya|ap|||Plaza Palacio 4|23440||1gu|3c0|mo

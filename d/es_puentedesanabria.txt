@@ -1,0 +1,7 @@
+@es_puentedesanabria|41.9|-6.8|es|Puente de Sanabria
+Aire de Sanabria|h||||||1ez|17t|o
+Casa Maribona Gela|mo||||||1f0|17s|o
+El Ministro|h|||Carretera del Lago 2|||1f3|17v|o
+El Panchito|h||||||1ey|181|o
+Casa Rural "La Noria 1"|ch|4|2|Carretera de Truchas 9|||1ed|17l|mo
+Casa Rural "La Noria 2"|ch|4|2|Carretera de Truchas 9|||1ec|17l|mo

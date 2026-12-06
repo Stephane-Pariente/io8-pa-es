@@ -1,0 +1,5 @@
+@es_santamariadelparamo|42.2|-5.9|es|Santa María del Páramo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Silo|h|1||Avenida AV DEL ORBIGO, 33|24240|||||8
+La Montañesa|pe|||Plaza MAYOR, 10|24240|||||8
+Reyes De Leon|h|2||Calle FONDILLA, 17 - 19|24240||17m|16q||8

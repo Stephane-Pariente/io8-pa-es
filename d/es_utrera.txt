@@ -1,0 +1,16 @@
+@es_utrera|36.9|-6.0|es|Utrera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Gran Chaparral|pe||38|Ctra. Ecija-jerez, Km. 73|41710|||||1
+Hostal Meson El Paisano|h|1|24|Cr Nal. Iv, Km 588|41710|||||1
+Cortijo Soto Real|h|5|22|Ctra. Las Cabezas-villamartin, Km 13|41710|||||1
+Hacienda De Oran|h|1|19|CARRETERA DON RODRIGO Km 7 Compl.Dom. CARRETERA A80.29|41710||2be|xj||1
+Amr Hotel|h|2|18|Cl Via Marciala 24|41710|||||1
+Veracruz|h|3|18|Corredera, 44|41000||26x|1nm||1
+El Marchenero|h|2|15|Cr Utrera-sevilla, Km. 1|41710|||||1
+Hidalgo I|pe||12|C/ Jerusalen, 1 1ª Planta|41710|||||1
+Hotel Palacio San Fernando|h|3|12|Calle San Fernando Nº 21|41710|||||1
+Pensión Hidalgo 2|pe||9|Av General Giraldez 17|41710|||||1
+Casa rural del zapatero|mh||||||1ev|2ts|o
+Pension Hidalgo|mo|||Calle Jerusalén 1|||28g|1po|o
+Casa rural Oasis la Gozadera|ch||||||16i|2vt|mo
+Luna del Castillo|ch||||||16e|2vi|mo

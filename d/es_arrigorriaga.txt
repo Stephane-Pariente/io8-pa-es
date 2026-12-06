@@ -1,0 +1,6 @@
+@es_arrigorriaga|43.1|-3.0|es|Arrigorriaga
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Ibis Budget|h||82|Martiartu auzoa 1|48480||sn|ue|o
+Arati Agroturismo|mh|||Barrio Madariaga|||uz|110|o
+Hotel Beñaran|h|||Martiartu auzoa 6|48480||sq|uz|o
+Ibis Budget Bilbao Arrigorriaga|pe|||Martiartu II Poligonoa 1|48480|||||11

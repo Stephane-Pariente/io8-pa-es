@@ -1,0 +1,8 @@
+@es_cuntis|42.5|-8.7|es|Cuntis
+Hotel Castro do Balneario|h|4|18|Rúa do Balneario 5|36670||11e|11s|o
+A Casa da Pastora|mh||||||17v|1w1|o
+A Casa do Avó|h||||||xa|21a|o
+A Casa do Forno|mh||||||14w|1uu|o
+Hotel Don Juan|h||||||1f1|1nu|o
+Hotel La Virgen|h|4||Rúa do Balneario 1|36670||11c|11p|o
+Pensión restaurante La Bombilla|h|||Praza de Galicia 5|||1gv|1lw|o

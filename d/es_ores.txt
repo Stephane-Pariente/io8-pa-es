@@ -1,0 +1,3 @@
+@es_ores|42.1|-1.2|es|Orés
+Albergue Rural El Fragal de Ores|ah|||Calle Rambla de las Flores 1|50619||1dy|1ji|o
+Casa Rural El Torreón Mágico|h|||Mayor 21|50619||1ev|16i|o

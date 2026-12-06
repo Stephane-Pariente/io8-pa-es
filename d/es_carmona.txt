@@ -1,0 +1,26 @@
+@es_carmona|37.1|-5.9|es|Carmona
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Alcazar De La Reina|h|4|66|Pl De Lasso, S/n 0|41410||2w2|20u||1
+Parador De Turismo De Carmona|h|4|63|Cl Alcazar, S/n 0|41410|||||1
+Hispalis|h|1|32|Cr Sevilla-malaga,km. 28|41410||1iq|1g8||1
+Ct Pinogrande Wellness Salud|h|2|24|AUTOPISTA A-4 Km 523|41410|||||1
+Hospederia Madre De Dios|pe||23|Calle Torno Madre De Dios Nº S/n|41410|||||1
+Hostal Cinco Soles|h|1|23|CARRETERA N-IV Km 519|41410||2p2|z6||1
+Hotel Servilia|h|2|17|Plaza San Fernando Nº 6|41410|||||1
+Hacienda Los Jinetes|h|4|16|Hacienda Los Jinetes|41410|||||1
+San Pedro|h|2|14|C/ San Pedro, 1|41410|||||1
+El Rincón De Las Descalzas|h|3|12|C/ Descalzas, Nº 1|41410|||||1
+Comercio|h|1|11|Cl Torre Del Oro 56|41410||df7|1ad1||1
+Casa Palma|h|2|6|Calle Gil De Palma Nº 12|41410|||||1
+Hospederia Santa Clara|pe||4|CALLE TORNO DE SANTA CLARA Nº 1 Compl.Dom. MONASTERIO COMUNIDAD RELIGIOSAS FRANCISCANAS CLARISAS|41410||18xj|ilz||1
+Camping El Brezal|ah||||||18t4|igg|o
+Hostal Gogar|mh||||||1bhj|bio|o
+Hotel Arha Casona de Carmona|h|4||Barrio El Palacio|39510||1bhf|bwe|o
+Hotel Casa Carmona|h||||||2w3|20n|o
+Hotel Pasada San Fernando|h||||||2vj|20h|o
+La Infinita Rural Boutique|h|||Calle de la Vera|39558||1bhg|bw6|o
+Parador de Carmona|h||||||2vi|22a|o
+Posada de Fidel|h|||Plaza Los Mesones 22|39554||1bhl|bil|o
+Casa de Arcos Mudéjar|ap||4|Juan Tamariz 11|41410||2v4|20w|mo
+Hôtel (nom non renseigné)|h||||||2vs|20u|mo
+La Casita del Alcazar|ap|||Calle la Revilla 3|||18yk|ilp|mo

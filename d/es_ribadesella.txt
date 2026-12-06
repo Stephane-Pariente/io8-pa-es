@@ -1,0 +1,38 @@
+@es_ribadesella|43.3|-5.3|es|Ribadesella
+La Piconera|h||32||||14v|1r7|o
+El Frade|h||12||||13q|26r|o
+Hotel Finca Los Venancios|h|3|7||||1a6|1d2|o
+Amagüestu|mh||||||144|23x|o
+Apartamentos Rurales el Texu|h||||||19a|vm|o
+Bajo los Tilos|ah||||||yp|1v8|o
+Casa La Bahúa|mh||||||11d|2cu|o
+Casa Rural La Cuétara de Linares|mh||||||155|17d|o
+Casa Rural La Teyera de Linares|mh||||||15b|17j|o
+Casa de Vacaciones La Güertona|mh||||||16q|1qr|o
+Casina del naranjo|mh||||||16l|18w|o
+Hotel Foronda|h||||||17m|1ez|o
+Hotel Marina|h|2||Gran Vía de Agustín Argüelles 36|33560||18v|1un|o
+Hotel Restaurante El Casin|h||||||10g|1u7|o
+Hotel Restaurante Rivera|h||||||10k|1tz|o
+Hotel Rural Aldea de Trasgu|h||||||14q|2cu|o
+Hotel Rural la Curva|h||||||156|1qg|o
+Hotel la Chopera|h||||||15b|1zz|o
+Hotel rural Amaicha|mh||||||13u|27v|o
+Hotel rural El Pagadín|ch||||||17q|1ev|o
+Hotel-Boutique Burbujas del Sella|h|||Lugar Meluerda, 14|||14b|24a|o
+La Llosona|h||||||16q|1qg|o
+Mirador del Sella|h|3|||||12w|1sf|o
+Pensión Arbidel|mh|2|||||18s|1us|o
+Surfcamp Vega Verde|ah|||El Nabar, Campo de Golf, Torre|||192|15e|o
+The Little Caravia|h|||Calle El Emigrante 24|33344||195|vk|o
+La Huerta de Elvira|ap||4||||15w|1pn|mo
+Apartamentos El Corberu|ap|3|||||17k|1rw|mo
+Apartamentos Los Cerezos|ch||||||14i|22a|mo
+Apartamentos Turísticos La Güertona|ap||||||16l|1qa|mo
+Casa Roja|ch||||||193|1d4|mo
+Casa Rural Aradina|ch||||||17a|1ev|mo
+Casa Rural La Llosica|ch||||||117|166|mo
+Casas Rurales El Corberu|ch||||||144|1bt|mo
+El Correntiu|ap||||||15h|1rh|mo
+La Mediana del Sella|ap||||||171|1r6|mo
+Sella y Mar|ap|||Calle Maestro Valeriano Díaz Saraste 2|33560||18f|1v5|mo

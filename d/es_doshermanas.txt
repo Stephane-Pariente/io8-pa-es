@@ -1,0 +1,13 @@
+@es_doshermanas|37.1|-6.1|es|Dos Hermanas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Sem La Motilla|h|4|101|Calle Carlos Soto Nº 3|41703|||||1
+Hotel Leflet Valme|h|4|71|Avda De La Libertad Nº 6|41703|||||1
+Hostal Santa Isabel Ii|h|2|48|Cl Isaac Peral, 44|41700|||||1
+Hotel Mare|h|4|38|Av Libertad 13|41700|||||1
+Mare Hotel Isla Menor|h|2|20|Calle Pelay Correa Nº S/n|41703|||||1
+Santa Isabel|pe||18|Cl Isaac Peral 99|41700|||||1
+Pensión El Emigrante|pe||14|Cl Santo Domingo 11|41700|||||1
+Villsom|h|2|9|Ctra N-iv, Km 555|41703|||||1
+Hotel TRH La Motilla|h|4||Calle Don Carlos Soto 3|41703||1g9|179|o
+Leflet|h||||||1gp|1au|o
+Hogar Ergos Acoge|x||8|CALLE Gustavo Bacarisas Nº 8 Pta/Letra A|41702||||m|1

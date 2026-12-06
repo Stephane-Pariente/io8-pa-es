@@ -1,0 +1,14 @@
+@es_leganes|40.2|-3.9|es|Leganés
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Avenida|h|||CALLE el Charco 4-6|28911|||||9
+Dorsett|h|||Calle de Eduardo Torroja 7|||xs|17g|o
+Holiday Inn Express|h||||||tb|yr|o
+Holiday Inn Express Madrid - Leganes|h|3||AVDA de la Recomba 11|28914|||||9
+Hotel Crisol Leganes|h|3||CALLE de Esteban Terradas 13|28914||zl|16w||9
+Leganés Urban Apartments|h|||Calle Tenis 1|28914||x6|111|o
+Menoir Dorsett|h|4||CALLE Eduardo Torroja 7|28914|||||9
+Napoles|h|||CALLE Nápoles 4|28912|||||9
+Parquesur|h|4||AVDA Gran Bretaña S/N|28916|||||9
+Tryp Leganés|h|3||Avda De La Universidad 7|28911|||||9
+micampus Leganés|h|||Avenida de la Universidad 7|28911||zy|11s|o
+Maison d'hôtes (nom non renseigné)|mh||||||11c|15v|mo

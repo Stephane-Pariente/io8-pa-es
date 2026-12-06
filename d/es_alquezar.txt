@@ -1,0 +1,20 @@
+@es_alquezar|42.0|-0.1|es|Alquézar
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Villa De Alquézar|h|3|32|C/ Pedro Arnal, 12|22145||1bw|yp||7
+Santa María De Alquezar|h|2|20|C/ Arrabal, S/n|22145||1bf|ye||7
+Narbona|h||19|C/ Baja, 19|22145|||||7
+Hotel Boutique Maribel|h|2|9||||1bu|yl|o
+Maribel|h|2|9|C/ Arrabal|22145|||||7
+Castillo|h|3|8|Pedro Arnal Cavero, 11|22145||1by|yu||7
+Hotel Vinoteca Alquezar|h|3|7|C/. Pilaseras Esquina, C/. Tri|22145||1bx|y6||7
+Albergue Rural de Guara|ah||||||1br|xz|o
+Apartamentos Rurales San Gregorio|mh|||Calle San Gregorio 21|22145||1c1|yt|o
+Casa Maza|mh||||||1cm|16q|o
+Dinkla|mh||||||1bm|yt|o
+La Choca Casa Rural|mh||||||1rr|11v|o
+La Era de Casa Capellán|h||||||1c1|19u|o
+Antiguo Rincón|ap|||Calle Muro 12|||1bt|19d|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1c2|ys|mo
+Casa Sanz Apartamento Turismo rural|ap||||||1cu|16i|mo
+La Jayma del Arte|ap||||||1cx|16i|mo
+Teresana|ap||||||1bu|ym|mo

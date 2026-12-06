@@ -1,0 +1,9 @@
+@es_navasfrias|40.1|-7.0|es|Navasfrías
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hosteria La Raya Sl|h|4||Avenida EXTREMADURA 32|37542|||||8
+La Hostería de la Raya|mh|||Avenida Extremadura 32|37542||1hw|1cm|o
+Apartamentos rurales Canchales|ch|||Calle el Mostajo 10|37542||1j0|1dj|mo
+Casa Rural Lozano|ch|||Avenida de Portugal 6|37542||1iw|1dp|mo
+Casa Rural un Rincón Salmantino|ch|||Calle Mata Guarda 20|37542||1if|1co|mo
+Casa rural Los Juanillos|ch|||Calle Lanza 45|37542||1i6|1dt|mo
+Ecoturismo,S.L.|ch||||||1j9|1g7|mo

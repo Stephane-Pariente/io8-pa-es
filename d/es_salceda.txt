@@ -1,0 +1,9 @@
+@es_salceda|42.7|-8.4|es|Salceda
+Albergue Alborada|ah||10||||1qu|x7|o
+Albergue La Corona|ah||6|A Salceda, Ferreiros|15824||1qz|xa|o
+Albergue A Ponte|ah||2||||1o0|17m|o
+Albergue Turístico Salceda|ah|||Carrettera Nacional N-547, at km marker 75, 26.3 km to Santiago|15824||1pn|yj|o
+Casa Tía Teresa|mh|||N-547 14|15824||1qn|wr|o
+Casa de Turismo Rural A Pena de Augasantas|mh||||||1g1|154|o
+Hotel Rural Casa do Hórreo|h||||||1oi|17s|o
+Cabanas da Ulla|ch||||||179|149|mo

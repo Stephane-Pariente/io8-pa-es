@@ -1,0 +1,23 @@
+@es_arenasdesanpedro|40.0|-8.6|es|Arenas de San Pedro
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural El Retiro de San Pedro|mo||7||05400||1ok|r5l|o
+Avenida|h|1||Avenida CONSTITUCIÓN 48|05400|||||8
+Casa Crisol|h|4||Paraje SABINA S/N|05400||pvr|1gu||8
+El Bodegón|h|3||Pza. Condestable Davalos, 2|05400|||||8
+El Castillo|h|1||Calle CTRA. CANDELEDA, 2|05400|||||8
+El Marquesito|h|4||Camino DE CEAVIENTOS, KM. 2,00|05400|||||8
+El Retiro De San Pedro|h|3||Camino CRUZ MALPALO 83|05400|||||8
+Estudante Hotel|mh||||||pvr|1h5|o
+La Ermita de los Llanos|h||||||1f6|r3d|o
+La Lobera De Gredos|h|3||Paraje LA PARRILLA S/N|05400|||||8
+La Solana|h|1||Calle SOLOMANDO 2|05400|||||8
+La Taberna|h|1||Calle CARRELLANA, 33|05400||8q7|10y6||8
+Las Gesillas|mh||||||1fj|qyu|o
+Las Mimosas|h|3||Calle FUENTECILLA 7|05400|||||8
+Mesón Las Chuletas|h|1||Calle CAMINO CUEVAS DEL ÁGUILA, Nº 1|05418|||||8
+Posada de la Triste Condesa|h||||||1mh|r2p|o
+Sabina Hotel|h|3||Calle CAMINO PIEDRA DE LOS BARRENOS 2|05400|||||8
+Sierra De Gredos|h|1||Avenida PINTOR MARTINEZ VAZQUEZ 1|05400||1mk|r42||8
+El Pagano|ch||11||||1aw|qxw|mo
+Cabaña La Viña|ch|||Camino Piedra de los Berrocales 7|05400||1ld|r6i|mo
+Posada Rural El Canchal|ch||||||1lt|r2q|mo

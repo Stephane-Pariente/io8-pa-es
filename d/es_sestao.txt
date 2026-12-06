@@ -1,0 +1,7 @@
+@es_sestao|43.2|-3.2|es|Sestao
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Camino Del Norte|pe|||Chavarri, 109|48910||v6|1he||11
+Naval|h|3||La Naval 3|48910|||||11
+Pensión Elguero|mh||||||sk|1ft|o
+Travelodge Bilbao Sestao|h||||48910||sr|1hg|o
+Tres Concejos|pe|||Chavarri 73|48910|||||11

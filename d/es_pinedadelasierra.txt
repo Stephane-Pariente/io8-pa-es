@@ -1,0 +1,4 @@
+@es_pinedadelasierra|0|0|es|Pineda de la Sierra
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Blanco Pineda|pe|||Plaza JULIAN GUTIERREZ 1|09199|||||8
+La Casona|h|3||Plaza MANUEL GUTIÉRREZ CUESTA 9|09199|||||8

@@ -1,0 +1,11 @@
+@es_camaleno|43.0|-4.9|es|Camaleño
+Cosgaya|h|2|24||||vv|1bj|o
+Hotel Restaurante El Jisu|h|3|9|Ctra. Potes – Fuente Dé|39587||156|1jk|o
+Albergue La Cabaña|ah|||Barrio La Molina|39587||17k|216|o
+El Caserío de la Liebana|h||||||161|1li|o
+Hotel del Oso|h|3|||39582||w0|1bc|o
+Posada El Bosque|mh||||||15w|20j|o
+Apartamentos La Ventana de Picos|ap|||Barrio Turieno 142|39587||178|214|mo
+Bungalows El Caballo|ch|||Barrio La Riestre|39587||15b|1kc|mo
+Posada el Roble|ch||||||vi|1bl|mo
+Rio Cubo|ch||||||vg|1bq|mo

@@ -1,0 +1,10 @@
+@es_lamatanzadeacentejo|28.3|-16.6|es|La Matanza de Acentejo
+Casa rurale La Gustoza|mh||||||12t|1d1|o
+El Refugio Appartments & Villa|mh|||Calle Acentejo 74|38370||15l|11e|o
+Faisan Azul|mh||||||15w|11g|o
+Finca Angelus|h||||||14o|12e|o
+La Quinta Park|h||||||zy|sx|o
+Residencia deportiva de La Matanza de Acentejo|ah||||||152|158|o
+Villa "Casa del Sol"|mh|||Calle Acentejo 72|38370||15p|11g|o
+El Caletón|ap||||||17i|116|mo
+Hôtel (nom non renseigné)|h||||||1bl|175|mo

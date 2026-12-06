@@ -1,0 +1,8 @@
+@es_calpe|38.5|-0.1|es|Calpe
+Apartamentos Unitursa-Hipocampos|h|||Carrer de Llevant 1|03710||14z|1c5|o
+Estimar Calpe Suitopia|h|4||Avinguda d'Europa 2|03710||13s|16n|o
+Europa|h||||||13h|196|o
+Hotel Apartamentos La Ruta|ap|||Avenida Rumania 14|03710||14g|17n|o
+The Cookbook Hotel|h|||1a|03710||154|18m|o
+Pueblo Casanova|ap||||||17l|18i|mo
+Villa Pedro|ch|||25b|03710||11a|zr|mo

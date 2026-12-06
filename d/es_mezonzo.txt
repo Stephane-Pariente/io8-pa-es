@@ -1,0 +1,4 @@
+@es_mezonzo|42.8|-8.3|es|Mezonzo
+Albergue Boimorto|ah||4||||1mz|1c9|o
+Albergue-hostel Casa da Gándara|ah||||||1ji|19y|o
+Casa Rural A Pontiga|mh|||A Pontiga 2|15807||20n|1a0|o

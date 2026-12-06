@@ -1,0 +1,10 @@
+@es_gandesa|40.9|0.2|es|Gandesa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Piqué|h|1|48|Avinguda Catalunya s/n|43780||17y|1v8||3
+Fonda Serres|h|2|8|Via Aragó 8|43780||16u|1u4||3
+Tanins Hotel Boutique|ap|2|7|Carrer RAMÓN BERENGUER IV 48|43780|||||3
+Alberg Municipal|ah||||||1hw|uo|o
+Ca Lazara|mh||||||uc|1fq|o
+Hotel - Restaurant Can Josep|h|2||Avinguda Catalunya 34|||ut|1fm|o
+Hotel Boutique Tanins|h||||||164|1uo|o
+Els Temporers|ap||3|Carrer de l'Església 35|43784||1d5|24j|mo

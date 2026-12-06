@@ -1,0 +1,9 @@
+@es_requejo|41.9|-6.9|es|Requejo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Municipal|ah||||||10k|172|o
+Casa Cerviño|ah||||||109|16x|o
+Maite|h|1||Avenida JUAN SEISDEDOS 43|49394||10a|170||8
+Mar Rojo|h|2||Carretera Nacional 525 47|49394|||||8
+Mar Rojo|h|2||Carretera N-525|49394|||||8
+Tu Casa|h|1||Plaza CAMINEROS S/N|49394|||||8
+Hôtel (nom non renseigné)|h||||||108|16y|mo

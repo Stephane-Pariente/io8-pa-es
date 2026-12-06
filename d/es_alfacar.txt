@@ -1,0 +1,5 @@
+@es_alfacar|37.1|-3.7|es|Alfacar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia Ruta De Lorca|pe||19|Cuesta De Viznar, 6|18170|||||1
+Casa Rural Al Sil Ram|ah||||18170||11x|10w|o
+Ruta de Lorca Restaurante Hotel|h|||Cuesta de Víznar 4|18170||11r|11k|o

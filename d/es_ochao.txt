@@ -1,0 +1,8 @@
+@es_ochao|43.3|-7.3|es|O Chao
+Albergue Municipal San Xiao|ah||||||13p|1cl|o
+Finca O Bizarro|mh||||||138|10s|o
+Hotel Rey|h|1||Avenida de Galicia|33774||uj|17r|o
+Casona Amaído|ap||7||33774||v6|186|mo
+Apartamentos La Antigua|ap|2|||||x3|187|mo
+Apartamentos Los Castros|ap|||Avenida de Galicia|33774||ui|17q|mo
+Apartamentos Río Eo|ap||||||ss|16e|mo

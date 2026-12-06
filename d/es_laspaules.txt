@@ -1,0 +1,6 @@
+@es_laspaules|42.3|0.4|es|Laspaules
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Laspaules|h||20|Arrabal Del Norte, S/n|22471||1bt|1ji||7
+Casa Francho|h||13|C/ El Pago|22471|||||7
+La Bruyxa|mh||||||1bg|1jo|o
+Ca de Perich|ch||||||1f3|1rf|mo

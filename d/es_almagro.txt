@@ -1,0 +1,12 @@
+@es_almagro|38.7|-3.9|es|Almagro
+Casa Grande|h||||||1g9|1gw|o
+Complejo de Ocio balcón de Calatrava|ah||||||10r|wg|o
+Hosteria de Almagro Valdeolivo|h|||Calle de las Dominicas 17|13270||1gi|1hc|o
+Hotel Almagro|h|3||Calle Bolaños 40|||1hj|1j5|o
+Hotel Arte y Descanso|h|||Ronda de San Francisco 23|13270||1ft|1g2|o
+Hotel Berenguela|h||||||1ll|1s8|o
+Parador de Almagro|h|4||Ronda de San Francisco 31|13270||1fq|1fq|o
+QB Hotel|h||||||1g5|1fw|o
+Retiro del Teatro|h|||Rastro de San Juan 2|13270||1fz|1gv|o
+San Francisco|mh|||Callejón del destierro|||1fr|1fz|o
+Tía Pilar|h||||||1g9|1gz|o

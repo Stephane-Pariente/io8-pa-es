@@ -1,0 +1,6 @@
+@es_elbarcodeavila|40.2|-5.7|es|El Barco de Ávila
+Bellavista|h||||||182|1ey|o
+Casa Rural "Hebras"|mo||||||ur|y8|o
+Hotel Izán Puerta de Gredos|h||||||12y|1e0|o
+Maison d'hôtes (nom non renseigné)|mh||||||16l|1a4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||177|1at|mo

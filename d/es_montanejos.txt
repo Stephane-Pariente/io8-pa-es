@@ -1,0 +1,15 @@
+@es_montanejos|39.9|-6.7|es|Montanejos
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Rosaleda Del Mijares|h|3|82|Carretera De Tales, 28|12448||1ba|1bng||4
+Xauen|h|3|72|Avenida Fuente De Baños, 26|12448||1b1|1bnj||4
+Gil|h|2|34|Avenida De La Fuente De Banos, 28|12448|||||4
+Valenciana, La|h|2|31|Calle San Jaime, 40|12448|||||4
+Hotel El Palacio|h|3|28|Calle San Vicente, 40|12448||kcq|1ea||4
+Casa Ovidio|h|1|8|Avenida Elvira Peiro, 41|12448||3ef|174v||4
+Albergue-refugio de Montanejos|mh|||Carretera de Tales 27|12448||1br|1bms|o
+Casa Rural La Plaza|mh||||||1aq|1bny|o
+Hostal El Horno|mh||||||kcn|1e8|o
+Hostal Restaurante Casa Ovidio Asador|h||||||1a9|1bn2|o
+Hotel Restaurante La Valenciana|h||||||1ai|1bnk|o
+Apartamentos & Spa Campuebla|ap||||||1av|1bno|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1bs|1bms|mo

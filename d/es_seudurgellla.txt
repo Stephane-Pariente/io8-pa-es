@@ -1,0 +1,14 @@
+@es_seudurgellla|42.2|1.3|es|Seu d'Urgell, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Parador De Turisme De La Seu D'urgell|h|4|77|Carrer Sant Domènec 6|25700|||||3
+Nice|h|2|59|Avinguda Pau Claris 6|25700|||||3
+Avenida|h|1|52|Avinguda Pau Claris 24|25700|||||3
+El Castell de Ciutat|h|4|38|Carretera N-260 KM 229|25700|||||3
+Duc Allotjament|h||36|Carrer de Josep Zulueta 43|25700|||||3
+La Glorieta|h|1|27|Camí La Seu s/n|25710|||||3
+La Seu|h|3|18|Carretera N-260 KM 230|25710|||||3
+Andria|h|3|16|Passeig Joan Brudieu 24|25700||17f|18i||3
+Els Canonges Allotjament|h||8|Carrer Canonges 38-40|25700|||||3
+Jové|h||7|Carrer Canonges 42|25700|||||3
+Parador de la Seu d'Urgell|h||||||183|191|o
+Apart-urgell|ap|1|6|Avinguda Guillem Graell 7|25700||||m|3

@@ -1,0 +1,16 @@
+@es_granadilladeabona|27.9|-16.7|es|Granadilla De Abona
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Arenas Del Mar|h|4|155|Avda. Europa, 2|38612||15p|1bj||2
+Aeropuerto Sur|h|3|94|C/. Benchijigua, 4|38611|||||2
+Medano|h|3|91|Paseo Picacho, 2,|38612||142|190||2
+Playa Sur Tenerife (Los Valos)|h|3|76|Los Valos S/N - Playa Del Medano,|38612|||||2
+Ucanca|h|2|22|Santa Cruz, 183 Avda.,|38611||1br|145||2
+Carel|pe|2|21|Principes De España, 22 Avda.,|38600|||||2
+Dos Hermanos|pe|1|20|Fundador Gonzalez Gonzalez, 7 Avda.,|38600||2omg|2bdm||2
+Senderos De Abona|h||16|C/ La Iglesia, 5,|38600|||||2
+Santiago|pe|1|15|Isaac De Vega, 12, 12|38600|||||2
+Casa Lena|h||2|C/ Mantillo, 18 (Charco Del Pino), 18|38595|||||2
+Hotel Aeropuerto Monica Sur|h||||||1c2|142|o
+The Tree House Hostel|ah||||||19x|1b7|o
+The Tree House Hostel & Coworking|ah||||||19w|1b7|o
+Maison d'hôtes (nom non renseigné)|mh||||||1by|118|mo

@@ -1,0 +1,6 @@
+@es_moriscos|40.8|-5.7|es|Moriscos
+Hostal Lemus|mo||||||14d|167|o
+Hostal Restaurante Carolina|h|||Calle la Ermita 4|37427||20d|15z|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2p2|210|mo
+Galicán Casa Rural|ch|||Calle de Los Villares 66|37430||1lo|vq|mo
+La Casa del Saúco|ap||||||242|10l|mo

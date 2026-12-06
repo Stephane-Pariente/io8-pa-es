@@ -1,0 +1,4 @@
+@es_quintanardelrey|39.2|-2.1|es|Quintanar del Rey
+Hostal Sport Tubody|h|||Paseo de la Hispanidad 59|||121|1b4|o
+Hotel Casa Quintana|h|||Calle Metralla|||14b|1av|o
+Casa Rural María del Huerto|ch||||||14c|1b7|mo

@@ -1,0 +1,14 @@
+@es_alajero|27.9|-17.4|es|Alajero
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Suite El Paso|h|4|29|Lomo Los Cardos, S/N|38812|||||2
+La Gaviota|pe|2|10|Playa Santiago,|38600||61i|q57||2
+Imada|h||7|Imada, S/N|38812|||||2
+El Carmen|pe|1|4|Playa Santiago,|38600|||||2
+Cueva Honda|pe|1|2|Cueva Honda, Playa Santiago,|38600|||||2
+Casa Bella|mh|||Calle Guillermo Gutierrez 12|||61k|q5m|o
+El Balcón de Santa Ana HPB|h||||||yt|1j7|o
+La Galeta Surfhouse|mh||||||61l|q5d|o
+Oliastur Apartments|mh||||||61f|q5a|o
+Apartamentos Santa Ana|ch||||||zc|1jl|mo
+Chalet (nom non renseigné)|ch||||||16d|19u|mo
+Tapahuga|ap||||||zl|1k2|mo

@@ -1,0 +1,3 @@
+@es_bayarcal|0|0|es|Bayarcal
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada De Los Arrieros|pe||10|Ctra. Bayarcal A Puerto De La Ragua, S/n|04479|||||1

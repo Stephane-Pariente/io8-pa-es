@@ -1,0 +1,18 @@
+@es_tolox|36.5|-8.9|es|Tolox
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Del Balneario|h|3|35|Cl Extramuros 0|29109|||||1
+Las Flores|h|1|26|Av Balneario 13|29109||1fg|utv||1
+Martin|pe||25|Cr Balneario 67|29109|||||1
+Riveros|h|1|23|Camino De La Fonda, 23|29109|||||1
+Ntra. Sra. Fuensanta Ii|pe||20|Cl Animas 2|29109|||||1
+Cerro De Hijar|h|3|18|Camino Del Balneario|29109|||||1
+Millan|pe||16|Pl Martires 9|29109||1dgp|1az||1
+Ntra.sra.de La Fuensanta|pe||14|Cl Garcia Alted 2 0|29109|||||1
+Hostal Boutique Tolox Sierra De Las Nieves|h|2|8|Calle Animas Nº 2|29109|||||1
+Finca el Moralejo|h||||||1o1|v26|o
+Hostal Ascensio|h||||||1si|upe|o
+Hotel Balneario de Fuente Amargosa|h||||||1ek|ut3|o
+Hotel Rural Cerro de Hijar|h|3|||||1fa|uqb|o
+La Casa Grande de El Burgo|h||||||28j|uht|o
+Hôtel (nom non renseigné)|h||||||1ee|usr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||28c|ui9|mo

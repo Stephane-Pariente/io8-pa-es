@@ -1,0 +1,6 @@
+@es_lecinena|41.6|-0.9|es|Leciñena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Portegao|h||7|La Iglesia, 3|50160|||||7
+Albergue del Santuario de Magallón|h||||||1jq|2ex|o
+Arcohotel|h|1|||||1s1|10h|o
+Posada del Portegao|h|||Calle de la Iglesia 3|50160||1j7|28g|o

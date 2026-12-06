@@ -1,0 +1,7 @@
+@es_ciempozuelos|42.5|-3.4|es|Ciempozuelos
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hotel Don Pablo|h||11||||4ok|108|o
+Casa Rural La Ringlera|mh|||Carretera a Maltranilla 40|09585||4rz|10s|o
+El Volante|h|||CALLE de la Cruz Antigua 24|28350||19d|ak0||9
+Las Estrellas|h|3||CALLE Estrellas 73|28350||51d|zm||9
+Posada Don Saulo|ch||12||||4of|102|mo

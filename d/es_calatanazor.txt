@@ -1,0 +1,11 @@
+@es_calatanazor|41.4|-3.0|es|Calatañazor
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural El Mirador de Almanzor|h||10|Calle Puerta Vieja 4|42193||2ar|1ea|o
+Hotel Rural Calatañazor|h||9|Calle Real 10|42193||2b5|1ev|o
+Casa Rural de la Villa|h||||||2b8|1en|o
+El Hotel Rural De Calatañazor|h|3||Calle REAL 10|42193|||||8
+El Mirador De Almanzor|h|3||Calle PUERTA VIEJA, 4|42193|||||8
+Las Candelas de Torreandaluz|mh||||||1fl|1b5|o
+Venta Nueva|h|2||Carretera CTRA. VALLADOLID, KM. 185|42193||2dm|1qd||8
+Casa Rural El Colmenar|ch||||||2i0|131|mo
+Casa Rural la Fuentona|ch||||||2hj|12z|mo

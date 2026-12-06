@@ -1,0 +1,3 @@
+@es_ullastret|0|0|es|Ullastret
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Fort|ap|1|4|Carrer PRESO 4|17114||||m|3

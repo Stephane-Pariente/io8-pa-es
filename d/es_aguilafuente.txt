@@ -1,0 +1,4 @@
+@es_aguilafuente|0|0|es|Aguilafuente
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Casa Del Cubon|h|4||Calle ANGOSTA 34|40340|||||8
+Sinodal|h|1||Plaza DE LA FUENTE, S/N S/N|40340|||||8

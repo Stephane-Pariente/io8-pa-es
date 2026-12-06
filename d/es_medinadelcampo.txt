@@ -1,0 +1,16 @@
+@es_medinadelcampo|41.1|-5.1|es|Medina del Campo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Villa De Ferias|h|3|36|Carretera CTRª. DE MADRID, kM.157|47400||1jx|1h3|o
+Albergue Juvenil|ah||||||1j7|1go|o
+Balneario de Las Salinas|h||||||1b3|1ae|o
+Doña Alicia|h|2||C/ Nueva Del Cuartel, Nº 20|47400|||||8
+El Orensano|h|1||Claudio Moyano, 20|47400||1mv|1g7||8
+Hostal La Plaza|mh||||||1m3|1fg|o
+HostelFrío|mh||||||1o3|1fw|o
+Hotel Valcarce San Vicente|h|3|||||xz|1zs|o
+Hotel-Restaurante Reina Isabel|h||||||1mt|1g4|o
+Hotel-Restaurante San Roque|h||||||1ih|1ib|o
+La Mota|h|3||Calle FERNANDO EL CATOLICO 4|47400|||||8
+Mesón La Plaza|h|1||Plaza MAYOR DE LA HISPANIDAD 34|47400|||||8
+Reina Isabel|h|2||Claudio Moyano, 16-18|47400|||||8
+San Roque|h|3||Carretera MADRID-CORUÑA, KM. 157|47400|||||8

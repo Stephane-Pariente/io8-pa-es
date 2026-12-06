@@ -1,0 +1,7 @@
+@es_tavernesdelavalldigna|38.9|-1.0|es|Tavernes De La Valldigna
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Vmc Rooms|pe||22|Pasaje Jaime Ii-playa-, 21|46760|||||4
+Valldigna|h|1|14|Calle Metge Grau, 18|46760||1be|5nm||4
+Villa Ursula|h|1|5|Calle Joan Martorell, 2|46760||tra|1co||4
+Avenida|pe||4|Calle Moli, 2-1|46760|||||4
+La Casa Viva|pe||3|Calle Cervantes, 26|46760|||||4

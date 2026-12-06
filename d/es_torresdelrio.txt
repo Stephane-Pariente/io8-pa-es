@@ -1,0 +1,6 @@
+@es_torresdelrio|42.4|-2.4|es|Torres del Río
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue Casa Mariela|ah||5|Calle Valeriano Ordoñez 6|31229||167|zt|o
+La Pata de la Oca|h|||Mayor 5|31229||167|zp||10
+San Andrés|h|||Jesús Ordóñez 4 bajo|31229|||||10
+Chalet (nom non renseigné)|ch||||||189|wd|mo

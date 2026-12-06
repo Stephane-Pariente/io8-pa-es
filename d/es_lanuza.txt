@@ -1,0 +1,4 @@
+@es_lanuza|42.6|-0.5|es|Lanuza
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Casueña|h|3|8|C/. Troniecho, S/n|22640||17f|1f7||7
+Apartamentos-Spa Casa Pixurri|ap|||Calle Juan de Lanuza 4|22640||17a|1fg|mo

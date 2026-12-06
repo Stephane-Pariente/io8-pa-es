@@ -1,0 +1,3 @@
+@es_sariegos|42.5|-5.8|es|Sariegos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Las Moreras|h|3||Ctra. Caboalles, Km. 6,8|24121||14a|1fx||8

@@ -1,0 +1,7 @@
+@es_santaolalladelcala|40.7|-2.4|es|Santa Olalla Del Cala
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albergue Rural Solanillos|ah||24||||207|1nv|o
+Carmelo|h|1|10|C/marina Española, Nº 23|21260||17l|1oz||1
+Apartamentos rurales Las Horneras de Cobeta|mh|||Calle del Castillo 1|19443||19x|1ze|o
+Casas Rurales Rosendo|h||||||17z|1o5|o
+Maison d'hôtes (nom non renseigné)|mh||||||1j5|1by|mo

@@ -1,0 +1,15 @@
+@es_laguardia|42.4|-2.8|es|Laguardia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Hotel Pachico|ap|2|6|Sancho Abarca, 20|01300||16y|1nz|o
+Aitetxe|mh||||||16c|1nv|o
+Biazteri|pe|||Berberana 2|01300|||||11
+Castillo El Collado|h|2||Nueva, 1|01300||17b|1nq||11
+Eguren Ugarte|h|1||Carretera A -124|01309||1at|1ff||11
+Hospederia De Los Parajes|h|3||Mayor, 46-48|01300|||||11
+Hotel Cosme Palacio|h|||Eltziegoko errepidea 1|01300||15e|1n5|o
+Hotel-Restaurante Biazteri|h||||||16d|1nr|o
+Marixa|h|1||Paseo Sancho Abarca 8|01300|||||11
+Posada Mayor De Migueloa|h|2||Mayor 20|01300|||||11
+Silken Villa de Laguardia|h|4|||||159|1p3|o
+Villa De Laguardia|h|4||Paseo San Raimundo, 15|01300|||||11
+Legado de Ugarte|ap||4||||16w|1nn|mo

@@ -1,0 +1,11 @@
+@es_calaceite|40.2|-3.8|es|Calaceite
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Del Sitjar|h|3|15|Plaza De España, 15|44610||6ar|uru||7
+Los Cazadores|h||12|Avda. Cataluña, 92|44610||1dp|1ch||7
+Blavet|h||7|Calle San Pedro 13|44610||6b4|uri||7
+Hotel Cresol|h|1|6|C/ Santa Barbara, 16|44610|||||7
+Albergue Municipal|ah||||||73w|uda|o
+Casa Tomás|mh||||||6az|urw|o
+Hotel Los Cazadores - Restaurante - Cafetería|h||||||6ap|uta|o
+Pensión Bulevar|ah||||||1db|1dl|o
+Lo Raconet de la Plaça|ap||||||6au|urv|mo

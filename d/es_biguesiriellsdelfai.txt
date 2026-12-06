@@ -1,0 +1,6 @@
+@es_biguesiriellsdelfai|41.5|2.1|es|Bigues i Riells del Fai
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Molí de la Torre|h|3|13|Carrer Camí de la Torre s/n|08415|||||3
+Can Taberner|h||2|Camí del Flix|08415||19y|wm|o
+Can Manent|h|||Carrer Josep M de Segarra 7|||12b|zx|o
+Can Burguès|ch||||||12z|11b|mo

@@ -1,0 +1,8 @@
+@es_nerpio|38.0|-2.5|es|Nerpio
+Hostal Rural el Molino|h||6||||157|1jd|o
+Complejo Rural Casa Barriga|h||||||193|1wq|o
+Cortijo Covaroca|ah||||||18e|1xi|o
+Hostal Nogales|h|||Calle Huerto Ventura 1|||15b|1jn|o
+Hostal Taibilla|h||||||125|w6|o
+Cabañas de Nerpio|ch|||Calle Angosto 6|02530||15h|1ja|mo
+Villa Turrilla|ap|||Ctra. Caravaca, Km 40, 200, 02530 Nerpio, Albacete|||1bl|1t0|mo

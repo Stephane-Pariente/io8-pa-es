@@ -1,0 +1,20 @@
+@es_aguilardecampoo|42.6|-4.4|es|Aguilar de Campoo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Cildá|h|3||Avenida AGUILAR DE CAMPOO|34815|||||8
+Cortes Poza|h|2||El Puente, 39|34800|||||8
+Dceres|h|3||Calle MONASTERIO S/N S/N|34492|||||8
+El Convento De Mave|h|4||Calle Monasterio s/n|34492|||||8
+El Cortés|h||||||1hk|11k|o
+Hotel Marques De Aguilar|h|3||Calle MARQUES DE AGUILAR 1|34800||1h6|13a||8
+Hotel Restaurante Valentín|h||||||1i1|11g|o
+La Llave|h|1||Calle C/ ERAS, S/N|34402|||||8
+La Posada de Campoo|mh||||||1pe|1jr|o
+La ruina habitada|mh||||||1hy|1fg|o
+Los Olmos|h|1||Polígono POLIGONO INDUSTRIAL PARCELA "A"|34800||1f5|156||8
+Monasterio Santa María la Real|h|4|||||1ih|zg|o
+Pensión Misi|pe|||Plaza España 19 1 y 2|34800|||||8
+Posada Santa María La Real|mh|3|||||1ij|zb|o
+Valdavia|pe|||Calle ALFEREZ PROVISIONAL, 15.1ºId.|34800|||||8
+Valentin|h|3||Avenida AVDA. DE RONDA, 23|34800|||||8
+Villa De Aguilar|h|2||Calle COMERCIO, 15|34800|||||8
+Casas rurales de Gama y Las Tuerces|ch||||||151|1hg|mo

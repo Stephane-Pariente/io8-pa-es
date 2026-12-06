@@ -1,0 +1,6 @@
+@es_avinyonetdepuigventos|40.6|-0.1|es|Avinyonet de Puigventós
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Pau|h|4|20|Carretera Figueres-Besalú KM 5|17742||1iz|1b7||3
+Mas Bosch 1526|h|4|15|Disseminat MAS BOSCH LES TRES CASES s/n|17742||csu|ncx||3
+Mas Falgarona|h|4|10|Disseminat Falgarona s/n|17742|||||3
+Mas Oliveres Pla de Palau|h|3|||||d1j|n0i|o

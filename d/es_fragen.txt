@@ -1,0 +1,8 @@
+@es_fragen|42.5|-0.3|es|Fragen
+Casa Bergua|mh||||||vu|150|o
+Casa López Ordesa|mh|||Calle Real 7|22377||v7|181|o
+Casa Palacio|mh||||||vs|14u|o
+El Último Bucardo|ah|||Avenida de Ordesa 3|22378||x1|zy|o
+Casa Bandrés|ap||||||v0|17x|mo
+La Casita de Ordesa|ap||||||uv|180|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avenida de Ordesa 1|22378||x1|zw|mo

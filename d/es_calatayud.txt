@@ -1,0 +1,16 @@
+@es_calatayud|40.7|-2.0|es|Calatayud
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Globales Castillo De Ayud Edif A|h|3|65|Avda Diputacion, 8 Edificio A|50300|||||7
+Marivella|h|3|55|Ctra N-ii, Km 241|50300|||||7
+Fornos|h|2|42|Pº Cortes De Aragon, 5|50300||510|2rg||7
+Hospederia El Pilar|h|2|40|Baltasar Gracian, 15|50300|||||7
+Monasterio Benedictino|h|4|35|Pza. San Benito, S/n|50300|||||7
+Hospederia Del Meson De La Dolores|h|3|34|Pza. Mesones, S/n|50300|||||7
+Santa Rita|pe||13|C/ Escalerillas, 16|50300||13i|xk||7
+Arco San Miguel|h|3|7|Calle de San Miguel 18|50300||520|2r4|o
+Globales Castillo De Ayud Edificio B|h|4|7|Avda Diputacion, 8 Edificio B|50300|||||7
+Posada Arco De San Miguel|h|3|7|C/. San Miguel, Nº. 18|50300|||||7
+Casa rural Joselón|mh|||Calle Real 37|||59c|353|o
+Globales Castillo de Ayud|h|3||Avenida Diputación 8|50300||502|2qy|o
+Hotel Calatayud|h||||||51w|2x1|o
+Hôtel (nom non renseigné)|h||||||51r|2s0|mo

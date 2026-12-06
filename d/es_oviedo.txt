@@ -1,0 +1,39 @@
+@es_oviedo|43.2|-6.1|es|Oviedo
+AC Hotel Oviedo Forum|h||155|Plaza de los Ferroviarios 1|33003||1af|1wa|o
+Eurostars Palacio de Cristal|h||155|Calle Policarpo Herrero|33006||17s|1ud|o
+Exe Oviedo Centro|h||118|Calle Pepe Cosme 1|33001||1ap|1wr|o
+Hotel Las Lomas|h|3|102|Prolong. Calle Tenderina Baja 634|33010||1bx|27b|o
+NH Hotel Oviedo Principado|h|4|89|Calle San Francisco 6|33003||192|1yc|o
+Gran Hotel España|h|4|88|Calle Jovellanos 2|33003||19d|1ys|o
+Hotel Barceló Oviedo Cervantes|h|5|72|Calle Cervantes 13|33004||195|1vt|o
+Hotel Silken Monumental Naranco|h||64|Calle de Marcelino Suárez 29|33012||19p|1tl|o
+Hotel Campoamor Oviedo|h|3|42|Calle Argüelles 23|33003||197|1ya|o
+Nap Hotel Oviedo|h|4|40|Calle José Ramón Zaragoza 6|33013||18v|1u5|o
+Nap Hotel Carta Puebla|h||37|Calle Carta Puebla|||18h|1zf|o
+Hotel Duerming Longoria Plaza|h|3|33|Calle Covadonga 13|33002||19n|1xr|o
+Hotel IDH Ángel|h||31|La Corredoria 70|33011||1ey|244|o
+Hotel Castro Real|h||29|Calle Bermúdez de Castro 82|33011||1cb|21l|o
+Hotel Ayre Alfonso II|h|4|19|Calle Ramiro I 30|33012||1a8|1ue|o
+El Ovetense|h||16|Calle de San Juan 6|33003||199|1yu|o
+Green Hostel|ah||9|Calle Magdalena 3|33009||18h|1yw|o
+5dos5|h|2|||||19y|1t3|o
+Albergue Nocturno Cano Mata|ah||||||168|1z8|o
+Albergue de Peregrinos de El Salvador de Oviedo|ah|||Calle Leopoldo Alas 20|33008||179|1yw|o
+Blau Hotel Las Caldas|h|4||Lugar Las Caldas|33174||10o|1cm|o
+Centro de Alojamiento de Menores Los Pilares|ah|||Calle Francisco Reiter|33012||19w|1v0|o
+HiHome Hostel|ah|||Calle Uría / Cai Uría 33|33003||19z|1wd|o
+Hotel Carbayón|h||||||1bt|22m|o
+Hotel El Retiro de Cardea|h||||||1ck|21g|o
+Hotel Favila|h|||Calle Uría 37|33003||1a1|1wb|o
+Hotel Nature Oviedo|h||||||196|1uy|o
+Hotel Palacio de Asturias|h|3|||||15v|221|o
+Hotel Santo Domingo|h||||||182|20n|o
+Hotel Silvota|h||||||1oa|288|o
+Hotel Spa Princesa Munia|h|4||Calle Fruela 6|33007||18r|1yd|o
+La Hospedería Oviedo|ah||||||199|1z2|o
+Pensión González|ah||||||1a8|1wf|o
+Pensión Riesgo|mh||||||1a3|1x9|o
+Residencia micampus Oviedo|h|||Plaza de Occidente|33006||17n|1qk|o
+Suite 1907 Oviedo|h|||Calle Uría 12|33003||197|1xp|o
+Apartamentos Pedregal|ap||6|Calle Manuel Pedregal 4Bis|33001||1a8|1wu|mo
+Limehome Oviedo Postigo Bajo|ap|||Calle Postigo Bajo 46|33003||192|20c|mo

@@ -1,0 +1,30 @@
+@es_portomarin|42.6|-7.9|es|Portomarín
+Hotel Villa Jardín|h|1|36|Rúa do Miño 14|27170||1lm|275|o
+Pousada de Portomarín|h|3|34|Rúa de Sarria|27170||1mc|27e|o
+Albergue Pasiño a Pasiño|ah||30||||1lg|26r|o
+Albergue Pons Minea|ah||24|Rúa de Sarria 11|||1l7|26j|o
+Portomiño|mh||17|Rúa Sánchez Carro 23|27178||1mc|274|o
+Pensión Casa Pérez|mh||9|Praza Aviación Española|27170||1lm|26d|o
+Pensión Mar|mh||7|Rúa Fraga Iribarne 5|27170||1lt|276|o
+PortoSantiago|mh||4|Rúa da Deputación 8|27170||1lt|26p|o
+Albergue-Bar O Cruceiro|ah||3||||1vr|15w|o
+Albergue Villamartín|ah||2|Rúa do Pelegrín 11|27170||1lk|276|o
+Albergue de Peregrinos do Hospital da Cruz|ah||2||||1v1|19k|o
+Albergue Casa Cruz|ah||1|Rúa Benigno Quiroga 16|27170||1lk|26m|o
+Albergue Ferramenteiro|ah||1|Rúa de Chantada 3|27170||1l9|269|o
+Albergue Folgueira|ah||1|Rúa de Chantada 18|27170||1le|25u|o
+Albergue Aqua|ah||||||1ln|26a|o
+Albergue El Caminante|ah|||Rúa Benigno Quiroga 6|27178||1ln|26q|o
+Albergue O´Mirador|ah|||Rúa do Pelegrín 27|27170||1l9|26c|o
+Albergue Xuvenil Benigno Quiroga|ah||||||1ky|26t|o
+Albergue de Peregrinos de Portomarín|ah||||||1lw|276|o
+Albergue-Bar Casa Molar|ah|||4|||1vu|16a|o
+Apartamentos Portolux|h||||||1lq|269|o
+Casa Marabillas|ah|||Camiño do Monte 3|||1md|26x|o
+Casa Ribeira Sacra Portomarin|mh|||Camiño do Monte 1|27170||1mb|26w|o
+Casona de Ventas|mh||||||1vu|166|o
+Grande Casa|mh|||Rúa Sánchez Carro 8|||1ly|26u|o
+Hostal O Labrador|mh||||||1uw|19v|o
+Huellas Albergue-Turístico|ah|||Rúa do Pelegrín 15|||1lg|271|o
+Vistalegre|h|||Avenida de Sarria|27170||1lc|26o|o
+Casa de Campo Cruz de Pedra|ap||||||1iu|260|mo

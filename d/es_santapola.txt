@@ -1,0 +1,16 @@
+@es_santapola|38.0|-1.2|es|Santa Pola
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Gaudea|h|4|87|Calle Elche, 29|03130|||||4
+Polamar|h|3|78|Calle Astilleros, 12|03130||1gs|4z6||4
+Gran Playa|h|3|54|Avenida Zaragoza, 42|03130|||||4
+Quatre Llunes|h|2|16|Calle Marques De Molins, 41|03130||1h9|4yc||4
+Alojamientos Santa Pola|pe||6|Calle San Antonio, 47|03130|||||4
+Beach|h||5|Calle Virgen Del Carmen, 20|03130|||||4
+Santa Pola|pe||4|Calle Almirante Antequera, 48|03130||jn1|1iz||4
+Vicino Al Mare|pe||3|Avenida Armada Española, 66|03130|||||4
+Nº 219|pe||2|Calle Alfonso Xii, 16 Pt7 L7|03130|||||4
+Xaloc Habitaciones|pe||2|Calle Almirante Antequera, 48-bajo|03130|||||4
+Hotel Patilla|h||||||1hv|4yk|o
+Aj Gran Alacant|ap|4|106|Avenida Finlandia, 15|03130||||m|4
+Narcea|ap|3|20|Calle Cruz, 4|03130||||m|4
+Dymonds 700 Holiday Home Rental|ch||||||1qm|57u|mo

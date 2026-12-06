@@ -1,0 +1,5 @@
+@es_vegadetirados|40.8|-6.0|es|Vega de Tirados
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Balneario De Ledesma|h|3||Calle BAÑOS DE LEDESMA|37115|||||8
+Casa Rural los Manjolinos|mh|||Calle Moros 9|37170||1qt|vk|o
+Siglo de Oro Rural|h||||||1fr|1l9|o

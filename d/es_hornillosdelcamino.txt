@@ -1,0 +1,6 @@
+@es_hornillosdelcamino|42.2|-4.1|es|Hornillos del Camino
+Albergue Meeting Point|ah||6|Calle Cantarranas 3|09230||12h|1cu|o
+Casa rural de Sol a Sol|mh||6|Calle Cantarranas 7|09230||12i|1cx|o
+La Casa del Abuelo|mh||5|Calle Real 44|09230||12e|1cn|o
+Albergue el Alfar de Rosalia|ah||4|Calle Cantarranas 8|09230||12j|1ca|o
+Albergue de Peregrinos Municipal|ah||3|Plaza de la Iglesia|09230||12j|1cc|o

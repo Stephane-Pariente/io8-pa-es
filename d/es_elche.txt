@@ -1,0 +1,6 @@
+@es_elche|38.1|-0.9|es|Elche
+Campanile|h||||||1cu|1dr|o
+Hostal Meseguer|mo|||Carrer Juan Gosálbez López 3|||1br|2s7|o
+Hotel AJ Gran Alacant by SH Hoteles|h|4||Avinguda de Finlàndia 15|||10u|2ov|o
+Hotel H2|h|3||Carrer Almansa 62|03206||1ds|1e2|o
+Hôtel (nom non renseigné)|h||||||1c8|2mr|mo

@@ -1,0 +1,14 @@
+@es_peniscola|40.2|0.2|es|Peñíscola
+Hotel RH Casablanca|h||140|Avinguda del Papa Luna 113|12598||1gk|1mi|o
+Hotel RH Don Carlos|h|4|92|Carrer del Mestre Bayarri 10|12598||18y|1jm|o
+Hotel RH Portocristo|h||48|Calle del Papa Luna 2|12598||191|1k4|o
+Apart-Hotel Acuasol|h|3||Carrer de Barcelona 4|12598||1f0|1lm|o
+Apart-Hotel Acuazul|h|4||Calle del Papa Luna 47|||1cw|1la|o
+Hotel Duna|h||||||18q|1k6|o
+Hotel Erasu|h||||||18p|1ip|o
+Hotel La Cabaña|h||||||18m|1k9|o
+Marina|h||||||18a|1jv|o
+Prado|h|4|||||193|1k5|o
+Apartamentos Florida II|ap|||Calle del Papa Luna 42|12598||1ck|1l8|mo
+Apartamentos Olimpo 3000|ap|||Carrer Cuenca 3|12598||1co|1l6|mo
+Apartamentos Peñismar I|ap||||||1f0|1lw|mo

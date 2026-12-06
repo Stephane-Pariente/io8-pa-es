@@ -1,0 +1,20 @@
+@es_iruelala|37.8|-3.2|es|Iruela, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Spa Sierra De Cazorla|h|4|101|Carretera De La Sierra|23479||xo|1n1||1
+Gran Hotel Spa Parque De Cazorla|h|3|49|Calle Felix Rodriguez De La Fuente Nº 29|23478|||||1
+Pensión Arroyo De La Teja|pe||47|Carretera A-319- Desvio 1800 Metros.|23479|||||1
+Hotel Rural Montaña De Cazorla|h|4|44|Avenida Del Campillo Nº 45|23479|||||1
+El Curro|h|4|28|Ctra. Sierra, 32|23479|||||1
+Convento Rural Santa Maria De La Sierra|h|2|26|Ctr. Del Tranco, Km. 39,800|23476|||||1
+San Julian|h|2|18|Carretera De La Sierra, Km. 21,5|23479|||||1
+La Calerilla|h|2|16|Ctra. De La Sierra, Km. 24|23479|||||1
+La Finca Mercedes|h|2|11|Cr Carretera De La Sierra, Km. 1|23479||y3|1l9||1
+Hostal El Ciervo|h|2|4|CARRETERA DE LA SIERRA Nº 1 Compl.Dom. MESON EL CIERVO BURUNCHEL|23479|||||1
+Aparthotel Los Ranchales|ap|3||Ctra. De La Sierra, Km. 21|23479|||||1
+Casa Rural: "El Olivar de Tramaya en Cazorla"|h||||||11v|1g5|o
+El Adelantado|h||||||so|1u2|o
+Hotel de Montaña La Finca|h|3|||||y4|1la|o
+Parador de Cazorla|h||||||so|1u5|o
+Huerta Del Cañamares -cazorla|x||9|CALLE Juntas de Muriel s/n Compl.Dom. DEHESA BAJA / SAN MARTÍN|23479||||m|1
+Aula De Naturaleza "el Cantalar"|x||5|Ctra. Tranco Km 39,5|23479||||m|1
+COMPLEJO RESIDENCIAL LOS ENEBROS (complejo)|ap|3||CARRETERA DEL TRANCO Km 7|23479||||m|1

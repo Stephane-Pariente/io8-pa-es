@@ -1,0 +1,19 @@
+@es_berlangadeduero|36.6|-5.3|es|Berlanga de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel rural Villa Berlanga|h||10|Plaza de San Andrés 4|42360||11jf|ito|o
+Posada Los Leones|mh||10|Calle de Los Leones 15|||11jt|it7|o
+Ainoa|mh|2|4|Real, 2|42360||11jo|itk|o
+Albergue Municipal|ah||||||11if|ivi|o
+Fray Tomas-casa Vallecas|h|2||Calle REAL 16|42360|||||8
+Hotel Fray Tomás|h|2||Calle Real 16|42360||11je|its|o
+Las Casas De Pandreula|h|3||San Andres, 9|42360||11j8|ito||8
+Villa De Berlanga|h|4||Plaza SAN ANDRES 3|42360||167|13b||8
+CR Islas Galápagos|ch||7|Calle Yubería Alta 16|42360||11j0|iti|mo
+Casa Rural Patiño|ch|3|6|Calle El Oscuro 2|||11vf|hxg|mo
+CR Carmina|ch||3|Calle de las Torres 8|42360||11ju|ith|mo
+CR El Setar del Duero I|ch||2||||11sb|imj|mo
+CR El Setar del Duero II|ch||2||||11sd|imm|mo
+CR Las Torrecillas I|ch|||Calle Bajada Dehesa|42360||11ip|iuh|mo
+CR Las Torrecillas II|ch|||Calle Bajada Dehesa|42360||11ip|iui|mo
+Casa Rural Alta Yubería|ch|||Calle Yubería Alta 35|42360||11iu|iti|mo
+La Casa Grande de Quintanas de Gormaz|ch|||Camino de las Fuentes|||11tl|hwj|mo

@@ -1,0 +1,29 @@
+@es_irun|42.7|-8.7|es|Irun
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Jakobi|ah||3||||4z9|1h8k|o
+Aitana|h|1||Iparralde Etorbidea, 51|20304||506|1hcd||11
+Albergue de peregrinos|ah||||||4w9|1h8d|o
+Alcazar|h|3||Iparralde Etorbidea, 11|20302|||||11
+Antxotegi|mh|||118|20305||4qj|1hjm|o
+Atalaia|h|3||Ventas Auzoa, 69-B|20304||1et|17u||11
+Bed&Breakfast Corazón de Irún|mh||||||4xa|1hbe|o
+Bidasoa|pe|||Estacion,14|20301||4y2|1h8z||11
+Bowling|pe|||Mourlane Michelena, 4|20302||4xv|1h9m||11
+Eizaguirre|mh|||12|20303||4ui|1haa|o
+Eth Irun|h|3||Comete Sarea, 2|20305||4xc|1hld||11
+Europa|pe|||Iparralde Etorbidea, 59|20304|||||11
+Gema|pe|||Estación, 5|20301|||||11
+Hotel Urdanibia Park|h|||Jaizubia hiribidea 61|20305||4uz|1h1h|o
+Ibis|h||||||4vr|1h40|o
+Ibis Irun|h|1||Letxunborro Etorbidea, 77|20305|||||11
+Iparra Txiki Berri|h|||Garaiar kalea 11|||4xl|1h47|o
+Irun Rooms|pe|||Pl. Anzaran, 5|20301|||||11
+Lizaso|pe|||Aduana, 5|20303|||||11
+Los Fronterizos|pe|2||Estacion, 7|20301||4xz|1h91||11
+Mendiola|mh|||Bentak auzoa 33|20305||4u0|1h5j|o
+Otxoenea|mh|||Bentak auzoa 17|20305||4tj|1h45|o
+Palacio San Narciso|mh|||88|20303||4r8|1h3b|o
+Pensión Mª Carmen|mh|||Serapio Mujika kalea 33|20302||4wu|1h9m|o
+Urdanibia|h|3||Jaizubia Etorbidea, 61|20305|||||11
+Hôtel (nom non renseigné)|h||||||4sx|1gzd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bartolomé de Urdinso 3|20301||4yf|1h8f|mo

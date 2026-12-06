@@ -1,0 +1,10 @@
+@es_torrepacheco|37.6|-1.1|es|Torre Pacheco
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Ona Mar Menor - Golf Resort & Spa|h|5|64|Calle Ceiba|30700||13z|1fe|o
+Caleia Mar Menor Golf & Spa Resort 5*|h|||Ceiba. Mar Menor Golf Resort|30700|||||12
+Finca Tres Molinos|pe|||Lugar TRES MOLINOS|30709|||||14
+Hotel Spa Airbeach Mar Menor|h|||Los Alcazares-Torre Pacheco, km 3,5|30700|||||12
+Hotel Spa Torre Pacheco|h||||||121|1fd|o
+La Torre Golf Resort Spa|h|||Anchoa, 6 - La Torre Golf Resort|30591|||||12
+Casa XXVII Santa Rosalia|ap|||Avenida Manuel Frutos Llamazares 27|30710||13a|1k4|mo

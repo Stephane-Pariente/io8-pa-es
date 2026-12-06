@@ -1,0 +1,7 @@
+@es_villardelrio|41.9|-2.7|es|Villar del Río
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Yanguas|ah||||||1ke|2sk|o
+Casa Rural El Mirador de Yanguas I y II|mh||||||1jy|2s4|o
+Casa rural El Mirador del Bosque|ah||||||ve|1i6|o
+Fundacion|h|4||Calle LAS PEÑAS 15|42176||18t|2fg||8
+Alto de Ayedo|ch||||||1cq|2pd|mo

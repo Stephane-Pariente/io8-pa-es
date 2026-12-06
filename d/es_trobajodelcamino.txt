@@ -1,0 +1,3 @@
+@es_trobajodelcamino|42.4|-5.8|es|Trobajo del Camino
+Albergue Casa Simón|ah|||Calle Guzmán El Bueno 54|24010||1ju|1kf|o
+Hostal leon|mh||||||1ia|1gz|o

@@ -1,0 +1,3 @@
+@es_polanco|43.2|-4.2|es|Polanco
+Rolisas Alojamiento Rural|h||4|Barrio Rolisas 3|39313||1hc|1em|o
+Albergue de peregrinos Clara Campoamor|ah||2||39312||1gp|1bz|o

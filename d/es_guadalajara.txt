@@ -1,0 +1,17 @@
+@es_guadalajara|40.5|-3.4|es|Guadalajara
+AC Hoteles|h||||||11i|1r4|o
+Hostal Rica Posada|h|||17|||14p|1oi|o
+Hostal San Roque|h|1|||||100|1u8|o
+Hotel Alcarria|h||||||y2|1v6|o
+Hotel Can-Vic|h|1|||||122|1wi|o
+Hotel España|h|||Calle del Teniente Figueroa 3|||11m|1sr|o
+Hotel Guadalajara & Conference Center|h|4||Avenida de Eduardo Guitián 7|||xe|1u6|o
+Hotel Iris Guadalajara|h|||Calle de Trafalgar 74|19004||z8|1mc|o
+Hotel Pax|h|||Avenida de Venezuela|||10l|1xb|o
+Hotel Puerta Guadalajara|h||||||16b|1nn|o
+Hotel Sueño del Infante|h||||||11g|1s5|o
+Pensión El Hostal|mh|||Calle de Francisco Aritio 7|19004||13x|1pm|o
+Pensión El Otero|mh|2||27a|||11j|1vd|o
+Pensión El Otero 2|mh|||14|||103|1ua|o
+Torcal|h||||||wv|1if|o
+Hôtel (nom non renseigné)|h||||||s4|1e7|mo

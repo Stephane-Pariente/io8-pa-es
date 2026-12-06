@@ -1,0 +1,6 @@
+@es_altaneu|42.5|0.9|es|Alt Àneu
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Els Avets|h|3|28|Carretera Port de la Bonaigua s/n|25587||127|14a||3
+La Morera|h|3|26|Avinguda Port de la Bonaigua 11|25587||11e|1mn||3
+El Paller del Sisco|h|2|14|Carrer Major 1|25587|||||3
+Hotel lo Paller|h||||||114|1m1|o

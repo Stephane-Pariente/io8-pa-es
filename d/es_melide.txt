@@ -1,0 +1,20 @@
+@es_melide|42.8|-8.2|es|Melide
+Pension Xaneiro I|h||25|Rua San Pedro 22|15800||vr|1f5|o
+Albergue de Melide|ah||6|Rúa San Antonio 25|15800||vt|1ej|o
+Albergue Pereiro|ah||5|Calle Progreso 43|15800||vg|1eu|o
+Albergue San Antón|ah||5|Rúa San Antonio 6|15809||vw|1er|o
+Albergue Montoto|ah||4|Rúa Codeseira 31|15800||v9|1ea|o
+Albergue Alfonso II|ah||3|Avenida de Toques e Friol 52|||wu|1fi|o
+Albergue Arraigos|ah|||Cantón de san Roque 9|||vo|1fp|o
+Albergue Melide|ah|||Avenida de Lugo 92|15800||v7|1hp|o
+Albergue O Candil|ah|||Rúa Principal 14-26|15800||vp|1ev|o
+Albergue O Cruceiro|ah|||Ronda de a Coruña 2|15800||vp|1fi|o
+Albergue Turístico O Apalpador|ah|||Rúa San Antonio 23|15809||vt|1el|o
+Albergue Vilela|ah|||Rúa San Antonio 2|15800||vw|1et|o
+Lux|h|3|||||vn|1fm|o
+Pensión San Antón|h|||Rúa San Antonio 14|15800||vv|1eo|o
+Urban pensión|mh||||||x9|1f8|o
+W Hotels|h||||||uz|1cj|o
+Xaneiro|h||||||vv|1gb|o
+Apartamento Xaquina|ap||2|Rúa Lino Sexto 5|15800||w1|1gj|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||up|1fj|mo

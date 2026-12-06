@@ -1,0 +1,6 @@
+@es_mesia|43.0|-8.6|es|Mesía
+Albergue San Lorenzo de Bruma|ah||4||||16b|1tr|o
+Albergue de peregrinos do Hospital de Bruma|ah||2|O Hospital de Bruma|||161|1ti|o
+Albergue del Peregrino|ah||||||18s|zu|o
+Casa San Pedro|h||||||y6|1oq|o
+Pensión O Mesón Novo|h||||||16a|1os|o

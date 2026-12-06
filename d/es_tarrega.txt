@@ -1,0 +1,10 @@
+@es_tarrega|41.5|1.0|es|Tàrrega
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Pintor Marsà|h|3|23|Avinguda Catalunya 112|25300|||||3
+Hotel Ciutat De Tarrega|h|3|18|Carrer de Sant Pelegrí 95|25300|||||3
+Cal Ortís|mh||4|Carrer de Dalt 19|25351||1iu|1au|o
+Alberg de pelegrins Cal Trepat|ah|||Avinguda de Josep Trepat i Galceran|25300||14w|yf|o
+Hotel Restaurant Blanc & Negre 2|h||||||264|uq|o
+Hotel Restaurant Ciutat de Tàrrega|h|3||Carrer de Sant Pelegrí 95|25300||16x|128|o
+Hotel Restaurant Pintor Marsà|h|3||Avinguda de Catalunya 112|25300||155|10t|o
+Masia del Codina|h|||Camí accés a la Torre del Codina 1|25360||yy|1ei|o

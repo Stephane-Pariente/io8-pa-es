@@ -1,0 +1,3 @@
+@es_montorio|0|0|es|Montorio
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Montorio|h|2||Calle CL/BURGOS, 35|09125|||||8

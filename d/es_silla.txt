@@ -1,0 +1,7 @@
+@es_silla|35.9|-5.8|es|Silla
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ibis Budget Silla-alcasser|h|1|110|Calle Dels Fusters, 51|46460|||||4
+Alain|h|2|40|Avenida Alicante, 100|46460|||||4
+Moreno|h|2|30|Avenida Alicante, 80|46460|||||4
+Lucimar|pe||26|Rambla De La Independencia, 55|46460|||||4
+Puerto|pe||24|Calle Puerto, 58|46460||uo|1hv||4

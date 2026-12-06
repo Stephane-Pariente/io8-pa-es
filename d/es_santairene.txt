@@ -1,0 +1,4 @@
+@es_santairene|42.8|-8.5|es|Santa Irene
+Albergue Santa Irene|ah||2||||wi|1al|o
+Albergue Andaina|ah||||||w4|1d3|o
+Albergue Municipal de Santa Irene|ah||||15823||ww|19m|o

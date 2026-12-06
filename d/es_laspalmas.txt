@@ -1,0 +1,13 @@
+@es_laspalmas|28.0|-15.6|es|Las Palmas
+Sholeo Lodges La Cícer Flats|h|3|40|Calle Pelayo 10|35010||11n|18v|o
+Boji|h|3|31|Paseo de Chil 10|35003||u9|1df|o
+Hello House|ah||6|Calle Gloria 5|35003||u0|1cr|o
+Apartamentos El Charcón|ah||||||12f|19c|o
+Apartementos Tinoca|h|||Calle La Naval 10|||15a|1b4|o
+Bajamar|h||||||11h|18v|o
+Lua Lua|h||||||126|19w|o
+Mannix Urban Apartments|h||||||134|1aj|o
+Pensión Neptuno|mo||||||11o|18t|o
+Apartamentos Brisamar Canteras|ap|||Paseo Las Canteras 49|||12e|19d|mo
+Apartamentos Colon Playa|ap|||Calle Alfredo L. Jones 45|||13e|1a4|mo
+GuestReady - Nuevos Livian Suites Las Palmas|ap|||Calle Secretario Padilla 6|||11t|194|mo

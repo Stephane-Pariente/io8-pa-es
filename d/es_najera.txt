@@ -1,0 +1,14 @@
+@es_najera|42.3|-2.9|es|Nájera
+Albergue Puerta de Nájera|ah||9|Calle Ribera del Najerilla 1|26300||wq|1a9|o
+Hostal Ciudad de Nájera|h||9|Cuarta Calleja de San Miguel 14|26300||wt|19w|o
+Albergue Calle Mayor|ah||5|Calle Dicarán 5|26300||wp|1a6|o
+Albergue de Peregrinos Sancho III - La Judería|ah||2|Calle San Marcial 6|26300||w4|19u|o
+Albergue de Peregrinos Municipal de Nájera|ah||1|Plaza Santiago|26300||vz|1a2|o
+Albergue El Peregrino|ah|||Calle San Fernando 90|26300||wu|1cf|o
+Albergue Nido de Cigüeña|h|||Calleja Cuarta San Miguel 4|26300||wt|19u|o
+Hostal Hispano|h|||Calle La Sepa 2|||w2|1b1|o
+Hotel San Fernando|h||||||wb|1an|o
+Najera|h|||Calle San Julián 1|26300||wk|1ap|o
+Pension San Lorenzo|h|||Garrān 10|||wf|19w|o
+Valcarce|h||||||10i|122|o
+Hôtel (nom non renseigné)|h|||Calle Carmen Villegas 7|26300||wq|1a6|mo

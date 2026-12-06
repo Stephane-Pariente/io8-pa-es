@@ -1,0 +1,19 @@
+@es_mangiron|40.8|-3.8|es|Mangirón
+Saika Rural|h||5|Camino de las Eras 4|28754||197|1ow|o
+Albergue Municipal|ah||||||y5|22z|o
+Albergue Rural Calumet|ah||||||1cp|25q|o
+Albergue Sierra Norte|ah|||Avenida Villar 48|||19h|1oa|o
+Alojamiento Las Runas|ah||||||1gb|20m|o
+Alojamientos El Egio|h||||||xm|23m|o
+Alojamientos El Lavadero|h||||||xs|22j|o
+Alojamientos El Pinar|h||||||17x|1g5|o
+Alojamientos Los Camarotes|h||||||xa|22u|o
+Alojamientos rurales El Bulin|ah||||||1lh|1uq|o
+Alojamientos turísticos Calle Balcón|h||||||16e|24i|o
+Alojamientos turísticos Calle Travesía|h||||||16k|247|o
+H&G Lozoyuela|h||||||10u|1cd|o
+Hostal El Lago|ah||||||xu|22w|o
+Posada de Serrada|mo||||||1gr|213|o
+Alojamiento Rural El Jaral|ap||||||11g|2jl|mo
+Alojamientos Las Eras|ap||||||11b|2iz|mo
+Alojamientos Los Cerrillos|ap||||||113|2iy|mo

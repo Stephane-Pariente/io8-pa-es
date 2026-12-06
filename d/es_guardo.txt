@@ -1,0 +1,10 @@
+@es_guardo|42.6|-5.1|es|Guardo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Tremazal|h|2|15|Ctra. La Magdalena S/n|34880||1j0|1xx|o
+Don Edmundo|h|2|8|Calle C/LA IGLESIA Nº29|34880||1gl|20b|o
+Albergue Escuela de Montaña Cara Norte|ah||||||1ez|1vo|o
+Albergue de Peregrinos Puente Almuey|ah||||||1g4|zr|o
+Casa Rural Riosoleros|mh||||||1lm|18s|o
+Hotel Fuentes Carrionas|h|||Avenida de Castilla y León 17|34886||1q2|1y0|o
+Montaña Palentina|h|2||Avenida AVDA. DE ASTURIAS, Nº 152|34880|||||8
+Real Hotel|h|3||Calle SAN ISIDRO SN|34880|||||8

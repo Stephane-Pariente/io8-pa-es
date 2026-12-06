@@ -1,0 +1,4 @@
+@es_babilafuente|0|0|es|Babilafuente
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Balneario De Babilafuente|h|3||Paraje De Fuente Vieja, 1|37330|||||8
+Hostal La Fuente|h|1||Carretera ENCINAS-CANTALAPIEDRA 46|37330|||||8

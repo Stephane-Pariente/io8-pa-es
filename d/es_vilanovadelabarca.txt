@@ -1,0 +1,5 @@
+@es_vilanovadelabarca|41.5|0.6|es|Vilanova de la Barca
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cl Carretera Num 27-j Cp. 25690 De Vilanova De La Barca|h|1|16|Carrer CARRETERA 27|25690|||||3
+Pic-Nic|h||15|Carrer Església 4|25690|||||3
+Hotel Restaurant Picnic|h|1||Carrer de la Carretera 27|25690||1gh|zm|o

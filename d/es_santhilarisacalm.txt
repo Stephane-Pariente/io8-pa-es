@@ -1,0 +1,20 @@
+@es_santhilarisacalm|41.7|2.3|es|Sant Hilari Sacalm
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vilar Rural de Sant Hilari Sacalm|h|4|93|Camí Reixac s/n|17403||1bn|1ki||3
+Sense especificar|h|4|32|Passeig Font Vella 57|17403|||||3
+Hotel-Balneari Font Vella|h|4|30|Passeig de la Font Vella 57|17403||1dr|1ki|o
+Ripoll|h|3|28|Carrer Vic 26|17403|||||3
+Torras|h|2|20|Plaça Doctor Gravalosa 13|17403||1dn|1mg||3
+Maria Verdolet|h|2|18|Carrer Catorze d'Abril 5-7|17403|||||3
+Rita|h||16|Carrer Doctor Morales 17|17403|||||3
+Roma|h||15|Carrer Doctor Morales 32|17403|||||3
+Cabana el Cargolet|mh||||||1k0|18t|o
+Cabanes als Arbres|ah|||Camí de Vallclara|||1j1|19e|o
+Can Pla|mh||||||1lu|1t3|o
+Cortals de Tarrès|mh||||||18k|18u|o
+Les Clotas|mh||||||1i3|1pp|o
+Mas Carbó|mh||||||1ej|1bq|o
+Mas Romeu|mh||||||13h|17n|o
+Riudecòs|mh||||||16r|1mi|o
+Sant Andreu de Bancells|mh||||||1t7|14s|o
+la Casica|mh||||||1gj|1s5|o

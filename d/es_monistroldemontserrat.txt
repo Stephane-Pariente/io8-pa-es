@@ -1,0 +1,10 @@
+@es_monistroldemontserrat|41.4|1.6|es|Monistrol de Montserrat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Hostal Abat Cisneros|h|3|82|Plaça MONESTIR s/n|08199||1hn|1tl||3
+Hostal Restaurant Guilleumes|h||11|Carrer Guilleumes 3|08691||1mc|1uy||3
+La Barca|h||6|Carretera Manresa-Abrera KM 13|08691|||||3
+Alberg Abat Oliba|h||||||1hb|1td|o
+La Casajoana|mh||||||1x8|2hi|o
+La Frasera|h||||||1k1|2cc|o
+Montserrat Hotel|h||||||18i|1l0|o
+el Bruc|h||||||1i4|1an|o

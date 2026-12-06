@@ -1,0 +1,9 @@
+@es_prullans|42.2|1.6|es|Prullans
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cerdanya Viva Hotel Spa|h|3|39|Carrer Puig 4|25727|||||3
+Cerdanya Viva Aparthotel|ap|3|24|Carrer PUIG 13-15|25727|||||3
+Martí|h||5|Carrer Major 4|25727|||||3
+Aparthotel Ca l'Auren|h||||||1do|12d|o
+Fonda Martí|h||||||1dt|127|o
+Hotel Muntanya|h|||Carrer del Puig 3|25727||1dk|12j|o
+Hôtel (nom non renseigné)|h||||||1dl|12j|mo

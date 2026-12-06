@@ -1,0 +1,6 @@
+@es_piedrahita|0|0|es|Piedrahíta
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Cayetana|h|4||Calle TEJEDORES 1|05500|||||8
+Goya|h|1||Calle PASTELERIA 8|05500|||||8
+Gran Duque|h|2||Calle PASTELERIA, 19|05500|||||8
+Jesus|h|1||Calle C/ CAMARGO, 16|05500|||||8

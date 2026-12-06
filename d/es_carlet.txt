@@ -1,0 +1,7 @@
+@es_carlet|39.0|-0.7|es|Carlet
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ciutat De Carlet|h|2|21|Carretera Cruz Negra, 48|46240||1rl|1gt||4
+Vera|h|1|13|Carretera Cruz Negra, 50|46240|||||4
+Hotel Galbis|h||||||1j1|1in|o
+L'oncle Pere Habitaciones|h||||||1j5|1ix|o
+Restaurante Hostal Casanova|h||||||1jd|1i8|o

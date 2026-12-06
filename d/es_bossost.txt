@@ -1,0 +1,13 @@
+@es_bossost|42.6|0.5|es|Bossòst
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Portillón|h|2|11|Carrer Pietat i Aigua 33|25550|||||3
+Batalla|h|1|2|Carrer Afores s/n|25550|||||3
+El Portalet|h|||Carrer Sant Fabià 32|25550|||||3
+Garona|h|2||Carrer Eduard Aunós 1|25550||1ey|1hd||3
+Hosteria Catalana|h|1||Carrer Pietat 34|25550||1fc|1h3||3
+Hôtel Shadow|h|2||Carrèr de Sant Ròc 13|25550||1gf|1i5|o
+Ostau Soley|mo|||Carrèr Prat de Lops 6|25550||1gd|1hw|o
+Suley|h|||Urbanització Sol del Valle s/n|25550|||||3
+The Bossòst|h|||Carrèr Prat de Lops 3|||1gb|1hv|o
+Tina|h|||Carrer Pietat s/n|25550|||||3
+Trastienda|h|3||Travessa d'Eduard Aunós 3|25550||1ep|1h1|o

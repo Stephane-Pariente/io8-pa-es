@@ -1,0 +1,4 @@
+@es_moraime|42.9|-9.4|es|Moraime
+Hostel Monasterio de Moraime|ah||6||15124||1fd|1jl|o
+La Taberna de Moraime|mh||||||1fh|1jm|o
+Chalet (nom non renseigné)|ch||||||1co|1j0|mo

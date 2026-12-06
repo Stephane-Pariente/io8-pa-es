@@ -1,0 +1,22 @@
+@es_baza|37.2|-3.1|es|Baza
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Robemar "|h|2|38|Cr Carretera De Murcia Km. 175|18800|||||1
+" Hermanos, Los "|h|1|33|Cr Carretera De Murcia Km. 176|18800|||||1
+Mirasierra|h|1|29|KM, 322,5 a-92 NORTE IZQ.|18800|||||1
+Dama De Baza|h|2|26|PARAJE CASA SOLA Compl.Dom. AUTOVIA A92, SALIDA 46 HOSPITAL|18800||2dr|2sf||1
+Venta Del Sol|h|2|25|Cr Carretera De Murcia Km. 176|18800||29g|2ky||1
+Anabel|h|2|20|Cl Maria De Luna S/ 0|18800||27l|2iz||1
+Ronda|pe||20|Ctra. Ronda, 6|18800|||||1
+Sierra De Baza|h|2|14|Cl Autovia A 92- El Romeral 1|18800||1rx|1hb||1
+Casa Grande|h|1|12|Cl Carretera De Ronda 28|18800|||||1
+Sibel Baza|h|2|12|Carretera Caniles Nº S/n|18800|||||1
+Jardines Del Mediterraneo|h|1|10|Av Jose De Mora 26, 1º|18800|||||1
+Cueva El Guindas|h|||Camino de Oria|18800||2d1|2yl|o
+Cuevas Al Jatib|mh||||||29t|2yk|o
+Cuevas Andalucía|h|||Camino de Oria|18800||2cj|318|o
+Hostal Caché|h|||Carretera de Granada 2|||298|2iv|o
+Hostal Restaurante Los Hermanos|h|||Carretera de Murcia|18800||2a8|2mz|o
+Hotel Restaurante Mirasierra|h||||||1sz|1i1|o
+Molino Felix Apartments|mh||||||1be|11f|o
+Cortijo Narváez Hostel Albergues|x||11|CARRETERA A-92N PARQUE NATURAL SIERRA DE BAZA, CORTIJO NARVÁEZ Km 28 Compl.Dom. CORTIJO NARVÁEZ CENTRO DE VISITANTES|18800||||m|1
+Complejo Rural Cortijo Narváez|ch||||||1pe|1w0|mo

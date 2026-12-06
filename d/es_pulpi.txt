@@ -1,0 +1,7 @@
+@es_pulpi|0|0|es|Pulpi
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Calypso|h|2|29|San Juan De Terreros|04648|||||1
+Venta De Terreros|pe||20|Venta Terreros|04648|||||1
+Playa Terreros|pe||19|Calle Bailen Nº 4|04640|||||1
+Sancho Panza|pe||13|C/ Cádiz, Nº 1|04640|||||1
+Pension Restaurante Avenida|pe||10|Cl La Luz, 1|04640|||||1

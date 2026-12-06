@@ -1,0 +1,6 @@
+@es_pedrobernardo|40.1|-5.1|es|Pedro Bernardo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Cerro|h|1||Avenida ARTURO DUPERIER, 55|05470||13g|1gi||8
+El Rincón del Duende|mh||||||13k|1ff|o
+La Casa del Risco|mh||||||144|1gw|o
+La Gatera|mh||||||13r|1fv|o

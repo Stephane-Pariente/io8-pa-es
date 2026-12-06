@@ -1,0 +1,4 @@
+@es_santamariadelaalameda|0|0|es|Santa María de la Alameda
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Alameda|h|||CALLE Estación 4|28296|||||9
+Casa Kurantu|pe|||CALLE Iglesia 5|28296|||||9

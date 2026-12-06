@@ -1,0 +1,314 @@
+@es_palma|37.4|-1.4|es|Palma
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Aubamar Palma Resort|h|5|495|Carrer BARTOMEU SALVÀ, 18. 07600 Platja De Palma, PALMA, Mallorca|07600||gc7|w0c||5
+Riu Playa Park|h|4|475|Carrer PARE BARTOMEU SALVA, 15. 07610 Platja De Palma, PALMA, Mallorca|07610||gcl|w0a||5
+Palma Bay Club|h|3|442|Carrer BARTOLOME CALAFELL, 23. 07600 Platja De Palma, PALMA, Mallorca|07600||g98|w2b||5
+Riu Bravo|h|4|437|MISION DE SAN DIEGO, 4. 07600 PALMA, Mallorca|07600||gbo|w05||5
+Belvedere|h|3|414|Carrer de la Mitja Lluna 4|07015||gmd|uut|o
+BQ Belvedere|h|4|413|Carrer MITJA LLUNA, 4. 07015 Cala Major, PALMA, Mallorca|07015|||||5
+Iberostar Waves Cristina|h|4|405|Carrer BARTOMEU XAMENA, 10. 07610 Platja De Palma, PALMA, Mallorca|07610||ge1|vxy||5
+Hotel Palma Bellver Affiliated By Melia|h|4|384|Avinguda GABRIEL ROCA, 11. 07014 PALMA, Mallorca|07014|||||5
+Caballero|h|4|372|Carrer NEOPÀTRIA, 7. 07610 Platja De Palma, PALMA, Mallorca|07610||gex|vwy||5
+Hipotels Gran Playa De Palma|h|4|368|LLAUT, CANTONADA CARRER FRA J. LLABRES, S/N. 07610 PALMA, Mallorca|07610||gbb|w0e||5
+Meliá Palma Marina|h|4|342|Avinguda GABRIEL ROCA, 29. 07014 PALMA, Mallorca|07014||gpa|v2r||5
+Taurus Park|h|4|341|AMERICA, 7. 07600 PALMA, Mallorca|07600||gb0|w1p||5
+Pabisa Sofia|h|4|328|Carrer Sant Ramon Nonat, 23. 07600 Les Meravelles, PALMA, Mallorca|07600|||||5
+Hotel Caramelo Palma Beach|h|3|318|Carrer SANT RAMON NONAT, 16. 07610 Platja De Palma, PALMA, Mallorca|07610||gcz|w00||5
+Gran Fiesta|h|4|315|Carrer MARBELLA, 28. 07610 Platja De Palma, PALMA, Mallorca|07610||ged|vwu||5
+Helios|h|3|310|Carrer CARABELA, 7. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Alua Leo|h|4|280|Polacra S/n, S/n. -, -|||ggv|vto||5
+Orient|h|4|272|DE LA DUNA, 3. 07600 PALMA, Mallorca|07600||gbd|w1m||5
+Riu Concordia|h|4|272|Camí DE LAS MARAVILLAS S/N, S/N. 07610 Platja De Palma, PALMA, Mallorca|07610||gcb|vzl||5
+Melia Palma Bay|h|4|268|FELICIÀ FUSTER NÚM. 4, POLÍGON NOU LLEVANT, S/N. 07006 PALMA, Mallorca|07006|||||5
+Oleander|h|3|264|D´ACAIA, 12. 07610 PALMA, Mallorca|07610||gej|vxd||5
+Innside Palma Bosque|h|4|262|Avinguda CAMILO JOSE CELA, 5. 07014 PALMA, Mallorca|07014||gps|v2b||5
+Java|h|4|249|Goleta, 7||||||5
+Las Arenas|h|4|247|Carrer TIT LIVI, 14. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Indico Rock-hotel Mallorca|h|4|245|Carrer ANTAS DE ULLA, 14. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Js Palma Stay|h|4|242|PINS, 26. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Timor|h|4|240|MONTEMAR, 12. 07600 PALMA, Mallorca|07600|||||5
+Riu Festival|h|4|238|Camí DE LES MERAVELLES, S/N. 07610 Platja De Palma, PALMA, Mallorca|07610||gco|vzs||5
+Cosmopolitan|h|4|227|MAR DE ARAL, 4. 07610 PALMA, Mallorca|07610||gdv|vzo||5
+Hipotels Playa De Palma Palace|h|5|227|FRA JOAN LLABRES, S/N. 07610 PALMA, Mallorca|07610||gbd|w0t||5
+Iberostar Waves Bahía de Palma|h|4|217|Carrer de Marbella 32|07610||ge2|vx6|o
+Thb El Cid|h|4|216|Carrer VAIXELL, 2. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Playa Golf|h|4|214|Carrer Llaüt, 26. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Hm Tropical|h|4|205|Carrer MARBELLA, 16. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Cristobal Colon|h|4|202|Carrer LES PARCEL.LES, 13. 07610 Platja De Palma, PALMA, Mallorca|07610||gd3|vz6||5
+Horizonte|h|2|199|Carrer VISTA ALEGRE, 1. PALMA, Mallorca||||||5
+Hotel Amic Horizonte|h|3|199|Carrer de Vista Alegre 1|07015||gmq|v1a|o
+Be Live Adults Only Marivent|h|4|195|GAVINA, 9. 07015 Cala Major, PALMA, Mallorca|07015|||||5
+Riutort|h|3|195|Carrer BARTOMEU CALAFELL, 13. 07600 Arenal (L´), PALMA, Mallorca|07600||g9k|w1v||5
+Tent Playa de Palma|h|3|193|URB.CRUCERO DE BALEARES - TAMARINDOS, S/N. 07600 Platja De Palma, PALMA, Mallorca|07600||ga1|w28||5
+Obelisco|h|4|192|DE LAS MARAVILLAS, CANTÓ AMB CARRER CANYES, S/N. 07600 PALMA, Mallorca|07600||gci|vzv||5
+Sunprime Waterfront|h|4|191|Carrer DELS PINS, 15. 07610 Can Pastilla, PALMA, Mallorca|07610||gh9|vqf||5
+Iberostar Selection Playa de Palma|h|5|190|Carrer de Marbella 36|07610||gds|vxi|o
+Ilusion Calma|h|3|190|Carrer HORACIO, 5. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Alua Linda Mallorca|h|4|189|Carrer OCTAVI AUGUST, 2. 07610 Can Pastilla, PALMA, Mallorca|07610||ght|vrd||5
+Saratoga|h|4|187|Passeig MALLORCA, 6. 07012 PALMA, Mallorca|07012||gra|v6w||5
+Hispania|h|4|186|AIGUAMARINA, 3. 07600 PALMA, Mallorca|07600||ga7|w0s||5
+Llaut Palace Hotel & Spa|h|5|186|Avinguda AMÉRICA, 2. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Iberostar Playa De Palma|h|5|182|Marbella S/n, S/n||||||5
+Acapulco Playa|h|4|180|COSTA BRAVA, 2. 07610 PALMA, Mallorca|07610||gdh|vxu||5
+Rio Bay|h|3|177|Carretera MILITAR, 247. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Valparaiso Palace & Spa|h|5|174|Carrer FRANCISCO VIDAL SUREDA, 23. 07015 PALMA, Mallorca|07015|||||5
+Gran Melia Victoria|h|5|171|Carrer JOAN MIRO, 21. 07014 PALMA, Mallorca|07014||gp0|v2i||5
+Catalonia Majorica|h|4|169|GARITA, 3. 07015 PALMA, Mallorca|07015|||||5
+Hotel Iberostar Bahia De Palma|h|4|168|Carrer MARBELLA, 32. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+HM Dunas Blancas.|h|4|167|Carrer TRASIMENO, 12. Platja De Palma, PALMA, Mallorca||||||5
+Castillo Hotel Son Vida|h|5|165|RAIXA, 2. URBANITZACIÓ SON VIDA, S/N. 07013 PALMA, Mallorca|07013||gww|uu1||5
+Riu San Francisco|h|4|165|LLAÜT, 24. 07600 PALMA, Mallorca|07600||gc1|vzh||5
+Isla Mallorca & Spa|h|4|162|Carrer PILAR JUNCOSA, 7. 07014 PALMA, Mallorca|07014||gqh|v2s||5
+Pamplona|h|4|155|Carrer ALCAIA, 1. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Hm Alma Beach|h|4|149|Carrer BELLAMAR, 7. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Pure Salt Garonda|h|5|149|Carretera DE L´ ARENAL, 28. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Maria Isabel|h|4|148|VILLAGARCIA DE AROSA, 19. 07600 PALMA, Mallorca|07600|||||5
+Paradiso Garden|h|4|145|Carrer PERLA, (URB.MONTEMAR), 28. 07600 Platja De Palma, PALMA, Mallorca|07600||gap|w13||5
+Apolo|h|4|144|MIQUEL MASSUTI ALZAMORA, 28. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Be Live Experience Costa Palma|h|4|143|Carrer GUILLERMO DIAZ PLAYA, 2. 07015 Cala Major, PALMA, Mallorca|07015|||||5
+AYA Seahotel – Adults Only|h|4|142|carretera de s'Arenal|07600||gac|w0p|o
+Aya|h|4|142|Arenal, 60. -, -||||||5
+Niagara|h|4|142|PARE BARTOMEU SALVA, 5. 07610 PALMA, Mallorca|07610||gc5|vzr||5
+Allsun Hotel Marena Beach|h|4|140|Carrer AMILCAR, 1. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Hotel Nautic & SPA|h|4|140|Carrer VIRGILI, 24. 07610 Can Pastilla, PALMA, Mallorca|07610||gh3|vr4||5
+Aluasoul Palma|h|4|138|Eaktai Ahn, 40. -, -|||ghm|vpk||5
+Nixe Palace|h|5|133|Avinguda JOAN MIRO, 269. 07015 Cala Major, PALMA, Mallorca|07015||glx|ux6||5
+Foners|h|3|132|Carrer MISIO DE SANTA BARBARA, 8. 07610 Platja De Palma, PALMA, Mallorca|07610||gc8|vzp||5
+Hm Balanguera Beach|h|4|129|MARBELLA, 35. 07610 PALMA, Mallorca|07610|||||5
+Bq Amfora Beach|h|4|126|VOLANTI, 9. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Costa Azul|h|4|126|GABRIEL ROCA, 7. 07014 PALMA, Mallorca|07014||gqf|v41||5
+Gala|h|3|126|Carrer XABEC, 5. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Vista Odin|h|3|124|MAR DE ARAL, 13. 07600 PALMA, Mallorca|07600||gdk|vzw||5
+Golden Playa|h|4|122|MARBELLA,14-LAS MARAVILLAS, S/N. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Blue Bay|h|3|119|Camí VEINAL GENOVA-SAN AGUSTIN, 30. 07015 Sant Agustí, PALMA, Mallorca|07015||gls|uup||5
+Copacabana|h|3|118|BARTOMEU CALAFELL, 23. 07600 PALMA, Mallorca|07600|||||5
+HM Palma Blanc|h|4|118|Carrer RAMÓN Y CAJAL, 12. 07011 PALMA, Mallorca|07011|||||5
+Sant Jordi|h|4|118|Carrer GRUA, 5. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Planet Blue Hotel|h|3|116|Carrer CANNES, 23. 07600 Platja De Palma, PALMA, Mallorca|07600||g9c|w1p||5
+Luxor|h|4|114|SON RIGO, 21. 07600 PALMA, Mallorca|07600|||||5
+Universal Hotel Neptuno|h|4|114|Carrer LLAÜT, 34. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Universal Hotel Neptuno – Adults Only|h|4|114|Carrer del Llaüt 34|07600||gbb|vzz|o
+Hotel Vibra Palma Cactus|h|4|110|Carrer ACAPULCO, 26. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Mirador|h|4|109|Passeig MARITIM, 10. 07014 PALMA, Mallorca|07014|||||5
+Metropolitan Playa|h|3|106|Carrer MAR ARAL, 6. 07600 Platja De Palma, PALMA, Mallorca|07600||gdp|vzs||5
+Myseahouse Flamingo|h|4|106|Carrer MISSIO DE SAN DIEGO, 2. 07600 Platja De Palma, PALMA, Mallorca|07600||gbm|vzs||5
+Negresco|h|4|105|Carrer NEOPATRIA, 2. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Principe|h|4|105|Avinguda SON RIGO, 14. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Fergus Style Palma Beach|h|4|104|POLACRA, 4, S/N. 07610 Can Pastilla, PALMA, Mallorca|07610||ggi|vto||5
+Innside Palma Center|h|4|101|Carrer FONT I MONTEROS, 23. 07003 PALMA, Mallorca|07003|||||5
+Naisa|h|4|99|carrer de Simó Ballester|07011||grz|v6u|o
+Protur Naisa Palma|h|4|99|Carrer Simó Ballester, 6. 07011 PALMA, Mallorca|07011|||||5
+Riviera Playa|h|4|98|Carrer MARBELLA, 26. 07610 Platja De Palma, PALMA, Mallorca|07610||geg|vwq||5
+Joan Miro Museum|h|4|97|Carrer BARTOMEU FONS, 8. 07015 Marivent, PALMA, Mallorca|07015|||||5
+Leman|h|4|97|Avinguda SON RIGO, 6. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Pabisa Chico|h|4|95|Camí de las Maravillas, 9. 07610 Platja De Palma, PALMA, Mallorca|07610||gcw|w04||5
+Eden Palma Playa|h|3|94|Carrer POLLACRA (PLAYA DE PALMA), 1. 07610 Can Pastilla, PALMA, Mallorca|07610||ggk|vtm||5
+Eurostars Marivent|h|4|93|Carrer DINA MOORE, 6. 07015 Marivent, PALMA, Mallorca|07015||gly|uy7||5
+Sheraton Mallorca Arabella Golf Hotel|h|5|93|Carrer DE LA VINAGRELLA, S/N. 07013 Son Vida, PALMA, Mallorca|07013||gvj|uuy||5
+Bq Carmen Playa|h|4|91|Carrer FERRAN ALÇAMORA, 32. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Planet One|h|3|90|Carrer TRASIMENO, 26. 07600 Platja De Palma, PALMA, Mallorca|07600||g9j|w19||5
+Hm Jaime Iii|h|4|88|Passeig MALLORCA, 14 lletra B. 07012 PALMA, Mallorca|07012|||||5
+AC Hotel Ciutat de Palma by Marriott|h|4|85|Plaça PUENTE, 3. 07014 PALMA, Mallorca|07014|||||5
+Don Miguel Playa|h|3|84|MAR DEL JAPO, 2. 07610 PALMA, Mallorca|07610|||||5
+Copaiba by Honne Hotels|h|3|83|Carrer VILLAGARCIA DE AROSA, 24. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Artmadams|h|4|80|Carrer MARQUES DE LA SENIA, 34. 07014 PALMA, Mallorca|07014||gqh|v3i||5
+Almudaina|h|4|78|JAUME III, 9. 07012 PALMA, Mallorca|07012||gra|v7o||5
+Tent Capi Playa|h|3|78|COSTA BRAVA, 4. 07600 Platja De Palma, PALMA, Mallorca|07600||gdm|vy0||5
+Can Pastilla Playa|h|2|77|ORATGE, 3. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Portofino|h|4|74|Carrer TRAFALGAR, 24. 07007 Ciutat Jardí, PALMA, Mallorca|07007|||||5
+Araxa|h|3|72|ALFEREZ CERDA, 22. 07014 PALMA, Mallorca|07014|||||5
+Be Live Adults Only La Cala|h|4|70|GAVINA, 4. 07015 Cala Major, PALMA, Mallorca|07015|||||5
+Miraflores|h|2|69|Carrer XABEC, 5. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Nura Condor|h|3|69|Carrer MAR JONICO, 9. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Teide|h|3|69|Carrer BARTOMEU CALAFELL, 7. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Es Princep Hotel|h|5|68|Carrer BALA ROJA, 1-5. 07001 PALMA, Mallorca|07001||gpl|vah||5
+Hotel Palma Avenidas|h|4|68|Avinguda ALEXANDRE ROSSELLÓ CANTONADA MARQUES DE FUENSANTA, S/N. 07002 PALMA, Mallorca|07002||gsb|vae||5
+Palladium|h|4|67|Passeig MALLORCA, 40. 07012 PALMA, Mallorca|07012||gs8|v7k||5
+FERGUS Style La Cala|h||66|Carrer de la Gavina 4|07015||glz|uwq|o
+Marbel|h|3|66|PLINI, 2. 07600 Can Pastilla, PALMA, Mallorca|07600|||||5
+Abelux|h|2|65|RAMON MUNTANER, 30. 07003 PALMA, Mallorca|07003||gu3|v96||5
+Iris|h|3|63|Carrer AMILCAR, 3. 07600 Platja De Palma, PALMA, Mallorca|07600||g95|w1i||5
+Hesperia Ciutat De Mallorca|h|4|60|FRANCESC VIDAL I SUREDA, 24. 07015 PALMA, Mallorca|07015|||||5
+Abelay|h|2|57|PABLO IGLESIAS, 49. 07004 PALMA, Mallorca|07004||guc|vad||5
+Nakar Hotel|h|4|57|JAUME III, 21. 07012 PALMA, Mallorca|07012|||||5
+Nets|h|2|57|Carrer VILLAGARCIA DE AROSA, 20. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Bq Aguamarina Boutique Hotel|h|4|56|SAN ANTONIO DE LA PLATJA, 41. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+JS Hotel Palma Plaza|h|4|56|Plaça Madrid, 13. 07011 PALMA, Mallorca|07011||gsx|v6h||5
+Balear|h|3|54|Avinguda BARTOMEU RIUTORT, 18. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Cabot Playa Grande|h|3|54|carrer Aiguamarina 8|07600||ga3|w0w|o
+Playa Grande|h|3|54|Carrer AGUAMARINA, 8. 07600 Platja De Palma, PALMA, Mallorca|07600||18g|v5||5
+Sahara|h|3|54|CANONGE MATEU ROTGER, S/N. 07600 PALMA, Mallorca|07600|||||5
+Continental|h|4|52|Carrer INDUSTRIA, 10. 07013 PALMA, Mallorca|07013||grv|v66||5
+Marina Playa De Palma|h|3|52|Carrer CIUTAT DE TOKIO, 2. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Casthotels Leblon|h|3|48|Carrer TRASIMENO, 67. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Boogaloo|h|2|45|AMILCAR, 11. 07600 PALMA, Mallorca|07600|||||5
+Nou Baleares|h|4|45|Plaça FRANCESC GARCIA I ORELL, 8. 07006 PALMA, Mallorca|07006||grp|vc6||5
+Sant Francesc Hotel Singular|h|5|42|SANT FRANCESC, 5. 07001 PALMA, Mallorca|07001|||||5
+Born|h|4|41|Carrer SANT JAUME, 3. 07012 PALMA, Mallorca|07012||grb|v86||5
+Feliz|h|1|41|Avinguda JOAN MIRO, 74. 07015 PALMA, Mallorca|07015||go9|v1z||5
+Tres|h|4|41|Carrer APUNTADORS, 3. 07012 PALMA, Mallorca|07012|||||5
+Gobi Bay|h|3|40|Carrer BARTOMEU CALAFELL, 20. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Hm Balanguera|h|4|40|BALANGUERA, 37. 07011 PALMA, Mallorca|07011||gti|v6q||5
+Puro Hotel Oasis Urbano|h|5|40|Carrer MONTENEGRO, 12. 07012 PALMA, Mallorca|07012|||||5
+Seasun Aniram|h|4|40|Carrer ALBATROS, 11. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Zurbaran|h|3|40|Carrer JOSEP VILLALONGA, 16. 07014 PALMA, Mallorca|07014|||||5
+Sauló by Puro|h|4|39|Avinguda BARTOMEU RIUTORT, 51. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Alce|h|1|38|Carrer PARCELAS, 14. 07610 Arenal (L´), PALMA, Mallorca|07610||gcu|vz1||5
+Basílica|h|4|38|Carrer CAN TRONCOSO, 3. 07001 PALMA, Mallorca|07001|||||5
+Hotel Nobis Palma|h|5|37|Carrer CAPUTXINES, 9. 07003 PALMA, Mallorca|07003|||||5
+Nubia Bay|h|3|37|CANONGE MATEU ROTGER, 23. 07600 PALMA, Mallorca|07600|||||5
+Petit Palace Icon Roseto|h|4|37|Carrer CAN CAMPANER, 18. 07003 PALMA, Mallorca|07003|||||5
+Boutique Hotel Sant Jaume|h|5|36|Carrer SANT JAUME, 22. 07012 PALMA, Mallorca|07012|||||5
+Colon|h|3|36|31 DE DICIEMBRE, 31. 07003 PALMA, Mallorca|07003|||||5
+Hotel Amic Colon|h|3|36|Carrer del 31 de Desembre 31|07003||gtq|v9l|o
+Playa Sol|h|2|34|Carretera MILITAR, 244. 07600 Arenal (L´), PALMA, Mallorca|07600|||||5
+Anex Teide|h|3|33|Carrer GASPAR RULLAN GARCIAS, 24. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+El Llorenç Parc de la Mar|h|5|33|Plaça de Llorenç de Villalonga, 4. 07001 PALMA, Mallorca|07001|||||5
+Hotel Mhouse|h|4|33|Carrer MAÇANET, 1 lletra A. 07003 PALMA, Mallorca|07003|||||5
+M House|h||33|carrer de Can Maçanet 1A|07003||gs0|v9d|o
+Hotel Cappuccino|h|5|32|Plaça DE CORT, CANTONADA C/ COLOM I PLAÇA PESCATERIA, S/N. 07001 PALMA, Mallorca|07001||gqq|v93||5
+Concepció|h|5|31|Carrer CONCEPCIÓ, 34. 07012 PALMA, Mallorca|07012||gs1|v7v||5
+Hostal Level|h|1|30|Carrer AMILCAR, 5. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Jaime Jaume|h|1|30|FRA LLUIS JAUME, 62. 07004 PALMA, Mallorca|07004|||||5
+Bari|h|2|29|BELLAMAR, 16. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Bonany|h|1|29|Carrer ALMIRALL CERVERA, 5. 07014 PALMA, Mallorca|07014||gqc|v2c||5
+Coral|h|2|29|Carrer MIGUEL PELLISA, 14. 07610 Platja De Palma, PALMA, Mallorca|07610|||||5
+Mix Hostal Residencia Peru Playa|h|2|29|MAR D´ARAL, LES MARAVELLES, 12. 07610 PALMA, Mallorca|07610|||||5
+Ars Magna Hotel|h|4|28|Carrer Blanquerna, 12. 07003 PALMA, Mallorca|07003||gta|v98||5
+Antigua Palma|h|5|27|Carrer SOL, 1. 07001 PALMA, Mallorca|07001||gqb|v9i||5
+Apuntadores 8|h|2|27|Carrer APUNTADORS, 8. 07012 PALMA, Mallorca|07012|||||5
+Casthotels The Hostal Tierramar|h|1|27|Carrer TRASIMERO, 58. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Es Convent De La Missio|h|5|27|Carrer MISSIÓ, 7. PALMA, Mallorca||||||5
+Villa Maruja|h|1|27|Carretera MILITAR, 249 local 1. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Boutique Hotel Posada Terra Santa|h|4|26|POSADA TERRA SANTA, 5. 07001 PALMA, Mallorca|07001|||||5
+Das Hostal El Arenal|h|1|26|Carrer RAFAEL RAMIS TUGORES, 13. 07600 Arenal (L´), PALMA, Mallorca|07600|||||5
+Monterrey|h|1|26|Carrer CORB MARI, 20. 07015 PALMA, Mallorca|07015|||||5
+Portitxol|h||25|Carrer de la Sirena 27|||go1|vef|o
+Portixol|h|4|25|Carrer SIRENA, 27. 07006 PALMA, Mallorca|07006|||||5
+Can Bordoy Grand House & Garden|h|5|24|Carrer Forn de la Gloria, 14. 07012 PALMA, Mallorca|07012|||||5
+Hotel Garau|h|1|24|QUARTER, 9 lletra A. 07600 Arenal (L´), PALMA, Mallorca|07600|||||5
+Limehome Palma Camilo José Cela|h|2|24|Carrer CAMILO JOSE CELA, 6. 07014 PALMA, Mallorca|07014|||||5
+Nivia Born Boutique Hotel|h|5|24|Carrer PARAIRES, 24. 07001 PALMA, Mallorca|07001||gqt|v86||5
+San Telmo|h|2|23|Carrer Antoni Gelabert, 4. 07015 Cala Major, PALMA, Mallorca|07015|||||5
+Posada De´s Moli|h|4|22|Camí DE SON FANGOS, S/N, S/N. 07600 Pil·Larí (El), PALMA, Mallorca|07600|||||5
+Pons|h|1|21|Carrer VI, 8 pis 1. 07012 PALMA, Mallorca|07012|||||5
+Sol De Mallorca|h|1|21|Carrer AMILCAR, 5. 07600 Platja De Palma, PALMA, Mallorca|07600||g94|w1k||5
+Terreno Barrio Hotel|h|4|21|Avinguda JOAN MIRÓ, 73. 07015 -, PALMA, Mallorca|07015||gnz|v1y||5
+Brondo Architect Hotel|h|4|20|Carrer CAN BRONDO, 4-6. 07001 PALMA, Mallorca|07001|||||5
+Ciutat Jardi|h|4|20|Carrer ILLA DE MALTA, 14. 07007 Ciutat Jardí, PALMA, Mallorca|07007||glw|vkc||5
+Q Royal|h|1|20|Carrer FERRAN ALZAMORA, 2. 07600 Arenal (L´), PALMA, Mallorca|07600|||||5
+Santa Clara Urban Hotel & Spa|h|4|20|Carrer SAN ALONSO, 16. 07001 PALMA, Mallorca|07001||gpx|v9n||5
+Terreno Barrio Hotel 2|h|4|20|Avinguda JOAN MIRÓ, 75. 07015 PALMA, Mallorca|07015|||||5
+Bo Hotel|h|4|19|Carrer JAUME FERRER, 2. 07012 PALMA, Mallorca|07012|||||5
+Can Cirera|h|4|19|Carrer PALAU REIAL, 23. 07001 PALMA, Mallorca|07001||gqa|v8g||5
+Palau Sa Font|h|4|19|APUNTADORS, 38. 07012 PALMA, Mallorca|07012|||||5
+Playa De Palma|h|1|19|FERRAN ALZAMORA, 10. 07600 PALMA, Mallorca|07600|||||5
+SB Arenal|h|1|19|Carrer DE GERMA BIANOR, 16. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Summum Prime Boutique Hotel|h|5|18|CONCEPCION, 26. 07012 PALMA, Mallorca|07012|||||5
+Belle Marivent Mediterranean Petit Hotel|h|4|16|Avinguda JOAN MIRÓ, 250. 07015 Cala Major, PALMA, Mallorca|07015|||||5
+Boutique Hotel Petit Monti-sión|h|4|16|Carrer SOCORS, 3. 07002 PALMA, Mallorca|07002|||||5
+Calatrava Boutique Hotel|h|5|16|LLORENÇ VILLALONGA, 8. 07001 PALMA, Mallorca|07001|||||5
+Cort|h|4|16|CORT, 11. 07001 PALMA, Mallorca|07001|||||5
+Luxury Boutique Hotel Can Alomar|h|5|16|Carrer SANT FELIU, 1. 07012 PALMA, Mallorca|07012|||||5
+Puro Grand Hotel|h|5|16|Carrer FORN DE LA GLORIA, 5. 07012 PALMA, Mallorca|07012||gqo|v7l||5
+Hotel Hostalcuba|h|4|15|Carrer SANT MAGI, 1. 07013 PALMA, Mallorca|07013|||||5
+Mar Del Plata|h|1|15|MILITAR, 252. 07600 PALMA, Mallorca|07600|||||5
+Ritzi|h|1|15|Carrer APUNTADORS, 6. 07012 PALMA, Mallorca|07012||gqi|v7t||5
+Can Cera|h|5|14|CONVENT DE SANT FRANCESC, 8. 07001 PALMA, Mallorca|07001||gqe|v9f||5
+Hotel Gloria De Sant Jaume|h|5|14|Carrer SANT JAUME, 18. 07012 PALMA, Mallorca|07012||grq|v8h||5
+Art Hotel Palma|h|4|13|Carrer COSTA SINTES, 6. 07003 PALMA, Mallorca|07003|||||5
+Ca Sa Galesa|h|5|12|Carrer MIRAMAR, 8. 07001 PALMA, Mallorca|07001|||||5
+Mallorca Rooms|h|1|12|Carrer ANTONI LLABRÉS MORELL, 2. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Orsi|h|1|12|Carrer ENRIC VAQUER, 9. 07600 Platja De Palma, PALMA, Mallorca|07600|||||5
+Palma Riad|h|5|11|Carrer Sant jaume, 5. 07012 PALMA, Mallorca|07012||grd|v89||5
+Puro House|h|5|11|Carrer MONTENEGRO, 7. 07012 PALMA, Mallorca|07012|||||5
+Joe´s Gomila Boutique Hotel|h|4|10|Carrer GERMANS SCHEMBRI, 2. 07014 PALMA, Mallorca|07014|||||5
+Maracaibo|h|1|10|Carrer CAN PASTILLA, 57. 07610 Can Pastilla, PALMA, Mallorca|07610|||||5
+Regina|h|2|10|Carrer SANT MIQUEL, 77. 07002 PALMA, Mallorca|07002|||||5
+San Lorenzo|h|4|10|Carrer SANT LLORENÇ, 14. 07012 PALMA, Mallorca|07012|||||5
+Corona|h|1|9|Carrer JOSEP VILLALONGA, 22. 07014 PALMA, Mallorca|07014|||||5
+Hotel Can Quetglas|h|4|9|Carrer Santa Rita, 13. 07014 PALMA, Mallorca|07014|||||5
+Boutique Bosch|h|4|6|Carrer CAN BRONDO, 7. 07012 PALMA, Mallorca|07012||gr4|v8a||5
+AC Ciutat de Palma|h||||||gqx|v4b|o
+AHOI! Urban Beach|h|||Carretera Militar 247|||g9e|w20|o
+Antiguo Brondo Selfcheck-in Smart Rooms|h|||Carrer de Ca'n Brondo 1|07001||gr2|v8e|o
+Apartment Ninive|h||||||gm5|vkq|o
+Augusta|h|||Carrer del Corb Marí 22|07014||gn0|v11|o
+BOC hostels city|ah||||||gqt|vcg|o
+BQ Aguamarina|h|||Carrer de Sant Antoni de la Platja 41|07610||ggz|vqu|o
+Beatnik|h||||||gql|v7n|o
+Boc City|ah||||||gqs|vcg|o
+Boc Hostel Beach|ah||||||ghp|vri|o
+Brick Palma|h|3||Carrer del Forn d'en Vila 3|07002||gqr|vac|o
+Cala San Vincent|h|||Carrer d'Álvaro de Bazán 13|07014||gqf|v2k|o
+Calatrava|h||||||gpm|va0|o
+Can Alomar|h|||Carrer de Sant Feliu 1|||gqr|v7x|o
+Can Bordoy|h||||||gqq|v7g|o
+Ciutat de Mallorca|h|||Carrer Francesc Vidal i Sureda 24|||gmv|v0u|o
+Convent de la Missió|h||||||grs|v9c|o
+Dunas Blancas|h||||||g9x|w11|o
+El Josemari Youth Hostel|ah|||Plaça de Josep Maria Quadrado 2|07001||gqn|v9x|o
+El Llorenç|h||||||gpm|v9t|o
+Garonda|h||||||gcz|vyd|o
+Gomila Palma Apartments|h|3||Avinguda de Joan Miró 16|07014||gps|v2o|o
+HM Alma Beach - Adults Only|h|||Carrer de Bellamar 7|07610||gh8|vrk|o
+Hostal Pinar|mh||||||gq1|v2d|o
+Hostal Terramar|mh||||||goo|v29|o
+Indico Rock|h||||||g9w|w26|o
+Jaime III|h||||||grl|v6y|o
+Joan Miró|h|||Carrer de Bartomeu Fons 8|07015||gm7|uy4|o
+Las Rocas home|mh||||||gl3|vkn|o
+Marena Beach|h||||||g94|w1c|o
+Nobis|h||||||gri|v8l|o
+Palma Bay|h|||Carrer de Felicià Fuster 4|07006||gow|vdc|o
+Palma Blanc|h||||||gsd|v6r|o
+Palma Stay|h||||||ghd|vq8|o
+Petit Monti-Sion|h||||||gqd|vae|o
+Port|ah||||||gnt|v21|o
+Portella|h||||||gpu|v97|o
+RIU Hotels & Resorts|h|||Carrer del Llaüt 23|07610||gcg|vza|o
+Regina Selfcheck-in Smart Rooms|mh|||Carrer de Sant Miquel 77|07002||gsn|v9m|o
+Rosetó by Petit Palace|h|4||Carrer de Can Campaner 6|07003||grc|v8v|o
+Sant Francesc|h||||||gqj|v9p|o
+Staycatalina Boutique Hotel-apartaments|ap|4||BAYARTE, 14. 07013 PALMA, Mallorca|07013|||||5
+Summum|h||||||grp|v7w|o
+The BOC Palma|ah|||Carrer de l'Arxiduc Lluís Salvador 46|07004||gtp|vae|o
+Urban Hostel Palma|ah|||Plaça de la Verge del Miracle 4|||gr3|v51|o
+Valparaíso|h||||||gmr|v0k|o
+We Hostel Palma|ah|||Carrer dels Germans Schembri 1|||gor|v2d|o
+Xapala|h||||||g94|w1l|o
+Y|ah|||Avinguda de Joan Miró 126|07015||gnj|v1v|o
+la Posada des Molí|h||||||gex|w6y|o
+plaza Son Rigo|h||||||gdh|vye|o
+Costa Brava|x||28|Carrer MARTI FELIU, 16. 07002 PALMA, Mallorca|07002||||m|5
+Central|x||21|Carrer TRAVESSA D´EN BALLESTER, 12. 07002 PALMA, Mallorca|07002||||m|5
+Pradillo|x||18|Carrer COTLLIURE, 160. 07010 PALMA, Mallorca|07010||||m|5
+Forenna|x||16|Carrer MILITAR, 246. 07600 Arenal (L´), PALMA, Mallorca|07600||||m|5
+Vica|x||6|Carretera CAN PASTILLA, 57. Can Pastilla, PALMA, Mallorca|||||m|5
+Apartamentos Embat|ap|||Carrer Nanses 7|07610||ggx|vqw|mo
+Apartement Sol Triton|ap||||||18j|x4|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer d'Elcano 12|||gqr|v3o|mo
+Ayron Park|ap|5||Carrer TRASIMENO, 7. 07600 Platja De Palma, PALMA, Mallorca|07600||ga8|w16|m|5
+Ben-hur|ap|2||MAR MENOR,24.LAS MARAVILLAS, S/N. 07600 Platja De Palma, PALMA, Mallorca|07600||||m|5
+Bq Augusta|ap|4||CORB MARI, 22. 07015 PALMA, Mallorca|07015||||m|5
+Ca'n Alonso|ch|||Carrer del Paraguai 7|07014||grp|v2a|mo
+Casa Canela|ap||||||192|yn|mo
+Casa Fernoely|ap||||||191|yb|mo
+Condor|ap|3||Carrer MAR ARABIG, 1. 07600 Platja De Palma, PALMA, Mallorca|07600||||m|5
+Fontanellas Playa|ap|4||Carrer CARABEL·LA, S/N. 07610 Can Pastilla, PALMA, Mallorca|07610||||m|5
+Houm Marina Plaza|ap|4||Carrer VILLAGARCIA DE AROSA, 8. 07600 Platja De Palma, PALMA, Mallorca|07600||||m|5
+Houm Plaza Son Rigo|ap|4||Avinguda SON RIGO, 15. 07610 Platja De Palma, PALMA, Mallorca|07610||||m|5
+Hôtel (nom non renseigné)|h||||||gl6|uus|mo
+Hôtel (nom non renseigné)|h||||||gd9|vyk|mo
+Jorbar|ap||||||g94|w1q|mo
+Kontiki Playa|ap|4||MARBELLA, 30. 07600 PALMA, Mallorca|07600||ge9|vwz|m|5
+Lis|ap|2||Carrer MARGALUZ, 13. 07015 Sant Agustí, PALMA, Mallorca|07015||||m|5
+Maison d'hôtes (nom non renseigné)|mh||||||go1|vfd|mo
+Metropolitan Juka Playa|ap|4||Carrer MAR CARIB, 3. 07610 Platja De Palma, PALMA, Mallorca|07610||||m|5
+Occidental Playa De Palma|ap|4||Carrer FRA JOAN LLABRES, 16. 07600 Platja De Palma, PALMA, Mallorca|07600||||m|5
+Palma Suites Plaza Mercadal|ap|4||Plaça MERCADAL, 8. 07002 PALMA, Mallorca|07002||||m|5
+Pil·lari Playa|ap|4||Carrer MARBELLA, 24. 07610 Platja De Palma, PALMA, Mallorca|07610||gem|vwi|m|5
+Playa De Palma Suites And Spa|ap|4||Camí DE CA NA GABRIELA, 27. 07600 Platja De Palma, PALMA, Mallorca|07600||gb9|w22|m|5
+Raxa|ap|2||Carrer GARZA, 14. 07610 Platja De Palma, PALMA, Mallorca|07610||||m|5
+Sa Portassa|ch|||carrer de la Portassa 4A|07015||gnc|v1y|mo
+Vintage Palma Palace|ap|||Carrer de la Campana 7|07001||gql|v9m|mo

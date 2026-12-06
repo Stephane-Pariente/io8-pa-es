@@ -1,0 +1,4 @@
+@es_triollo|42.8|-4.8|es|Triollo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Curavacas|ah|||38|||yo|wx|o
+La Montaña|h|2||Carretera CTRA. VIDRIEROS 1|34887|||||8

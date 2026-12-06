@@ -1,0 +1,17 @@
+@es_vallejeraderiofrio|40.2|-5.9|es|Vallejera de Riofrío
+Albergue de Vallejera|ah||6|Calle Abajo 38|37717||1m1|1ef|o
+C.R. el Balcón del Pueblo|mh||||||1lc|1jv|o
+C.R. el Henar de la Covatilla|mh||||||1lg|1k7|o
+C.R. el Refugio de la Covatilla|mh||||||1lb|1k8|o
+C.R. la Fuente de la Covatilla|mh||||||1lb|1jo|o
+C.R. la Majada de la Covatilla|mh||||||1lo|1k4|o
+CR la Covatilla III|mh||||||1li|1jx|o
+Casa Rural Casa del Puente|mh||||||1io|1fi|o
+Casa Rural Cendal|mh||||||1j5|1f5|o
+Casa rural cerca de la Covatilla|mh||||||1lq|1k0|o
+Casa rural en el Albarracín Bejarano|mh||||||1j5|1f1|o
+Hotel Oro Confort|h|3|||||1lg|1cr|o
+José García Martín|mh||||||1lm|1jn|o
+el Rincón de Graci|mh||||||1le|1k4|o
+Apartamentos Rurales Isavalle|ap||||||1m0|1dp|mo
+Apartamentos Vallejera|ap||||||1m3|1dw|mo

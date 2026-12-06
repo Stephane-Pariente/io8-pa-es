@@ -1,0 +1,6 @@
+@es_tuizadearriba|42.9|-6.1|es|Tuiza de Arriba
+Hostería del Huerna|h|2|30||||xc|1pa|o
+El Hotelín de la Mesa|h|2|6||||x7|1ox|o
+Apartamentos Peña Ubiña|ap||||||y5|1hl|mo
+El Páxaru|ch||||33628||ze|1e7|mo
+La Rectoral|ch||||33628||zb|1e2|mo

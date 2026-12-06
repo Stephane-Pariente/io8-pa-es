@@ -1,0 +1,11 @@
+@es_mieresdelcamin|43.1|-6.0|es|Mieres del Camín
+Hotel Mieres del Camino|h|3|31|Calle Numa Guilhou 74|33600||17c|1qe|o
+Hostal Pachin|ah||23||||15x|1qj|o
+Albergue de Peregrinos de La Peña Mieres del Camín|ah||1|Antiguas escuelas de La Peña|||19e|1p6|o
+Albergue Residencia Universitaria de Mieres|ah||||||142|1q2|o
+Cenera|h||||||wn|1ei|o
+El Palacio de Arriba|h|4|||||wv|1ef|o
+H.Albar|mh|||Calle Teodoro Cuesta 3|33600||15f|1ra|o
+Hostal Meson La Peña|mo||||||19k|1nw|o
+Hotel Río Caudal|h||||||vk|1o5|o
+Hôtel (nom non renseigné)|h||||||1dm|1he|mo

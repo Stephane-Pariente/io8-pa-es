@@ -1,0 +1,8 @@
+@es_hecho|42.6|-0.9|es|Hecho
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Lo Foratón Ii|h|2|28|Urbanización Cruz Alta, S/n|22720|||||7
+De La Val|h|1|16|C/ Cruz Alta, 1|22720|||||7
+Lo Foratón|h||9|Urb. Cruz Alta, S/n|22720||133|161||7
+Usón|h|1|8|Ctra. Selva De Oza, Km. 7|22720|||||7
+Casa Blasquico|h||6|Plaza La Fuente, 1|22720||12i|15a||7
+Casa Chuanet|ap||||||12e|154|mo

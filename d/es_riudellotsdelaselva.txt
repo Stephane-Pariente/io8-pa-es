@@ -1,0 +1,4 @@
+@es_riudellotsdelaselva|0|0|es|Riudellots de la Selva
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Selles Hotel Aeroport de Girona|h|4|95|Carretera Aeroport de Girona KM 6|17457|||||3
+Eden Park|h|4|81|Carretera AP-7, sortida 8|17457|||||3

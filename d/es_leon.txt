@@ -1,0 +1,112 @@
+@es_leon|42.4|-6.0|es|León
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Barceló|h||142|Avenida Independencia 7|24003||1im|3b8|o
+Crisol Riosol|h||126|Avenida de Palencia 3|24009||1ic|38k|o
+Hotel Silken Luis de León|h|4|113|Calle Fray Luis de León 26|24005||1h0|3bx|o
+Crisol Quindos|h||96|Gran Vía de San Marcos 38|24002||1ju|38r|o
+Abad San Antonio|h|4|91|Calle ALTOS DE NAVA s/n|24008||1oj|3ac|o
+AC Hotel León San Antonio|h|4|83|Calle Velázquez 10|24005||1gt|3bq|o
+Exe Leon|h|4|63|Calle VELAZQUEZ 18|24005||1gt|3c4|o
+Occidental León Alfonso V|h|4|62|Avenida del Padre Isla 1|24002||1j6|3at|o
+Infantas De Leon|h|3|56|Calle C/ ANTONIO GONZALEZ DE LAMA, 3|24007||1k7|3cy|o
+Spa Paris|h|3|55|Calle ANCHA 18|24003||1j4|3bn|o
+Hotel NH Collection Plaza Mayor Leon|h||51|Plaza Mayor 15-17|24003||1iu|3cj|o
+Orejas|h|2|49|Calle VILLAFRANCA, 8 2|24001||1ig|39u|o
+Albergue 'San Francisco de Asís' Fundación Ademar|ah||47|Avenida Alcalde Miguel Castaño 4|24005||1hs|3bf|o
+Hotal Boccalino|h||43|Plaza de San Isidoro 9|24003||1jl|3b7|o
+La Posada Regia|h|3|36|Calle REGIDORES, 9-11|24003||1j1|3bj|o
+Hospederia Fernando I|h|2|27|Avenida AVDA LOS CUBOS, 32|24007||1k2|3c9|o
+Globetrotter Hostel|ah||19|Calle Paloma 13|24003||1j5|3c7|o
+Albergue Muralla Leonesa|ah||18|Calle Tarifa 5|24003||1il|3cj|o
+Hospederia Pax|h|3|18|Plaza SANTA MARIA DEL CAMINO 11|24003||1i8|3bz|o
+Alda Casco Antiguo|h|2|12|Calle CARDENAL LANDAZURI, 11|24003||1jq|3c6|o
+Hostel Covent Garden|ah||3|Calle Ancha 25|24003||1j1|3bf|o
+Albergue Check in León|ah||2|Avenida Alcalde Miguel Castaño 88|24003||1fv|3e4|o
+13suites I|pe|||Calle ANCHA 14 2 - 3|24003|||||8
+13suites Ii|pe|||Calle ANCHA 16 2|24003|||||8
+13suites Iii|pe|||Calle ANCHA 16 3|24003|||||8
+Ac Hotel San Antonio|h|4||Calle C/ VELAZQUEZ, 10|24005|||||8
+Albergue Juvenil Miguel de Unamuno|ah|||Calle San Pelayo 15|24003||1jk|3br|o
+Albergue Juvenil y de Peregrinos|ah||||||1fb|3by|o
+Albergue LeonHostel|ah|||Calle Ancha 8|24003||1j7|3bz|o
+Albergue Santo Tomás de Canterbury|ah|||Avenida la Lastra 53|24005||1dl|3gw|o
+Albergue de peregrinos de las Benedictinas (Carbajalas)|ah|||Plaza de Santa María del Camino 7|24003||1i7|3by|o
+Alda Centro Leon Ii|pe|||Calle CALLE LA TORRE, 3 - 1º IZQ.|24002|||||8
+Alda León Centro|ah||||||1jo|3an|o
+Alda Via Leon|h|3||Calle EL PASO 5|24003|||||8
+Alfonso V|h|4||Avenida PADRE ISLA 1|24002|||||8
+Alojamientos Rio Cares|pe|||Av. Jose Aguado, 12 - 1º|24005|||||8
+Alvarez|h|1||Calle BURGO NUEVO 3 1|24001||7g2|14f||8
+Ancha Albany|pe|||Calle LA PALOMA 13 1º|24003|||||8
+Aparthotel Exe Campus San Mames|ap|3||Calle C/VEGAMIAN, 13|24007||1mu|3cg||8
+Arquitecto De La Vida - Plaza Mayor|pe|||Calle PUERTA SOL 1 1º|24003|||||8
+Bayon|h|1||Calle ALCAZAR DE TOLEDO, 6|24001|||||8
+Boccalino|h|2||Pl. San Isidoro, 9|24003|||||8
+Boccalino Ii|h|2||Plaza PLAZA SAN ISIDORO, 1|24003|||||8
+Camarote Hotel|h|3||Calle DAMASO MERINO 1|24003||1jc|3bv||8
+Catedral|pe|||Calle LA PALOMA 13 2º I|24003|||||8
+Cerecedo By Gaiarooms|h|1||Calle LAS ESCUELAS 1|24192|||||8
+Conde Luna|h|4||Calle INDEPENDENCIA 7|24003|||||8
+Cortes de León|h||||||1rt|36q|o
+Ec|h|2||Calle SAN JUAN BOSCO 3|24009|||||8
+El Horno|pe|||Calle VICTOR DE LOS RIOS 21 1|24006|||||8
+El Sol Naciente|h|2||Avda. Antibioticos, 106|24009|||||8
+España|h|1||Calle CARMEN, 3|24001|||||8
+Evagar|h|2||Calle Baldomero Lozano, nº 1|24007||1ls|3c8||8
+Fc Los Cubos|pe|||Avenida LOS CUBOS 48|24007|||||8
+Feeling Home Suites&rooms|pe|||Calle PLATERIAS 8|24003|||||8
+Hospederia Prada Borges|h|1||Avda. De Roma, 18 - 3º|24001|||||8
+Hostal Albany|h|2||Calle LA PALOMA 11|24003||1j7|3c5||8
+Hostal Guzman El Bueno|h|1||Calle LOPEZ CASTRILLON 6|24003|||||8
+Hostel Zentric|ah|||Calle Legión VII, 2º izquierda 6|24003||1iw|3ax|o
+Hotel Alda Barrio Húmedo|h||||||1ie|3c1|o
+Hotel Aída Vía León|h|||Calle del Paso 5|||1iz|3bp|o
+Hotel Barrio Húmedo By Gaiarooms|h|1||Calle LAS CARBAJALAS 4|24003|||||8
+Hotel My Palace|h|||Calle San Francisco 13|24003||1i3|3bj|o
+Hotel Riosol|h|3||Calle PALENCIA, AVENIDA, 3|24009|||||8
+Hotel Santiago|h|||Carretera Asturias|||1sg|36j|o
+Hotel Zentral León|h|4||Calle Obispo Vilaplana 3 - 5|24008||1lo|38b|o
+Inn Boutique Leon|h|2||Calle PANADEROS 24|24003|||||8
+L'adagio Olimpico|mh|||Calle Maestro Vicente Valls 21|24008||1s5|32t|o
+Le Petit Leon|h|2||Calle EL POZO 2|24003|||||8
+Luis De Leon|h|4||Calle FRAY LUIS DE LEON, 26|24005|||||8
+Massrooms Campus|h|2||Calle LA SERNA 135|24007|||||8
+Miresi Leon|pe|||Plaza DE SAN LORENZO 15|24007|||||8
+Misericordia Albany|pe|||Calle MISERICORDIA,11|24003|||||8
+Moebius Bed & Breakfast|h|1||Calle MOISES DE LEÓN 14|24006|||||8
+Mypalace Leon|h|4||Calle HOSPICIO ESQUINA CALLE SAN FRANCISCO S/N|24003|||||8
+Neru Con Encanto|h|2||Calle TARIFA 9|24003|||||8
+Nh Collection Plaza Mayor|h|4||Plaza MAYOR 15|24003|||||8
+Oviedo|h|1||Avenida ROMA, 26|24001|||||8
+Padre Isla|h|1||Calle JOAQUIN COSTA 2|24002|||||8
+Padre Isla Ii|h|2||Avenida PADRE ISLA 8 1 A|24002|||||8
+Palacete Colonial|h|2||Avenida ORDOÑO II 24|24001||1iq|39p||8
+Palacio Real Hostel|ah|||Calle la Rúa 32|24003||1ic|3bi|o
+Parador De Turismo De Leon|h|5||Plaza SAN MARCOS 7|24001|||||8
+Parador de León|h|||Plaza de San Marcos 6|24001||1k1|381|o
+Pension La Catedral|pe|||Calle SANTIAGO 36|24006|||||8
+Pensiones Aire Ii - Pension 1|pe|||Calle LUIS GARCIA ZURDO 6 BJ 2|24007|||||8
+Pensiones Aire Ii - Pension 2|pe|||Calle LUIS GARCIA ZURDO 6 BJ 1|24007|||||8
+Pensión Blanca B&B|h|||Calle de Villafranca 2|24001||1il|39s|o
+Pensión Blanca By Gaiarooms|pe|||Calle VILLAFRANCA 2 2 A|24001|||||8
+Pensión Eli|mh||||||19p|384|o
+Posada Plaza Del Grano|pe|||Plaza SANTA MARIA DEL CAMINO 9 1 D|24003|||||8
+Pozo Albany|pe|||Calle POZO, 7|24003|||||8
+Quevedo|h|2||Av. Quevedo 13|24009||1jn|379||8
+Quindos|h|3||Calle GRAN VIA DE SAN MARCOS, 38|24002|||||8
+Real Colegiata De San Isidoro|h|2||Plaza SANTO MARTINO 5|24003||1jy|3b4||8
+Riaño|h|1||San Ignacio De Loyola, 76 Esq. Pº Salam.|24010|||||8
+Rincon Del Conde|h|2||Calle CONDE REBOLLEDO 11|24003|||||8
+San Martin|h|1||Plaza TORRES DE OMAÑA, 1|24003|||||8
+Sandoval|pe|||Calle HOSPICIO 11 2|24003|||||8
+Savala House|mh||||||1ib|3dn|o
+Spa Qh Centro Leon|h|1||Calle LOS CUBOS 6|24007|||||8
+Sweet Home- Catedral De Leon|pe|||Calle Cardenal Landazuri 29 3|24003|||||8
+Tranches|h|1||Barahona, 9- 1º|24003||1hp|3c7||8
+Zentral Leon Camino|h|4||Calle OBISPO VILAPLANA 3|24008|||||8
+Apartamento turístico la cenicienta catedral|ap||||||1j4|3c9|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Ancha 14|||1j5|3bq|mo
+Catedral|ap|2||Cayo Jesus Fernandez Espino, 2|24007||||m|8
+Chalet (nom non renseigné)|ch||||||1cx|3c9|mo
+Santos Ovejero|ap|1||C/ Santos Ovejero, 15|24008||||m|8
+Siglo Xxi|ap|2||Calle Moises De Leon, Bloque 47|24006||||m|8

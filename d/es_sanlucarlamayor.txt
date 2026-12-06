@@ -1,0 +1,14 @@
+@es_sanlucarlamayor|37.2|-6.4|es|Sanlucar La Mayor
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Exe Gran Hotel Solucar|h|4|149|Cr Nacional 431 Sevilla Huelva 0|41800|||||1
+Hotel Leflet Sanlúcar|h|4|60|C/ Industria Nº 2|41800|||||1
+Hotel Sol Sanlucar|h|3|34|Avda.amancio Ortega Nº 1|41800|||||1
+Hostal Albero By Eme Hoteles|h|2|15|Duque De Lerma Nº 6|41800|||||1
+San Pedro|pe||8|Marquesa Viuda De Saltillo, 26|41800|||||1
+Rocio|pe||4|Cl Cristobal Colon 2|41800|||||1
+Alojamientos Olivares|h||||||1oc|1vx|o
+Hacienda Los Parrales|h||||||1hy|1gn|o
+Hostal Don Julio|h|||Calle Duquese Lerma 6|41800||1g0|1jo|o
+Hotel Hacienda Benazuza|h||||||1ea|1j3|o
+Hotel San Lucar|h||||||1gu|1ic|o
+Hotel Solucar|h||||||1f6|1mb|o

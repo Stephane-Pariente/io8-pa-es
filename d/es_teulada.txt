@@ -1,0 +1,16 @@
+@es_teulada|38.5|-0.1|es|Teulada
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Serawa Moraira|h|4|39|Partida Estaca De Bares, 11|03724||1dx|1oc||4
+Swiss Moraira|h|4|35|Calle Haya -moraira-, 175|03724||1hk|1mc||4
+Buigues|h|2|26|Calle Doctor Calatayud, 24|03724|||||4
+La Sort|h|3|22|Avenida De La Paz, 24, Moraira|03724|||||4
+Solpark Tenis|pe||10|Calle Lérida, 2|03724|||||4
+Casa Lili|h|1|9|Calle Pintor El Greco, 7|03724|||||4
+Mañet|h|3|9|Avenida Del Portet, 126|03724|||||4
+Alberg Juvenil La Marina|ah|||Camí del Campament 31|03724||1ge|1qm|o
+casa Delphin|mh|||Calle Benicarló 51|03724||1iz|1nr|o
+Ritual De Terra & Spa Moraira|ap|4|63|Calle Moncayo, 20|03724||||m|4
+Los Limoneros|ap|3|18|Calle Mar Del Norte, 20|03724||1hi|1tu|m|4
+Casa Gusta|ch|||Carrer la Llisa 31|||1hm|1jf|mo
+Hôtel (nom non renseigné)|h||||||1d5|1ny|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d0|1n2|mo

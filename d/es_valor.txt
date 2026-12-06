@@ -1,0 +1,5 @@
+@es_valor|36.8|-3.2|es|Valor
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Perdices,|pe||8|Cl Torrecilla S/ 0|18470||1ic|xd||1
+Appartement touristique (nom non renseigné)|ap||||||1kr|zw|mo
+Balcón de Válor|ap|||Calle Torrecilla|||1iq|x9|mo

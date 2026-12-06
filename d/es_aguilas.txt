@@ -1,0 +1,24 @@
+@es_aguilas|37.2|-1.8|es|Águilas
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Hotel Puerto Juan Montiel Spa & Base Náutica|h|4|126|Avenida del Puerto Deportivo 1|30880||1iq|1jq|o
+Al Sur|h|||Torre de Cope|30889|||||12
+Albergue Juvenil Calarreona|ah||||||1fc|1du|o
+Bea Beah Hostel|ah||||||1io|1jh|o
+Calypso|h||||||16k|y2|o
+Carlos Iii|h|||Rey Carlos III|30880|||||12
+El Paraiso|h|||Cabo Cope|30889|||||12
+El Paso|h|||Cartagena|30880||1mo|1q9||12
+Guillén|pe|||Candelaria|30880|||||14
+Hostel Isla del Fraile|ah||||||1oj|1vv|o
+Madrid|pe|||Plaza Robles Vives, 4|30880|||||14
+Maxcaly|pe|||Calarreona|30880|||||14
+Mayarí|h|||Calle Rio de Janeiro, 14|30889||1t1|2bz||12
+Miramar Habitaciones|h|||Calle COTOPAXI|30889|||||12
+Puerto Juan Montiel|h|||Puerto Deportivo|30880|||||12
+Rodríguez|pe|||Ramón y Cajal|30880|||||14
+Venta De Tebar|pe|||Ind. de Tebar. Plgno. 20, Parc.|30889|||||14
+Águila D'oro|pe|||Ancha|30880|||||14
+Águilas Hotel Resort|h|||Las Canteras|30880|||||12
+Motel (nom non renseigné)|mo||||||22t|19e|mo
+Playas del Calabardina|ap||||||1qx|1yo|mo

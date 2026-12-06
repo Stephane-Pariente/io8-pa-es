@@ -1,0 +1,10 @@
+@es_fitero|41.9|-2.2|es|Fitero
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Balneario La Albotea|h||60||||10h|23m|o
+Albergue Juvenil de Igea|ah||||||1b3|1gx|o
+Alojamiento La Parra|h||||||17h|290|o
+Balneario Gustavo Adolfo Bécquer|h|3||Extramuros 0 s/n|31593|||||10
+Balneario Virrey Palafox|h|3||Extramuros 0 s/n|31593|||||10
+Casa BlancadeNavarra|h|||Carretera Tudela 72|31593||197|2nm|o
+Hotel Gustavo Adolfo Becquer|h|||Calle Extramuros|31593||17l|29m|o
+Hotel Virrey Palafox|h|3||Carretera de Ventas del Baño a Alfaro|31593||18d|29f|o

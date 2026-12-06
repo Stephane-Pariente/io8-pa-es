@@ -1,0 +1,12 @@
+@es_altafulla|41.0|1.2|es|Altafulla
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Altafulla Mar Hotel|h|4|136|Carrer Via Augusta 13-21|43893||11n|1da||3
+May Altafulla Beach Boutique Hotel|h|4|68|Carrer Cami del Prat 58-60|43893|||||3
+Hotel Gran Claustre|h|4|39|Carrer DEL CUP 2-5|43893||13j|1cr||3
+Yola|h|2|37|Via Augusta 50|43893|||||3
+Sant Martí|h|2|18|Carrer Mar 7|43893|||||3
+Oreneta|h|2|15|Carrer Oreneta 1|43893|||||3
+Vil·la Marcia|h|1|5|Plaça Nova 1|43893|||||3
+May Beach|h|4||Carrer del Camí del Prat 58-60|43893||11g|1e0|o
+l'alberg juvenil|ah||||||12o|1jw|o
+Hôtel (nom non renseigné)|h||||||104|14l|mo

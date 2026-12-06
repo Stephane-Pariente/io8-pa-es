@@ -1,0 +1,3 @@
+@es_lacaridad|43.4|-7.0|es|La Caridad
+Casa Xusto|h||||||15v|1ap|o
+Hotel Rural Casa Xusto|h|3||Travesía de Prendonés 8|33750||15x|1ao|o

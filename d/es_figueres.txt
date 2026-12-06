@@ -1,0 +1,36 @@
+@es_figueres|42.1|-0.5|es|Figueres
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+B & B Figueres|mo||82|Carrer Parc del Manol 4|17600||1a9|qzo|o
+BB Hotel Figueres|h|1|82|Carretera de Roses s/n|17600|||||3
+President|h|4|77|Avinguda de Salvador Dalí i Domènech 82|17600||19m|qop|o
+Sercotel President|h|4|77|Avinguda de Salvador Dalí Domènech 82|17600|||||3
+Travé|h|3|75|Carrer Balmes 70|17600|||||3
+Hotel Duran|h|4|65|Carrer de Lasauca 5|17600||1a2|qoy||3
+Hotel Pirineos Figueres|h|4|53|Avinguda de Salvador Dalí Domènech 68|17600|||||3
+Ronda|h|3|52|Avinguda Salvador Dalí 17|17600|||||3
+Bon Retorn|h|3|50|Avinguda Barcelona 36|17600||13y|qs4||3
+Empordà Hotel Restaurant|h|4|42|Avinguda Salvador Dalí i Domènech 170|17600|||||3
+Los Ángeles|h|2|34|Carrer Barceloneta 10|17600||1b0|qph||3
+Europa|h|2|28|Avinguda Salvador Dalí 101|17600||19h|qoj||3
+Plaza INN|h|3|28|Carrer Pujada del Castell 14|17600||1af|qp0||3
+Hotel Divino|h|4|26|Carrer ENGINYERS 2|17600|||||3
+San Mar|h||25|Carrer Rec Arnau 31|17600|||||3
+Rambla|h|3|24|Carrer Rambla 33|17600||1a7|qpo||3
+Figueres Parc|h|2|21|Carretera N-II a KM 9|17800||1gl|qky||3
+Galicia|h|2|20|Avinguda Perpinyà 34|17600|||||3
+Bartis|h||18|Carrer Méndez Núñez 2|17600|||||3
+Hostal Amiel|h||16|Avinguda dels Pirineus 4|17600|||||3
+La Barretina|h|2|16|Carrer Lasauca 13|17600||1a2|qot||3
+Hostal Bon Repòs|h||13|Carrer Vilallonga 43|17600|||||3
+Don Pepe|h||11|Carretera Roses 27|17600|||||3
+Isabel II|h||10|Carrer Isabel II 16|17600|||||3
+The Museum Apartments|h||9|Plaça de Gala i Salvador Dalí 7|17600||1an|qp0|o
+Aparthotel|ap|2|6|Carrer PUJADA DEL CASTELL 13|17600||567|19f||3
+Hostal Androl|h||6|Carretera N-II KM 8,5|17600|||||3
+El Molí|h|3|||||1ol|q9p|o
+Hostel Figueres|ah|||Carrer dels Tints 22 1-1|||1ar|qpe|o
+Hotel Pirineos|h|4||Avinguda de Salvador Dalí i Domènech|17600||19a|qor|o
+Hotel ibis Styles Figueres Ronda|h|3||Avinguda de Salvador Dalí i Domènech 17|17600||17l|qq2|o
+Hotel la Masia|h||||||1nn|qhe|o
+Sanmar|h||||||1bg|qpd|o
+Hôtel (nom non renseigné)|h||||||1cw|qnd|mo

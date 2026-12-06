@@ -1,0 +1,22 @@
+@es_sepulveda|41.1|-4.0|es|Sepúlveda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hospederia De Los Templarios|h|3|8|Plaza ESPAÑA 19|40300||1ir|1xt|o
+Albergue Navares|ah||||||2fl|1wd|o
+Casa Rural Santa Escolástica|ah||||||1ic|1zi|o
+Casa de la Maestra|h||||||1qp|2jl|o
+Casa rural San Ignacio|h||||||1jy|21b|o
+Casa rural de la Huerta del Duratón|h|||Camino de las Eras del Rey 4|40300||1ka|229|o
+El Cañón Del Duratón|h|3||Calle PAJOSA 7-9|40317||1nt|1co||8
+El Corral De Perorrubio|h|3||Calle LAS ERAS 2|40310|||||8
+Hernanz|h|1||Calle CONDE DE SEPULVEDA, 4|40300|||||8
+Hostal Restaurante|mh||||||1ju|21v|o
+Hotel Restaurante|h||||||1sr|2t6|o
+Hotel rural Puente del Duratón|mh|||Carretera de Urueñas 1|40300||1jt|213|o
+Intercampus|ah||||||1jp|21e|o
+Mirador Del Caslilla|h|2||Calle CONDE DE SEPULVEDA, 26|40300|||||8
+Posada La Panadera|h|1||Calle CONDE DE SEPÚLVEDAS 16|40300|||||8
+Posada Rural de San Millán|h|||Calle del Vado 12|||1jm|1xr|o
+Puente Del Duraton|h|4||Carretera URUEÑAS 1|40300|||||8
+Puerta Sepulveda|h|3||Calle ALFONSO VI 35|40300||1jb|1z3||8
+Vado Del Duraton|h|4||Calle SAN JUSTO Y PASTOR 10|40300||1j7|1xh||8
+Villa De Sepulveda|h|1||Ctra. Boceguillas, 9|40300|||||8

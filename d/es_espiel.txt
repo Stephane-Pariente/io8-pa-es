@@ -1,0 +1,6 @@
+@es_espiel|38.0|-5.2|es|Espiel
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albergue de Espiel|ah|||Carretera de la Estación km 3|14220||1cz|16o|o
+Hostal El Descanso del Volante|h||||||1gb|1dr|o
+Hotel Juan Carlos I|h||||||1fx|1e4|o
+Hospederia Sierra Del Castillo, S.l.|x||16|Cta. De La Estación, Km. 3|14220||||m|1

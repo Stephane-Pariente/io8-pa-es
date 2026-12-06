@@ -1,0 +1,95 @@
+@es_arona|27.9|-16.9|es|Arona
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Mediterranean Palace|h|5|536|Las Americas S/N. Avda.,|38660||16t|1ba||2
+Sol Tenerife|h|4|522|Avda. Rafael Puig Lluvina, 12|38640||19l|1ar||2
+Palmeras, Las|h|4|519|Avda. Rafael Puig Lluvina, 28|38660|||||2
+Conquistador|h|4|485|Avda. Rafael Puig Lluvina, 36,|38660|||||2
+Columbus|h|3|472|Avda. Santiago Puig, 8|38640|||||2
+Gara Suites Golf & Spa|h|4|437|Parcela C-1 Plan Parcial Campo De Golf, S/N.,|38660||19f|1db||2
+Mare Nostrum|h|4|431|Playa De Las Americas, .|38000|||||2
+Tigotan|h|4|416|Avda. Noelia Afonso Cabrera, 6|38660|||||2
+Arona Gran Hotel|h|4|391|Avda. Juan Carlos I, 38|38650||14n|1gv||2
+Vulcano|h|4|371|Avda. Antonio Dominguez Alfonso, 8|38660||17k|1b4||2
+Sol Arona Tenerife|h|4|366|Avda. Juan Carlos I, 25|38650||15v|1g7||2
+Best Tenerife|h|4|365|Avda. Antonio Dominguez, 6|38660||17l|1au||2
+Bitacora|h|4|314|C/. California, 1|38660|||||2
+Gala|h|4|308|Avda. Arquitecto Gomez Cuesta , 3|38660|||||2
+Alexandre La Siesta|h|4|282|Av. Rafael Puig Lluvina 21, 3|38650||181|1ag|o
+Siesta, La|h|4|282|Avda. Rafael Puig , 21|38660||2top|3v6w||2
+Catalonia Oro Negro|h|3|269|Arquitecto Gomez Cuesta, 14, S/N|38660||19d|1c2||2
+Paradise Park|h|4|255|C/. Hawai, 2 (Urb. Oasis Del Sur), 2|38650||16o|1hw||2
+Europe Park Club|h|3|241|Avda. Rafael Puig Lluvina, 23|38660|||||2
+Parque La Paz|h|4|221|Avda. Luis Diaz De Losada, 2|38660||17a|1bf||2
+Marylanza Suites & Spa|h|4|217|C/. Arenales, 20|38640|||||2
+Zentral Center|h|4|208|C/. Arquitecto Gomez Cuesta , 22|38660||17s|1bp||2
+Coral Beach|h|4|191|C/. Noelia Afonso, 10|38640|||||2
+H10 Big Sur|h|4|167|Avda. Juan Carlos I, 28|38650|||||2
+Europe Villa Cortes|h|5|151|Avda. Rafael Puig Lluvina, 38|38640||17f|19t||2
+Parque Cristobal|h|3|151|Avda. Rafael Puig Lluvina, 15|38660||18k|1aw||2
+Vanilla Garden|h|4|106|Avda. Arquitecto Gomez Cuesta, 5|38660|||||2
+Andorra Iii|h|3|101|Antonio Dominguez, 10,|38660|||||2
+Sir Anthony|h|5|70|Avda. Las Américas, S/N.,|38660|||||2
+Regency Country Club|h|3|69|C/. Tiguanfaya, Plan Parcial Parcelas 1-2 ,|38670||1bm|1jf||2
+1881 Tenerife Madrigueras Golf Hotel|h|5|57|Plan Parcial Parcela Nº3 Golf Las Americas,|38660|||||2
+Reveron Plaza|h|4|43|Avda. Los Playeros, 26|38650||168|1ew||2
+Andrea'S|h|2|42|Valle Menendez, Avda., S/N, 26|38600||16e|1ff||2
+Estefania Arona|h|4|32|Urb. Aguilas Del Teide,|38008|||||2
+Cassandra|pe|1|22|C/. San Miguel, Esq. C/ San José, S/N. ,|38660||2hhg|47no||2
+Vinitos, Los|pe|1|17|C/. Venezuela, 4|38640|||||2
+Playa|pe|1|15|La Paloma, 9, 9|38650|||||2
+Casa Blanca|pe|1|10|Ramon Pino, 28, 28|38640|||||2
+Estrella, La|pe|1|10|Gral, Km.1, Núm.9 Ctra.,|38640|||||2
+Paloma, La|pe|1|10|La Paloma, 7, 5|38006|||||2
+Marino|pe|2|9|C/ Barrio Nuevo, Núm. 18-20,|38006|||||2
+Laura|pe|1|8|C/ La Esplanda Num.7, S/N|38650|||||2
+Cano|pe|1|6|Galvan Bello, 9, 9|38640|||||2
+La Correa Del Almendro|h||6|Ctra De Altavista, 58, 58|38649|||||2
+Casamaravillas|pe|1|3|C/. Juan Xxiii, 34|38006|||||2
+Teresa|pe|1|3|Ramon Pino, 44, 44|38640|||||2
+Beverly Hills Heights|h|||Calle Sierra Nevada 1|38650||16b|1ii|o
+Bungalows Barranco|h||||||190|1bl|o
+California|h||||||18l|1bf|o
+Casa Rural Arona|h|||C. Duque de la Torre 25|38640||1jg|1oz|o
+Chayofa Country Club|h||||||1cd|1ls|o
+Chipeque Apartment|h|||Calle Rodeo 7|38630||16i|1i2|o
+Cleopatra Palace|h||||||16o|1at|o
+Colon II|h||||||18w|1ax|o
+Compostela Beach|h||||||16r|1br|o
+El Dorado|h||||||18s|1bh|o
+El Nogal|h||||||1pl|1ty|o
+El Paso|h||||||176|1c2|o
+H10 Conquistador|h|4|||||17q|19y|o
+H10 Las Palmeras|h||||||18t|1aj|o
+HG Cristian Sur|h||||||16b|1gi|o
+Hollywood Mirage|h|||Calle Sierra Nevada|38650||16g|1in|o
+Hotel Rural La Correa|h|||Carretera de Altavista, 58|||1m3|1py|o
+Isla Verde|mh||||||1by|1lf|o
+Los Cardones|h||||||18d|1aq|o
+Marylanza Golf Resort|h||||||18f|1da|o
+Optimist|h||||||17u|1b5|o
+Park Club Europe|h||||||17j|1a9|o
+Parque Santiago III|h||||38660||16x|1a9|o
+Parque Santiago IV|h||||||177|19t|o
+Playa Honda|h||||||18a|1ba|o
+Sunprime Coral Suites|h||||||17z|1b7|o
+Tenerife Royal Gardens|h||||||16j|1bi|o
+Tigotan Lovers & Friends, Playa de Las Américas|h|||Calle Noelia Afonso Cabrera 6|38660||18g|1bd|o
+Vistasur|h||||||16l|1c3|o
+Achacay|ap||||||168|1fq|mo
+Atrantida / Solvasa / Plataneras|ap||||||15t|1gp|mo
+Casa Rural La Correa del Rosal|ch||||||1m6|1pt|mo
+Cris-Sol|ap||||||164|1fh|mo
+Cristimar|ap||||||14m|1h2|mo
+Ed Bahia|ap||||||15y|1fb|mo
+Ed Fayser|ap||||||163|1f7|mo
+GeoTenerife HQ|ch||||||1ll|1pk|mo
+Hôtel (nom non renseigné)|h||||||15n|1gk|mo
+Hôtel (nom non renseigné)|h||||||188|1am|mo
+Hôtel (nom non renseigné)|h||||||179|19m|mo
+Hôtel (nom non renseigné)|h||||||16f|1bu|mo
+Las Floritas|ap||||||195|1c2|mo
+Los Angeles|ap||||||14w|1h0|mo
+Oro Blanco|ap||||||19k|1bx|mo
+Paloma Beach|ap||||||14a|1h3|mo
+Parque Santiago 1|ap||||||187|19x|mo
+Villa Lavanda|ap||||||198|1ak|mo

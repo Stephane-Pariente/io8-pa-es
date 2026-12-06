@@ -1,0 +1,4 @@
+@es_villanuevadealgaidas|0|0|es|Villanueva De Algaidas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Rincona|h|2|11|Urb. P.i. Vva. Algaidas, Acc. Sur|29310|||||1
+Algaidas|h|2|8|Cl Archidona 0|29310|||||1

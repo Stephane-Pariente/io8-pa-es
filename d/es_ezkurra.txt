@@ -1,0 +1,6 @@
+@es_ezkurra|42.9|-2.0|es|Ezkurra
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ezkurra|h|||Carretera 5|31749||1fc|1cp||10
+Kaztenberria|mh||||||1g4|16v|o
+Matxitxulo|mh||||||1fa|1cp|o
+Matxonea|mh||||||1g3|195|o

@@ -1,0 +1,5 @@
+@es_orregaroncesvalles|42.9|-1.5|es|Orrega / Roncesvalles
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Roncesvalles|h|3|16|Ntra Sra de Roncesvalles 14|31650||uk|1e1|o
+Casa Sabina|ah||5|Pamplona-Francia km. 48 0|31650||ue|1dt|o
+La Posada|h|||Única, s/n 0|31650|||||10

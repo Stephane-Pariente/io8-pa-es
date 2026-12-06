@@ -1,0 +1,11 @@
+@es_doneztebesantesteban|43.0|-1.8|es|Doneztebe / Santesteban
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ameztia|h|||Ameztia 9|31740||10b|zw||10
+Ameztia II|h|||Ameztia 11|31740||10c|zu||10
+Beltza Experience|h|||Parroquia 13|31740|||||10
+Casa Santamaría|pe|1||Mayor 28|31740||10l|10v||10
+Santamaría|h|||Mayor 28|31740||10l|10v||10
+Batxillerenea Landa|ap|||Merkatarien karrika 17|31740||10e|10b|mo
+Belbieretxea Gazte aterpetxea|ch||||31740||103|117|mo
+Etxenique|ap|||Merkatarien karrika 27|31740||10e|105|mo
+Uartea|ap|||Casa Huartea|31740||11i|112|mo

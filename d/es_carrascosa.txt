@@ -1,0 +1,5 @@
+@es_carrascosa|40.4|-2.3|es|Carrascosa
+Los Tilos|h||24||||1ca|1pt|o
+Casa Rural Nati|mh||4|calle Isabel de Castilla 14|16879||1h2|11q|o
+Albergue rural Alto Tajo|ah||||||1ur|231|o
+Casa Rural La Chaparra|mh|||Rollo 3|16879||1h1|11k|o

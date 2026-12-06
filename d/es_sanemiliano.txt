@@ -1,0 +1,7 @@
+@es_sanemiliano|42.8|-6.2|es|San Emiliano
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Garcia|h|1||Carretera CTRA. MAGDALENA-BELMONTE, KM. 33. LEON-VILLABLINO,|24144|||||8
+La Casona De Babia|h|2||Carretera PUERTO VENTANA S/N|24144|||||8
+Rio Lazao|h|1||Calle FRANCISCO GARCIA MIRANDA|24144|||||8
+Valle San Emiliano|h|2||Carretera PUERTO VENTANA KM 3|24144||1bk|1jc||8
+Villa Feliz|h|2||Carretera CTRA. MAGDALENA A BELMONTE, S/N.|24145|||||8

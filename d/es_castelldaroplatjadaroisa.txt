@@ -1,0 +1,61 @@
+@es_castelldaroplatjadaroisa|38.8|-3.4|es|Castell d'Aro, Platja d'Aro i s'Agaró
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Caleta Palace|h|4|301|Avinguda Cavall Bernat 122|17250|||||3
+Platja Park|h|4|204|Avinguda Estrasburg s/n|17250|||||3
+Hapimag Mas Nou|h|1|195|Urbanització Mas Nou s/n|17250|||||3
+Aromar|h|4|160|Carrer Empordà 28|17250||n8n|1dw8||3
+Ciutat de Palol Aparthotel|ap|4|147|Avinguda Cavall Bernat 201|17250|||||3
+Hotel Nautic Park|h|4|141|Carrer E, 1 URBANITZACIÓ PARK DARO 1|17250||n6s|1dsr||3
+Hotel Monterrey|h|4|116|Passatge Bolivar 3|17250|||||3
+La Terrassa|h|3|116|Avinguda Castell d'Aro 2|17250|||||3
+Hotel Silken Platja D'aro|h|4|111|Carrer de Josep Maria Vila 1|17250|||||3
+Hotel Planamar|h|4|87|Avinguda de la Pau 44|17250||n9d|1dwl||3
+La Gavina|h|5|74|Plaça Roserar s/n|17248||n2r|1dtb||3
+S'Agaró|h|4|70|Lloc Sant Pol s/n|17853||n31|1dss||3
+S'Agoita|h|3|70|Carrer Església 47|17250||nah|1dwe||3
+Els Pins|h|3|64|Carrer Nostra Senyora del Carme 34|17250||1ar|1083||3
+Cosmopolita|h|4|62|Carrer Pineda de Mar 1|17250|||||3
+Rosamar|h|3|61|Plaça Major s/n|17250|||||3
+Costa Brava|h|3|57|Carrer Punta d'en Ramis 17|17250|||||3
+Cala del Pi|h|5|52|Avinguda Cavall Bernat 160|17250||nc5|1dz8||3
+Bulevard|h|2|46|Avinguda S'Agaró 14|17250||9ns|qpl||3
+Xaloc|h|3|43|Carrer Cala Rovira s/n|17250|||||3
+Hotel Nm Suites|h|4|40|Avinguda de l Onze de Setembre 70|17250|||||3
+Platja d'Aro|h|2|40|Avinguda S'Agaró 132|17250||n7p|1dtt||3
+Bell Repòs|h|2|36|Carrer Nostra Senyora del Carme 18|17250||nag|1dwv||3
+Claramar|h|3|36|Carrer Pineda de Mar 29|17250||n9v|1dwm||3
+La Marina|h||35|Carrer Ciutat de Palol 1|17250||zd0|1ef||3
+Hípica Park|h|1|30|Avinguda s'Agaró 152|17250|||||3
+Hotel Cosmosuite|h|1|13|Carrer de Nostra Senyora del Carme 45|17250|||||3
+Pete|h|3|9|Carrer Nostra Senyora del Carme 25|17250|||||3
+Habitaciones Carrasco|h||6|Carrer BRUC 2|17250|||||3
+Can Masarol|h||4|Carrer can semi 118|17249|||||3
+Hostería Villa de Castro|mh|1|||||zde|1dq|o
+Hotel Cliper|h||||||naa|1dwb|o
+Hotel Els Puns|h||||||n9v|1dwp|o
+Hotel La Ronda|h|1|||||zco|1dw|o
+Pensión Ardigales 11|mh|||Ardigales 11|||zct|1ed|o
+Pensión Catamarán|mh|||Victorina Gainza 3|||zcu|1dp|o
+Pensión Jade|mh|1|||||zct|1dt|o
+Pensión La Mar|h|||Calle de la Mar 27|||zck|1ek|o
+Ryans|h||||||1af|1083|o
+Comtat Sant Jordi|ap|3|168|Travessera Ginebró 2|17250||||m|3
+Pinar del Mar|ap|3|39|Avinguda S'Agaró 157|17250||||m|3
+Sense especificar|ap|1|18|Carrer de Nostra Senyora del Carme 39|17250||||m|3
+Susana|ap|1|6|Carrer Reina Fabiola 15|17250||||m|3
+1|ch||||||n81|1dsv|mo
+Angel Garcia Basoco|ap||||||zdk|1em|mo
+Appartement touristique (nom non renseigné)|ap||||||zcw|1ed|mo
+Av de la Libertad 17|ap|||Avenida de la Libertad|||zc2|1dd|mo
+Calle Santander 20|ap||||||zd9|1du|mo
+Calle de Meliton Pérez 5|ap||||||zcx|1ed|mo
+Calma Holiday Villas|ap|5||Carrer GINEBRÓ 5-9|17250||||m|3
+Caserios 1|ap||||||zci|1bu|mo
+Caserios 13|ap|||Calle de los Caseríos 13|39700||zcc|1ck|mo
+Caserios 17|ap||||||zcd|1c8|mo
+Caserios 9|ap||||||zcb|1bw|mo
+Caseríos 11|ap||||||zcf|1ch|mo
+Cayetano Tueros 4|ap|||Calle de Cayetano Tueros 4|39700||zdi|1du|mo
+Hôtel (nom non renseigné)|h||||||n7e|1dtj|mo
+Hôtel (nom non renseigné)|h||||||n2i|1dsy|mo
+Portal 12|ap|||Calle de Cayetano Tueros 12|39700||zdn|1dq|mo

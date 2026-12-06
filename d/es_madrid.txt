@@ -1,0 +1,1808 @@
+@es_madrid|28.1|-17.0|es|Madrid
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Melia Castilla|h|4|915|CALLE del Poeta Joan Maragall 43|28020||2ndq|2uoj|o
+Madrid Marriott Auditorium Hotel & Conference Center|h|4|869|Avenida de Aragón 400|28022||2na3|2vpp|o
+Madrid Marriott Hotel Princesa Plaza|h|4|414|Calle de la Princesa 40|28008||2n4y|2uid|o
+Canopy by Hilton Madrid Castellana|h|4|314|Plaza de Carlos Trías Bertrán 4|28020||2naz|2uo9|o
+Hilton Madrid Airport|h|4|284|Avenida de la Hispanidad 2-4|28042||2nb6|2vi9|o
+Elba Madrid Alcalá|h|4|261|CALLE de Alcalá 476|28027||2n7h|2v5i|o
+Vincci Soma|h|4|243|CALLE de Goya 79|28001||2n3o|2usk|o
+Four Points Flex by Sheraton Madrid Atocha|h||230|Calle Mezquite 5B|28045||2mvt|2urd|o
+Ilunion Pio Xii|h|4|214|AVDA de Pío XII 77|28016||2nft|2utn|o
+Four Seasons Madrid|h|5|200|CALLE de Sevilla 3|28014||2n1h|2umc|o
+NH Madrid Ventas|h||199|Calle de Biarritz 2|28028||2n6k|2uwi|o
+Thompson Madrid|h|5|174|Plaza Del Carmen 6 - 9|28013||2n1t|2ulp|o
+NH Barajas Airport|h|3|173|Calle del Catamarán 1|28042||2nat|2vfk|o
+Vincci Soho|h|4|169|CALLE del Prado 18|28014||2n0s|2umx|o
+Cats Hostel Madrid Sol|ah||166|Calle de los Cañizares 6|28012||2n09|2ulx|o
+Nuevo Boston|h|4|162|AVDA de Aragón 332|28022||2na8|2vko|o
+Novotel|h|4|156|Calle de Albacete 1|28027||2n85|2uy9|o
+DoubleTree by Hilton Madrid Principe de Vergara|h||155|Calle del Príncipe de Vergara 92|28006||2n6v|2usa|o
+Mandarin Oriental Ritz, Madrid|h|5|153|Plaza de la Lealtad 5|28014||2n0z|2uoj|o
+Hotel Ilunion Suites Madrid|h|4|152|Calle de López de Hoyos 143|28002||2n9z|2uux|o
+Vincci Capitol|h|4|140|CALLE Gran Vía 41|28013||2n2c|2ukm|o
+Umusic Hotel Madrid|h|5|130|Calle De La Paz 11|28012||2n0y|2ule|o
+Crowne Plaza Madrid Airport|h|4|125|CALLE de Lola Flores 1|28022||2n9s|2vuc|o
+Mercader|h|4|124|CALLE Calle 25 (Mercamadrid)|28053||2mlp|2uw9|o
+Vincci Via 66|h|4|116|CALLE Gran Vía 66|28013||2n2w|2uk0|o
+Casa del Aviador|h||114||||2n64|2ugk|o
+Hotel Maydrit Airport|h|4|112|CALLE de Piragua 1|28042||2nb1|2vg6|o
+Ibis Madrid Centro Las Ventas|h|2|112|CALLE de Julio Camba 1|28028||2n56|2uwd|o
+Hotel Indigo Madrid - Princesa, an IHG Hotel|h||100|Calle del Marqués de Urquijo 4|28008||2n57|2uhq|o
+Ibis Styles|h|4|96|Calle de Albacete 1|28027||2n85|2uy9|o
+Spark by Hilton Madrid Alcalá|h||95|Calle Albarracin 42|28037||2n5u|2v5b|o
+Hotel Acta Pirámides|h|3|93||||2mxd|2uj8|o
+Montera Madrid|mh|5|93|CALLE de la Montera 47|28013||2n26|2ulx|o
+Casa del Suboficial|h||88||||2n12|2ufh|o
+Vincci Centrum|h|4|84|CALLE de Cedaceros 4|28014||2n1k|2umt|o
+AR Parquesur|h|4|83|Avenida de Gran Bretaña|28916||2mfp|2ud0|o
+täCH Hotel|h|4|81||||2ngz|2vi8|o
+Aravaca Village|h|4|78|CMNO de la Zarzuela 23|28023||2nel|2tyg|o
+Vincci The Mint|h|4|76|CALLE Gran Vía 10|28013||2n25|2umv|o
+Soho Boutique Congreso|h|4|75|Calle de Zorrilla 7|28014||2n1e|2un5|o
+Eco Via Lusitana|h|3|65|CALLE de Antonia Rodríguez Sacristán 14|28044||2mp2|2uaq|o
+Ibis Styles|h|2|64|Calle de Manuela Malasaña 6|28004||2n4n|2ulm|o
+ITC Mora|h|2|62|Paseo del Prado 32|28014||2mzt|2uoc|o
+Doubletree By Hilton Madrid Prado|h|4|61|CALLE de San Agustín 3|28014||2n0v|2und|o
+Hotel Restón|h|3|60|Glorieta del Universo 12|28341||2l8l|2urn|o
+Radisson Blu Hotel Madrid Prado|h|4|60|CALLE de Moratín 52|28014||2n05|2uo2|o
+Ac Los Vascos|h|3|51|CALLE de los Vascos 27|28040||2na9|2uj8|o
+El Autor|h|5|50|Calle de Zorrilla 19|||2n1e|2unh|o
+Gran Hotel Ingles|h|5|48|CALLE de Echegaray 8|28014||2n13|2umi|o
+Atocha Hotel Madrid Tapestry Collection By Hilton|h|4|46|CALLE de Atocha 107|28014||2mzn|2uns|o
+Casa Verbena Madrid, Outset Collection by Hilton|h||45|Calle Preciados 44|28013||2n27|2ukd|o
+Petit Palace Los Austrias|h|4|42|Calle de las Veneras 2|28013||2n20|2ukf|o
+Relais & Châteaux Hotel Orfila Madrid|h|5|40|Calle de Orfila 6|28010||2n48|2uoc|o
+Aparthotel G3 Galeón|ap||38|Calle de Francisco Medrano 4|28020||2ncz|2umn|o
+Libere Madrid Palacio Real|h|3|37|TRVA de Trujillos 3|28013||2n1u|2ukf|o
+Urbansea Atocha 113|h|1|36|Calle de Atocha 113|28012||2mzj|2uo1|o
+Hôtel du Temps Madrid|h|4|31|Calle del Barco 3|28004||2n2k|2ull|o
+Hostal Granado Madrid|h|2|24|Calle del Espinar 8|||2mt0|2u9y|o
+Hyatt Regency Madrid Residences|h|5|22|Paseo de la Castellana 62|28046||2n6z|2upg|o
+Residencia Frassinetti de Madrid|mh||20||||2ng1|2uep|o
+Hostal La Plata|mh||19|Gran Vía 15|28013||2n25|2ume|o
+Don Pedro|h||15|CALLE de Guabairo 1|28047||2mt4|2u9x|o
+Hostal Nersan 2|h||9|Calle de Santa Engracia 41|28010||2n5l|2un3|o
+Somiedo|h|1|7|CALLE de Méndez Álvaro 6|||37j7|2bby|o
+Casa De Huespedes La Asturiana|mh||6|PASEO del Prado 40|28014||2mzk|2uof|o
+Arte i Espacio Home|mh||4|Plaza de los Mostenses 2|28015||2n38|2ujt|o
+Casa Acantilado|mh||3|Urbanización Costa Aguilera Baja 161|||1up5|2vac|o
+Albergue de Peregrinos A Rúa|ah||2||||32bn|24cx|o
+mi otra habitación|mh||1|Calle de Yocasta 9|28022||2n91|2vg7|o
+2060 The Newton Hostel|ah|||Calle de la Cabeza 11|28012||2mzy|2ulh|o
+4c Bravo Murillo|h|2||CALLE de Bravo Murillo 180|28020||2nbq|2ulr||9
+4c Cuatro Caminos|h|||CALLE de los Artistas 7|28020|||||9
+4c Puerta Europa|h|2||CALLE de Bravo Murillo 364|28020||2nep|2uoc||9
+7 Matizes|pe|||CALLE de Fuencarral 39||||||9
+7Islas|h|||Calle de Valverde 14|28004||2n2l|2ulx|o
+A Mariña|h||||||3382|1r6f|o
+A&Z Villegas|h||||||2ner|2v0o|o
+AC HOTEL ATOCHA by Marriott|h|4||CALLE de Delicias 42|28045|||||9
+AC Hotel|h||||||2nek|2tyq|o
+AC Hotel Coslada Aeropuerto|h|4||Camino de Rejas 5|28042||2n96|2vuu|o
+AC Hotel by Marriott Atocha|h|||Calle de las Delicias 42|28045||2mxq|2up8|o
+AC Madrid Feria|h||||||2nhh|2v4o|o
+AP Hotel & Parking Madrid Aeropuerto|h|3||Camino Aeropuerto 22|28042||2nag|2vsm|o
+AYZ Javier Cabrini|mh|||Calle de Santa Francisca Javier Cabrini 4|28043||2neh|2v3s|o
+Abadia|h|||CALLE de Luis Vélez de Guevara 2|28012||2n0f|2uls||9
+Abalu|h|2||CALLE del Pez 19|28004||2n3a|2ukt||9
+Abami Ii|h|||CALLE de San Bernardo 35|28015||2n35|2ukb||9
+Abitum|h|||CALLE de Bravo Murillo 127|28020|||||9
+Abril|pe|||CALLE de Fuencarral 39||||||9
+Ac Aitana|h|4||PASEO de la Castellana 152|28046||2nc7|2upb||9
+Ac Avenida De America|h|3||CALLE de Cartagena 83|28028||2n78|2uu1||9
+Ac Coslada|h|4||CALLE de Rejas 5|28022|||||9
+Ac Cuzco|h|4||PASEO de la Castellana 133|28046||2nd0|2uow||9
+Ac Feria De Madrid|h|4||CALLE Vía de los Poblados 3|28033|||||9
+Ac Hotel Recoletos|h|4||CALLE de Recoletos 18|28001||2n2n|2upe||9
+Ac Palacio Del Retiro|h|5||CALLE de Alfonso XII 14|28014|||||9
+Ac Rooms Madrid Centro|pe|||CALLE de Fuencarral 39|28004|||||9
+Ac Santo Mauro|h|5||CALLE de Zurbano 36|28010|||||9
+Acapulco|h|||CALLE de la Salud 13|28013||2n22|2uli||9
+Acueducto|h|||CALLE de San Bernardino 6|28015|||||9
+Adeco|pe|||CALLE de Fuencarral 27||||||9
+Adria|h|||CALLE de la Cruz 26|28012||2n0u|2um4||9
+Adria Santa Ana|pe|||CALLE de Núñez de Arce 15|28012|||||9
+Adriano|h|||CALLE de la Cruz 26|28012||2n0u|2ulp||9
+Aeropuerto|h|3||AVDA de Logroño 102|28042||2nfu|2vjk||9
+Aerotel Madrid Airport - Terminal 4|h|||Aeropuerto de Madrid, Barajas, Terminal T4, Planta -1 (Zona tierra)|28042||2nm8|2vge|o
+Akeah Gran Via|h|1||CALLE de San Bernardo 48|28015||2n3l|2ukh||9
+Alaska|pe|||CALLE de Espoz y Mina 7|28012||2n11|2ulv||9
+Albergue Municipal Juvenil|ah||||||2n4h|2uml|o
+Albergue de Peregrinos|ah||||||2bhv|39v4|o
+Albergue de Saliencia|ah||||||37n5|2bs4|o
+Albergue juvenil San Fermín|ah||||||2mod|2upn|o
+Albergue juvenil Santa Cruz de Marcenado|ah|||Calle de Santa Cruz de Marcenado 28|||2n4y|2uis|o
+Alcala|pe|||CALLE de Alcalá 157|||si|1b4||9
+Alegria|h|||CALLE de Rafael de Riego 8|28045||2my9|2uom||9
+Alesis Madrid|h|||CALLE del Príncipe 18|28012|||||9
+Alfaro|h|||CALLE de Ventura de la Vega 16|28014|||||9
+Alhambra|h|||CALLE de Espoz y Mina 6|28012|||||9
+Alhambra De Luxe|h|||CALLE de Espoz y Mina 8|28012|||||9
+Alhambra Suites|h|||CALLE de Espoz y Mina 8|28012|||||9
+Aliste|h|||CALLE del Caballero de Gracia 6|28013|||||9
+Alojamiento El Hostall|pe|||Calle Caballero De Gracia 6|28013|||||9
+Alonso|h|2||CALLE de Espoz y Mina 17|28012|||||9
+Amador de los Rios|h|||Calle de Amador de los Ríos 3|||2n47|2uot|o
+Amaika|h|||CALLE de Esparteros 11|28012|||||9
+America|h|||CALLE de Hortaleza 19|28004||2n2o|2umc||9
+Americano|h|||PLAZA de la Puerta del Sol 11|28013|||||9
+Ana Belen|pe|||CALLE de Espoz y Mina 2|28012||2n19|2ulr||9
+Anaco|h|3||CALLE de las Tres Cruces 3|28013||2n21|2ulm||9
+Andorra|h|3||CALLE Gran Vía 33|28013|||||9
+Andrea|pe|||CALLE de Hortaleza 31|28004|||||9
+Angelines|pe|||CALLE de Hilarión Eslava 12|28015||3ai3|2trx||9
+Ani y Gerson Madrid|mh||||||2n0z|2un1|o
+Antoxo|h|||CALLE de Zorrilla 7|28014|||||9
+Ap Hotel Madrid Aeropuerto|h|3||AVDA de Aragón 345|28042|||||9
+Apart-hotel E-kilibrio|h|4||CALLE de Antonio López 247|28041|||||9
+ApartaHotel Plaza España Skyline BeMate|h|||Calle Cadarso 18|||2n2x|2ui5|o
+Apartahotel Avenida de América II Tijcal|h|2||CALLE de María Teresa 11|28028|||||9
+Apartahotel Eraso|mo||||||2n63|2uu9|o
+Apartahotel Rosales|h|||Calle del Marqués de Urquijo 23|28008||2n4w|2uh9|o
+Apartamentos Plaza Basílica|h|||Calle del Aviador Zorita 27|||2naj|2umv|o
+Apartamentos en Sol|h|||Plaza de la Puerta del Sol 3|28013||2n1a|2ulr|o
+Aparthotel Encasa|h|||Carretera de Vicálvaro a la Estación de O'Donnell 18|28032||2mxw|2vgl|o
+Aparthotel NH La Florida|h|||Calle Proción 12|28023||2nfj|2tuh|o
+Aparthotel Tribunal|h|||Calle de San Vicente Ferrer 1|28004||2n3q|2um4|o
+Aravaca Garden|h|||CALLE de Burgohondo 8|28023|||||9
+Arco Iris|pe|||CALLE de O'Donnell 27|||2n2p|2usv||9
+Arcos|pe|||CALLE de la Salud 13|28013||2n22|2uli||9
+Aresol|h|||CALLE del Arenal 6|28013||2n1f|2ukz||9
+Argentina|h|||CALLE de Méndez Álvaro 14|28045||2mye|2uom||9
+Armesto|pe|||CALLE de San Agustín 6|28014||2n0r|2una||9
+Arrate|h|||CALLE de Gaztambide 61|28015||2n6x|2ui5||9
+Arriaza|h|||CALLE de Arriaza 3|28008||2n2f|2ui1||9
+Art Hostal|mh|||Calle del Conde de Romanones 9|28012||2n0b|2ul5|o
+Art Madrid|h|||CALLE del Conde de Romanones 9|28012|||||9
+Art Seven Hostel Capsules|ah|||Calle del Conde de Romanones 7|28012||2n0d|2ul5|o
+Artico|pe|||CALLE de Gaztambide 57||||||9
+Artico|h|||CALLE de Donoso Cortés 69|28015|||||9
+Artiem Madrid|h|4||CALLE de Juan Pérez Zúñiga 20|28027||2n8k|2v0v||9
+Artrip|h|2||CALLE de Valencia 11|28012|||||9
+Asador De Enrique|h|3||CALLE de Las Navas de Buitrago 24|28021||2mex|2uh4||9
+Asador De Enrique|h|3||CALLE de Las Navas de Buitrago 24|28021||2mex|2uh4||9
+Astoria|h|||CRA de San Jerónimo 30|28014||2n18|2umn||9
+Astoria Ii|h|||CRA de San Jerónimo 32|28014|||||9
+Asunción|pe|||PLAZA de Santa Bárbara 8|28004||2n44|2unk||9
+Atelier|h|||CALLE del Príncipe 18|28012|||||9
+Ateneo|h|3||CALLE de la Montera 22|28013||2n1q|2ult||9
+Atlantico|h|4||CALLE Gran Vía 38|28013||2n2c|2ul6||9
+Atocha|h|||RONDA de Atocha 3|28012|||||9
+Atocha 43|mh|||Calle de Atocha 43|28012||2n0e|2um6|o
+Atocha Almudena Martin|h|||CALLE de Atocha 43|28012||2n0e|2um6||9
+Atocha by Meliá|h|4||Calle de Atocha 83|||2mzx|2un7|o
+Auditorium Madrid|h|4||AVDA de Aragón 400|28022|||||9
+Autograph Collection Círculo Gran Vía|h|||Gran Vía 24|28013||2n29|2um8|o
+Ava Rooms|pe|||CALLE de Fuencarral 17||||||9
+Avani Alonso Martinez Madrid|h|||Calle de Santa Engracia 5|||2n4m|2unh|o
+Avenida|h|||CALLE Gran Vía 15|28013|||||9
+Avenida De America Tijcal|h|2||CALLE de Béjar 29|28028|||||9
+Avenida Gran Via|h|3||CALLE de Mesonero Romanos 14|28013||2n25|2ulb||9
+Avenida Rca Y Jmc|h|||AVDA Logroño 333|28042|||||9
+Axel Hotel Madrid|h|4||CALLE de Atocha 49|28012|||||9
+Axor Barajas|h|4||CALLE de Campezo 4|28022||2n9z|2viv||9
+Axor Feria|h|4||CALLE de Campezo 4|28022||2n9v|2viv||9
+Ayre Gran Hotel Colon|h|4||CALLE del Pez Volador 1|28007|||||9
+B&B HOTEL Madrid Vallecas Ensanche|h||||||2mmr|2vj6|o
+B&B Hotel Madrid Airport T1 T2 T3|h|||Calle de Lola Flores 2|28022||2n9t|2vu2|o
+B&B Hotel Madrid Carabanchel|h|||Calle del Aguacate 43|28054||2mo0|2uaq|o
+B&B Hotel Madrid Vallecas La Gavia|h||||||2mog|2v4p|o
+B&B Hotels|ap|||Calle de Fuencarral 46|28004||2n34|2uma|o
+Ballesta|h|||CALLE de la Ballesta 5|28004||2n2n|2ulg||9
+Barajas Plaza|h|1||CALLE de Camarillas 5|28042||2ngx|2vkn||9
+Barbieri Internacional|pe|||CALLE de Barbieri 15|28004|||||9
+Barbieri International Hostel|ah|||Calle de Barbieri 15|28004||2n2o|2umz|o
+Barbieri SOL Hostel|ah|||Calle de la Victoria 6|28014||2n14|2ulz|o
+Barcelo Imagine|h|5||Calle Agustin De Foxa 32|28036||2ng7|2uqn||9
+Barcelo Torre De Madrid|h|5||PLAZA de España 18|28008||2n3e|2uj1||9
+Barrera|h|||CALLE de Atocha 96|28012||2mzm|2unk||9
+Barrio de Salamanca|h|4|||||2n6s|2uqf|o
+Bastardo Hostel|ah|||Calle de San Mateo 3|28004||2n3q|2umd|o
+Be Casas Valdebebas|h|1||AVDA de Manuel Fraga Iribarne 141|28055|||||9
+Bed Madrid Rooms|ah|||Calle de San Mateo 2|||2n3l|2uma|o
+Bergantin|h|||CALLE de la Victoria 1|28012|||||9
+Berlin|pe|||CALLE de la Independencia 2|28013||2n1k|2ujq||9
+Berti|pe|||CALLE de Hortaleza 7|28004||2n2f|2um6||9
+Besaya|h|||CALLE de San Bernardo 13|28015||2n2r|2uk8||9
+Best Osuna Madrid Feria|h|||Calle de Luis de la Mata 18|28042||2nbf|2vaq|o
+Best Western Hotel Villa De Barajas|h|3||AVDA de Logroño 331|28042|||||9
+Best Western Los Condes|h|||Calle de los Libreros 7|||2n2r|2ukn|o
+Bestprice Madrid Alcala|h|1||CALLE de Miguel Yuste 10|28037||2n7v|2v76||9
+Betancourt|h|||CALLE de Agustín de Betancourt 23|28003||2adh|2lu9||9
+Bext Valdebebas|h|1||CALLE de Emma Penella 1|28055|||||9
+Bext Valdebebas|h|1||CMNO de Montoro 22|28055|||||9
+Bext Vallecas Sl|h|1||Calle Jose Antonio Rebolledo Y Palma 23|28051|||||9
+Bianco|pe|||CALLE de Atocha 81|28012||2n14|2uml||9
+Bianco Ii|pe|||CALLE de Atocha 81|28012|||||9
+Biarritz|h|||CALLE de la Victoria 2|28012||2n19|2uly||9
+Bless|h|||Calle de Velázquez 62|28001||2n4i|2uqz|o
+Bless Hotel Madrid|h|5||CALLE de Velázquez 62|28001|||||9
+Bloom Inn|mh|||Calle de la Puebla 14|28004||2n2v|2ulm|o
+Brach Hotel|h|5||Calle Gran Via 20|28004|||||9
+Breogan|pe|||CALLE de Fuencarral 25|||2n2p|2um4||9
+Bruña|h|||CALLE de Moratín 50|28014|||||9
+Bulevar|pe|||CALLE de Pico Mampodre 7|28031||2mql|2va1||9
+By Pillow Callao|h|||CALLE de Jacometrezo 1|28013|||||9
+ByB HOTEL MADRID CENTRO PLAZA MAYOR|h|2||CALLE de Atocha 2|28012|||||9
+ByB HOTEL Madrid Centro Puerta del Sol|h|3||CALLE de la Montera 10-12|28013|||||9
+ByB HOTEL Madrid San Fermín|h|3||CALLE de Magacela 6|28041|||||9
+ByB Madrid Vallecas Ensanche|h|2||CALLE del Cerro del Murmullo 17|28051|||||9
+Bypillow Crosstown|h|||Calle Jesús Y María 12|28012|||||9
+Báltico|h||||||3b69|28rh|o
+CH Las Artes de Atocha|mh|||Calle de Fúcar 22|28014||2mzq|2unn|o
+CH Lemon Rooms|h||||||2mzx|2ul5|o
+CH Murcia|mh|||Calle del Marqués Viudo de Pontejos 3|28012||2n10|2ul4|o
+Caballero Errante|h|1||CALLE de Pinos Alta 14|28029||2nf1|2unk||9
+Calido Las Tablas|h|1||CALLE de Castiello de Jaca 1|28050||2nol|2ut7||9
+Calido Living - Valdebebas|h||||||2nkw|2vbh|o
+Calido Valdebebas|h|1||Calle María Reiche 48|28055|||||9
+Calle Mayor 19|pe|||CALLE Mayor 19|28012|||||9
+Calle Montera 15|pe|||CALLE de la Montera 15|28013|||||9
+Calma Rooms|pe|||CALLE de Alcántara 80|28006|||||9
+Canal|pe|2||CALLE de las Huertas 4||||||9
+Canoa|h|||CALLE de Silva 26|28004|||||9
+Cantabrico|h|||CALLE de la Cruz 5|28012||2n17|2uma||9
+Capsule Inn Madrid|ah|||Travesía de las Beatas 3|28015||2n34|2uk6|o
+Carlos Xiii|pe|||CALLE de la Luna 12|28004|||||9
+Carlton|h|4||PASEO de las Delicias 26|28045||2my4|2uo7||9
+Carmen|pe|||CALLE de Carretas 33|28012|||||9
+Carracedo|h|||CALLE del León 13|28014||2n0l|2ums||9
+Carrera|pe|||CRA de San Jerónimo 30|28014|||||9
+Carretas|pe|||CALLE de Carretas 21|28012|||||9
+Casa A Pastora|h||||||337h|1r7p|o
+Casa Boutique Palace|pe|||CALLE de Gravina 25|28004|||||9
+Casa Chueca|pe|||CALLE de San Bartolomé 4|28004||2n2l|2umt||9
+Casa Cruceiro|mh||||||338s|1r8j|o
+Casa De Madri|pe|||CALLE de Valverde 3|28004|||||9
+Casa Du Soleil|h|||CALLE de San Pedro Mártir 9|28012|||||9
+Casa Figueroa|h|||camino Navalon 10|||2khp|35pc|o
+Casa Frami|mh||||||2mp1|2u7r|o
+Casa Mariñeira Lourdes|h|||Avenida da Pastora 95B|36630||337h|1r7i|o
+Casa Masanet|ah||||||2alg|3ly0|o
+Casa Moncha|mh||||||338d|1r74|o
+Casa Rural Camino Real|mh||||||2jd0|2ox8|o
+Casa Rural El Patio|h||||||2adg|2luy|o
+Casa Rural Les Vicentes|ah||||||2alm|3lxx|o
+Casa Rural Virgen del Carmen|mh||||||2jcn|2oxg|o
+Casa de Karla|mh||||||2n73|2vbi|o
+Casa de Nohales|h|||Calle Camino de Nohaes|||2kh8|36d5|o
+Casa de las Artes|h|4|||||2mzy|2un5|o
+Casanova|h|||CALLE de Lope de Vega 8|28014|||||9
+Cason Del Tormes|h|3||CALLE del Río 7|28013||2n2u|2uj7||9
+Castellana Suite|h|1||PASEO de la Castellana 151|28046||2ndj|2up1||9
+Castilla|h|||CALLE de Atocha 43|28012||2n0e|2um6||9
+Castilla|h|||CALLE de Santa Teresa 9|28004||2n0e|2um6||9
+Castilla Ii|h|||CALLE del Marqués Viudo de Pontejos 2|28012|||||9
+Castilla Iii|h|||CALLE del Marqués Viudo de Pontejos 7|28012||2n10|2ul1||9
+Casual Madrid Del Teatro|h|2||CALLE de Echegaray 1|28014||2n18|2umk||9
+Catalan|h|||CALLE de Hortaleza 17|28004|||||9
+Catalonia Atocha|h|4||CALLE de Atocha 81|28012||2mzz|2un2||9
+Catalonia El Retiro|h|4||AVDA de la Ciudad de Barcelona 113|28007||2mwf|2uut||9
+Catalonia Goya|h|4||CALLE de Goya 49|28001||2n3p|2urf||9
+Catalonia Las Cortes|h|4||CALLE del Prado 6|28014||2n0o|2umm||9
+Catalonia Plaza España Hotel & Spa|h|4||CALLE Gran Vía 70|28013||2n2z|2ujt||9
+Catalonia Plaza Mayor|h|4||CALLE de Atocha 36|28012||2n09|2um8||9
+Catalonia Puerta Del Sol|h|4||CALLE de Atocha 23|28012||2n0l|2ulo||9
+Cats Hostel Madrid Lavapiés|ah|||Calle de la Cabeza 24|28012||2mzz|2ulv|o
+Cazadora|h|3||AVDA de la Hispanidad 12|28042|||||9
+Cc Malasaña|h|||CALLE del Espíritu Santo 18|28004||2n3p|2ulk||9
+Central Palace Hostal|h||||||2n1l|2uja|o
+Central Palace Madrid|pe|||PLAZA de Oriente 2|28013|||||9
+Centro Sol|pe|||CRA de San Jerónimo 5|28014||2n1c|2um2||9
+Cervantes|h|||CALLE de Cervantes 34|28014|||||9
+Cervantes|h|||CALLE de Cervantes 8|28014|||||9
+Cervelo|h|||CALLE de Atocha 43|28012||2n0e|2um5||9
+Ch América|pe|||AVDA de América 26|28028|||||9
+Ch Cruz Madrid|pe|||CALLE de la Cruz 33|28012|||||9
+Chamberi Suites|pe|||CALLE de Robledillo 6|28003|||||9
+Chic And Basic Dot|h|2||Calle Maestro Vitoria 5|28013||2n1t|2uky||9
+Chocolate|h|||CALLE de Joaquín María López 29|28015|||||9
+Cibeles|h|||CALLE del Barco 25|28004||2n2u|2ulp||9
+City House Florida Norte By Faranda|h|4||PASEO de la Florida 5|28008|||||9
+Clement Barajas|h|4||AVDA General 43|28042||2nge|2vjt||9
+Colectia Gran Via|h|||Calle Gran Via 15|28013|||||9
+Comercial|h|||CALLE de Esparteros 12|28012||2n0z|2ukx||9
+Conchita|h|||PASEO de las Delicias 154|28045||2n24|2ukj||9
+Conchita|h|||CALLE de Preciados 33|28013||2n24|2ukj||9
+Conchita Ii|pe|||CALLE de Campomanes 10|28013||2n21|2ujx||9
+Concordy|h|2||AVDA del Padre Huidobro 10|28040||2neu|2ttg||9
+Conde De Alba|pe|||CALLE de Juan Álvarez Mendizábal 44|28008|||||9
+Condestable|h|||CALLE de la Puebla 15|28004||2n2u|2ulc||9
+Confortel Suites Madrid|h|4||CALLE de López de Hoyos 143|28002|||||9
+Continental|h|||CALLE Gran Vía 44|28013||2n2d|2ukw||9
+Cool Rooms|h|4||CALLE de Atocha 34|28012|||||9
+Corazón De Madrid|h|||CALLE de San Bartolomé 7|28004||2n2p|2umt||9
+Corbero|pe|||CALLE de Cervantes 34|28014|||||9
+Corona|h|||CALLE de la Libertad 4|28004||2n2c|2un7||9
+Coruña|h|||PASEO del Prado 12|28014||32sy|2ce1||9
+Cosmopolitan|h|||PLAZA de la Puerta del Sol 9|28013||2g57|48d0||9
+Costanilla De Santiago 2|h|||CSTAN de Santiago 2|28013|||||9
+Crisol Vía Castellana|h|||Paseo de la Castellana 220|28046||2nff|2upq|o
+Crowne Plaza Madrid - Centre Retiro|h|4|||||2n0b|2uuz|o
+Cruz Sol|h|||PLAZA de Santa Cruz 6|28012||2n0y|2ukw||9
+Cuatro Postes|h|||CALLE de los Jardines 11|28013||2oxf|2mtb||9
+Cuitusa|pe|||CALLE de Oñate 3|28020|||||9
+Círculo Gran Vía|h|4||CALLE Gran Vía 24|28013|||||9
+Daniel Jv|pe|||CALLE del Mesón de Paredes 13|28012|||||9
+David, Madrid|ah|||Calle del General Ricardos 56|||2mv6|2ugh|o
+Dear Hotel|h|4||CALLE Gran Vía 80|28013|||||9
+Dear Hotel Madrid|h|4||Gran Vía 80|28013||2n36|2ujk|o
+Debod Hostel|ah|||Calle del Buen Suceso 23|28008||2n4g|2uh0|o
+Del Mar|pe|||CALLE de la Luna 6|28004||2n2q|2ul0||9
+Delfina|h|||CALLE Gran Vía 12|28013||2n25|2ums||9
+Delvi|pe|||PLAZA de Santa Ana 15|28012|||||9
+Diana Plus|h|4||CTRA de Villaverde a Vallecas 3,500|28053||2mn9|2uz5||9
+Diaz|pe|||CALLE de Atocha 51|28012||2n0c|2umc||9
+Diego de León Suites|h|||CALLE de Ferrer del Río 10|28028|||||9
+Diezmadrid|h|||CALLE de la Cruz 26|28012|||||9
+Dobo Madrid Betanzos|h|||AVDA de Betanzos 95|28034|||||9
+Dominguez|pe|||CALLE de Santa Brígida 1|28004||2n3c|2umc||9
+Don Alfonso|h|||PLAZA del Celenque 1|28013||2n1i|2uks||9
+Don Juan|h|||PLAZA de Pedro Zerolo 1|28004||2n2i|2umh||9
+Don Juan Ii|h|||PLAZA de Pedro Zerolo 1|28004|||||9
+Don Luis|h|3||AVDA General 12|28042|||||9
+Don Pio|h|4||AVDA de Pío XII 25|28016||2ne5|2usz||9
+DormirDCine (DDC)|h||||||2n6r|2us3|o
+Dormirdcine|h|4||CALLE del Príncipe de Vergara 87|28006|||||9
+Dormitoria|h||||||2n4z|2un6|o
+Dos Castillas|h|3||CALLE de Abada 7|28013|||||9
+Dos Naciones|h|||CALLE del Conde de Romanones 8|28012||2n0d|2ul2||9
+Double Three By Hilton Madrid|h|4||CALLE del Príncipe de Vergara 92|28006|||||9
+Duermo|mh|||Calle de San Bernardo 55|28015||2n3u|2ukd|o
+Duke Host|h|||CALLE de Max Aub 5|28003|||||9
+Dulcinea|h|||CALLE de Cervantes 19|28014||29lp|29ud||9
+Dwo Colours Alcala|h|4||CALLE de San Romualdo 17|28037|||||9
+Dwo Yuste Alcalá|h|3||CALLE de Miguel Yuste 14|28037||2n7r|2v77||9
+Easyhotel Centro Atocha|h|||CALLE del Mezquite 5B|28045|||||9
+Easyhotel Madrid Alcalá|h|1||CALLE de Miguel Fleta 4|28037|||||9
+Edelweys|h|||CALLE de Donoso Cortés 55|28015|||||9
+Edreira|h|||CALLE de Atocha 75|28012||2n01|2umw||9
+El Arbol De Japon|pe|||CALLE del Conde de Romanones 10|28012|||||9
+El Autor Hotel Madrid|h|5||Calle Zorrilla 19|28014|||||9
+El Catalán|ah|||Calle de Hortaleza 17|||2n2n|2umc|o
+El Chaflan|h||||||2nfa|2utl|o
+El Descanso|h|||CALLE de Rogelio Muñoz 2|28033||2wkn|3ges||9
+El Duende|h||||||3388|1r5x|o
+El Gurugú|h|3|||||3b5p|28qb|o
+El Hostal|pe|||CALLE de San Bernardo 55||||||9
+El Mirador|h|||Calle de la Montera 6|28013||2n1i|2ulp|o
+El Mirador De La Puerta Del Sol|h|2||CALLE de la Montera 6|28013|||||9
+El Palacete|h|1||CALLE de Juan Bravo 43|28006||1ur5|2v9s||9
+El Pasaje|h|||CALLE del Pozo 4|28012||2n17|2um3||9
+El Pilar|h|||CALLE de Carretas 13|28012||2n14|2ull||9
+El Pinar|h|||CALLE de Isabel la Católica 19|28013|||||9
+El Príncipe Horno de Leña|h||||||2nh7|2vkb|o
+El Rincon De Gran Via Ii|pe|||CALLE Gran Vía 67|28013|||||9
+Embassy by Petit Palace|h|4||Calle de Serrano 46|28001||2n46|2uq0|o
+Emilio|h|||CALLE del Canal de Suez 24|28042|||||9
+Emperador|h|4||CALLE Gran Vía 53|28013||2n2m|2uk7||9
+Encasa Vicalvaro|h|3||CTRA de Vicálvaro a la Estación de O'Donnell 18|28032|||||9
+Entre|h||||||2n0g|2ulz|o
+Erase Un Hotel|h|2||CALLE de Bravo Murillo 304|28020||2ne5|2und||9
+Espada|h|||CALLE de la Espada 6|28012||32az|24c7||9
+Espahotel|h|||Gran Vía 65|28013||2n2y|2ujo|o
+Estudio Buhardilla Private Apartment|h|||Calle del León 25|28014||2n0b|2umo|o
+Estudiomad6|ah||||||2n4c|2unt|o
+Eureka|pe|||CALLE de la Montera 7|28013||2r8t|2ffp||9
+Europa|h|3||CALLE del Carmen 4|28013||2n1j|2ulh||9
+Europa|h|||Rúa de Pontevedra|||3385|1r5z|o
+Eurostar Madrid Tower Club|h|4||PASEO de la Castellana 259|28046|||||9
+Eurostars Casa De La Lirica|h|4||CALLE de la Aduana 19|28013||2n1t|2um3||9
+Eurostars Central|h|4||CALLE de Mejía Lequerica 10|28004||2n48|2umx||9
+Eurostars Madrid Gran Vía|h|3||CALLE de Leganitos 13|28013||2n2k|2ujp||9
+Eurostars Madrid Tower|h|5||PASEO de la Castellana 259|28046||2ni0|2upt||9
+Eurostars Monte Real|h|4||CALLE de Arroyofresno 17|28035||2nhk|2uah||9
+Eurostars Plaza Mayor|h|4||CALLE del Doctor Cortezo 10|28012||2n0b|2ulb||9
+Eurostars Puerta Madrid|h|4||CALLE de Juan Rizi 5|28027|||||9
+Eurostars Suites Mirasierra Hotel-spa|h|5||CALLE de Alfredo Marquerie 43|28034||2nkq|2uli||9
+Eurostars Zarzuela Park|h|3||CALLE de Darío Aparicio S/N|28023|||||9
+Evoke Madrid|h|||CALLE de Atocha 43|28012|||||9
+Excelsior|h|||CALLE Gran Vía 50|28013||2n2h|2ukm||9
+Exe Convention Plaza Madrid|h|4||CTRA de Fuencarral a Alcobendas 8|28050||2nsi|2utu||9
+Exe Madrid Norte|h|4||CALLE Martina Díaz 4|28050||2nm1|2uuo||9
+Exe Moncloa|h|4||CALLE del Arcipreste de Hita 10|28015||2n62|2uhm||9
+Exe Plaza|h|4||PASEO de la Castellana 191|28046||2nfh|2up9||9
+Exe Suites 33|h|||Calle de Leganitos 33|28013||2n2u|2uji|o
+Exe Zarzuela Park|h|||Calle de Darío Aparicio 32|28023||2ngf|2u3b|o
+Exito Gironas En Madrid|pe|||CALLE Gran Vía 44|28013|||||9
+FORTINN Puerta del Sol|h|||PLAZA de la Puerta del Sol 14|28013|||||9
+Factory Air|h|3||AVDA de Gumersindo Llorente 19|28022|||||9
+Falfes|h|||CALLE de Juan de Olías 15|28020||2nbk|2um0||9
+Far Home|pe|||CALLE de la Chinchilla 1|28013|||||9
+Far Home Atocha|mh|||Calle de Atocha 45|28012||2n0d|2um8|o
+Far Home Bernabéu|ah|||Calle de las Mercedes 13|28020||2nbt|2um2|o
+Faustino|h|||CALLE de la Cruz 33|28012|||||9
+Feelathome Las Letras|pe|||PLAZA de las Cortes 4|28014|||||9
+Fernandez|h|||CALLE de Sánchez Bustillo 3|28012||2mz8|2uo7||9
+Fernandez|h|||CALLE del León 10|28014||2mz8|2uo7||9
+Finca Rural La Villa Don Quijote|h||||||2kco|3639|o
+Flat 5 Madrid|mh|||Calle de San Bernardo 55|28015||2n3v|2uke|o
+Flat55|pe|||CALLE de San Bernardo 55|28015|||||9
+Flipco Retiro|h|2||CALLE de Cavanilles 58|28007|||||9
+Flores|h|||CALLE de Gonzalo Jiménez de Quesada 2|28004|||||9
+Florida|pe|||CALLE del Doctor Cortezo 15|28012||2n09|2ulf||9
+Florida|pe|||CALLE del Doctor Cortezo 15|28012||2n09|2ulf||9
+Florida Norte|h|||Paseo de la Florida 5|28008||2n2j|2ugj|o
+Fly Rooms Madrid|pe|||Calle Jerez De Los Caballeros 2|28042||2ngc|2vjr||9
+Foster|pe|||CALLE de la Estrella 5|28004||2n2s|2ukq||9
+Foxa M-30 Suites & Resort|h|4||CALLE de Serrano Galvache 14|28033||2ngz|2uu8||9
+Francisco I|h|2||CALLE del Arenal 15|28013||2n1i|2uke||9
+Franco Madrileña|pe|||CALLE de Atocha 112|28012|||||9
+Freedom|h|2||CALLE de Santa Isabel 4|28012|||||9
+Fuencarral Rooms|pe|||CALLE de Fuencarral 39|||2n36|2umb||9
+Fuencarral Zamoran|h|||CALLE de Fuencarral 18|28004|||||9
+Fuentesol|h|||CALLE de la Victoria 2|28012||2n19|2uly||9
+Fun Sleep Hostel|ah|||Calle de la Aduana 25|||2n1t|2um8|o
+Gala|h|||CSTAN de los Ángeles 15|28013||2n25|2uk7||9
+Galaico|h|||CALLE Gran Vía 15|28013||2n25|2umd||9
+Galatea, 2|h|||CALLE de Galatea 2|28042|||||9
+Galiano|h|||CALLE de Alcalá Galiano 6|28010|||||9
+Galicia|h|||CALLE de Valverde 1|28004|||||9
+Gallardo|h|||CALLE de Fuencarral 95|28004||2iol|4aj9||9
+Garden House|pe|||AVDA de Moratalaz 40FR|28030|||||9
+Gaudi|h|||CALLE de Hortaleza 17|28004||2n2n|2umc||9
+Generator Madrid|ah|||Calle de San Bernardo 2|28013||2n2g|2uk6|o
+Genova|h|2||CALLE del General Castaños 15|28004||2n3z|2uo7||9
+Gibert|pe|||CALLE de la Victoria 6|28012|||||9
+Ginebra|h|||CALLE de Fuencarral 17|28004||2n2j|2um2||9
+Glinter Barrio De Las Letras|pe|||CALLE del León 32|28014|||||9
+Glinter Plaza De Las Cortes|h|||PLAZA de las Cortes 4|28014|||||9
+Globales Acis y Galatea|h|3||Calle de Galatea 6|28042||2nan|2van|o
+Glorieta Puente De Segovia 1|h|1||GTA del Puente de Segovia 1|28011|||||9
+Go Inn|mh|||Calle de la Montera 47|28013||2n25|2ulw|o
+Golden 21|h|||CALLE de Albasanz 45|28037||2nht|2uiu||9
+Golden Alcala|h|||CALLE de Alcalá 288|28027|||||9
+Golden Hotel Madrid|h|1||PLAZA de Cartaya 3|28024|||||9
+Gonzalo|h|||CALLE de Cervantes 34|28014||38e1|1ow9||9
+Goyal Pizarro|h|||CALLE de Pizarro 14|28004|||||9
+Graciela|pe|||CALLE de la Magdalena 8|28012|||||9
+Gran Duque|h|||CALLE de Campomanes 6|28013|||||9
+Gran Legazpi|h|3||PASEO de la Chopera 71|28045||2muf|2unl||9
+Gran Melia Fenix|h|5||CALLE de Hermosilla 2|28001||2n41|2upf||9
+Gran Melia Palacio De Los Duques|h|5||CUSTA de Santo Domingo 5|28013||2n26|2ujo||9
+Gran Versalles|h|4||CALLE de Covarrubias 4|28010||2n4m|2una||9
+Gran Via 25 Affiliated By Melia|h|3||CALLE Gran Vía 25|28013|||||9
+Gran Via 44|h|||CALLE Gran Vía 44|28013||2n2e|2ukx||9
+Gran Via 63 Rooms|h|||CALLE Gran Vía 63|28013|||||9
+Gran Vía Suites|h|||Calle de Víctor Hugo 4|||2n29|2umz|o
+Granado|h|||CALLE de El Espinar 6|28047|||||9
+Gravina|pe|||CALLE de Gravina 4|28004|||||9
+Greco|h|||CALLE de las Infantas 3|28004||2n2k|2um8||9
+Guerra|h|||CRA de San Jerónimo 3|28014||2n1c|2uly||9
+Gv Hospitality|pe|||CALLE Gran Vía 59|28013|||||9
+H10 Puerta de Alcala|h|4||CALLE de Alcalá 66|28009||2n2t|2urp||9
+H10 Tribeca|h|4||CALLE de Orense 38|28020||2nc1|2uo0||9
+H10 Villa De La Reina|h|4||CALLE Gran Vía 22|28013||2n2a|2ume||9
+HOTEL ByB FUENCARRAL|h|3||CALLE de Fuencarral 52|28004|||||9
+Habitaciones "Aránzazu"|ah||||||2nkk|2up7|o
+Hard Rock Hotel Madrid|h|4||RONDA de Atocha 17|28012||2myi|2uno||9
+Hello Feria|h|||Calle del Mar de Omán 25|28033||2nhc|2v2w|o
+Heritage|h|5||CALLE de Diego de León 43|28006|||||9
+Hesperia Madrid|h|5||PASEO de la Castellana 57|28046|||||9
+High Tech President|h|4||CALLE del Marqués de Villamagna 4|28001|||||9
+Higueras|pe|||CALLE de Toledo 46|28005|||||9
+Hilton Madrid Airport - Torre Norte|h|4||AVDA de la Hispanidad 2|28042|||||9
+Hilton Madrid Airport - Torre Sur|h|4||AVDA de la Hispanidad 2|28042|||||9
+Hispano|h|||CALLE de Hortaleza 38|28004||2n2r|2umi||9
+Hispano Argentino|h|||CALLE Gran Vía 15|28013|||||9
+Hola Rooms|h||||||2mzw|2ul6|o
+Holiday Inn Express Madrid Airport|h|3||AVDA de Aragón 402|28022||2n9x|2vsc||9
+Holiday Inn Madrid Las Tablas|h|4||CALLE de María Tubau 16|28050|||||9
+Holiday Inn Madrid-bernabeu|h|4||PLAZA de Carlos Trias Bertrán 4|28020|||||9
+Hospedaje Dolcevita|mh|||Calle de San Bartolomé 4|28004||2n2m|2umt|o
+Hospedaje Madrid-villaverde|pe|||CALLE de San Jenaro 5|28021|||||9
+Hospes Madrid|h|5||PLAZA de la Independencia 3|28001||2n2e|2upf||9
+Hospital Capilar|h||||||2ncl|2v0m|o
+Hostal|h|||Calle Marqués De Santa Ana 12|28004|||||9
+Hostal|h|||Calle Las Matas 13|28039|||||9
+Hostal|h|||CALLE de Saldaña 5|28019|||||9
+Hostal|h|||PLAZA de la Puerta del Sol 13|28013|||||9
+Hostal "La Estrella"|h|||Calle Pablo Picasso 59|||2bz6|2lly|o
+Hostal 3 Estrellas|h|||AVDA del Llano Castellano 22A|28034|||||9
+Hostal Abaaly|mh|||Plaza de San Miguel 5|28005||2n0w|2uk0|o
+Hostal Aguilar|h|||Calle Carrera De San Jerónimo 32|28014||2n18|2umr||9
+Hostal Aguilar Ii|h|||Calle Carrera De San Jerónimo 32|28014|||||9
+Hostal Alicante|h|||CALLE del Arenal 16 D|28013||2n1h|2ukn||9
+Hostal Almanzor|mh|||Carrera de San Jerónimo 11|28014||2n1b|2umj|o
+Hostal Andrea Sol|h|||CALLE del Conde de Romanones 10|28012||1uwx|2t7c||9
+Hostal Anton Martin|h|||Calle Magdalena 29|28012|||||9
+Hostal Arenal Madrid|pe|||CALLE del Arenal 26|28013|||||9
+Hostal Avenida Barajas|h||||||2ngy|2vj6|o
+Hostal Bahía|mh|||Calle de Carretas 31|28012||2n0t|2ull|o
+Hostal Bermejo|mh|||Calle de Atocha 43|28012||2n0e|2um6|o
+Hostal Betanzos|mh|||Calle de Luis Vélez de Guevara 8|28012||2n0d|2ulr|o
+Hostal Buenavista|mh||||||2kdv|36mb|o
+Hostal Buenos Aires|mh|||Gran Vía 61|28013||2n2u|2ujt|o
+Hostal Callao|mh|||Calle Preciados 35|28013||2n25|2ukg|o
+Hostal Camino|mh|||Calle de Hortaleza 78|28004||2n37|2umu|o
+Hostal Carmen|h|||CALLE Gran Vía 44|28013|||||9
+Hostal Carreras|mh||||||2n18|2ump|o
+Hostal Cartagena|ah|||Paseo de Santa María de la Cabeza 21|28045||2my8|2unw|o
+Hostal Castilla II Puerta del Sol|mh|||Calle del Marqués Viudo de Pontejos 2|28012||2n12|2ul4|o
+Hostal Cc Atocha|h|||PASEO de Santa María de la Cabeza 21|28045|||||9
+Hostal Centro Sol Ii|pe|||CRA de San Jerónimo 5|28014|||||9
+Hostal Charlotte|h|||CALLE Gran Vía 44|28013|||||9
+Hostal Conchita|mh||||||2mue|2uns|o
+Hostal Daniel|mh|||Calle del Mesón de Paredes 13|28012||2mzr|2ul4|o
+Hostal Del Pez|h|||CALLE del Pez 19|28004|||||9
+Hostal Di Carlo|h|||CALLE de las Azucenas 5|28039|||||9
+Hostal El Peñón|ah||||||2bgd|39uw|o
+Hostal Esmeralda|h|||CALLE de la Victoria 1|28012||2n18|2um0||9
+Hostal Esparteros|mh|||Calle de Esparteros 12|28012||2n0z|2ukx|o
+Hostal Golden 21|h|||CALLE de Ponferrada 49|28029||2nht|2uiu||9
+Hostal Helena|mh|||Gran Vía 44|28013||2n2e|2ukw|o
+Hostal Inter Plaza Mayor|h|||CALLE de Zaragoza 6|28012|||||9
+Hostal La Guardia|mh|||Calle de Espoz y Mina 7|28012||2n12|2ulv|o
+Hostal La Prensa|h|||CALLE Gran Vía 46|28013||2n2d|2ukt||9
+Hostal Las Vegas|h|||CALLE de Almansa 6|28039|||||9
+Hostal Los Alpes|mh|||Calle de Fuencarral 17|28004||2n2k|2um2|o
+Hostal Luis XV|mh|||Calle de la Montera 47|28013||2n25|2ulx|o
+Hostal Luxury Green Madrid|h|||CALLE Gran Vía 12|28013|||||9
+Hostal M Ronda|ah||||||2mse|2ub0|o
+Hostal Mairu|mh|||Calle del Espejo 2|28013||2n18|2ujs|o
+Hostal Manuela|h|||CALLE Gran Vía 15|28013|||||9
+Hostal María Reloba|mh|||Calle de Espoz y Mina|28012||2n14|2ulr|o
+Hostal Menoir Dorsett Madrid Usera|h|||CALLE de Enrique Fuentes 122|28026|||||9
+Hostal Met Madrid 2|mh||||||2n17|2ujx|o
+Hostal Montaloya|h|||Plaza Tirso De Molina 20|28012||2n06|2ulf||9
+Hostal Nieto|mh|||Calle del León 32|28014||2n08|2umm|o
+Hostal Nápoles Madrid|ah||||||2nd8|2v0s|o
+Hostal Oxum|mh|||Calle de Hortaleza 31|28004||2n2t|2umg|o
+Hostal Pacios|mh|||Calle de Atocha 28|28012||2n0e|2ulz|o
+Hostal Parajas|mh|||Calle de Fúcar 10|28014||2mzx|2unm|o
+Hostal Petite Maman|h|||Calle del Príncipe 18|28012||2n0x|2umc|o
+Hostal Petra|mo||||||2b35|38cr|o
+Hostal Pizarro|mh|||Calle de Pizarro 14|28004||2n33|2uku|o
+Hostal Plaza D'Ort|mh|||Plaza del Ángel 13|28012||2n0n|2ulr|o
+Hostal Pretoria|mh|||Calle de Carretas 7|28012||2n17|2ull|o
+Hostal Regional|mh|||Calle del Príncipe 18|28012||2n0w|2umc|o
+Hostal Rivera Atocha|h|||CALLE de Atocha 79|28012|||||9
+Hostal Río Miño|mh|||Calle de Barbieri 3|28004||2n2g|2umw|o
+Hostal Santa Barbara|h|||PLAZA de Santa Bárbara 4|28004|||||9
+Hostal Sardinero|h|||CALLE del Prado 16|28014||2n0r|2umt||9
+Hostal Seseña|h||||||2kmm|2uoi|o
+Hostal Siesta & Go Nuevos Ministerios|ah|||Calle de Orense 10|28020||2na6|2unx|o
+Hostal Sleep'n|h|||Calle del Doctor Drumen 4|||2mz7|2uod|o
+Hostal Sonsoles|h|||CALLE de Fuencarral 18|28004||2n2p|2um8||9
+Hostal Suite Alhambra|mh|||Calle de Espoz y Mina 8|28012||2n14|2ulr|o
+Hostal Tijcal I|mh|||Calle de Zaragoza 6|28012||2n0y|2ukr|o
+Hostal Tirso Plaza|mh|||Plaza de Tirso de Molina 13|28012||2n03|2ukw|o
+Hostal Unión|mh|||Calle de las Infantas 26|28004||2n2c|2umo|o
+Hostal Valencia|mh|||Gran Vía 44|28013||2n2d|2uky|o
+Hostal Vegas|ah||||||2na9|2ula|o
+Hostal Zoraya|h|||AVDA de Aragón 376|28022||2nad|2vn9||9
+Hostal-R Graciela|ah||||||2n03|2ulq|o
+Hostas Buenos Aires|h|||CALLE Gran Vía 61|28013|||||9
+Hostel & Rooms Casa Maia|h|||Lugar de Pedreda 107|15917||351b|1sfb|o
+Hostel 12 rooms|mh|||Calle de Núñez de Arce 9|28012||2n0x|2um5|o
+Hostel 165|mh|||Calle del Doctor Esquerdo 163|||2myx|2uuu|o
+Hostel Capsules|ah||||||2n6z|2v2g|o
+Hostel sofia|mh||||||2nfx|2unb|o
+Hostel thirty one|mh||||||2n7l|2ut1|o
+Hotel 101|h||||||2njb|2v8j|o
+Hotel 101 Madrid|h|2||AVDA de las Fuerzas Armadas 328|28055|||||9
+Hotel AC Atocha|h||||||2mxl|2up5|o
+Hotel Abba Madrid|h|4||AVDA de América 32|28028||2n7g|2uu1||9
+Hotel Adler|h||||||2n3q|2uqs|o
+Hotel Agumar|h|4||Paseo Reina Maria Cristina 7|28014||2myn|2ur5||9
+Hotel Arosa|h|4||Calle de la Salud 21|28013||2n26|2ull|o
+Hotel Avenue Madrid|h|2||Calle Fuensaviñan 3|28022|||||9
+Hotel BESTPRICE Alegría|h|1||CALLE de Albasanz 30|28037||2n6x|2v6d||9
+Hotel Barcelo Emperatriz|h|5||CALLE de López de Hoyos 4|28006||2n6r|2upo||9
+Hotel Best Osuna|h|4||CALLE de Luis de la Mata 18|28042|||||9
+Hotel Boutique Pinar|h||||||2kex|364h|o
+Hotel Catalonia Gran Via Madrid|h|4||CALLE Gran Vía 7-9|28013|||||9
+Hotel Catalonia Gran Vía|h|||Gran Vía 7-9|28013||2n22|2umq|o
+Hotel Chamartin The One|h|4||CALLE de Agustín de Foxá|28036|||||9
+Hotel Claridge|h|4||PLAZA del Conde de Casal 6|28007||2myf|2uuy||9
+Hotel DWO Colours|h||||||2n7d|2v8b|o
+Hotel Eco Alcala Suites|h|||Calle Santa Leonor 24|28037||2n73|2v5g|o
+Hotel Ganivet|h|3||Calle de Toledo 111,113|28005||2myz|2ujh|o
+Hotel Golden Alcobendas|h|1||CALLE de la Isla de Córcega 2|28039|||||9
+Hotel II Castillas|h|||Calle Abada 8|28013||2n20|2ul8|o
+Hotel ITC Infantas|h|||Calle de las Infantas 29|28004||2n29|2un9|o
+Hotel Ibis Budget Madrid Albasanz|h|1||CALLE de Albasanz 63|28037||2n7g|2v7q||9
+Hotel Infantas|h|4||CALLE de las Infantas 29|28004|||||9
+Hotel Innside By Melia Madrid Valdebebas|h|4||CALLE de José Antonio Fernández Ordóñez 55|28055|||||9
+Hotel Intercontinental|h||||||2n6r|2up6|o
+Hotel JC Madrid City center|h|1||CALLE de San Agustín 7|28014|||||9
+Hotel Julia|h||||||2n66|2v55|o
+Hotel Life|h|||Calle de Pizarro 16|28004||2n34|2uku|o
+Hotel Los Condes|h|3||CALLE de los Libreros 7|28004|||||9
+Hotel Luze Castellana|h|3||CALLE de Julián Besteiro 37|28020|||||9
+Hotel Madrid Barajas Acis Y Galatea|h|3||CALLE de Galatea 6|28042|||||9
+Hotel Madrid Chamartín|h|3||Calle de Mauricio Ravel 10|28036||2ngn|2uqo|o
+Hotel Madrid Gran Vía 25|h|3||Gran Vía 25|28013||2n27|2ulu|o
+Hotel Madrid Paradise|h|1||CALLE de Canillas 2|28002|||||9
+Hotel Madrid Rio|h|2||CALLE de Antonio López 168|28026||2mtj|2umd||9
+Hotel Mayerling|h|1||CALLE del Conde de Romanones 6|28012||2n0f|2ul3||9
+Hotel Meet Me Madrid|h|4||CALLE de la Playa de Riazor 18|28042||2nhn|2vfx||9
+Hotel Meliá Serrano|h|||Calle de Claudio Coello 139|28006||2n6j|2uqf|o
+Hotel Midama|h||||||2klt|361o|o
+Hotel Nira|h|1||CALLE de Septiembre 12|28022|||||9
+Hotel One Shot Recoletos|h|||Calle de Salustiano Olózaga 4|||2n2h|2uou|o
+Hotel Palacio del Retiro|h|5|||||2n1m|2uph|o
+Hotel Pax Atocha|h|3||CALLE de las Canarias 51|28045||2mx6|2upg||9
+Hotel Pestana Plaza Mayor|h||||||2n0u|2ukf|o
+Hotel Pinar Plaza|h|4||CALLE de Caleruega 67|28033||2njl|2uul||9
+Hotel Pirámides|h||||||2mxe|2uj9|o
+Hotel Plaza de Toros de Almadén|h||||||2ad9|2lwk|o
+Hotel Porcel Torre Garden|h|3||Calle de los Hermanos García Noblejas 190B|28017||2n22|2v76|o
+Hotel Praga|h|4||CALLE de Antonio López 65|28019||2mv1|2ukb||9
+Hotel Praktik Metropol|h|||Calle de la Montera 47|28013||2n26|2ulw|o
+Hotel Rex|h|||43 bis|||2n2f|2ukh|o
+Hotel Reyes Católicos|h|||Calle del Ángel 18|28005||2mzf|2uis|o
+Hotel Rural Barranc de l'Infern|mh||||||2alx|3lxp|o
+Hotel Rural O Salazón|h|||Avenida Vilariño 75|36630||338f|1r67|o
+Hotel Salobreña Suites|h||||||1uot|2v81|o
+Hotel Santo Domingo|h||||||2n2g|2uk0|o
+Hotel Sercotel Eurobuilding 2|h|||Calle de Orense 69|28020||2nd0|2unx|o
+Hotel Silken Puerta de América|h|||Avenida de América 41|28002||2n80|2uur|o
+Hotel The One|h|4||Calle de Agustín de Foxá|28036||2ngs|2ur4|o
+Hotel Totem|h|4||CALLE de Hermosilla 23|28001|||||9
+Hotel UVE Marcenado|h|2||CALLE de Marcenado 9|28004||2n9d|2utz||9
+Hotel Villa Real 5|h|||Plaza de las Cortes 10|28014||2n11|2un9|o
+Hotel Vivienda Turistica Vacacional Maricarmen|ap||||||38e5|1ovc|o
+Hotel Vp Plaza España Design|h|5||PLAZA de España 5|28008||2n2z|2uj7||9
+Hotel Vértice Roomspace Madrid|h|||Calle de la Laguna Dalga 4|28021||2mdv|2ulo|o
+Hotel Zentral Castellana Norte|h|4||AVDA de Manoteras 20|28050||2nl5|2uv8||9
+Hotel Único|h|5||CALLE de Claudio Coello 67|28001|||||9
+Hotel Único Madrid|h|5||Calle de Claudio Coello 67|28001||2n4m|2uqa|o
+Hotelito Boutique|h||||||2mwt|2uv5|o
+Hotelly Usera|pe|||CALLE de Gabriel Usera 64|28026|||||9
+Hyatt Regency Hesperia Madrid|h|5||Paseo de la Castellana 57|28046||2n7g|2uor|o
+I Host You Hostal Boutique|h|||PLAZA de las Cortes 4|28014|||||9
+I Love Madrid Hostel|ah|||Calle de la Victoria 2|28012||2n19|2uly|o
+ITC Alcalá Norte by Soho Boutique|h|||Calle de Valentín Beato 18|||2n7q|2v6w|o
+ITC Madrid by Soho|h|||Calle de Rufino González 10|28037||2n7p|2v6j|o
+Iberia|pe|1||CALLE de la Libertad 6|28004||2n2d|2un7||9
+Ibias|pe|||CALLE de Atocha 90|28012|||||9
+Ibis Budget - Madrid Calle 30|h|||Calle de Lozano 3|28053||2mvm|2uum|o
+Ibis Budget Centro Lavapiés|h|||CALLE de Valencia 8-10|28012|||||9
+Ibis Budget Madrid 30|h|1||CALLE de Lozano 3|28053|||||9
+Ibis Budget Madrid Aeropuerto|h|||Calle Provisional Iveco-pegaso Tres 27|28022||2n9y|2vrx||9
+Ibis Budget Madrid Centro Las Ventas|h|1||CALLE de Siena 10|28027||2n5p|2uyn||9
+Ibis Budget Madrid Vallecas|h|1||CALLE de Casas de Miravete 17|28031||2moz|2v2x||9
+Ibis Madrid Aeropuerto|h|2||AVDA General 49|28042|||||9
+Ibis Madrid Calle Alcala|h|1||CALLE de Valentín Beato 20|28037||2n7l|2v6x||9
+Ibis Madrid Norte Las Tablas|h|2||CALLE de Sauceda 14|28050|||||9
+Ibis Styles Madrid Airport Valdebebas|h|3||Calle Fernando Huigueras 55|28055||2nkr|2vco||9
+Ibis Styles Madrid Centro Maravillas|h|2||CALLE de Manuela Malasaña 6|28004|||||9
+Ibis Styles Madrid Prado|h|3||CALLE del Prado 11|28014||2n0t|2umq||9
+Ibis budget Madrid centro Lavapies|h|||Calle de Valencia 8,10|28012||2myu|2um8|o
+Ikonik Gran Via|h|4||CALLE Gran Vía 56|28013||2n2m|2uke||9
+Ilunion Alcala Norte|h|4||CALLE de San Romualdo 30|28037||2n6s|2v8c||9
+Ilunion Atrium|h|4||CALLE de Emilio Vargas 3|28043||2n9z|2uyv||9
+Indigo Madrid-gran Via|h|4||CALLE de Silva 6|28013|||||9
+Industrial Home Malasaña|pe|||CALLE de Manuela Malasaña 23|28004|||||9
+Infanta Isabel|pe|||CALLE Gran Vía 33|28013||2r5g|2rcp||9
+Infanta Mercedes|h|2||CALLE de Huesca 21|28020||2nct|2umv||9
+Inhala Hotel Garden|h|4||CALLE de San Bernardo 1|28013||2n2e|2uk3||9
+Inn Madrid|pe|||CALLE de Mesonero Romanos 10||||||9
+Innside Madrid Luchana|h|4||CALLE de Luchana 22|28010||2n53|2umf||9
+Intelier Palacio San Martin|h|4||PLAZA de San Martín 5|28013|||||9
+Inter Puerta Del Sol|h|||CALLE de la Cruz 26|28012|||||9
+Inter Puerta Del Sol|pe|||CALLE de la Cruz 26|28012|||||9
+Intercontinental Madrid|h|5||PASEO de la Castellana 49|28046|||||9
+Internacional|pe|||CALLE de Echegaray 5|28014||2n13|2uml||9
+Iserte|pe|||CALLE de Fuencarral 16||||||9
+Itaca Boutique Madrid|h|3||CALLE de Rufino González 10|28037|||||9
+Ivor|h|||CALLE del Arenal 24|28013||2n1l|2ukb||9
+J.b.|h|||CALLE de Blasco de Garay 36|28015|||||9
+JC Rooms|h|||Cuesta de Santo Domingo 16|28013||2n25|2ujz|o
+JC Rooms Puerta del Sol|h|||Calle de la Flora 4|28013||2n1s|2uk3|o
+JC Rooms Santa Ana|h|||Calle de la Cruz 8|28014||2n15|2um4|o
+JJ Carvajal|h||||||2n6e|2ukg|o
+Jardin Metropolitano|h|4||AVDA de la Reina Victoria 12|28003||2n9s|2ukv||9
+Jardin Real De Mirasierra|h|1||CALLE de La Maso 83|28034|||||9
+Jardines Boutique|pe|||CALLE de los Jardines 11|28013|||||9
+Jardines de Sabatini|h|||Cuesta de San Vicente 16|28008||2n2i|2uia|o
+Jc Jardines|h|||CALLE de los Jardines 3|28013|||||9
+Jc Room Santa Ana|h|||CALLE de la Cruz 8|28012|||||9
+Jc Rooms Chueca|h|||CALLE de las Infantas 5|28004||2n2i|2umc||9
+Jc Rooms Santo Domingo|h|||CUSTA de Santo Domingo 16|28013|||||9
+Jemasaca|h|||CALLE de la Palma 61|28015||2n42|2ukc||9
+Josefina|h|||CALLE Gran Vía 44|28013||2n2d|2ukx||9
+Jq|pe|||CALLE de la Cruz 33|28012|||||9
+Juan De Austria|h|4||CALLE de Juan de Austria 5|28010|||||9
+Julia|pe|||CALLE de la Luna 30|28004||2n31|2ukl||9
+Julia|h|2||CALLE de Julián Camarillo 9|28037||2n31|2ukl||9
+Juliette|h|||CALLE Gran Vía 44|28013|||||9
+Jw Marriott|h|5||Calle Carrera De San Jerónimo 9 Y 11|28014||2n1c|2umf||9
+Kryse|h|||CALLE de Fuencarral 25|28004||2n2p|2um4||9
+LM Rooms|mh|||Calle de Campomanes 6|28013||2n1x|2ujw|o
+LUTHIA Puerta del Sol|pe|||PLAZA de la Puerta del Sol 14|28013|||||9
+La Antigua Preciados|pe|||CALLE de Preciados 33|28013|||||9
+La Casa De La Escritora|pe|||CALLE de San Bernardo 35|28015|||||9
+La Estacion|h|||RONDA de Atocha 3|28012|||||9
+La Estrella|pe|||CALLE de la Estrella 5|28004||2n2s|2ukq||9
+La Fonda De Los Principes|h|||PLAZA de la Puerta del Sol 11|28013|||||9
+La Fontana|h|||CALLE de Valverde 06|28004||1xx9|2vek||9
+La Hispalense|h|||CALLE de las Fuentes 12|28013|||||9
+La Isla|h|||CALLE del Prado 12|28014|||||9
+La Isla|pe|||CALLE de Veneras 2|28013|||||9
+La Macarena|h|||CALLE de la Cava de San Miguel 8|28005||2n0r|2uk4||9
+La Montaña|h|||CALLE de Juan Álvarez Mendizábal 44|28008|||||9
+La Nava|h|||CALLE de Alcalá 177|28009|||||9
+La Nave|ah||||||2n2s|2ui7|o
+La Perla Asturiana|h|||PLAZA de Santa Cruz 3|28012||2n0v|2ukt||9
+La Playa|pe|||CALLE de la Victoria 2|28012||2n19|2uly||9
+La Posada Del Dragon|h|2||CALLE de la Cava Baja 14|28005||2n0b|2uk1||9
+La Rúa Montera|pe|||CALLE de la Montera 21|28013|||||9
+La Selecta|h|||CALLE Gran Vía 15|28013|||||9
+La Vega Infantas|pe|||CALLE de las Infantas 30|28004||2n2b|2umt||9
+La Vera|h|||CALLE de la Magdalena 21|28012|||||9
+La Zona|pe|||CALLE de Valverde 7|28004||2n2i|2ulu||9
+La pepachic|h|||Plaza de las Cortes 4|||2n13|2uno|o
+Lad Madrid|pe|||CALLE de Castilla 33|28039|||||9
+Lamalonga|h|||CALLE Gran Vía 56|28013||2n2n|2ukd||9
+Las Cortes|pe|||CALLE de Zorrilla 9|28014|||||9
+Las Murallas|h|||CALLE de Fuencarral 23|28004||2poy|310l||9
+Las Musas|ah|||Calle de Jesús y María 12|28012||2mzv|2ulb|o
+Las Torres|h|||CALLE del León 29|28014||2n09|2ump||9
+Latina Hostel|ah|||Calle Fray Ceferino González 1|28005||2mz6|2uku|o
+Lauria|h|||CALLE Gran Vía 50|28013||2n2h|2ukm||9
+Le Petit Palu|h|||CALLE de Fuencarral 31||||||9
+Le Petit Palu Velarde|pe|||CALLE de Velarde 22|28004|||||9
+Lemon Rooms|pe|||CALLE de la Espada 6|28012|||||9
+Leon|h|||CRA de San Jerónimo 32|28014|||||9
+Leonardo Boutique Hotel Madrid|h|3||CALLE de Vallehermoso 65|28015||2n71|2uk2||9
+Leonardo Hotel Madrid City Center|h|3||CALLE de Alberto Aguilera 18|28015||2n52|2uk2||9
+Leones|h|||CALLE de Núñez de Arce 14|28012|||||9
+Leonesa|pe|||CALLE de la Montera 26|28013|||||9
+Letoh Letoh Gran Via|h|||Calle de Leganitos 41|28013||2n2y|2ujg|o
+Liabeny|h|4||CALLE de la Salud 3|28013||2n1v|2ulc||9
+Lido|h|||CALLE de Echegaray 5|28014||2n14|2uml||9
+Like at home Madrid|mh|||Calle del Duque de Alba 3|28012||2mzz|2ukw|o
+Lisboa|h|||CALLE de Ventura de la Vega 17|28014||2n0w|2umr||9
+Live It Gran Via|pe|||CALLE Gran Vía 36|28013|||||9
+Loft Cortes|h||||||2n1f|2une|o
+LoisHouse|mh||||||2n6f|2uj0|o
+Loop Hotel Las Ventas|x|||Calle De La Vertiente 4|28017|||||9
+Lope De Vega|h|4||CALLE de Lope de Vega 49|28014|||||9
+Lopez|h|||CALLE de las Huertas 54|28014|||||9
+Los 5 Pinos|h|||CALLE de Fuentelahiguera 4|28022||2nad|2vms||9
+Los 5 Pinos|h|3||AVDA de Aragón 366|28022||2nad|2vms||9
+Los Alpes Ii|h|||CALLE de Fuencarral 17|28004|||||9
+Los Amigos Vip Rooms|h|||Calle del Arenal 26|28013||2n1n|2uk7|o
+Los Andes|pe|||CALLE de Gaztambide 11|||2n5f|2ui0||9
+Los Angeles|h|||CALLE de la Cruz 14|28012|||||9
+Los Arcos|h|||CALLE del Marqués Viudo de Pontejos 3|28012||2n10|2ul3||9
+Los Coronales|h|||CALLE de Briones 38|28042|||||9
+Los Perales|h|||CALLE de la Palma 61|28015||2n42|2ukb||9
+Los Rosales|pe|||AVDA de Logroño 130|28042|||||9
+Los Rosales Ii|pe|||CALLE de Algemesi 56|28042|||||9
+Los Rosales, 2|mh||||||2ngu|2vjn|o
+Los Ángeles|h|||CALLE de los Artistas 18|28020|||||9
+Loyola|pe|||CALLE de la Madera 1|28004||2n2v|2uku||9
+Luarca|h|||CALLE de la Madera 3|28004||3b5o|28r4||9
+Luxtal|pe|||CALLE de Juan Ramón Jiménez 8|28036|||||9
+Líbere Madrid Chamberí|h|3||Calle de José Abascal 8|28003||2n7c|2um8|o
+Ma24 Apart-hotel 1*|h|1||Calle Marquesa De Argueso 24|28019|||||9
+Machin|pe|||CALLE de Valverde 9|28004|||||9
+Mad Coliving|pe|||CALLE de Almansa 33|28039|||||9
+Mad4You|mh|||Costanilla de San Vicente 4|28004||2n3y|2ukw|o
+MadVibes|mh|||Calle de Mesonero Romanos 7|28013||2n25|2ul8|o
+Madfor|h|3||PASEO de la Florida 13|28008||2n2n|2uge||9
+Madrid|h|||CALLE de Esparteros 6|28012|||||9
+Madrid Alameda Aeropuerto Affiliated By Melia|h|4||AVDA de Logroño 100|28042|||||9
+Madrid Alcalá|h|||Calle de Miguel Fleta 4|||2n5e|2v5c|o
+Madrid Central Suites|h|||Calle de Apodaca 5|28004||2n4a|2um5|o
+Madrid Centro|h|||CRA de San Jerónimo 32|28014||2n31|2ujr||9
+Madrid Centro Affiliated By Melia|h|2||CALLE Gran Vía 72|28013|||||9
+Madrid Chamartín Affiliated By Meliá|h|3||CALLE de Mauricio Ravel 10|28046|||||9
+Madrid City Rooms|pe|||CALLE de la Cruz 6|28012|||||9
+Madrid City Rooms, Ii|pe|||CALLE de la Cruz 6|28012|||||9
+Madrid Marriot Hotel Princesa Plaza|h|4||CALLE de Serrano Jover 3|28003|||||9
+Madrid Plaza España Affiliated By Melia|h|4||CALLE Gran Vía 74|28013|||||9
+Madrid Rio|h|||CALLE de la Grandeza Española 78|28011||2mtj|2umd||9
+Madrid Sol|h|||CALLE del Príncipe 18|28012|||||9
+Madrid Star|h|||CALLE del Príncipe 18|28012|||||9
+Madrid Ventas|h|4||CALLE de Alcalá 269|28027|||||9
+Madrisol|h|||CALLE de Núñez de Arce 1|28012||2n13|2um4||9
+Main Street Madrid|pe|||CALLE Gran Vía 50|28013||2n2h|2ukn||9
+Marco Polo|pe|||CALLE de Juan Álvarez Mendizábal 44|28008|||||9
+Maria Cristina|h|||CALLE de Fuencarral 20|28004||2n2q|2um8||9
+Maria Del Mar|h|||CALLE del Marqués Viudo de Pontejos 7|28012||2n10|2ul1||9
+Maria Luisa|h|||CALLE de Hortaleza 19|28004||2n2o|2umd||9
+Maria Ronda|h|||CALLE de la Batalla de Torrijos 26|28025|||||9
+Marina|pe|||CALLE de Carretas 27|28012||2n0w|2ulm||9
+Marlasca|h|||CALLE de la Cruz 14|28012||2n10|2ulx||9
+Mars Suites Alondra|pe|||CALLE de la Alondra 52|28025|||||9
+Mars Suites Porras|pe|||CALLE de Antonio González Porras 3|28019|||||9
+Maruja En Cascorro|pe|||PLAZA de Cascorro 14|28005|||||9
+Matheu|h|||CALLE de la Victoria 6|28012||2n14|2ulx||9
+Mayor|h|||CALLE Mayor 5|28013|||||9
+Mayorazgo|h|4||CALLE de la Flor Baja 3|28013||2n2s|2ujr||9
+Mayrit|pe|||CALLE del Arenal 24|28013|||||9
+Me Madrid Reina Victoria|h|4||PLAZA de Santa Ana 14|28012|||||9
+Medieval|h|||CALLE de Fuencarral 46|28004|||||9
+Mediodia|h|2||PLAZA del Emperador Carlos V 8|28012||2mz2|2uoe||9
+Mediodia|h|||CALLE de Tortosa 10|28045||2mz2|2uoe||9
+Mediterranea|h|||Avia M-50 64|28051||2x33|49s8||9
+Medium Cortezo|h|3||CALLE del Doctor Cortezo 3|28012|||||9
+Melia Avenida America|h|4||CALLE de Juan Ignacio Luca de Tena 36|28027||2n9t|2v6f||9
+Melia Barajas|h|4||AVDA de Logroño 305|28042||2ng0|2vj3||9
+Melia Madrid Princesa|h|5||CALLE de la Princesa 27|28008||2n49|2uig||9
+Melia Madrid Serrano|h|4||CALLE de Claudio Coello 139|28006|||||9
+Mendoza|h|||CALLE de la Chinchilla 4|28013||2n23|2ulf||9
+Meninas|h|4||CALLE de Campomanes 7|28013||2n20|2uju||9
+Mercer Madrid|h|5||CALLE de Ruiz de Alarcón 5|28014|||||9
+Mercure Madrid Centro|h|||Calle de Lope de Vega 49|28014||2n0j|2uo0|o
+Mercure Madrid Plaza España|h|4||CALLE de Tutor 1|28008|||||9
+Meryori|pe|||CALLE Mayor 14|28013|||||9
+Met Madrid|h|||CSTAN de Santiago 2|28013|||||9
+Mexico|h|2||CALLE del Gobernador 24|28014||2mzu|2uo1||9
+Meyra|pe|||CALLE de Fuencarral 39||||||9
+Mh Fuencarral|h|||CALLE de Fuencarral 10|28004||2n2i|2um4||9
+Mi Casa Inn|h|||CALLE de Blasco de Garay 61|28015|||||9
+Miami|h|||CALLE Gran Vía 44|28013||2n2d|2ukx||9
+Miau|h|||CALLE del Príncipe 26|28012||2n0o|2umd||9
+Miguel Angel|h|||CALLE de San Mateo 21|28004||2n3y|2umy||9
+Miguel Angel|h|5||CALLE de Miguel Ángel 29|28010||2n3y|2umy||9
+Milabi|h|||CALLE de Fernández de los Ríos 5|28015|||||9
+Milan|h|2||CALLE de Miguel Moya 4|28004||2n2g|2ukx||9
+Mirador De Chamartin|h|2||CALLE del Arte 14|28033|||||9
+Mirentxu|pe|||CALLE de Zorrilla 7|28014|||||9
+Moderno|h|3||CALLE del Arenal 2|28013|||||9
+Mojacar14|h|1||CALLE de Mojácar 14|28033|||||9
+Mola!|ah|||Calle de Atocha 16|28012||2n0l|2uld|o
+Moncloa|h|||CALLE de Hilarión Eslava 16|28015||2n63|2uhu||9
+Mora|h|2||Paseo Del Prado 32|28014|||||9
+Motel Lavapies|pe|||CALLE de Zurita 40|28012||2mz5|2umg||9
+Motel One|h|||Calle de Tutor 1|28008||2n3s|2uil|o
+Mucho Madrid|pe|||CALLE Gran Vía 59|28013|||||9
+Multihostal Bm 71|pe|||CALLE de Sierra de los Filabres 71|28038|||||9
+Mundial|pe|||PASEO de Santa María de la Cabeza 3|||2myj|2uo6||9
+Muralto|h|||Calle del Buen Suceso 3|||2n4r|2uht|o
+Muñoz|h|||CALLE de Andrés Borrego 14|28004||2n2f|2ui1||9
+MyD|ah|||Calle Ribera de Curtidores 37|||2myk|2uki|o
+Méson Abuelo Juan y Casa Rural Abuela Maria|mh|||Calle Primero de Mayo 1|||2boe|2nm2|o
+NH Atocha|h|||Paseo de la Infanta Isabel 9|28014||2myu|2upe|o
+NH Collection Abascal|h||||||2n7c|2uns|o
+NH Collection Madrid Colón|h|||Calle de Goya 3|28001||2n3y|2upi|o
+NH Paseo del Prado|h|5||Plaza de Cánovas del Castillo 4|28014||2n0r|2unx|o
+NH Príncipe de Vergara|h|4||Calle Príncipe de Vergara 92|28006||2n6w|2use|o
+NYX Hotel|h|||Calle del Aviador Zorita 34|28020||2nan|2un0|o
+Naitly Madrid Chamberí|h|3||CALLE de José Abascal 8|28003|||||9
+Naranco|h|||CALLE de la Puebla 6|28004||2n2t|2uls||9
+Naranjo|pe|||CALLE del Doctor Cortezo 15|28012||2n08|2ulf||9
+Naranjo|pe|||CALLE del Naranjo 12|28039||2n08|2ulf||9
+Naranjo Iii|pe|||CALLE del Doctor Cortezo 15|28012|||||9
+Narvaez|h|||CALLE de O'Donnell 27|28009|||||9
+Natura Life|h|2||CALLE de Pizarro 16|28004|||||9
+Negresco|h|||CALLE de Mesonero Romanos|28013|||||9
+Neo Magna|h|||CALLE de Don Ramón de la Cruz 94|28006||2n4k|2uug||9
+Nersan|pe|||CALLE de Santa Engracia 41|||2n2t|2ujr||9
+Nersan Ii|pe|||CALLE de la Flor Baja 5|28013|||||9
+Nest|pe|||PLAZA de la Virgen de la Paloma S/N|28005|||||9
+New Dreams|h|||CALLE de San Bernardo 55|28015|||||9
+Nh Abascal|h|4||CALLE de José Abascal 47|28003|||||9
+Nh Alonso Martinez|h|3||CALLE de Santa Engracia 5|28010|||||9
+Nh Barajas|h|2||CALLE de Catamarán 1|28042|||||9
+Nh Barajas Ii|h|2||CALLE de Noray 2|28042|||||9
+Nh Collection Gran Vía|h|4||CALLE Gran Vía 21|28013|||||9
+Nh Collection Madrid Suecia|h|5||CALLE del Marqués de Casa Riera 4|28014||2n1n|2uni||9
+Nh Collection Paseo Del Prado|h|5||PLAZA de Cánovas del Castillo 4|28014|||||9
+Nh Eurobuilding|h|4||CALLE del Padre Damián 23|28036||2ncu|2uqc||9
+Nh Eurobuilding (eurosuites)|h|4||CALLE de Juan Ramón Jiménez 8|28036|||||9
+Nh La Habana|h|4||PASEO de la Habana 73|28036||2nc7|2urg||9
+Nh Lagasca|h|4||CALLE de Lagasca 64|28001||2n4b|2uqn||9
+Nh Las Tablas|h|4||AVDA de Burgos 131|28050||2no0|2uw7||9
+Nh Madrid Balboa|h|5||CALLE de Núñez de Balboa 112|28006|||||9
+Nh Madrid Chamberí|h|3||CALLE de Bretón de los Herreros 29|28003||2n7p|2umy||9
+Nh Nacional|h|4||PASEO del Prado 48|28014||2mze|2uog||9
+Nh Palacio De Tepa|h|5||CALLE de San Sebastián 2|28012||2n0j|2ulz||9
+Nh Ribera Del Manzanares|h|4||PASEO de la Virgen del Puerto 57|28005||2myf|2ugg||9
+Nh Sanvy|h|4||CALLE de Goya 3|28001|||||9
+Nh Sur|h|3||PASEO de la Infanta Isabel 9|28014|||||9
+Nh Ventas|h|4||CALLE de Biarritz 2|28028|||||9
+Nh Zurbano|h|4||CALLE de Zurbano 79|28003||2n7f|2uoe||9
+Nido Principe Pio|h|1||PASEO de la Florida 3-5-7|28008|||||9
+Niza|h|||CALLE del Naranjo 2|28039|||||9
+Nobu|h|5||Calle de Alcalá 26|||2n1n|2umx|o
+Nobu Hotel Madrid|h|5||CALLE de Alcalá 26|28014|||||9
+Nodis Madrid Arturo Soria|h|1||CALLE de Ramírez de Arellano 19|28043|||||9
+Nomade Temple Madrid|h|5||CALLE Gran Vía 11|28013||2n23|2umm||9
+Nook4living Barajas|pe|||CALLE del Trópico 32|28042|||||9
+Novotel Campo de las Naciones|h||||||2ne2|2va1|o
+Novotel Ibis Styles Madrid City Las Ventas|h|4||CALLE de Albacete 1|28027|||||9
+Novotel Madrid Center|h|4||Calle de O'Donnell 53|28009||2n2r|2uu5|o
+Novotel Madrid Centro|h|4||CALLE de O'Donnell 53||||||9
+Novotel Madrid Feria & Airport Deluxe Hub|h|4||CALLE de Amsterdam 3|28042|||||9
+Nuestra Señora De Las Mercedes|h|||CALLE Mayor 9|28013|||||9
+Nuestra Señora de la Paloma|h|||CALLE de Esparteros 12|28012||2n0z|2uky||9
+Nuevo Madrid|h|||Calle Bausa 27|||2nfx|2uuz|o
+Numa Luna|h|||CALLE de la Palma 11|28004||2n3x|2ulr||9
+Numancia|h|||CALLE de la Magdalena 8|28012|||||9
+Numancia Ii|pe|||CALLE de Fernández de los Ríos 5|28015|||||9
+Nyx Hotel Madrid|h|4||CALLE del Aviador Zorita 34-36|28020|||||9
+O Lagar|h||||||3384|1r61|o
+O''riveiro|h|||PASEO de la Florida 15|28008|||||9
+Ocean Drive Madrid|h|4||Plaza De Isabel Ii 7|28013||2n1r|2uk0||9
+Oceany 2|h|1||CALLE navarra 24|28020|||||9
+Oceany Apartahotel|h|1||CALLE de Esteban Terradas 3|28036|||||9
+Odesa|h|||CALLE de Hortaleza 38|28004||2n2s|2umj||9
+Ok Hostel Madrid|ah|||Calle de Juanelo 24|28012||2mzs|2ukk|o
+Olala Styles Suites|pe|||Calle Sierra De Alcubierre 7 Y 9|28053|||||9
+Olala Vallecas Mini Hotel|pe|||AVDA de la Albufera 135|28038|||||9
+Olga|h|||CALLE de Zorrilla 13|28014|||||9
+One Shot|h|||Calle del Prado 23|28014||||o
+One Shot 04 Recoletos|h|4||CALLE de Salustiano Olozaga 4|28001|||||9
+One Shot 23|h|3||CALLE del Prado 23|28014|||||9
+One Shot Fortuny 07|h|4||CALLE de Fortuny 7|28010||2n4o|2uow||9
+One Shot La Latina|h|4||CALLE del Ángel 18|28005|||||9
+Onefam Madrid Hostel|ah|||Calle de Montserrat 9|28015||2n4f|2ukb|o
+Onefam Sungate Hostel Madrid|ah|||Calle del Carmen 16|28013||2n1v|2ul7|o
+Only You Boutique Hotel Madrid|h|4||CALLE de Barquillo 19-21|28014|||||9
+Only You Hotel & Lounge|h|||Calle del Barquillo 21|28004||2n2v|2unl|o
+Only You Hotel Atocha|h|4||PASEO de la Infanta Isabel 13|28014||2myp|2upq||9
+Opera|h|4||CUSTA de Santo Domingo 2|28013||2n1x|2ujo||9
+Opera Rooms|pe|||CALLE de la Flora 4|28013||2n1x|2ujo||9
+Oporto|h|||CALLE de Zorrilla 9|28014|||||9
+Optimi|ah|||Calle de la Puebla 7|28004||2n2t|2uln|o
+Orensana|h|||CALLE de Atocha 81|28012|||||9
+Orfila|h|5||CALLE de Orfila 6|28010|||||9
+Oriente|h|||CALLE del Arenal 23|28013||2n1l|2ujy||9
+Oriente Ii|h|||CALLE del Arenal 23|28013|||||9
+Os Pazos|h||||||3382|1r6b|o
+Otello Rooms 1|h|||CALLE de Campomanes 6|28013|||||9
+Otello Rooms 2|h|||CALLE de Campomanes 6|28013|||||9
+PENSIÓN Avda MANZANARES nº 74|pe|||AVDA del Manzanares 74|28019|||||9
+Palacio De Luna|pe|||CALLE Luna 6|28004||1tkz|2b4e||9
+Palacio Madrid|h|||CALLE del Príncipe 18|28012|||||9
+Palacios|h|||CALLE de Fuencarral 25|28004||2n2q|2um4||9
+Palma|h|||CALLE de la Palma 17|28004|||||9
+Palma 61|h|||CALLE de la Palma 61|28015|||||9
+Pan America|pe|||CALLE de Carretas 27|28012||2n0x|2ulm||9
+Pan America Ii|pe|||CALLE de Carretas 29|28012|||||9
+Paquita|pe|||CALLE de Lacoma 5|28035|||||9
+Parador Nacional de Turismo|h|4|||||2btb|393w|o
+Parador de Cambados|h||||||338k|1r5t|o
+Paris|h|||CALLE de la Montera 15|28013||2n1o|2ulp||9
+Paseo Suites|h|1||PASEO de los Talleres 16|28021|||||9
+Password Atocha Rio|h|3||PASEO de Santa María de la Cabeza 73|28045|||||9
+Patria|pe|||CALLE Mayor 10|28013||2n19|2uks||9
+Paz|pe|||CALLE de la Flora 4|28013|||||9
+Pelaez Perez|pe|||CALLE de la Luna 32|28004|||||9
+Pension 1 Estrella|pe|||Calle Quimica 13|28850|||||9
+Pension 1 Estrella|pe|||Calle Quimica 13|28850|||||9
+Pension Benamar|h|||CALLE de San Mateo 20|28004||2n3s|2umr||9
+Pension Levante|pe|||CALLE del Postigo de San Martín 6|28013||2n20|2uks||9
+Pension Madrid House|pe|||CALLE de Barbieri 1|28004|||||9
+Pension Norte Oviedo|pe|||CALLE de Piamonte 9|28004|||||9
+Pensión|pe|||CALLE de la Montera 21|28013|||||9
+Pensión "Mónica"|ah||||||2nkg|2upb|o
+Pensión Casa Rosa Madrid|ah||||||2nd2|2ukk|o
+Pensión De 2 Estrellas|pe|||CALLE del Doctor Santero 5|28039|||||9
+Pensión Sonne|mh|||Calle de Arriaza 3|28008||2n2g|2ui1|o
+Pereda|h|||CALLE de Valverde 1|28004|||||9
+Persal|h|||PLAZA del Ángel 12|28012||2n0m|2ulu||9
+Pestana Cr7 Madrid|h|4||CALLE Gran Vía 29|28013|||||9
+Pestana Plaza Mayor-madrid|h|4||CALLE Imperial 8|28012|||||9
+Petit Hostel|ah|||Ronda de Segovia 14|||2mz4|2uhp|o
+Petit Hostel Palacio Real|ah|||Calle de la Ilustración 4|28008||2n2l|2uhu|o
+Petit Palace Alcala|h|3||CALLE de la Virgen de los Peligros 2|28013||2n1q|2umn||9
+Petit Palace Art Gallery|h|4||CALLE de Jorge Juan 17|28001|||||9
+Petit Palace Arturo Soria|h|4||Calle de Arturo Soria 14|28027||2n7n|2v3i|o
+Petit Palace Callao|h|3||CALLE de la Chinchilla 6|28013|||||9
+Petit Palace Chueca|h|3||CALLE de Hortaleza 3|28004||2n2c|2um5||9
+Petit Palace Embassy|h|4||CALLE de Serrano 46|28001|||||9
+Petit Palace Lealtad Plaza|h|4||CALLE de Antonio Maura 5|28014||2n1c|2uoy||9
+Petit Palace Londres|h|3||CALLE de Galdo 2|28013|||||9
+Petit Palace Mayor|h|4||CALLE Mayor 46|28013|||||9
+Petit Palace Opera|h|3||CALLE del Arenal 16|28013|||||9
+Petit Palace Plaza De España|h|4||CALLE de San Bernardo 3|28013||2n2h|2uk3||9
+Petit Palace Plaza Del Carmen|h|4||PLAZA del Carmen 4|28013||2n1y|2uln||9
+Petit Palace Plaza Mayor|h|4||Calle Mayor 46|28013||2n14|2ujx|o
+Petit Palace Posada Del Peine|h|4||CALLE Postas 17|28012||2n11|2uks||9
+Petit Palace President Castellana|h|4||Calle del Marqués de Villamagna 4|28001||2n4r|2upo|o
+Petit Palace Puerta Del Sol|h|3||CALLE del Arenal 4|28013||2n1f|2ul1||9
+Petit Palace San Bernardo|h|||Calle de San Bernardo 3|28013||2n2h|2uk5|o
+Petit Palace Santa Bárbara|h|4||PLAZA de Santa Bárbara 10|28004||2n40|2uni||9
+Petit Palace Savoy Alfonso Xii|h|4||CALLE de Alfonso XII 18|28014||2n1g|2upg||9
+Petit Palace Tres Cruces|h|3||CALLE de las Tres Cruces 6|28013||2n21|2ulp||9
+Petit Palace Triball|h|3||CALLE de Gonzalo Jiménez de Quesada 2|28004||2n2d|2ulo||9
+Pil Pil Hostel|ah||||||2n4h|2uio|o
+Pio|pe|||CALLE de la Montera 21|28013|||||9
+Piquio|pe|||CALLE de San Mateo 21|28004||2ozt|2rn6||9
+Plaza Dort Rooms 1|pe|||PLAZA del Ángel 13|28012|||||9
+Plaza Dort Rooms 2|pe|||PLAZA del Ángel 13|28012|||||9
+Plaza Dort Rooms 4|pe|||PLAZA del Ángel 13|28012|||||9
+Plaza el molino|h||||||2msy|2uiv|o
+Plaza el molino|h||||||2n2y|2ulw|o
+Pleni Hotel|h|1||CALLE del Otoño 47|28022|||||9
+Porcel Ganivet|h|3||CALLE de Toledo 111|28005|||||9
+Portela|h|||CALLE de Sagasta 23|28004|||||9
+Posada Del Leon De Oro|h|3||CALLE de la Cava Baja 12|28005|||||9
+Prada|pe|||CALLE de Hortaleza 19|28004||2n2o|2umc||9
+Prada|h|||CALLE de Hortaleza 19|28004||2n2o|2umc||9
+Prado|h|||CALLE de Núñez de Arce 15|28012||2n0u|2um4||9
+Prado 46|pe|||PASEO del Prado 46|28014||2mzg|2uoh||9
+Preciados|h|4||CALLE de Preciados 37|28013||2n25|2uke||9
+Prim|h|||CALLE de Prim 15|28004||2n2s|2uob||9
+Principe|pe|||PLAZA Mayor de Barajas 8|28042|||||9
+Principe Pio|h|3||CUSTA de San Vicente 14|28008||2n2m|2uia||9
+Puerta America|h|4||AVDA de América 41|28002|||||9
+Puerta Bonita|h|||CALLE de las Humanitarias 21|28025||2mt9|2ub5||9
+Puerta De Toledo|h|3||GTA de Puerta de Toledo 4|28005||2myf|2uj2||9
+Puerta Madrid|h|||Calle Juan Rizi 5|28027||2n9y|2v48|o
+Puerto Chico|h|||PLAZA de Tirso de Molina 20|28012|||||9
+Pullman Madrid Airport & Feria|h|4||AVDA de la Capital de España Madrid 10|28042||2ndz|2v9y||9
+Quatro Puerta Del Sol|h|4||CALLE de Arlabán 1|28014||2n1e|2umg||9
+Quinta De Los Cedros|h|4||CALLE de Allendesalazar 4|28043||2nd8|2uwr||9
+Radisson RED|h|4||Calle de Atocha 123|28012||2mzg|2uo7|o
+Radisson Red Madrid|h|4||CALLE de Atocha 123|28012|||||9
+Rafael Hoteles Atocha|h|4||CALLE de Méndez Álvaro 30|28045|||||9
+Rafael Hoteles Piramides|h|3||PASEO de las Acacias 40|28005|||||9
+Rafaelhoteles Atocha|h|||Calle de Méndez Álvaro 30|28045||2mx2|2uq1|o
+Ramón De La Cruz|h|1||CALLE de don ramon de la cruz 41|28001|||||9
+Real Cambados|h||||||3395|1r5z|o
+Regente|h|3||CALLE de Mesonero Romanos 9|28013||2n25|2ul9||9
+Regina|h|3||CALLE de Alcalá 19|||2n1n|2umi||9
+Regio|h|||CALLE de la Chinchilla 4|28013||2n22|2ule||9
+Relais & Châteaux Hotel Heritage Madrid|h|||Calle de Diego de León 43|28006||2n6d|2usa|o
+Residencia Atocha Río|ah||||||2mwc|2um5|o
+Residencia C. Miralva|ah|||Calle de Valverde 32|28004||2n30|2um1|o
+Residencia Femenina Santa Ana|mh||||||2n4q|2umi|o
+Residencia Logística Militar "San Fernando"|h||||||2msn|2ucp|o
+Residencia Militar de Apoyo a la MOvilidad Infante Don Juan|h|||Calle Martín de los Heros 93|||2n5x|2ugj|o
+Residencia Universitaria Erasmo I|mh||||||2o1w|2umo|o
+Residencia Universitaria Erasmo II|mh||||||2o22|2un8|o
+Residencia para Menores Las Acacias|ah||||||2mrx|2ucv|o
+Residencia Álvaro|mh|||Calle del Conde de Romanones 2|28012||2n0e|2ul3|o
+Retiro|pe|||CALLE de San Pedro 1|28014||36fa|1wau||9
+Retiro|h|||CALLE de O'Donnell 27|28009||36fa|1wau||9
+Rias Bajas|h|||CALLE de San Bernardo 35|28015||2n35|2ukc||9
+Ribadelago|h|||CALLE de San Bernardino 10|28015||2n3o|2ujm||9
+Rico|h|||Plaza Alfonso X El Sabio 6|||3b5w|28qr|o
+Riesco|h|||CALLE del Correo 2|28012||2n18|2ul8||9
+Rifer|h|||CALLE Mayor 5|28013|||||9
+Rincon De Gran Via|pe|||CALLE Gran Vía 67|28013|||||9
+Rincon De Gran Via Iii|h|||CALLE Gran Vía 67|28013|||||9
+Rincon De Gran Via V|h|||CALLE Gran Vía 67|28013|||||9
+Rincon De Sol|pe|||CALLE de Espoz y Mina 7|28012||1ugw|2q56||9
+Rincón De Gran Vía Iv|pe|||CALLE Gran Vía 67|28013|||||9
+Rio|h|||CALLE de la Cruz 26|28012|||||9
+Rio Parana|h|||CALLE de Espoz y Mina 5|28012||2n14|2ulv||9
+Rios|pe|||CALLE de Juan Álvarez Mendizábal 44|28008|||||9
+Ritz Madrid|h|5||PLAZA de la Lealtad 5|28014|||||9
+Riu Plaza España|h|4||CALLE Gran Vía 84|28013||2n3d|2uje||9
+Rivera|pe|||PASEO de Santa María de la Cabeza 2|28045|||||9
+Rober|h|||CALLE del Arenal 26|28013|||||9
+Rodriguez|pe|||CALLE Mayor 14|28013|||||9
+Rofer|pe|||CALLE de Toledo 94|28005|||||9
+Roisa Hostal Boutique|h|3||CALLE de Serrano 236|28016||2nbp|2usi||9
+Romero|pe|3||CALLE de la Estrella 5|28004||2n2s|2ukq||9
+Room Mate Alba|h|4||CALLE de las Huertas 16|28012||2n0i|2umd||9
+Room Mate Alicia|h|3||CALLE del Prado 2|28014||2n0p|2umf||9
+Room Mate Macarena|h|2||CALLE Gran Vía 43|28013|||||9
+Room Mate Mario|h|2||CALLE de Campomanes 4|28013||2n1x|2ujv||9
+Room Mate Oscar|h|3||PLAZA de Pedro Zerolo 12|28004||2n2f|2umr||9
+Room Pride|pe|||CALLE de San Bartolomé 2|28004|||||9
+Rosewood Villa Magna|h|5||Paseo de la Castellana 22|28046||2n4z|2upq|o
+Royal Cruz|pe|||CALLE de la Cruz 26|28012|||||9
+Ruano|h|||CALLE Mayor 1|28013||2n18|2ul5||9
+Rubio|h|||CALLE del Conde de Romanones 8|28012|||||9
+Rural Almazara|h||||||1uv3|2t5w|o
+Rural Arco Iris|h||||||2kdg|364f|o
+Río Hostel Madrid|ah||||||2muj|2ulq|o
+Safestay Madrid Central|ah|||Calle de Sagasta 22|28004||2n4g|2umx|o
+Samara|h|||CALLE de San Bartolomé 9|28004|||||9
+San Antonio|h|||CALLE del León 13|28014||2n0k|2ums||9
+San Blas|pe|||CALLE de Atocha 117|28012||2mzi|2uo1||9
+San Isidro|pe|||CALLE del Príncipe 17|28012||2n0y|2ume||9
+San Jeronimo|pe|||CRA de San Jerónimo 32|28014||39gv|37un||9
+San Jose|pe|||CALLE de la Madera 7|28004|||||9
+San Juan Hostel|ah|||Calle de San Alberto 1|28013||2n1q|2ulp|o
+San Lorenzo|h|||CALLE de las Infantas 26|28004||2n2c|2umo||9
+San Lorenzo|h|||CALLE del Clavel 8|28004||2n2c|2umo||9
+San Martin|h|2||CALLE de Concepción Arenal 4|28004||2n2f|2ul5||9
+Sancho|h|3||PASEO de las Delicias 56|28045||2mwp|2uo2||9
+Sant Jordi|pe|||CALLE de la Victoria 2|28012|||||9
+Santa Ana Colors|pe|||CALLE de las Huertas 14|28012||2n0j|2umb||9
+Santa Cruz|h|||PLAZA de Santa Cruz 6|28012||2n0y|2ukv||9
+Santa Isabel|h|||CALLE de Santa Isabel 15|28012||2mzo|2un0||9
+Santander Central Hostel|ah|||Calle de Calderón de la Barca 4|||3aic|2trv|o
+Santillan|h|||CALLE Gran Vía 64|28013||2n2v|2uk2||9
+Santillan Ii|pe|||CALLE Gran Vía 64|28013|||||9
+Santo - Coworking - Coliving Madrid|ah||||||2n26|2uk6|o
+Santo Domingo|h|||CALLE de la Luna 6|28004||2n2p|2ul1||9
+Santo Mauro Luxury Collection Hotel|h|||Calle de Zurbano 36|||2n5a|2uoe|o
+Sara|h|||CALLE de Atocha 55|28012|||||9
+Sardinero Madrid|h|4||PLAZA de Alonso Martínez 3|28004||2n4j|2uni||9
+Scout Madrid Hostel|ah|||Calle Entre Arroyos 19|28030||2mz5|2uz2|o
+Senator Barajas|h|4||CALLE del Galeón 27|28042|||||9
+Sercotel Alcala 611|h|4||CALLE de Alcalá 611|28022||2n9v|2vb0||9
+Sercotel Gran Hotel Conde Duque|h|4||PLAZA Conde del Valle de Súchil, 5|28015||2n59|2uka||9
+Sercotel Madrid Aeropuerto|h|4||CALLE del Galeón 25|28042||2ncr|2viu||9
+Serrano|h|4||CALLE del Marqués de Villamejor 8|28006||2n5b|2upx||9
+Serranos|h|||CALLE de Fuencarral 95|28004|||||9
+Sidah maison|mh||||||2uoy|446b|o
+Sieteislas|h|4||CALLE de Valverde 14|28004|||||9
+Sil|h|||CALLE de Fuencarral 95|28010|||||9
+Silken Puerta America Madrid|h|5||AVDA de América 41|28028|||||9
+Silvano|pe|||CALLE de Santa Teresa 10|28004||2x11|3fhc||9
+Six Rooms Alba|pe|||CALLE del Duque de Alba 3|28012|||||9
+Sleep'n Atocha|h|||CALLE del Doctor Drumen 4|28012|||||9
+Smart Rental|h|||Gran Vía 14|28013||2n26|2ump|o
+Smartrental Collection|h||||||2n2c|2ul0|o
+Smartrental Collection Gran Via|h|1||CALLE Gran Vía 14|28013|||||9
+Smartrental Collection Gran Vía Centric|h|2||CALLE Gran Vía 42|28013|||||9
+Sol Square|h|||CALLE de Luis Vélez de Guevara 2|28012|||||9
+Solimpar|h||||||2mih|2ufo|o
+Sotileza|h|||CALLE del Arenal 15|28013||2n1i|2ukd||9
+Splendid|pe|||CALLE Gran Vía 15|28013||2n24|2umf||9
+Srv Valdemingomez|h|||Avia M-50 35|28051|||||9
+Stadmadrid|pe|||CALLE del Barco 10|28004|||||9
+Stadmadrid Ii|pe|||CALLE del Barco 10|28004|||||9
+Stella|mh|||Gran Vía 44|28013||2n2e|2ukx|o
+Sterling|h|3||CALLE de San Bernardo 29|28015||2n32|2ukb||9
+Suarez|pe|||CALLE de Ávila 14|28020|||||9
+Sud Americana|pe|||PASEO del Prado 12|28014|||||9
+Suecia|h|4||CALLE del Marqués de Casa Riera 4|28014||1trc|2oh5||9
+Suites 33|h|3||CALLE de Leganitos 33|28013|||||9
+Suites Barrio De Salamanca|h|4||CALLE del General Oraá 17|28006|||||9
+Suites Feria De Madrid|h|4||CALLE del Moscatelar 31|28043||2ncl|2v18||9
+Suites Viena|h|||Calle de Juan Álvarez Mendizábal 17|28008||2n3k|2uia|o
+Suites You Gran Vía|h|||CALLE Gran Vía 15|28013|||||9
+Suites You Soho|pe|||CALLE de la Cruzada 1|28013|||||9
+Sungate One|h|||CALLE del Carmen 16|28013|||||9
+Sy Soho|pe|||CALLE de la Cruzada 1|28013|||||9
+T3 Tirol|h|3||CALLE del Marqués de Urquijo 4|28008|||||9
+TH Aravaca|h|3||Calle de Alsasua|||2nef|2tuw|o
+THC Bergantín|mh|||Calle de la Victoria 1|28012||2n19|2um0|o
+THC Gran Vía hostel|ah||||||2n2n|2ulp|o
+TOC Hostel & Suites|mh|||Plaza de Celenque 3-5|28013||2n1g|2uku|o
+Tach Madrid Airport|h|4||CALLE del Timón 35|28042|||||9
+Tenerife|pe|||CALLE de Almansa 30|28020||27c|3o8||9
+Teran|pe|||CALLE de Esparteros 10|28012|||||9
+Thc Latina Hostel|pe|||CALLE de Fray Ceferino González 1|28005|||||9
+Thc Tirso De Molina|h|||CALLE del Mesón de Paredes 9|28012|||||9
+The Carabanchel Episode|h|1||CALLE del Tulipero 6|28044|||||9
+The Citadel By Pillow|h|||CALLE del Espejo 2|28013|||||9
+The Cortezo|h|||Calle del Doctor Cortezo 3|28012||2n0h|2ulh|o
+The First One Hotel|h|2||CALLE de Preciados 44|28013|||||9
+The Hat|mh|||Calle Imperial 9|28012||2n0p|2uki|o
+The Loft House|ah||||||2mzh|2uma|o
+The Madrid Edition|h|5||PLAZA de las Descalzas 3|28013||2n1l|2ukp||9
+The Match Madrid|pe|||CALLE de Alonso Cano 60||||||9
+The Pacific Hostel|ah|||Calle de Sánchez Barcáiztegui 4|28007||2mxd|2ut6|o
+The Palace|h|5||Plaza de las Cortes 7|28014||2n0z|2unm|o
+The Palace Hotel Madrid|h|5||PLAZA de las Cortes 7|28014|||||9
+The Principal Madrid Hotel|h|5||CALLE del Marqués de Valdeiglesias 1|28004||2n22|2un8||9
+The Social Hub|h|4||CUSTA de San Vicente 26|28080||2up7|446l||9
+The Walt Madrid|h|||CALLE del Barco 3|28004|||||9
+Tirso|pe|||PLAZA de Tirso de Molina 13|28012|||||9
+Tirso De Molina|pe|||PLAZA de Tirso de Molina 20|28012||2mzt|2ul2||9
+Tokio|h|||CALLE de la Puebla 6|28004||2n2t|2ult||9
+Torre Garden|h|3||AVDA de los Hermanos García Noblejas 190|28037|||||9
+Travelodge Madrid Alcala|h|1||CALLE de Santa Leonor 34|28037|||||9
+Travelodge Madrid Metropolitano|h|||Calle de Santa Leonor 34|||2n6w|2v5i|o
+Travelodge Torrelaguna|h|3||CALLE de Torrelaguna 69|28027||2n8z|2uyx||9
+Trevinca|h|||CALLE de Sagasta 23|28004|||||9
+Triana|h|||CALLE de la Salud 13|28013||2n21|2ulh||9
+Tryp Madrid Atocha|h|4||CALLE de Atocha 83|28012|||||9
+Tryp Madrid Cibeles|h|4||CALLE de Mesonero Romanos 13|28004|||||9
+Tsh|h|2||CUSTA de San Vicente 28|28080|||||9
+Tudescos|h|||CALLE de la Corredera Baja de San Pablo 1|28004||2n2o|2ul2||9
+Tótem Hotel Madrid|h|3||Calle de Hermosilla 23|28001||2n41|2uqh|o
+Uma House Atocha|h|||CALLE del Doctor Mata 1|28012|||||9
+Universal|pe|||CRA de San Jerónimo 32|28014|||||9
+Universidad|h|||CALLE de Andrés Mellado 51|28015||2bxu|38vq||9
+Urban|h|5||CRA de San Jerónimo 34|28014|||||9
+Urban Hive|h||||||2n28|2ujw|o
+Urban Hostel 44|mh|||Calle de las Infantas 44|28004||2n27|2unc|o
+Urban Sea|h|||Calle de Atocha 113|28012||2mzk|2uny|o
+Urban Sea Atocha 113|h|1||CALLE de Atocha 113|28012|||||9
+Urban Sea Atocha 113|h|1||CALLE de Atocha 113|28012|||||9
+Urso|h|5||CALLE de Mejía Lequerica 8|28004|||||9
+Usera|h|||CALLE de la Pilarica 26|28026|||||9
+VP Jardín de Recoletos|h||||||2n2u|2upi|o
+VP Madroño|h||||||2n6g|2usy|o
+Valle del lago|h||||||37ix|2bcc|o
+Vallisoletana|pe|||CALLE de Zorrilla 9|28014|||||9
+Vaquero|pe|||CALLE del Postigo de San Martín 5|28013||374a|2q28||9
+Vazquez De Mella|h|||PLAZA de Pedro Zerolo 1|28004||2n2i|2umf||9
+Vazquez De Mella Ii|pe|||PLAZA de Pedro Zerolo 1|28004|||||9
+Vega Multiservice|pe|||AVDA de Nuestra Señora de Valvanera 93|28025|||||9
+Vega Multiservice|h|4||CALLE de la Gaviota 54|28025|||||9
+Velazquez 45|h|3||Calle de Velázquez 45|28001||2n47|2uqu|o
+Velazquez 45 By Pillow|h|||CALLE de Velázquez 45|28001|||||9
+Velvet Hostels Pacifico|ah|||Calle Vigo 9|28007||2mxl|2ut0|o
+Veracruz Ii|h|||CALLE de la Victoria 1|28012||2n19|2um0||9
+Vertice Room Space Madrid|h|||CALLE de la Laguna Dalga 4|28021|||||9
+Vetusta|pe|||CALLE de las Huertas 3|||2n0m|2um4||9
+Via Castellana|h|4||PASEO de la Castellana 220|28046|||||9
+Victoria 4|h|3||CALLE de la Victoria 4|28012||2n17|2ulz||9
+Victoria I|h|||CALLE de Carretas 7|28012||2n17|2ull||9
+Victoria Ii|h|||CALLE Carretas 3|28012||2n19|2ull||9
+Victoria Iii|h|||CRA de San Jerónimo 30|28014||2n18|2umo||9
+Viky|h|2||CALLE de Marte 2|28042|||||9
+Villa Magna|h|5||PASEO de la Castellana 22|28046|||||9
+Villa Natuvida|mh|||Almachares 5|29788||1uxd|2t61|o
+Villa Prado|h||||||3379|1r7a|o
+Villa Real|h|5||PLAZA de las Cortes 10|28014|||||9
+Villamadrid|h|4||CALLE de Xaudaró 2|28034||2nlk|2upr||9
+Villamañez|h|||CALLE de San Agustín 2|28014||2n0s|2una||9
+Vitium Urbam Suites|h|||CALLE Gran Vía 61|28013|||||9
+Wei Alicante, S.l.|h|2||CALLE del Aguacate 43|28044|||||9
+Welcome|h|||CALLE de Casas de Miravete 28|28031||2moz|2v2o||9
+Welcomer Apartments Bernabéu|h|||CALLE de La Coruña 21|28020|||||9
+Wellington|h|5||CALLE de Velázquez 8|28001|||||9
+Wipton By Petit Palace|h|4||Calle de Jorge Juan 17|28001||2n3c|2uqj|o
+Woohoo Rooms Boutique Luna|h|||CALLE de Silva 18|28004|||||9
+Woohoo Rooms Fuencarral|pe|||CALLE de Fuencarral 41|28004|||||9
+Woohoo Rooms Gran Via|pe|||CALLE Gran Vía 44|28013|||||9
+Woohoo! Hostel|mh|||Calle de Concepción Arenal 6|28004||2n2g|2ul6|o
+Xucar|pe|||CALLE de la Magdalena 28|28012||2n02|2um9||9
+Yañez|pe|||CALLE de la Espada 6|28012|||||9
+Zabala|pe|||CALLE de la Magdalena 21|28012|||||9
+Zamora|h|||PLAZA de Pedro Zerolo 1|28004||2n2j|2umg||9
+Zenit Abeba|h|4||CALLE de Alcántara 63|28006||2n5j|2utq||9
+Zenit Conde De Orgaz|h|4||CALLE del Moscatelar 24|28043||2ncf|2v10||9
+Zleep Hotel Madrid Airport|h|3||AVDA de Aragón 402|28022||2n9w|2vsh||9
+apartahotel Andrómeda|h||||||2n4m|2uo0|o
+casa Abraham|h|||Calle de las Infantas 30|||2n2b|2umv|o
+d'hostel|ah||||||2n0a|2ulr|o
+depto Luigi|h|||Calle del Toro 3|28005||2n0f|2uj5|o
+palacio de barradas|ah|||Calle de San Bernardo 63|28015||2n41|2ukj|o
+room00 Gran Via Hostel|h|||Gran Vía 6|28013||2n22|2un1|o
+room00 Ventura Hostel|h|||Calle de Ventura de la Vega 5|28014||2n12|2umr|o
+sV|h||||||2n3k|2ui9|o
+voco Madrid - Las Tablas by IHG|h|||Calle de María Tubau 16|28050||2nrz|2ut3|o
+voco Madrid Retiro|h|||Calle del Pez Volador 11|28007||2n0e|2uvc|o
+Ágora Juan de Austria|h|||Calle de Juan de Austria 5|28010||2n5k|2uml|o
+Flipco|ap||179|Calle de Cavanilles 58|28007||2mxw|2uty|mo
+Sercotel Togumar|ap||71|Calle de Canillas 59|28002||2n8u|2uu1|mo
+Alianza Suites|ap||16|Calle de la Alianza 26|28041||2mkv|2uqd|mo
+Justine Apartments|ap||3|Calle de Monederos 15|28026||2mtf|2ulx|mo
+Kintsugi by Justine Apartments|ap||1|Calle de Monederos 15|28026||2mtf|2ulx|mo
+Opium Den by Justine Apartments|ap||1|Calle de Monederos 15|28026||2mtf|2ulx|mo
+Shibari by Justine Apartments|ap||1|Calle de Monederos 15|28026||2mtf|2ulx|mo
+12 Octubre Rooms|x|||CALLE de Carabelos 25|28041||||m|9
+60 Balconies|ap|||Calle del Almirante 17|28004||2n2y|2uo8|mo
+60 Balconies Iconic|ap|||Calle de Cedaceros 6|28014||2n1h|2umu|mo
+60 Balconies urban stay|ap|||Plaza del Emperador Carlos V 11|||2mz7|2uoi|mo
+8 Rooms Madrid|x|||PASEO de la Reina Cristina 8|28014||||m|9
+A & Z Cabrini|x|||CALLE de Santa Francisca Javier Cabrini 4|28043||||m|9
+A y Z JUAN DE MENA|x|||CALLE de Juan de Mena 19|28014||||m|9
+AJJ Inverhabitat|x|||CALLE de Venus 14|28042||||m|9
+AMARAyPABLO CASA DE HUESPEDES|x|||CALLE del Lucero 4|28047||||m|9
+Abad-arija|x|||CALLE del Marqués de Santa Ana 23|28004||||m|9
+Abbaly|x|||PLAZA de San Miguel 5|28005||||m|9
+Abel|x|||Calle San Bernardino 15|28015||||m|9
+Abel Victoriano|x|||CALLE de San Bernardo 55|||2n3u|2uke|m|9
+Abracadabra|x|||CALLE de Bailén 39|||||m|9
+Adeco Ii|x|||CALLE de Gaztambide 46|28015||||m|9
+Adis|x|||CALLE de la Puebla 14|28004||||m|9
+Agape|x|||CALLE de Veneras 2|28013||||m|9
+Aldearrubia|x|||CALLE de la Madera 7|28004||||m|9
+Alicia|x|||CALLE del Mesón de Paredes 5|28012||||m|9
+Alistana|x|||CALLE de Hortaleza 28|28004||||m|9
+Almansa|x|||CALLE de Almansa 12|||||m|9
+Aloja Madrid|x|||CALLE de Andrés Mellado 24|28015||||m|9
+Alsinda|x|||CALLE de Carretas 31|28012||||m|9
+Altamir|x|||CALLE de Altamirano 36|28008||||m|9
+Amanda|x|||CALLE de Fuencarral 16|||||m|9
+Amelia|x|||CALLE de Moratín 39|28014||350v|1se4|m|9
+Amigo|x|||PLAZA de San Ildefonso 3|28004||||m|9
+Anna|x|||CALLE de Preciados 36|28013||||m|9
+Anna|x|||CALLE de la Espada 6|28012||||m|9
+Antonio|x|||CALLE de la Palma 62|||2n45|2uk8|m|9
+Apartamento vacacional Mendez Álvaro|ap|||Calle del Tejo 14|28045||2mw2|2ush|mo
+Apartamentos Orión|ap|||Calle de Diego de León 10|||2n6c|2uql|mo
+Apartamentos Palacio Real|ap|||Calle de los Mancebos 4|28005||2n01|2uj4|mo
+Apartamentos Perseo|ap|||Calle de Santa Engracia 9|||2n4t|2unf|mo
+Apartamentos Príncipe 11|ap|||Calle del Príncipe 11|28012||2n12|2ume|mo
+Apartamentos temporales 4 pax Ribera Curtidores|ap||||||2myt|2ukd|mo
+Aparte|ap|||Calle de Esteban Terradas 3|28036||2nfx|2uqi|mo
+Apolo Xi|x|||CALLE de Espoz y Mina 4 Y 6|28012||2n16|2ulr|m|9
+Appartement touristique (nom non renseigné)|ap|||Calle del Calvario 15|28012||2mzv|2uls|mo
+Appartement touristique (nom non renseigné)|ap|||Calle de Arganda 26|28005||2mwv|2ukk|mo
+Appartement touristique (nom non renseigné)|ap|||Calle de las Huertas 50|28014||2n0c|2unb|mo
+Appartement touristique (nom non renseigné)|ap|||Calle del Roble 19|28020||2ndx|2un8|mo
+Appartement touristique (nom non renseigné)|ap||||||2n91|2ulo|mo
+Appartement touristique (nom non renseigné)|ap||||||2n41|2uly|mo
+Appartement touristique (nom non renseigné)|ap||||||2n4n|2ul8|mo
+Appartement touristique (nom non renseigné)|ap|||Calle de Guipúzcoa 14|||2n9x|2ulq|mo
+Appartement touristique (nom non renseigné)|ap||||||2n81|2umf|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida de Pablo Iglesias 22|||2n9i|2ukg|mo
+Appartement touristique (nom non renseigné)|ap|||34|||2naa|2ump|mo
+Appartement touristique (nom non renseigné)|ap|||Calle del General Ibáñez de Ibero 2|||2n9i|2uji|mo
+Appartement touristique (nom non renseigné)|ap|||42|||2nan|2uil|mo
+Appartement touristique (nom non renseigné)|ap|||5a|||2n95|2ujk|mo
+Appartement touristique (nom non renseigné)|ap|||Calle de López Silva 8|||2mzd|2ujz|mo
+Appartement touristique (nom non renseigné)|ap|||123|||2nsh|2utu|mo
+Appartement touristique (nom non renseigné)|ap|||Calle de Echegaray 1|||2n17|2umk|mo
+Aragón Suites Madrid Aeropuerto|ap|||Calle de Lola Flores 3|28022||2n9k|2vuf|mo
+Aranzazu|x|||CALLE de la Virgen de Aránzazu 19|28034||||m|9
+Aranzazu|x|||CALLE de la Virgen de Aránzazu 17|28034||||m|9
+Aranzazu Iii|x|||CALLE de la Virgen de Aránzazu 17|28034||||m|9
+Arriaza 3|x|||CALLE de Arriaza 3|28008||||m|9
+Artistic B Y B|x|||CALLE de Lope de Vega 11|28014||||m|9
+Arz Arizónica|ap|||Calle de San Bernardo 41|28015||2n39|2ukc|mo
+Aspasios Calle Mayor|ap|||Calle Mayor 30|28013||2n17|2ukd|mo
+Asturias|x|||PASEO de las Delicias 78|28045||||m|9
+Asturias|x|||CALLE de Atocha 28|28012||||m|9
+Atocha 28|x|||CALLE de Atocha 28|28012||||m|9
+Atocha's Apartamentos|ap|||Calle de San Blas 3|||2mzn|2uny|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2mwe|2uhi|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2n33|2ulq|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2mu3|2u4i|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2mv5|2ugt|mo
+Balcon de Canada|ch||||||1uwu|2t4g|mo
+Ballesta 18|x|||CALLE de la Ballesta 18|28004||||m|9
+Barcelo|x|4||CALLE de Barceló 1|28004||||m|9
+Barcelona 2|x|||CALLE de Barcelona 2|28012||||m|9
+Barja|x|||CALLE de la Puebla 14|28004||||m|9
+Barral|x|||CALLE de la Constelación 5|28042||338j|1r7l|m|9
+Be Casa|ap||||||2nnp|2vbq|mo
+Becerrea|x|||CALLE de Arriaza 3|28008||||m|9
+Belrogam|ap|||Plaza de la Villa 1|28005||2n0x|2ujq|mo
+Benamar|x|||CALLE de San Mateo 20|28004||2n3s|2umr|m|9
+Bernabeu 2|x|||CALLE del General Cabrera 15|28020||||m|9
+Bernabéu Business & Stay|ap|||Calle de Salamanca 1|28020||2nbq|2um1|mo
+Bilbao|x|||CALLE de San Bartolomé 7|28004||||m|9
+Blanco|x|||CALLE de Atocha 115|28012||||m|9
+Blume Cruz Suites|ap|||Calle de la Cruz 35|28012||2n0s|2ulp|mo
+Bob W Madrid Arte|ap||||||2mxi|2un3|mo
+Bodega El Majuelo|ch||||||26x|3po|mo
+Bueno|x|||CALLE de Fuencarral 10|||2n2h|2um4|m|9
+C.h. Vianesa|x|||CALLE de San Marcos 26|28004||||m|9
+CH 35 Palacio Real - Hospital Moncloa|x|||AVDA de Valladolid 35|28008||||m|9
+CH 37 Palacio Real - Hospital Moncloa|x|||AVDA de Valladolid 37|28008||||m|9
+CH 5Torres|x|||CALLE de Matilde Landa 28|28029||||m|9
+CH Alcalá Norte|x|||CALLE de Zigia 3|28027||||m|9
+CH Alto del Arenal|x|||CALLE de San Facundo 9|28038||||m|9
+CH Amador Valdés 14|x|||CALLE de Amador Valdés 14|28017||||m|9
+CH Antonio Machado|x|||CALLE de Valderromán 4|28035||||m|9
+CH Artistas|x|||CALLE de los Artistas 57|28020||||m|9
+CH Av. de la Población|x|||PLAZA del Movimiento Ciudadano 9|28041||||m|9
+CH Chamartín|x|||CALLE de las Magnolias 116|28029||||m|9
+CH Cuatro Vientos 1|x|||AVDA de la Aviación 63|||||m|9
+CH Cuatro Vientos 2|x|||AVDA de la Aviación 67|28044||||m|9
+CH General Ricardos|x|||CALLE de Juanita 1|28025||||m|9
+CH La Vaguada|x|||CALLE de las Islas Cíes 73|28035||||m|9
+CH Las Musas|x|||CALLE de Lucas Mallada 3|28037||||m|9
+CH Madrid Norte|x|||CALLE de las Magnolias 56|28029||||m|9
+CH Madrid Sur|x|||CALLE Simca 18|28041||||m|9
+CH Moratalaz 1|x|||CALLE de la Encomienda de Palacios 226|28030||||m|9
+CH Moratalaz 2|x|||CALLE de la Encomienda de Palacios 226|28030||||m|9
+CH Nueva Numancia|x|||CALLE del Licenciado Vidriera 14|28053||||m|9
+CH Oporto|x|||GTA de Rufino Novalvos 2|28025||||m|9
+CH Plaza Castilla|x|||CALLE de las Magnolias 50|28029||||m|9
+CH Plaza Elíptica|x|||CALLE de Fermín Donaire 18|28026||||m|9
+CH Presidente Carmona 10|x|||AVDA del Presidente Carmona 10|28020||||m|9
+CH Puerta Bonita|x|||CALLE de Eulalia Paino 2|28025||||m|9
+CH Sierra Bullones 1 - A|x|||CALLE de Sierra Bullones 1|28029||||m|9
+CH Sierra Bullones 1 - B|x|||CALLE de Sierra Bullones 1|28029||||m|9
+CH Valle del Oro|x|||CALLE del Doctor Espina 35|28019||||m|9
+CH Vistalegre|x|||PASEO de Marcelino Camacho 35|28025||||m|9
+Cabrera|x|||CALLE de la Colegiata 18|28012||1ujv|2vwx|m|9
+Calle Paz, 7|x|||CALLE de la Paz 7|28003||||m|9
+Calle de Hernán Cortes 7|x|||CALLE de Hernán Cortés 7|28004||||m|9
+Camon|x|||CALLE de Andrés Mellado 31|||||m|9
+Canaima Suites|x|||CALLE de Sierra Toledana 9|28038||||m|9
+Carabanchel|x|||CALLE del Petirrojo 34|28047||||m|9
+Carabanchel Alto|x|||CALLE de Antonia Rodríguez Sacristán 39|28044||||m|9
+Cardus|x|||CUSTA de San Vicente 8|||||m|9
+Carmen|x|||CALLE de la Ballesta 30|28004||||m|9
+Casa Almendra|ch|||Urbanización Costa Aguilera Alta 260|||1upm|2v9t|mo
+Casa De Huesped|x|||CALLE de Carnicer 4|28039||||m|9
+Casa De Huespedes|x|||CALLE de los Artistas 38|28020||||m|9
+Casa De Huespedes|x|||CALLE de Aliaga 1A|28022||||m|9
+Casa De Huespedes|x|||CALLE Gran Vía 69|28013||||m|9
+Casa De Huespedes|x|||CALLE de Zabaleta 21|28002||||m|9
+Casa De Huespedes|x|||CALLE de Zalamea 1|28037||||m|9
+Casa De Huespedes|x|||CALLE de Doña Mencía 33|28011||||m|9
+Casa De Huespedes|x|||CALLE de Paulina Odiaga 39|28019||||m|9
+Casa De Huespedes|x|||CALLE de Canapiare 10|28033||||m|9
+Casa De Huespedes|x|||CALLE de Aguilafuente 27|28039||||m|9
+Casa De Huespedes|x|||CALLE de Sor María de Ágreda 30|28017||||m|9
+Casa De Huespedes|x|||CALLE de Camarena 195|28047||||m|9
+Casa De Huespedes|x|||CALLE de Canapiare 10|28033||||m|9
+Casa De Huespedes|x|||CALLE del Infante 4|28014||||m|9
+Casa De Huespedes|x|||CALLE de Rafael Fernández Hijicos 42|28038||||m|9
+Casa De Huespedes|x|||CALLE del Arroyo de las Pilillas 50|28030||||m|9
+Casa De Huespedes Calle Ocaña 185|x|||CALLE de Ocaña 185|28047||||m|9
+Casa De Huespedes Cinco Torres|x|||CALLE de Matilde Landa 28|28029||||m|9
+Casa De Huespedes La Bañezana|x|||CALLE de la Cruz 26|28012||||m|9
+Casa De Huespedes Leon|x|||CALLE del León 30|28014||||m|9
+Casa De Huespedes Nagadi Madrid Rio|x|||Calle Santa Saturnina 3|28019||||m|9
+Casa De Huespedes Nagani|x|||Calle Fernandez De Los Rios 50|28015||||m|9
+Casa De Huespedes San Bernardo 20|x|||CALLE de San Bernardo 20|28015||||m|9
+Casa De Huespedes T32|x|||CALLE del Talco 32|28021||||m|9
+Casa De Huéspedes|x|||CALLE de San Millán 2|28012||||m|9
+Casa De Huéspedes|x|||CALLE del Aviador Zorita 53|28020||||m|9
+Casa De Huéspedes|x|||Calle Explanada 8|28040||||m|9
+Casa De Huéspedes|x|||CALLE de Bolivia 23|28016||||m|9
+Casa De Huéspedes|x|||Calle Nuestra Señora Del Carmen 15|28039||||m|9
+Casa De Huéspedes|x|||CALLE de López Grass 35|28038||||m|9
+Casa De Huéspedes|x|||CALLE de Antonio Velasco Zazo 41|28026||||m|9
+Casa De Huéspedes|x|||CALLE de Andrés Mellado 31|28015||||m|9
+Casa De Huéspedes Teverga|x|||CALLE de Concejo de Teverga 17|28053||||m|9
+Casa De La Plaza|x|||PLAZA de San Miguel 5|28005||||m|9
+Casa El Pescador|ch|||Calle de los Almendros 2150|||1ur3|2vah|mo
+Casa Godeca|x|||CALLE de Macuaje 5|28033||||m|9
+Casa Hazilla de Raya Frigiliana|ch||||||1uxi|2t4o|mo
+Casa Huesped|x|||CALLE de la Cruz 33|28012||||m|9
+Casa Laureada|ch|||Urbanización Costa Aguilera Alta 14|||1uq7|2v95|mo
+Casa Lundberg|ch|||Calle Las Lomas de Frigiliana 5|||1uww|2t2t|mo
+Casa Margarita|ch|||Calle el Nogal 2173|||1uqy|2va1|mo
+Casa Mediterráneo Tropical|ch|||Urbanización Alfamar 51B|||1upc|2v47|mo
+Casa Naranjita|ch|||Calle el Laurel 2176|||1uqt|2v9u|mo
+Casa Pili Madrid|ap|||Calle de Sámbara 105|28027||2n6v|2v1s|mo
+Casa Rural El Sauce|ap||||||2kha|36d4|mo
+Casa Rural La Jara|ch|||Camino del Lomo Alto|38310||1zl|3lt|mo
+Casa Tropical|ch|||Calle el Nogal 2172|||1uqy|2va4|mo
+Casa de Huespedes Mota del Cuervo 3|x|||CALLE de Mota del Cuervo 3|28043||||m|9
+Casa de Huéspedes|x|||CALLE de Sincelejo 6|28033||||m|9
+Casa de Huéspedes|x|||Calle Boldano 41|28027||||m|9
+Casa de Huéspedes|x|||CALLE de Montejurra 30|28017||||m|9
+Casa de Huéspedes|x|||CALLE Gran Vía 55|28013||||m|9
+Casa de Huéspedes|x|||Calle Virgen Del Sagrario 21|28027||||m|9
+Casa de Huéspedes|x|||CALLE de Carlos Aurioles 36|28018||||m|9
+Casa de Huéspedes|x|||PLAZA de Ribadeo 5|28029||||m|9
+Casa de Huéspedes|x|||CALLE del Manzanares 26|28005||||m|9
+Casa de Huéspedes|x|||Calle Ventura Rodriguez 4|28008||||m|9
+Casa de Huéspedes|x|||CALLE de Blas Cabrera 97|28044||||m|9
+Casa de Huéspedes|x|||CALLE de Palencia 32|28020||||m|9
+Casa de Huéspedes|x|||CALLE del Teniente Muñoz Díaz 8|28018||||m|9
+Casa de Huéspedes|x|||AVDA de Valladolid 3|28008||||m|9
+Casa de Huéspedes|x|||CALLE de Pegaso 11|28043||||m|9
+Casa de Huéspedes|x|||CALLE de Carretas 14|28012||||m|9
+Casa de Huéspedes|x|||CALLE del Oriana 21|28045||||m|9
+Casa de Huéspedes Boscán|x|||CALLE de Juan Boscán 72|28017||||m|9
+Casa de Huéspedes Carabanchel|x|||CALLE de Saturnino Tejera 28|28025||||m|9
+Casa de Huéspedes Gómez Ulla|x|||CALLE del Petirrojo 8|28047||||m|9
+Casa de huespedes Cedros|x|||CALLE de los Cedros 59|28005||||m|9
+Casa de huéspedes|x|||CALLE de Chima 2|28033||||m|9
+Casa de huéspedes|x|||CALLE de Alfonso VI 4|28005||||m|9
+Casa de huéspedes|x|||CALLE de la Cruz 27|28012||||m|9
+Casa de huéspedes|x|||CALLE Gran Vía 57|28013||||m|9
+Casa de huéspedes|x|||CALLE de San Bernardo 20|||||m|9
+Casa de huéspedes|x|||PLAZA de Tirso de Molina 13|28012||||m|9
+Casa de huéspedes|x|||CALLE Gran Vía 57|28013||||m|9
+Casa de huéspedes|x|||CALLE de Carretas 14|28012||||m|9
+Casa de huéspedes|x|||CALLE del Marqués Viudo de Pontejos 3|28012||||m|9
+Casa de huéspedes|x|||CALLE Gran Vía 59|28013||||m|9
+Casa de huéspedes|x|||CALLE Gran Vía 59|28013||||m|9
+Casa de huéspedes|x|||CALLE de San Bernardo 13|||||m|9
+Casa de huéspedes|x|||CALLE Gran Vía 59|28013||||m|9
+Casa de huéspedes|x|||CALLE de Moratín 50|28014||||m|9
+Casa de huéspedes|x|||CALLE de la Aduana 33|28013||||m|9
+Casa de huéspedes|x|||CALLE de la Aduana 33|28013||||m|9
+Casa de huéspedes|x|||CALLE del Marqués Viudo de Pontejos 3|28012||||m|9
+Casa de huéspedes|x|||CALLE del Pez 9|28004||||m|9
+Casa de huéspedes|x|||CALLE Gran Vía 55|28013||||m|9
+Casa familiar boutique|x|||CALLE de Perseo 6|28007||||m|9
+Casas Rurales "Las Cañadillas"|ch||||||2bz3|2liy|mo
+Casillas|x|||CALLE de Hortaleza 4|28004||2n2e|2um9|m|9
+Castellana|x|3||CALLE de la Luna 28|28004||2ncy|2uns|m|9
+Castellana|x|||CALLE de Carretas 31|28012||2ncy|2uns|m|9
+Castellana Norte Suites|x|||CALLE de Marcelina 8|28029||||m|9
+Cc Opera Suites|x|||CALLE de la Flora 3|28013||||m|9
+Cele|x|||CALLE de la Aduana 23|28013||||m|9
+Ch Av Guadalajara|x|||AVDA de Guadalajara 67|28032||||m|9
+Ch Catrachos Rooms|x|||CALLE del Barco 5|28004||||m|9
+Ch Cuatro Torres|x|||CALLE de la Virgen de Aránzazu 33|28034||||m|9
+Ch Didi Colonia|x|||CALLE de Sierra de Cuerda Larga 2|28038||||m|9
+Ch Parra 41|x|||CALLE de la Parra 41|28025||||m|9
+Ch Sarria|x|||CALLE de Sarriá 28|28029||||m|9
+Chalet (nom non renseigné)|ch||||||389x|1omf|mo
+Charming Madrid Ventas|x|||Calle Luis Piernas 30|28017||||m|9
+Chelo|x|||CALLE de Hortaleza 17|28004||2n2n|2umb|m|9
+Chillon|x|||CALLE de la Virgen de Aránzazu 1|28034||||m|9
+Coliving Atocha|x|||Paseo Santa Maria De La Cabeza 23|28045||||m|9
+Coliving Marques De Vadillo|x|||Avda Emperatriz Isabel 4|28019||||m|9
+Coliving Salamanca|x|||CALLE de Montesa 43|28006||||m|9
+Comeback|ch|||Urbanización Costa Aguilera Baja 26|||1up3|2v9t|mo
+Compostela Suites|ap|||Calle Zambrana 4|||2n9u|2vjp|mo
+Cortijo Azul|ch||||||1uwr|2t76|mo
+Cortijo El Rey|ch||||||1ux3|2t70|mo
+Criado|x|||CALLE de Hortaleza 7|28004||||m|9
+Cuatro Torres|x|||Calle Virgen De Aranzazu 33|28034||||m|9
+Cuatro Torres|x|||Calle Virgen De Aranzazu 27|28034||||m|9
+Cuenca|x|||PLAZA de la Beata María Ana de Jesús 6|28045||2kez|36li|m|9
+Cálamo Guesthouse|x|||Calle Lope De Vega 11|28014||2n0j|2umy|m|9
+Dachita Frigiliana|ch||||||1uxi|2t4l|mo
+Denver|x|||CALLE de San Bernardino 8|28015||||m|9
+Diana|x|||CALLE de Relatores 3|28012||||m|9
+Dobo / B90|x|||CALLE de Boltaña 90|28022||||m|9
+Dobo / M8|x|||CALLE de Molins de Rey 8|28034||||m|9
+Dobo / V93|x|||CMNO de Valderribas 93|28038||||m|9
+Dobo Homes PF3|x|||Calle Bernardino Obregón 19|28012||||m|9
+Dobo Homes Pe230|x|||Paseo De Extremadura 230|28011||||m|9
+Dobo Homes Sb20|x|||CALLE de San Bernardo 20|28015||||m|9
+Dobo Madrid Numancia|x|||CALLE de Pico Moncayo 1|28038||||m|9
+Dobohomes D14|x|||CALLE del Desengaño 14|28004||||m|9
+Dolce Vita|x|||CALLE de San Bartolomé 4|28004||||m|9
+Dresgel|x|||CALLE de Hilario Sangrador 4|28011||||m|9
+Easo|x|||CALLE Gran Vía 64|28013||||m|9
+El Brezo|x|||CALLE de la Princesa 45|28008||2kqz|2fyn|m|9
+El Carmen|x|||CALLE de la Cava Alta 5|28005||||m|9
+El Fontán|ap||||||37iw|2bci|mo
+El Leon De Oro|x|||CALLE de la Cava Baja 12|28005||||m|9
+El Limonero|ch|||Urbanización Alfamar 51C|||1upa|2v48|mo
+El Palmito|ch||||||1uom|2v84|mo
+El Termino|x|||CALLE de Bravo Murillo 253|||||m|9
+El Zamorano|x|||CALLE de Toledo 82|28005||||m|9
+Emba Room|x|||CALLE de Fernando Poo 2|28045||||m|9
+Emerita|x|||CALLE de Santa María 41|28014||||m|9
+Encarnacion|x|||CALLE de la Ballesta 26|28004||||m|9
+Eric Vökel Boutique Apartments|ap|||Calle de San Bernardo 61|28015||2n3z|2uki|mo
+Escude|x|||CALLE de Barquillo 49|28004||||m|9
+Esquina el molino|ap||||||2n2z|2uld|mo
+Essential Stays Madrid Carabanchel|x|||CALLE de Muguet 8|28044||||m|9
+Extremadura|x|||CALLE de Piamonte 12|28004||||m|9
+Ferraz|x|||CALLE de Ferraz 34|28008||||m|9
+Finca Parrilla|ch||||||1uxb|2t4r|mo
+Flipco Cantueso|x|||CALLE del Cantueso 41|28039||||m|9
+Florez|x|||CALLE de la Ballesta 12|28004||||m|9
+Florinda|x|||CALLE del Barco 13|28004||||m|9
+Forever Young Apartments|ap|||Calle de los Reyes 11|28015||2n3d|2ujt|mo
+Gago|x|||CALLE de Guzmán el Bueno 9|||||m|9
+Galaica|x|||CALLE de Alcántara 16|28006||||m|9
+Galan|x|||CALLE de Preciados 36|28013||||m|9
+Gamarra|x|||CALLE de Luis Gómez 3|28025||||m|9
+Gil Ramos|x|||CALLE de la Luna 19|28004||||m|9
+Gonzalez|x|||CALLE de San Bernardino 15|28015||||m|9
+Good Stay Rooms|x|||CALLE de los Embajadores 1|||||m|9
+Gran Central Suites|ap|||Calle de Minas 12|28004||2n3i|2uks|mo
+Gualcala|x|||CALLE de Arriaza 3|28008||||m|9
+Guerrero|x|||CALLE de Hernán Cortés 7|28004||20bf|2owu|m|9
+Habitaciones Europa|x|||CALLE de Carolina Coronado 14|28017||||m|9
+Hermandad Urban Loft|x|||CALLE de la Hermandad 16|28025||||m|9
+Home 42|x|||CALLE de San Modesto 42|28034||||m|9
+Horizonte|x|||CALLE de Atocha 28|28012||2n0e|2ulz|m|9
+Hospedaje Canal De Suez|x|||CALLE del Canal de Suez 19|28042||||m|9
+Hospedaje Colonia Vallecas|x|||Calle Sierra De La Cuerda Larga 37|28038||||m|9
+Hospedaje La Paz|x|||PLAZA de Villafranca de los Barros 2|28034||||m|9
+Hospedaje Nueva Numancia|x|||CALLE de Ángela González 16|28038||||m|9
+Hospedaje Puente De Vallecas|x|||Calle Sierra De Segura 2|28038||||m|9
+Hostal Murcia|x|||CALLE del Marqués Viudo de Pontejos 3|28012||24mt|3eaf|m|9
+Hôtel (nom non renseigné)|h||||||2n06|2ulb|mo
+Hôtel (nom non renseigné)|h||||||2n2n|2ul5|mo
+Hôtel (nom non renseigné)|h||||||2n9h|2vu1|mo
+Hôtel (nom non renseigné)|h||||||2neq|2tyg|mo
+Hôtel (nom non renseigné)|h||||||2n2q|2uu2|mo
+Hôtel (nom non renseigné)|h||||||2nsg|2utx|mo
+Hôtel (nom non renseigné)|h||||||2adb|2m0x|mo
+Hôtel (nom non renseigné)|h|||Calle del Moscatelar 20|||2ncg|2v0v|mo
+Hôtel (nom non renseigné)|h||||||2n9w|2vsc|mo
+Hôtel (nom non renseigné)|h|1||Calle de Casas de Miravete 15|||2mp3|2v2w|mo
+INVERSION DE Pacifico asesores inmobiliarios SL|x|||CALLE de la Marroquina 104|28030||||m|9
+Ibis Budget Madrid Calle Alcala|x|||CALLE de Rufino González 19|28037||2n7l|2v6r|m|9
+Iconic Suites|ap|||Calle de Luis Cabrera 37|28002||2n8n|2utk|mo
+Internacional Ii|x|||CALLE de Magallanes 14|28015||||m|9
+Inversion De Inmuebles Riverside|x|||CALLE del Alcalde Sáinz de Baranda 80|28007||||m|9
+Inversion De Pacifico Asesores Inmobiliario Sl|x|||CALLE de la Marroquina 65|28030||||m|9
+Isabel Guest House|x|||Calle Pan Y Toros 7|28041||2n21|2ulh|m|9
+Jaen|x|||CALLE de Cervantes 5|28014||2n0o|2umy|m|9
+Jardines|x|||CALLE de los Jardines 23|28014||||m|9
+Jose|x|||CALLE de Fuencarral 31|||||m|9
+Jose Del Pino|x|||Calle José Del Pino 48|28021||||m|9
+Julian Besteiro 9|x|||CALLE de Julián Besteiro 9|28020||||m|9
+Kinkuna|ch||||||1uxa|2t30|mo
+L & H|ap|||Calle de Calatrava 17|||2mz8|2uj9|mo
+La Asturiana|x|||CALLE de Ruiz 11|||||m|9
+La Canadiense|x|||CALLE de la Madera 28|28004||||m|9
+La Casa Lucia 01|x|||CALLE de Sorzano 16|28043||||m|9
+La Casa Lucia 02|x|||PLAZA de Valvanera 1|28043||||m|9
+La Casera|x|||CALLE de Grafal 14|28005||||m|9
+La Casita -The Writers Retreat|ch||||||1ux2|2t49|mo
+La Concepcion|x|||CALLE de los Jardines 11|28013||2jd4|2oxd|m|9
+La Glorieta|x|1||CALLE de Fuencarral 105|||||m|9
+La Latina|ap|||Calle del Duque de Rivas 4|28012||2n0f|2ukn|mo
+La Manchega|x|||CALLE de Méndez Álvaro 6|||||m|9
+La Montañesa|x|||CALLE de Arriaza 5|28008||2n2g|2ui1|m|9
+La Palmera|x|||TRVA de San Mateo 6|28004||||m|9
+La Perla|x|||CALLE de Leganitos 10|28013||||m|9
+La Pinietsa|ch||||||37i4|2bfb|mo
+La Posada De El Chaflan|x|||AVDA de Pío XII 34|||||m|9
+La Posada De Huertas|x|||CALLE de las Huertas 21|||2n0i|2umn|m|9
+La Roca Rara|ch||||||1uvq|2t5i|mo
+La Salmantina|x|||CALLE de las Minas 6|28004||||m|9
+La Serrana|x|||CALLE Mayor 41|28013||||m|9
+Las Artes De Atocha|x|||CALLE de Fucar 22|28014||||m|9
+Las Fuentes|x|||CALLE de las Fuentes 10|28013||2n1i|2uk3|m|9
+Las Torres|x|||CALLE de la Isla Graciosa 19|28034||2n09|2ump|m|9
+Le Petit Palu Barco|x|||CALLE del Barco 13|28004||||m|9
+Lemus|x|||CALLE de Hortaleza 7|28004||2n2e|2um6|m|9
+Leon|x|||CALLE de Atocha 21|28012||||m|9
+Lerida 35|x|||CALLE Lérida 35|28020||||m|9
+Lofts Torregrosa - Ifema|x|||CALLE de Torregrosa 1|28043||||m|9
+Logroñesa|x|||CALLE de Pérez Galdós 4|28004||||m|9
+Loop America|x|||AVDA de América 58|28028||||m|9
+Los Ancares|x|||CALLE de Mejía Lequerica 3|28004||||m|9
+Los Angeles|x|||CALLE de Barbieri 10|28004||||m|9
+Los Cazadores|x|||CALLE del Puerto de Alazores 32|28031||2mqt|2v75|m|9
+Los Cazadores|x|||CALLE de Sierra de Gredos 11|28031||2mqt|2v75|m|9
+Los Mendozas|x|||PASEO de la Reina Cristina 8|28014||||m|9
+Loumar|x|||CALLE del Pez 7|28004||||m|9
+Lourdes|x|||CALLE de la Virgen de los Peligros 10|28013||2n1w|2uml|m|9
+Lumiere|x|||CALLE de las Tres Cruces 4|28013||||m|9
+Luque|x|||CALLE de Vital Aza 37|28017||||m|9
+Luz|x|||CALLE de las Fuentes 10|28013||2n1h|2uk3|m|9
+Lyon|x|||CALLE de Lope de Vega 13|28014||||m|9
+Líbere Madrid Malasaña|ap||||||2n49|2ulp|mo
+MH Soho Madrid|ap||||||2n6v|2utc|mo
+Mad Coliving|x|||CALLE de Escalona 55|28024||||m|9
+Madrid Airport Suites|ap|2||Calle de Lola Flores 4|28022||2n9d|2vtw|mo
+Madrid Río|x|||CALLE de Linneo 8|28005||2mtj|2umd|m|9
+Madrid Urban Stay|x|||CALLE de Achuri 15|28017||||m|9
+Madridcito|x|||CALLE de la Montera 20|28013||||m|9
+Magdalena|x|||CALLE de la Magdalena 26|28012||||m|9
+Maison d'hôtes (nom non renseigné)|mh||||||2n1c|2un5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2n7u|2vaq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2upl|4472|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2mz1|2ul8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2mzr|2ul9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle de las Fuentes 8|28013||2n1g|2uk2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2n1i|2uup|mo
+Malasaña Dreams|x|||CALLE de Ruiz 19|28004||||m|9
+Malasaña Luxury Suites|x|||CALLE de Augusto Figueroa 3|28004||||m|9
+Marichelo|x|||CALLE de Fernando el Católico 9|28015||||m|9
+Mary|x|||CALLE de la Ilustración 12|28008||||m|9
+Membibre|x|||CALLE de Fuencarral 41|||||m|9
+Mensa|ch|||Urbanización Alfamar 48A|||1upb|2v3y|mo
+Minas Central Suites|ap|||Calle de Minas 5|28004||2n3i|2ukr|mo
+Miosotis Suites|ap|||Calle de Miosotis 15A|||2nen|2umi|mo
+Mollo|x|||CALLE de Atocha 104|28012||2mzj|2unq|m|9
+Molsan|x|||CALLE del Pez 40|28004||2n3h|2ukh|m|9
+Moncloa|x|||CALLE del Marqués de Urquijo 33|28008||2n63|2uhu|m|9
+Moraleda|x|||CALLE de Valverde 47|28004||25nx|2zzl|m|9
+Murallas Ii|x|||CALLE de Francisco Navacerrada 25|28028||||m|9
+Muñoz Madroño|x|||CALLE de Arriaza 3|28008||||m|9
+Nancy|x|||CALLE de Fuencarral 31|||||m|9
+Nandi|x|||CALLE de San Bernardino 8|28015||||m|9
+Navarra|x|||CALLE de Navarra 16|28039||||m|9
+Neri|x|||CALLE de San Felipe Neri 4|28013||||m|9
+Nevado|x|||CALLE del Duque de Liria 7|28015||||m|9
+New Point|ap|||Calle de las Hileras 8|28013||2n1f|2uk7|mo
+New Point Madrid|ap|||Calle de la Montera 43|28013||2n20|2ulq|mo
+Nido Moncloa|x|||PLAZA de Alcira 11|28039||||m|9
+Noaan Apartments|ap|||Calle Almadén 26|||2mzp|2uo9|mo
+Node|ap||||||2mns|2ua6|mo
+Noviciado|x|||CALLE de San Bernardo 55|||2n3v|2ukf|m|9
+Nuestra Señora De Lourdes|x|||CALLE de José Ortega y Gasset 11|28006||||m|9
+Nuestra Señora Del Pilar|x|||CALLE del General Pardiñas 80|||||m|9
+Nueva Montaña|x|||CALLE de la Luna 34|28004||2n30|2ukl|m|9
+Numancia|x|||CALLE de Fernández de los Ríos 5|28015||||m|9
+Ola Living Chamartin|x|||CALLE de Mauricio Ravel 3|28046||||m|9
+Ola Living Tetuán|x|||CALLE de Sánchez Preciado 12|28039||||m|9
+Oliver|x|||CALLE de Espoz y Mina 7|28012||2ale|3ly4|m|9
+Olmedo|x|||CALLE de la Victoria 8|28012||||m|9
+Orense|x|||CALLE de San Bernardino 10|||1znl|2cz7|m|9
+Overnight Madrid|x|||CALLE de la Princesa 45|28008||||m|9
+P1 Aptos Cuatro Caminos|ap||||||2n9z|2ulz|mo
+PAlLACIOS|x|||CALLE de Atocha 28|28012||||m|9
+Paco Rooms|x|||CALLE del Barco 12|28004||||m|9
+Papay|x|||CALLE de Hernani 9|28020||||m|9
+Paradise Suites Madrid|x|||Ctra Canillas 15|28043||||m|9
+Paredes de Nava|x|||CALLE de Paredes de Nava 27|28017||||m|9
+Perpetuo Socorro|x|||CALLE del Caballero de Gracia 18|28013||||m|9
+Pez Azul|x|||CALLE del Pez 9|28004||2n35|2ul2|m|9
+Pilar|x|||PASEO de las Delicias 154|28045||||m|9
+Placer|x|||CALLE de Dulcinea 61|28020||||m|9
+Plaza 5 Rooms Vistalegre|x|||CALLE de Juan Alonso 5|28047||||m|9
+Prada|x|||CALLE de Juanelo 18|28012||2n2o|2umc|m|9
+Preciados|x|||CALLE de Preciados 42|28013||2n25|2uke|m|9
+Prieto|x|||CALLE de la Cruz 14|28012||2n0z|2ulx|m|9
+Prime Residence|ap|||Calle de García de Paredes 92|||2n6s|2up0|mo
+Proasol|x|||CALLE del Almirante 16|28004||||m|9
+Puentelarra 24|x|||CALLE de Puentelarra 24|28031||||m|9
+Puerto Del Monasterio 21|x|||Calle Puerto Del Monasterio 21|28053||||m|9
+Queens Plaza Mayor I|x|||CALLE de Concepción Jerónima 6|28012||||m|9
+Quevedo|x|||CALLE de Viriato 9|28010||33vv|2g2t|m|9
+R. C.|x|||CALLE de Loreto y Chicote 5|28004||||m|9
+Rayuela|x|||CALLE de Fuencarral 41|||2n30|2um7|m|9
+RealBites|ap|||Calle de San Vicente Ferrer 18|||2n3t|2ulm|mo
+Remi|x|||CALLE de los Jardines 11|28013||||m|9
+Residencia universitaria Vallehermoso|ap||||||2n8i|2ujk|mo
+Ri Hostels|x|||CALLE de Sallaberry 1|28019||||m|9
+Rico|x|||CALLE de Moratín 50|28014||2n2s|2um8|m|9
+Roisa Centro|ap|2||Calle de San Bernardo 87|28015||2n4m|2uko|mo
+Roma|x|||PLAZA de Santa Bárbara 8|28004||||m|9
+Rooms Madrid|x|||CALLE de Martínez Izquierdo 75|28028||||m|9
+Royal Begoña|x|||CALLE de la Virgen de Aránzazu 13|28034||||m|9
+Salome|x|||CALLE del Pez 40|28004||2n3h|2uki|m|9
+Sambara 26|x|||CALLE de Sambara 26|28027||||m|9
+San Bernardo 20|x|||CALLE de San Bernardo 20|28015||||m|9
+San Jose|x|||CALLE de San José 8|28014||||m|9
+San Jose|x|||PLAZA del Celenque 1|28013||||m|9
+San Marcelo 10|x|||CALLE de Ricardo Ortiz 33|28017||||m|9
+Sanchez|x|||CALLE de Alcalá 145|||32g3|3o95|m|9
+Santa Ana|x|||CALLE de Francisco de Rojas 3|28010||||m|9
+Santa Barbara|x|||CALLE de Santa Bárbara 1|28004||||m|9
+Santa Cruz|x|||CALLE de la Colegiata 16|28012||2n0y|2ukv|m|9
+Santa Gema|x|||CALLE de Alcalá 131|||||m|9
+Santa Maria De La Cabeza 129|x|||PASEO de Santa María de la Cabeza 129|28026||||m|9
+Sateli|x|||CALLE de la Puebla 14|28004||||m|9
+Script|x|||PLAZA de las Cortes 4|28014||||m|9
+Sevilla Moreno|x|||CALLE Mayor 68|28013||||m|9
+Siete Monos|x|||CALLE de Fuencarral 22|28004||||m|9
+Six Rooms|ap|||Calle de Relatores 10|28012||2n0b|2ulk|mo
+Six Rooms Cortezo|x|||CALLE del Doctor Cortezo 17|28012||||m|9
+Six Rooms Plaza Mayor|x|||CALLE de Atocha 32|28012||||m|9
+Six Rooms Relatores|x|||CALLE de Relatores 3|28012||||m|9
+Smart Apartments Madrid|ap|||Calle de López de Hoyos 60|28002||2n7z|2us1|mo
+Starr Villa|ch|||Urbanización Alfamar 51D|||1upa|2v46|mo
+Suarez|x|||CALLE Postas 11|28012||||m|9
+Teijeiro|x|||CALLE de Ariza 3|28047||||m|9
+The Garden Madrid|x|||Calle Madre Carmen De Niño Jesus 8|28002||||m|9
+Tineo|x|||CALLE de Redondilla 4|28005||||m|9
+Toledo|x|1||CALLE del Conde de Romanones 10|28012||||m|9
+Top Iriarte Beddie & Brekkie Barrio Salamanca|x|||CALLE de Iriarte 6|28028||||m|9
+Urban Home|x|||CALLE de Guzmán el Bueno 67|||||m|9
+Vara|x|||CALLE de Alicante 2|28045||||m|9
+Vazquez|x|||CALLE de la Virgen de Aránzazu 1|28034||1umz|2p4c|m|9
+Victoria-sol|x|||CALLE de la Victoria 2|28012||||m|9
+Villa Aer Domus|ch|||Calle el Abeto 2191|||1uql|2v9u|mo
+Villa AingAlay|ch|||Calle el Olmo 2084|||1uql|2vac|mo
+Villa Al Ventura|ch|||Calle El Plátano 1071|||1uq7|2vaq|mo
+Villa Alberto|ch||||||1uwv|2t4i|mo
+Villa Alcazaba|ch|||Urbanización Alfamar 34|||1upa|2v4k|mo
+Villa Alegria|ch||||||1uwe|2t3y|mo
+Villa Altaïr|ch|||Urbanización Alfamar 63|||1upo|2v4y|mo
+Villa Antonio|ch||||||1uu8|2t7y|mo
+Villa Arantxa|ch||||||1uwx|2t49|mo
+Villa Aries|ch||||||1uuz|2t63|mo
+Villa Buganvilla|ch|||Urbanización Alfamar 50A|||1upd|2v44|mo
+Villa Capricho|ch||||||1uwx|2t6q|mo
+Villa Cipreses|ch||||||1uwv|2t47|mo
+Villa Delfín Blanco|ch|||Urbanización Costa Aguilera Baja 167|||1uoz|2v9z|mo
+Villa Domus Aurea|ch|||Calle el Laurel 2248|||1uqw|2v9i|mo
+Villa El Último Gavilán|ch|||Calle El Sol 1029|||1uqd|2vax|mo
+Villa Endless Views|ch|||Calle el Algarrobo 2243|||1ur6|2va1|mo
+Villa Esmeralda|ch|||Urbanización Alfamar 106|||1ups|2v52|mo
+Villa Esperanza|ch|||Calle el Olmo 2182|||1uqs|2v9p|mo
+Villa Frigiliana San Rafael|ch||||||1uwx|2t3u|mo
+Villa Gunilla|ch|||Urbanización Alfamar 74|||1upg|2v4i|mo
+Villa La Californie|ch|||Urbanización Pargo 6|||1upf|2vaw|mo
+Villa La Raijana|ch|||Urbanización Costa Aguilera Alta|||1uq2|2vaa|mo
+Villa La Roca|ch|||Calle el Tomillo 2121|||1uqx|2vah|mo
+Villa Las Cadas|ch||||||1uwr|2t7k|mo
+Villa Las Vistas|ch|||Calle el Esparto 2092|||1uqj|2vaa|mo
+Villa Los Pinos|ch|||Urbanización Costa Aguilera Alta|||1upr|2va4|mo
+Villa Luna|ch|||Calle el Nogal 2230|||1ur8|2vab|mo
+Villa Mandala|ch|||Calle el Abeto 2193|||1uqj|2v9r|mo
+Villa Mattias|ch|||Calle el Abeto 2193A|||1uqm|2v9p|mo
+Villa Merise|ch|||Urbanización Costa Aguilera Alta 27|||1upg|2va8|mo
+Villa Miramar|ch|||Calle el Algarrobo 2209|||1ur8|2v9o|mo
+Villa Morera Bed & Breakfast|ch||||||1ux0|2t4v|mo
+Villa Ocean Pearl|ch|||Calle el Nogal 2232|||1ur6|2va4|mo
+Villa Olivia|ch||||||1uww|2t3r|mo
+Villa Palacio|ch|||Calle el Olmo 2098|||1uqp|2va9|mo
+Villa Paraíso Azul|ch|||Urbanización Costa Aguilera Alta 36|||1ups|2va2|mo
+Villa Pastora|ch||||||1uu5|2t82|mo
+Villa Pelae|ch||||||1uxo|2t45|mo
+Villa Plata|ch|||Calle de los Almendros 2170|||1ur3|2va9|mo
+Villa Polo|ch|||Urbanización Costa Aguilera Baja 160|||1up4|2vaa|mo
+Villa Quinto Pino|ch||||||1uy5|2t5w|mo
+Villa Rafaela|ch||||||1uxj|2t4j|mo
+Villa Rocas|ch|||Urbanización Costa Aguilera Baja 172B|||1uos|2v9q|mo
+Villa Sol y Mar|ch|||Calle de los Almendros 2107B|||1uqt|2vai|mo
+Villa Tomise|ch|||Urbanización Costa Aguilera Baja 154|||1up5|2va3|mo
+Villa Tomise|ch|||Urbanización Costa Aguilera Baja 154|||1up7|2vb0|mo
+Villa Tranquilidad|ch|||Calle el Abeto 2187|||1uqo|2v9s|mo
+Villa Vallbo|ch||||||1ux5|2t2y|mo
+Villa Vistasmar|ch|||Urbanización Alfamar 107|||1upp|2v50|mo
+Villa Vittorio|ch|||Calle el Olmo 2096|||1uqq|2va2|mo
+Visa|x|||CALLE de Pérez Galdós 7|28004||||m|9
+Waou Gran Via Apartment III|ap|||Calle del Caballero de Gracia 16|28013||2n22|2umd|mo
+Way Hostel Residence|x|||CALLE de Relatores 17|28012||||m|9
+We Madrid Rentals|ap|||Paseo de la Virgen del Puerto 15|28005||2n08|2ugn|mo
+Woo! Homtels|ap|||Cuesta de San Vicente 10|28008||2n2l|2uig|mo
+Woohoo Rooms Boutique Sol|x|||CALLE de Carretas 7|28012||||m|9
+Woohoo Rooms Hortaleza|x|||CALLE de Hortaleza 21|||||m|9
+Woohoo Rooms Unique Madrid|x|||CALLE de Concepción Arenal 6|28004||||m|9
+Woohoo Suites Madrid|x|||CALLE de Concepción Arenal 6|28004||||m|9
+Yolanda|x|||CALLE de Luis Vélez de Guevara 8|28012||2f1s|49tx|m|9
+Your other home|x|||CALLE de Fermín Caballero 70|28034||||m|9
+apartamento de antonio|ap||||||2mtx|2uke|mo
+casa huéspedes|x|||CALLE de Gutierre de Cetina 27|28017||||m|9
+kelomr|x|||CALLE de Castilla 3|28039||||m|9
+Ópera Stays By Charming|x|||CALLE de los Caños del Peral 9|28013||||m|9

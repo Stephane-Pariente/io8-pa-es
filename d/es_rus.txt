@@ -1,0 +1,10 @@
+@es_rus|37.9|-3.6|es|Rus
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural La Yedra|h|3|17|Ctra. Cordoba-valencia, Km. 139,2|23430|||||1
+El Sevillano|pe||15|Cr Cordoba-valencia, S/n 0|23430|||||1
+Paraje La Lambra|h|3|11|Cr Canena-arquillos, Km. 3|23430||1d6|uv||1
+Hostal-Restaurante El Sevillano|h||||||13u|12v|o
+Hostal-Restaurante La Glorieta|h||||||13g|134|o
+Hotel-Restaurante Las Campanicas|h|||Carretera Córdoba-Valencia|23430||148|129|o
+La Noria|h||||||26q|1bk|o
+Hôtel (nom non renseigné)|h||||||13g|134|mo

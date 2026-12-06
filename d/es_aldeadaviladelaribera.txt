@@ -1,0 +1,26 @@
+@es_aldeadaviladelaribera|41.0|-6.8|es|Aldeadávila de la Ribera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural Abuelo Román|ah|3|4||||1kx|1mm|o
+2|mo||||||1oo|1e1|o
+Albergue Juvenil La Noria|ah|||Calle la Noria 21|37250||1p9|1fl|o
+Apartamentos Rupurupay|mh|||Calle Cristóbal Martín Herrera 28|37250||1of|1f8|o
+Cabañas Miraduero|mh|||Calle Llanada 49|37250||1nr|1e3|o
+Casa Rural El Portal de las Arribes|mh|||Calle Sor Alegría 5|37250||1ow|1e3|o
+Casa Rural La Casona de Las Arribes|mh|||Calle Eras 60|37250||1n9|1ep|o
+Casa Rural el Almendro|mh|||Calle Fuente 14|37250||1op|1fs|o
+Casa Rural el Molino|mh|||Calle Eras 1|37250||1of|1fo|o
+Casa Rural el Olivo|mh|||Calle Fuente 12|37250||1oo|1fs|o
+Centro De Las Arribes|h|4||Calle CRISTOBAL MARTIN HERRERA 77-79|37250|||||8
+Corazón De Las Arribes|h|4||Carretera DE ALDEADÁVILA 39|37251|||||8
+El Palomar|h|2||Calle SIERRA 99|37250||1o0|1em||8
+El Paraiso|pe|||Calle J. CABALLERO 10|37250|||||8
+El Portal De Las Arribes|h|3||Calle SOR ALEGRIA, 5 D|37250|||||8
+Hostal Santa Cruz|mh||||||1jm|1oa|o
+Hotel Rural Corazón de Las Arribes|h|||Carretera de Aldeadávila 58|37250||1oh|1gg|o
+Hotel Rural Las Arribes|h||||||1oi|1gg|o
+Hotel Rural Rinconada de Las Arribes|h|||Calle Joaquín González 4|37250||1om|1e0|o
+La Hoja|h|3||Calle LA FUENTE 11|37250|||||8
+La Jara|h|3||Calle SEGUNDA DE ERAS 1|37250||1oc|1fo||8
+Rinconada De Las Arribes|h|1||Calle JOAQUIN GONZALEZ 4-6|37250|||||8
+Auberge de jeunesse (nom non renseigné)|ah||||||18i|1bh|mo
+Casa Rural Los Llanos|ch||||||18j|1bf|mo

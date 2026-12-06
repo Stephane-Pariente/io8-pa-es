@@ -1,0 +1,3 @@
+@es_santibanezvaldeiglesias|42.3|-6.1|es|Santibáñez Valdeiglesias
+Albergue Parroquial Santibáñez Valdeiglesias|ah||4|Calle Carromonte Bajo 3|24288||180|1b1|o
+Albergue Camino Francés|ah|||Calle Real 68|24288||180|1b6|o

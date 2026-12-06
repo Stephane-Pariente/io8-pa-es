@@ -1,0 +1,7 @@
+@es_villanuevadelrosario|0|0|es|Villanueva Del Rosario
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fresneda María|h|1|20|CAMINO CUEVA DEL AGUA (FRESNEDILLA) Nº S/N Compl.Dom. CAMINO DE LA FRESNEDILLA S/N|29312|||||1
+Venta Las Delicias|h|1|12|Cr Villanueva Del Rosario 0|29312|||||1
+El Cerezo|pe||11|Cl Huerta El Moruno 0|29312|||||1
+Albergue Municipal De Villanueva Del Rosario|pe||9|Calle Romero S/n|29312|||||1
+El Rosario|h|3|8|Cr A-359.pk.16 0|29312|||||1

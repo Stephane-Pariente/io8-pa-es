@@ -1,0 +1,30 @@
+@es_castrourdiales|43.2|-3.4|es|Castro-Urdiales
+B&B Hotel Castro Urdiales|h||78|Finca El Ciprés 1|39700||1ac|1ei|o
+Albergue Público de Peregrinos de Santullán|ah||||||14v|1gl|o
+Albergue de Peregrinos|ah|||Castro Urdiales 2041|39700||1gc|1ay|o
+Hostal Vista Alegre|mo||||||1b2|1h6|o
+Hotel Mioño|h||||||173|1it|o
+Hotel Rural La Llosa de Sámano|h||||||17e|1b9|o
+Posada Casa de los Olivos|h||||||16e|1i3|o
+Posada Rural Rosalía|mh||||||16h|16f|o
+Posada Spa Agua Viva|mo|||Alto de la Cruz 6|||1ah|1jn|o
+1 , 2, 3 y 4|ap||||||1g1|1ar|mo
+1 Mayo|ap|||Calle del Primero de Mayo 1/2/3/4|||1g1|1at|mo
+36|ap||||||1cg|1f9|mo
+67|ap||||||1a8|1fn|mo
+8 chalet 3 C|ap||||||1c7|1ek|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Cotolino 8|||1bo|1i1|mo
+Appartement touristique (nom non renseigné)|ap|||Subida Campijo 3 5 / 6 / 7|||1g6|1as|mo
+Barrio el Prado. Chalet 3C|ch||||||19s|1cg|mo
+Brazomar 32|ap||||||1b8|1go|mo
+Calle Ayuntamientos democráticos 7|ap||||||1bf|1jo|mo
+Calle Poeta Ángel Cobo 7|ap|||Calle Poeta Ángel Cobo 7|39700||1bs|1hu|mo
+Calle de Morales erostarbe 6|ap||||||1fq|1b6|mo
+Calle de morales erostarber|ap|||6  y 4|||1fq|1b6|mo
+Caserios 8|ap||||||1eg|1bp|mo
+Caseríos 9|ap||||||1eg|1bp|mo
+Chalet (nom non renseigné)|ch|||74 D 7|||18g|1bd|mo
+Diseminado|ch||||||196|1fh|mo
+Diseminado la Serna 2 casa 6|ap|||Calle Flavio 6|39700||196|1fi|mo
+Nicolas Torres 1 D|ap|||Avenida de Nicolás Torre 1D|39700||1be|1hi|mo
+San Andrés 1|ap||||||1bx|1hs|mo

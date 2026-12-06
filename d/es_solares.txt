@@ -1,0 +1,6 @@
+@es_solares|43.2|-3.9|es|Solares
+Apartamentos Turísticos Villa Fresnedo|h||||||1f9|18d|o
+Castilla Termal Balnerio de Solares|h|||Avenida de Calvo Sotelo 13|39710||1fm|1ad|o
+Hospedaje Rada|h|1||Avenida de Santander 8|39710||1f8|18s|o
+Hostal Casa Enrique|h|2|||||1g0|1ay|o
+La casa de la costura|ch||||||1g3|1a1|mo

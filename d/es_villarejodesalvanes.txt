@@ -1,0 +1,13 @@
+@es_villarejodesalvanes|40.0|-3.5|es|Villarejo de Salvanés
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue de Carabaña|ah||||||1w2|1uc|o
+Carmelo|h|||CALLE de la Encomienda 30|28590||6m1|a6j||9
+Casa Rural Tinao de la Petra|ah||||||wu|2lc|o
+Hospedería El Convento|h||||||1f6|31g|o
+Hotel Foxa Molino de Cantarranas|h|3|||||1to|1dh|o
+La Atalaya|h||||||xc|2on|o
+La Bodega De Quintin|h|||CALLE Toril 2|28590||1at|1pk||9
+Auberge de jeunesse (nom non renseigné)|ah||||||1s2|15q|mo
+Cabaña Oasis|ch||||||13n|26t|mo
+El Castillo|x|||CALLE de las Tres Cruces 3|28590||||m|9
+Hôtel (nom non renseigné)|h||||||1sy|1vl|mo

@@ -1,0 +1,17 @@
+@es_potes|43.0|-4.8|es|Potes
+Apartamentos Arenas Suites Potes|h|1||Calle de San Roque 31|39570||179|1e0|o
+Apartamentos Brisas del Deva|mh|||Calle de Eduardo García de Enterría 4|39570||173|1cs|o
+Arha|h|||Calle del Obispo 6|||16l|1da|o
+Casa Cayo|h|||Calle Cántabra 6|39570||16l|1cy|o
+Hostal La Serna|ah|||Calle de la Serna 11|39570||16r|1cm|o
+Hostal Lombraña|ah|||Calle el Sol 2|39570||16q|1cu|o
+Hostería La Antigua|mh|||Calle Cántabra 9|39570||16k|1cw|o
+Hostería Picos de Europa|ah|||Calle de San Roque 16|39570||172|1dz|o
+Hotel Valdecoro|h|3||Calle de Roscabado 5|39570||17m|1el|o
+La Casa del Capitán|mh|||Calle de Cervantes 2|39570||16s|1cy|o
+Mª Eugenia|ah|||Calle del Doctor Encinas 12|39570||16q|1df|o
+Arha Apartamentos|ap|||Calle de la Virgen del Camino|39570||16o|1bz|mo
+El Sol|ap|||Calle el Sol|39570||16m|1c6|mo
+Torre Calseco|ch|||Calle Llano 12|39570||16g|1co|mo
+Villa Elena|ch|||Calle de Roscabado 22|39570||17p|1f6|mo
+Villa Potes|ap||||||16h|1d8|mo

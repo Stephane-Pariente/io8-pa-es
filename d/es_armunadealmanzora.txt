@@ -1,0 +1,3 @@
+@es_armunadealmanzora|0|0|es|Armuña De Almanzora
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Valle Del Almanzora|h|3|52|Avda. Plataneras|04888|||||1

@@ -1,0 +1,7 @@
+@es_vilaflor|28.0|-16.8|es|Vilaflor
+Parador de Las Cañadas del Teide|h|3|37||||1qd|1c2|o
+El Sombrerito|h|2|17|Calle Santa Catalina 15|||170|190|o
+El Tejar & Spa|h||||||16t|19l|o
+Hotel Rural Vilaflor|h||||||182|19i|o
+La Casa Inglesa de Vilaflor|h|||Plaza Doctor Pérez Cáceres 6|38613||18b|199|o
+Ziggys Bed & Breakfast|mh||||||189|19g|o

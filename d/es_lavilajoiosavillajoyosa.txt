@@ -1,0 +1,21 @@
+@es_lavilajoiosavillajoyosa|38.3|-0.4|es|La Vila Joiosa/villajoyosa
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Allon Mediterránia|h|4|99|Avenida Del Puerto, 4|03570|||||4
+Montíboli|h|5|85|Partida El Montiboli, S/n|03570|||||4
+Censal|h|3|35|Avenida País Valencià, 25|03570|||||4
+El Mercat|h|1|35|Calle Jaime Soler Urrios, 4|03570||1lp|1af||4
+El Artista De Paraiso|h||14|Partida Paradís, 84|03570|||||4
+Rosa|h||13|Calle Quintana, 46|03570|||||4
+El Rosal|h||10|Plaza De La Iglesia, 2|03570|||||4
+Castelar Palace|h|2|9|Calle Major, 3|03570|||||4
+Vilamassalia Boutique Accommodation|h||7|Calle Pou, 1|03570|||||4
+Ca La Mar|pe||2|Calle Campello, 4 Local B|03570|||||4
+El Capricho B&b|pe||2|Calle Campello, 4-lc.a|03570|||||4
+Hacienda del Sol|h||||||1rx|18k|o
+Hotel Allon Mediterránea|h||||||1l9|1bl|o
+Hotel Bluesense|h|3|||||1i8|zr|o
+Hotel Servigroup Montiboli|h|5|||||1i3|10a|o
+Maria Zaragoza|h||||||1lv|1an|o
+Blue Line|ap|4|61|Avenida Marina Baixa, 11|03570||||m|4
+Vistamar|ap|3|28|Calle Puntes Del Moro, 15|03570||||m|4
+Castelar Palace & Spa|ap|3|16|Plaza Castelar, 1|03570||||m|4

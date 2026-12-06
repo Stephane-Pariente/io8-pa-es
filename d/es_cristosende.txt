@@ -1,0 +1,4 @@
+@es_cristosende|42.2|-7.6|es|Cristosende
+Casa Grande de Cristosende|h||5|Estrada de Cristosende 31|32765||1fu|v0|o
+Casa Victoria|mh|||20|32765||1fj|vc|o
+Hotel Apartamento Miradores do Sil|ap|||Estrada de Cristosende 19|32765||1fk|uw|o

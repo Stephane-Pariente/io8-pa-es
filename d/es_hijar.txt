@@ -1,0 +1,6 @@
+@es_hijar|41.0|-0.6|es|Hijar
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Ejercicios Ntra. Sra. Del Carmen|h||33|Ctra. Albalate, S/n|44530|||||7
+Casa Del Hijarano|h||15|Parque Calvario, S/n|44530|||||7
+Casa Rural Hospitalero|mh||4|Carretera de Alcañiz 11|44530||1c6|15q|o
+Hostal Ermita del Carmen|ah||||||1di|13d|o

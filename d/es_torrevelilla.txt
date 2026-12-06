@@ -1,0 +1,4 @@
+@es_torrevelilla|39.0|-0.5|es|Torrevelilla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Torreta|h||3|Avda. Aragon, 6|44641||185|132||7
+Chalet (nom non renseigné)|ch||||||18h|wc|mo

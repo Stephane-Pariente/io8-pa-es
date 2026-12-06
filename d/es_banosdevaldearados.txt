@@ -1,0 +1,9 @@
+@es_banosdevaldearados|41.6|-3.7|es|Baños de Valdearados
+Casa Rural Baco|h||4|Calle de la Fuente 9|09450||1b3|13t|o
+Casa Rural 1904|mh||||||1k1|vf|o
+Casa rural Las Piñuelas|mh||||||1kc|w2|o
+Casa rural Quintanilla|mh||||||1iz|ug|o
+Casa rural la Enebrada|mh||||||13w|1e3|o
+Casa rural las Casas de Moisés|mh|||Calle Alta 30|09450||1bf|141|o
+Casa rural los Tercios|mh||||||1bd|13w|o
+Casa rural la Finca de Salaverri|ch||||||17z|1h5|mo

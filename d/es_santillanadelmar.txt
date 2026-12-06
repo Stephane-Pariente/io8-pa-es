@@ -1,0 +1,23 @@
+@es_santillanadelmar|43.2|-4.3|es|Santillana del Mar
+Posada Araceli|h||11|Calle Revolgo 20|39330||1gc|1gc|o
+Albergue El Convento|ah||||||1gc|1h7|o
+Albergue Gándara|ah||||||1gl|1h9|o
+Apartamentos Tarrío|h||||||1gh|1gm|o
+Casona Los Caballeros|h|4||Barrio Vispieres|39360||1cj|1j0|o
+Casona Solar de Hidalgos|h||||||1gp|1h3|o
+Hospedaje Fernando|mh||||39330||1f5|1h4|o
+Hostería Miguel Ángel|mh|||Avenida del Alcalde Antonio Sandi|39330||1fx|1h3|o
+Hotel Altamira|h|3||Calle Cantón 1|39330||1gx|1hh|o
+Hotel Los Infantes|h|3||1|||1gj|1h8|o
+Hotel Museo Santillana|h|3||Calle El Cruce|39330||1gi|1gz|o
+La Casona de Revolgo|h|4|||||1gg|1gp|o
+Los Hidalgos|h||||||1g8|1gk|o
+Los Ángeles|h|||Calle Revolgo 19|39330||1ge|1gc|o
+Parador de Santillana Altamira|h|4||Plaza de Ramón Pelayo 11|39330||1gv|1hb|o
+Posada Ansorena|h|||Calle Cantón 10|39330||1gz|1hk|o
+Posada Santa Juliana|h||||||1gp|1h7|o
+Posada de Herran|mh||||39330||1ek|1fo|o
+San Marcos|h|4||Avenida del Alcalde Antonio Sandi 27|39330||1fg|1he|o
+hotel BestPrice Santillana del Mar|h|2||Calle Revolgo 16|39330||1gk|1g4|o
+Capriccio|ap|||Avenida del Alcalde Antonio Sandi|39330||1g0|1gz|mo
+La Casa Solariega|ap||||||1fk|1ha|mo

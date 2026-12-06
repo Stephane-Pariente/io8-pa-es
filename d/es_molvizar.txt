@@ -1,0 +1,3 @@
+@es_molvizar|36.6|-3.8|es|Molvizar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gasparrico|pe||11|Avda. De Itrabo, 114|18611||1fu|1g4||1

@@ -1,0 +1,4 @@
+@es_bollullosdelamitacion|0|0|es|Bollullos De La Mitacion
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gadafi|h|1|10|Cl Raquejo 19|41110|||||1
+Casa Paco|pe||9|Camino De Monasterejo, 3|41110|||||1

@@ -1,0 +1,8 @@
+@es_benabarre|41.9|0.3|es|Benabarre
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Delgado|h|2|12|C/ Vicente Piniés, 24|22580||1l4|1en||7
+Mars|h||9|C/ Vicente Piniés, 22|22580||1l5|1ej||7
+Casa Carmen|h|1|7|C/ Francisco Abad, 9|22580|||||7
+Rancho Bocalarroca|ah||6||||1ns|1gv|o
+Albergue de Benabarre|ah|||Plaza Palau Quer 3|22580||1ky|1ej|o
+Mas Roi|mh||||||186|1ad|o

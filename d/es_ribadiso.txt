@@ -1,0 +1,6 @@
+@es_ribadiso|42.8|-8.3|es|Ribadiso
+Albergue Milpés|ah||3|Calle Ribadiso 7|15819||108|19j|o
+Albergue Miraiso|ah||||||108|19h|o
+Albergue de Ribadiso|ah||||15819||10d|1b2|o
+Casa Garea|ah||||||10m|1fs|o
+Pensión Ribadiso|mh|||Puente romano de Ribadiso|15819||109|1b0|o

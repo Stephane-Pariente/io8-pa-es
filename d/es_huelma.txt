@@ -1,0 +1,5 @@
+@es_huelma|0|0|es|Huelma
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Angel|pe||15|Ctra. Cordoba-almeria, Km. 158|23560|||||1
+Solera|pe||9|Cr. Cordoba-almeria, Km. 99||||||1
+Aula De La Naturaleza "albergue De Las Cabritas"|x||5|Carretera Jv-3224 Paraje De Las Cabritas Nº S/n|23560||||m|1

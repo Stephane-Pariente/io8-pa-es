@@ -1,0 +1,4 @@
+@es_logrosan|39.2|-5.6|es|Logrosán
+Complejo Rural el Prado|h|||Carretera de Miajadas a límite de provincia de Toledo por Guadalupe|10120||138|17h|o
+Hostal Los Rosales|ah||||||113|xc|o
+Hotel Rural Real Ville de Berzocana|h||||||1tx|12n|o

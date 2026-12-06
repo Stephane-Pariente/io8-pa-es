@@ -1,0 +1,5 @@
+@es_campo|0|0|es|Campo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Cotiella|h|3|26|C/ San Antonio, S/n|22455|||||7
+Los Nogales|h|3|13|C/ Nugueret, 30|22450|||||7
+Turbon|h||9|Ctra. Benasque, S/n|22450|||||7

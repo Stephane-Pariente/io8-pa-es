@@ -1,0 +1,4 @@
+@es_boodepielagos|43.3|-4.1|es|Boo de Piélagos
+Albergue Piedad|ah||||||10g|16n|o
+Apartamentos Dunas de Liencres|h|3|||39478||xq|14g|o
+Aparthotel Playas de Liencres|h|3|||||yo|15s|o

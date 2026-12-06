@@ -1,0 +1,6 @@
+@es_villalcazardesirga|42.2|-4.7|es|Villalcázar de Sirga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Las Cantigas|h|1|5|Calle DOCTOR DURANGO 2|34449||wc|17s|o
+Albergue Don Camino|ah||4|Calle Real 23|34449||w8|16x|o
+Albergue de peregrinos municipal de Villalcázar de Sirga|ah||2|Plaza Mayor|34449||wa|17p|o
+Infanta Doña Leonor|h|1||Calle CONDES DE TORENO 1|34449|||||8

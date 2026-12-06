@@ -1,0 +1,6 @@
+@es_martorell|41.3|1.8|es|Martorell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ciutat Martorell|h|3|92|Avinguda Pau Claris s/n|08760||1do|xr||3
+Manel|h|2|29|Carrer Pere Puig 74|08760|||||3
+Sant Joan|h||23|Carrer Sant Joan 12|08760||4a6|a98||3
+Pension San Juan|mo|||Carrer de Sant Joan 12|||1di|z4|o

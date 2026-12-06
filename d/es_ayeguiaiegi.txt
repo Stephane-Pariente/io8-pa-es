@@ -1,0 +1,4 @@
+@es_ayeguiaiegi|0|0|es|Ayegui / Aiegi
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Juan|h|||Camino de Santiago 8|31240|||||10
+Casa Luisa|h|2||San Lázaro 7|31240|||||10

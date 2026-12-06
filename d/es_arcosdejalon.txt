@@ -1,0 +1,6 @@
+@es_arcosdejalon|0|0|es|Arcos de Jalón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Castillo De Somaen|h|5||Barrio ALTO 8|42257|||||8
+Hostal Numancia|h|1||Plaza GERARDO DIEGO 4|42250|||||8
+Hr Arcojalon|h|2||Avenida AUTOVIA A2 KM 167 167|42250|||||8
+Niza|h|1||Gerardo Diego , 2|42250|||||8

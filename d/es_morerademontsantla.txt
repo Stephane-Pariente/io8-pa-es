@@ -1,0 +1,5 @@
+@es_morerademontsantla|0|0|es|Morera de Montsant, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Terra Dominicata|h|5|26|Carrer Masia del Tancat s/n|43379|||||3
+El Balcó del Priorat|h|3|10|Carretera Escaladei 2|43361|||||3
+Els Troncs|h||4|Carrer Rambla 30|43379|||||3

@@ -1,0 +1,4 @@
+@es_aiguamurcia|0|0|es|Aiguamúrcia
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Grau|h|2|14|Carrer de Pere el Gran 3|43815|||||3
+Ca la Sió|h|1|4|Carrer Camps 4|43815|||||3

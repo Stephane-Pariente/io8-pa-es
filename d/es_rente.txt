@@ -1,0 +1,2 @@
+@es_rente|42.6|-7.6|es|Rente
+Casa Nova de Rente|mh||6||27616||1au|12v|o

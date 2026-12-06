@@ -1,0 +1,6 @@
+@es_ages|42.2|-3.6|es|Agés
+Albergue Fagus|ah||5|Calle Adobera 18|09199||1b4|xt|o
+Albergue El Pajar de Agés|ah||4|Calle Medio Paralela 12|09199||1b4|xk|o
+Albergue La Taberna de Agés|ah||1|Calle del Medio 21|09199||1b3|xj|o
+Camino de Santovenia|ah||||||17k|12j|o
+La Casa del Pajar de Agés|mh|||Calle del Medio 2|09199||1b7|xl|o

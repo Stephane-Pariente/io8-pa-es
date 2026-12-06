@@ -1,0 +1,13 @@
+@es_siles|38.2|-2.8|es|Siles
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Molino De Arriba|h|2|13|Ctra. De Las Acebeas, S/n|23380|||||1
+Hostal De Montaña El Parador|h|2|11|Ctra Hellin, 22 - 24|23380|||||1
+"cruz"|h|1|10|Cl Ladera, 3|23380||1gq|1nm||1
+Cabañas Rurales|ah||||||1of|1yg|o
+Casa Rural "Los Palenques"|ah||||||1ra|223|o
+Casas Rurales "Pinares del Guadalimar"|ah||||||1s3|22w|o
+Hostal-Restaurante El Parador|h||||||1h8|1od|o
+Residencia de Tiempo Libre de Siles|h||||||12x|1u5|o
+Zahara de los Olivos|h||||||1o6|wi|o
+COMPLEJO TURISTICO RURAL "LA PENDOLERA" (complejo)|ap|3||ALDEA LA PENDOLERA, Nº s/n|23380||||m|1
+Cortijo la Ajedrea|ap||||||1j6|21m|mo

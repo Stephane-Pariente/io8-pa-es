@@ -1,0 +1,16 @@
+@es_montseny|41.6|2.2|es|Montseny
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Husa Sant Bernat|h|3|23|Carretera BV-5301-Finca el Cot KM 20,8|08460|||||3
+Hostal Montserrat|h||19|Passeig Font s/n|08469||17u|1jk||3
+Can Barrina|h|2|11|Carretera Palautordera-Montseny KM 12,6|08469|||||3
+Sant Marçal|h|1|8|Carretera St. Celoni-Sta. Fe Montseny s/n|08460||1kj|1p7||3
+Ca l'Agnes-El Baiés de la Costa|mh||||||19r|1pf|o
+Can Dolça|mh||||||144|221|o
+Can Llobet|mh||||||12x|1xz|o
+Can Riera de Ciuret - Casa de colònies|ah||||||16g|1tg|o
+Can Rovira de Folgars|mh||||||14t|1vs|o
+Can Toni|mh||||||1bc|1m2|o
+Casa rural Can Pasqual|mh||||||136|1pd|o
+Sant Salvador de l'Arboç|mh||||||1b1|1eq|o
+el Polell|ah||||||12q|1hb|o
+Hôtel (nom non renseigné)|h||||||14r|1kq|mo

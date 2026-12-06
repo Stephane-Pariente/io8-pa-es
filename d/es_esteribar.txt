@@ -1,0 +1,19 @@
+@es_esteribar|42.7|-1.7|es|Esteribar
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Hostería de Zubiri|mh||10|Roncesvalles 6|31630||1rt|1i7|o
+El Peregrino|pe|1|4|San Nicolás 50|31698||1ki|18n|o
+Zaldiko|ah|1|3|Roncesvalles 10 1º Dcha|31630||1rx|1ig|o
+Akerreta|h|2||Transfiguración 11|31698||1in|17g||10
+Amets|pe|1||Gerestegi 25|31630|||||10
+Ardantzena|mh||||||1i4|1v1|o
+Casa Elita|pe|1||Amairu 7|31698|||||10
+Casa María House|pe|1||Río Arga 8|31630|||||10
+Casa rural Enarakabi|mh||||||1bk|1rn|o
+Etxeberri|h|||San Gil 5|31638|||||10
+Gau-Txori|h|||Francia por Alduides km.21 0|31639||1tw|1is||10
+Hotel Txantxorena|h||||||1rq|1id|o
+Quinto Real|h|1||Pamplona-Francia km. 27 0|31638||254|1i4||10
+Tau|pe|1||Errotabidea 18|31698|||||10
+Usoa|pe|1||Puente de la Rabia,1 2º dcha 0|31630|||||10
+Zubiaren Etxea|pe|1||Camino de Santiago 2|31630||1ru|1ip||10
+Martiko|ap||||||25g|1ga|mo

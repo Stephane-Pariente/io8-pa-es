@@ -1,0 +1,3 @@
+@es_platjadenbossa|38.7|1.3|es|Platja d'en Bossa
+FERGUS Style Bahamas|h|4|530|Carretera de Platja d'en Bossa 2|07817||1e7|sh|o
+Ibiza Jet|ap|||Carrer de les Begonies 1;3|07817||1gg|tz|mo

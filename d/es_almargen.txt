@@ -1,0 +1,6 @@
+@es_almargen|36.8|-5.2|es|Almargen
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Cuarteron|h|1|7|Avenida El Saucejo 111|29330||1kj|1cd||1
+Albergue Al jalid|mo||||||16o|1cc|o
+Casitas Caño Santos|mh||||||15m|1de|o
+Jeha|mh||||||15y|1dd|o

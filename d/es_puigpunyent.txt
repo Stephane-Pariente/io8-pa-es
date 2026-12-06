@@ -1,0 +1,11 @@
+@es_puigpunyent|39.5|2.4|es|Puigpunyent
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Son Net|h|5|31|Polígon 2 PARCELA 792, CALLE CASTILLO DE SON NET S/N. 07194 PUIGPUNYENT, Mallorca|07194||yg|yd||5
+Hotel Ljs Ratxó|h||25|Camí de Son Net, s/n. 07194 PUIGPUNYENT, Mallorca|07194|||||5
+Chalet (nom non renseigné)|ch||||||vd|t3|mo
+Es Caragolet|ch||||||zm|130|mo
+Es Parral|ch||||||vi|t5|mo
+Hôtel (nom non renseigné)|h||||||tv|17c|mo
+Hôtel (nom non renseigné)|h||||||16g|yk|mo
+Sa Garrigueta|ch||||||up|tu|mo
+s'Era de Son Canari|ch||||||yk|12f|mo

@@ -1,0 +1,4 @@
+@es_jorquera|39.0|-1.7|es|Jorquera
+Casa Rural La Herradura|mh||||||17v|xy|o
+Villa Ángela|ah||||||1cg|1dg|o
+Xuq|h|4||Poblado Maldonado 5|02249||19l|13e|o

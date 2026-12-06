@@ -1,0 +1,17 @@
+@es_algatocin|36.4|-5.5|es|Algatocin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Salitre|h|3|18|Cr Comarcal Ma-548 20|0||2mp|er0||1
+La Fuentecilla|h|2|14|Paraje La Fuentecilla|29491||1b0|1oq||1
+Hostal Breñaverde|mh|||Carretera A-405 Gaucin-San Roque, km. 1|||vk|1ac|o
+Hotel Rural La Fructuosa|h|2|||||xa|1e9|o
+La Herriza|h||||||yi|zu|o
+Auberge de jeunesse (nom non renseigné)|ah||||||15u|1qk|mo
+Casa Eyal|ch|||Calle Albaycín Bajo C 3|||2mt|er2|mo
+Casa Miramar|ch|||Calle Juan XXIII E 13|||2mn|er5|mo
+Casa Selambina|ch|||Calle Juan XXIII C 2|||2mq|er8|mo
+Casa de Marga|ch|||Calle Fuente A 20|||2mk|erb|mo
+Casa de los Guindales|ap||||||1ad|1po|mo
+Hôtel (nom non renseigné)|h||||||15u|1rl|mo
+Hôtel (nom non renseigné)|h||||||1b0|1oq|mo
+La Casita del Albaicín|ch|||Callejón Estación 4|||2n0|eqt|mo
+Salobreña Dreams|ch|||Calle Casiopea 11|||2lv|eqk|mo

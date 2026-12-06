@@ -1,0 +1,7 @@
+@es_alhaurinelgrande|42.3|0.0|es|Alhaurin El Grande
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Alhaurín Golf|h|4|37|Cr Mijas-alhaurin El Grande Km6 0|29120|||||1
+Club El Mirador|h|3|35|Cra.malaga.cortijo Parral 404|29120|||||1
+Finca La Mota A Country Inn|pe||7|Poligono 17 . Cr Coin 0|29120|||||1
+Posada Real|h|2|4|Real 11|29120||wj|12h||1
+La Palmera|ap|2||Pl De La Palmera 0|29120||||m|1

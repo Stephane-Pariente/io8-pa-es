@@ -1,0 +1,15 @@
+@es_etxalar|43.1|-1.8|es|Etxalar
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Agerrebereko borda|mh||||||145|17q|o
+Aldabeko borda|mh||||||135|180|o
+Aldalurberea|h||||||11a|19e|o
+Bagoleko borda|mh||||||v9|1jv|o
+Gurutze landetxea|mh||||||114|19w|o
+Iguzkiagerrea landetxea|mh||||||11q|1af|o
+Iriberri landetxea|mh||||||114|19r|o
+Iriondoa landetxea|mh||||||11a|18v|o
+Juanpericenea landetxea|mh||||||10t|19o|o
+La Basque|pe|2||Irañeta 1|31760||118|190||10
+Mokorrea landetxea|mh||||||114|191|o
+Perugorria Berria|mh||||||13p|1cs|o
+Venta de Etxalar|h|3||Pamplona-Irún Km. 60 0|31760||13g|100||10

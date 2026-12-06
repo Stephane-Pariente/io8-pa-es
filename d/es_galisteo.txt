@@ -1,0 +1,7 @@
+@es_galisteo|39.8|-6.5|es|Galisteo
+Albergue Turístico De Galisteo|ah|||Calle Viña Egido|||1cf|1t7|o
+Hostal Mirabel|mo||||||w9|1yc|o
+Jamaica 2|h||||||1cd|y2|o
+Medina Ghaliayah|h||||||1c0|1v7|o
+Pensión Los Emigrantes|h|||Ctra. de Plasencia 31|||1ce|1t4|o
+Pensión del Parador|h|||Avenida del puente romano|10691||1d4|1ry|o

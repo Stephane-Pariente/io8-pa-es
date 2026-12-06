@@ -1,0 +1,7 @@
+@es_puentelareinadejaca|42.4|-1.0|es|Puente La Reina De Jaca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Anaya|h|3|40|Carretera N-240, Km. 303|22753||17y|1nf||7
+El Carmen|h|3|23|Carretera Nacional 240 Km.303,|22753|||||7
+Posada El Granero del Conde|mh||5||||17b|1bw|o
+Albergue Hospital de Pregrinos de Arrés|ah||2||||176|1c2|o
+Casa rural El Molino|ap||||||w5|16d|mo

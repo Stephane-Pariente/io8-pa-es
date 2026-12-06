@@ -1,0 +1,11 @@
+@es_guadalaviar|40.2|-2.0|es|Guadalaviar
+Albergue Juvenil de San Blas|ah||||||1aq|1be|o
+Casa Rual Novella|ah||||||127|2ze|o
+Hostal El Gamo|ah||||||15o|15c|o
+Hostal Frias de Albarracin|ah||||||122|2ze|o
+Hostal Río Júcar|h||||||156|15a|o
+Hostal San Antonio|ah||||||15z|15q|o
+Hostal Serranía|h||||||158|15b|o
+Apartamentos turísticos El Gamo|ap||||||15o|15d|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1aq|1bf|mo
+Lahuerta Casa Rural|ap|||Calle Vacariza 11|44115||1gj|26r|mo

@@ -1,0 +1,9 @@
+@es_ayllon|41.3|-3.5|es|Ayllón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Ayllon|h|4|18|Plaza MAYOR 7|40520||xb|y7|o
+Avenida|pe|||Avenida CONDE VALLELLANO, Nº 19|40520|||||8
+El Adarve|h|3||Calle EL PARRAL 13|40520|||||8
+El Convento De Ayllon|pe|||C/ El Parral, S/n|40520|||||8
+Hotel Rural & Spa La Senda De Los Caracoles|h|3||Camino MANADERO S/N|40512|||||8
+Los Claustros De Ayllon|h|4||Ctra. A Aranda De Duero, S/n|40520|||||8
+Vellosillo|h|2||Calle . CONDE VALLELLANO, S/N|40520|||||8

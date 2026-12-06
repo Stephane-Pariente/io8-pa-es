@@ -1,0 +1,6 @@
+@es_alfozdequintanaduenas|0|0|es|Alfoz de Quintanadueñas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Dolores|pe|||Urbanización la Esquila, 45|09197|||||8
+Hq La Galeria|h|4||Carretera CTRA. BURGOS-AGUILAR, KM. 4|09197|||||8
+Quinta El Retiro|pe|||Calle RETIRO 4|09197|||||8
+Tierras Del Cid|h|3||Avenida Alfoz 12|09197|||||8

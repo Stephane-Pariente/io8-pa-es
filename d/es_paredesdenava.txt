@@ -1,0 +1,9 @@
+@es_paredesdenava|41.9|-4.9|es|Paredes de Nava
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Las Cuatro Torres|mh||||||1yq|1lc|o
+Casa Rural Simo|mh||||||1y1|1m2|o
+Centro de Estudios Ambientales y Albergue 'Tierra de Campos'|ah||||||1f4|x1|o
+La Venta|pe|||Calle PEDRO BERRUGUETE 2|34300|||||8
+Raton|h|1||Calle C/ EXTRAMUROS, Nº 64|34300|||||8
+Sofia|pe|||Santa Maria, 7|34300|||||8
+Casa Rural La Casa Alta|ch|||2|34300||1yd|1l5|mo

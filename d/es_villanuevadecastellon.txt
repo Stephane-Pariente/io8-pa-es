@@ -1,0 +1,5 @@
+@es_villanuevadecastellon|0|0|es|Villanueva De Castellón
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Canonche|h|1|15|Carretera Nacional 340, Km 855|46270|||||4
+El Poligono|pe||8|Polígono Industrial El Pla Parcela, B4|46270|||||4
+Casa Sifre|pe||7|Calle La Sequia, 82|46270|||||4

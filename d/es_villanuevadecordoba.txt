@@ -1,0 +1,9 @@
+@es_villanuevadecordoba|38.2|-4.8|es|Villanueva De Cordoba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Volao|h|1|17|Parralejo, Nº 2|14440|||||1
+Hotel Asador Volao|h||17|Calle Parralejo 5|||yc|1cd|o
+La Casa Del Medico|h|2|17|Contreras, 4|14440||y7|1bp||1
+Volao|h|1|14|Parralejo, 1, 3 Y 5|14440|||||1
+Los Encinares|h|1|13|Calle Navaluenga Nº 29|14440||yw|1d4||1
+Casa Rural "Pedroches"|h||||||yj|1b8|o
+Casa Rural Casa Miqui|mh|||Calle Moreno de Pedrajas 6|14440||xg|1bf|o

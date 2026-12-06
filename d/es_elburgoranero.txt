@@ -1,0 +1,5 @@
+@es_elburgoranero|42.3|-5.4|es|El Burgo Ranero
+Castillo El Burgo|h|2|25|Autovía León-Burgos, A231 km 34|24343||wn|1f9|o
+Albergue Municipal Domenico Laffi|ah||4|Plaza Mayor 3|24343||ya|1ee|o
+Albergue La Laguna|ah||2|Calle la Laguna 12|24343||yh|1du|o
+Albergue El Nogal|ah|||Calle Fray Pedro del Burgo 44|24343||y3|1en|o

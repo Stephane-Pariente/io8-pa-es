@@ -1,0 +1,5 @@
+@es_sanjosedelvalle|0|0|es|San Jose Del Valle
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirador Del Valle (el)|h|2|21|Calle Parada Alta Nº 2|11580|||||1
+Bartolo|pe||10|Av Independencia, 4-a|11580|||||1
+Grupo El Duende A&g Finca El Acebuchal|h|1|6|CARRETERA LOS LLANOS Km 2|11580|||||1

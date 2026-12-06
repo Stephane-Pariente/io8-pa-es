@@ -1,0 +1,12 @@
+@es_castillejar|37.5|-2.8|es|Castilléjar
+Casa Don Elíseo|h||8|Calle Iglesia|18818||1o1|17s|o
+Alojamiento Rural Victoria|h||||||1st|1el|o
+Casas Cueva Paloma|h||||||1f5|109|o
+Cave Holidays Andalucia|h||||||1fa|zy|o
+Cueva Castilléjar|h||||||1lo|157|o
+Cuevas Al-Qulayat|h||||||1nx|177|o
+Cuevas de Avelino|h||||||1nh|159|o
+Cuevas de la Paz|h||||||1dd|101|o
+Cuevas del Torreón|h||||||1ok|14s|o
+Cuevas el Moral|h||||||1oe|1a5|o
+Loft Carriones|h||||||1fp|10z|o

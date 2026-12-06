@@ -1,0 +1,7 @@
+@es_montejaque|36.6|-5.4|es|Montejaque
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Palacete De Mañara|h|3|8|Pl Constitucion 2|29360|||||1
+Casas de Montejaque|h|1||Calle Manuel Ortega 16|29360||11b|15d|o
+El Corchito|mh|||Calle Cardenal Herrera Oria 22|29360||11c|15u|o
+Posada del Fresno|h|||Calle Miguel de Cervantes 2|29360||11f|156|o
+Casitas de la Sierra|ap||||||11k|15p|mo

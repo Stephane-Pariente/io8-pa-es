@@ -1,0 +1,16 @@
+@es_elpuigdesantamaria|39.4|-0.5|es|El Puig De Santa Maria
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ronda Ii|h|3|59|Calle Julio Rivelles, 15|46540||1gm|1k1||4
+Casbah|h|3|57|Avenida Julio Rivelles, 13|46540||1gl|1k1||4
+Ronda I|h|2|45|Calle Julio Rivelles, 9|46540||1gi|1k1||4
+Area De Servicio El Puig|h|3|26|Carretera Autovia A7, S/n|46540|||||4
+Borja|h|1|26|Calle Progreso, 35|46540|||||4
+Ronda|pe||19|Calle Musico Julio Rivelles, 5|46540|||||4
+Cartuja Casa Del Prior|h|3|10|Carretera Vieja De Barcelona, Km 13,3|46540|||||4
+Dolce Vita B&b|pe||8|Urbanización Puig Val Chalets 3, S/n|46540|||||4
+Cuatro Hermanas|h||||||1sn|1kk|o
+Hotel Restaurant El Molí|h||||||1ns|1he|o
+Maison San Alfredo|mh|||Crta. de la Lloma (CV- 300)|46540||1lk|18k|o
+Monte Picayo|h||||||1t9|1fm|o
+Olympia Ronda Hostel|h|||Avinguda de Julio Ribelles 5|||1gf|1k1|o
+Hôtel (nom non renseigné)|h||||||1sn|1kk|mo

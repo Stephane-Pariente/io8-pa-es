@@ -1,0 +1,29 @@
+@es_realdelajarael|37.7|-6.4|es|Real De La Jara, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Aparthotel Trébede|ap||9||||188z|c4s|o
+La Encina|h|2|8|Poligono Industrial La Encina, Manzana I, Parcela 5|41250||1877|caw||1
+Alojamiento Molina|ah|||Calle Real 70|||1xp|1w2|o
+Apartahotel La Barzana|ap||||||188e|c5d|o
+Borizu Playa|h|2|||||188k|c8w|o
+Casa Concha|h||||||1c3|2fz|o
+Casona Celorio|ah||||||186c|c93|o
+Complejo Leo 24h.|h||||||2ja|1e5|o
+Dehesa de San Pedro|h||||06260||2im|2cv|o
+El Tabanu|h|2|||||188f|c9l|o
+Gavitu|h|3|||||186t|cac|o
+Hostel Casa de Reloj|ah|||Plaza del Reloj 9|41240||1ca|2gp|o
+Hotel A Mares|h||||||187e|c9v|o
+Hotel Kaype|h|3|||||1896|c5j|o
+Hotel Miracielos|h|3|||||188y|c5k|o
+Hotel Moya|h||||||2yx|107|o
+Hotel Quintamar|h|3|||||1893|c5j|o
+Hotel de la Playa|h|2|||||188z|c4x|o
+La Ardina|mh||||||187l|c89|o
+Las Palmeras|h||||||186o|ca5|o
+Morán Playa|h|3|||||186j|c99|o
+The Old Seaman|ah||||||1870|c9l|o
+Albergue Municipal La Casa Del Cura|x||4|Calle Real Nº 39|41250||1xn|1wg|m|1
+Ancora|ap|3|||||188z|c4y|mo
+Apartamentos Albatros|ap|3|||||188z|c5c|mo
+Apartamentos Palombina|ap||||||186z|c9q|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ce|2f3|mo

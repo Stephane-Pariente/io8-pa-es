@@ -1,0 +1,5 @@
+@es_sotrondio|43.1|-5.8|es|Sotrondio
+Hotel Canzana|h|3|16||||11t|1ta|o
+La Casona De Entralgo|h|2|11||||11e|1vx|o
+La Casa del Monte|h||||||16t|20d|o
+La Pará|h|||Avenida de La Constitución 58|33950||1cm|1ig|o

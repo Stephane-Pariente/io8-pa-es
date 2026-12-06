@@ -1,0 +1,7 @@
+@es_penarroyapueblonuevo|38.2|-5.4|es|Peñarroya-pueblonuevo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Rijoma|h|2|21|Avda. Ronda De La Paz, S/n|14200||sk|ya||1
+Sol|h|2|15|C/ Sol, Nº 24|14200|||||1
+Stop|pe||14|Avda. Andalucia, Nº 19|14200|||||1
+Gran Hotel|h|2|12|Trinidad, Nº 7|14200|||||1
+Casa Pacheco|pe||9|Sol, Nº 5|14200|||||1

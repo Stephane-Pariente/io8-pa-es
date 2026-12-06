@@ -1,0 +1,7 @@
+@es_cortelazorlareal|37.8|-6.8|es|Cortelazor la Real
+Apartamentos turísticos El Chaparral|h||||||105|1ca|o
+Casa Anette|mh|||Calle España|21208||11s|1cm|o
+Casa Rural La Escalera|mh|||Calle Valle González 28|||11j|1cf|o
+El Cercado de Arriba|mh|||Calle Tía Sabina|||11a|1d0|o
+La Flamenca Inn|h|||Calle España 12|21208||11u|1cl|o
+Casas Rurales Los Llanos|ch||||||200|1yq|mo

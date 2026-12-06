@@ -1,0 +1,17 @@
+@es_toro|37.7|-5.7|es|Toro
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Restaurante Candeleros|h||10||||tha|2d2|o
+Albergue Municipal de Villalazán|ah||||||taf|v8|o
+Alda Ciudad De Toro|h|3||Plaza Delhy Tejero 1|49800||thg|2dw||8
+Alda Plaza Mayor Toro|h|2||Plaza PLAZA MAYOR 17|49800|||||8
+Casa Rural "San Miguel de la Ribera I y II"|mo||||||s1c|yk|o
+Habitaciones Albero|h|1||Calle Padre José Navarro 13 1º|49800|||||8
+Hotel Rural|h|||Marialba la Baja|49800||tbr|1bx|o
+Hotel Zaravencia|h||||||the|2d2|o
+Juan Ii|h|3||Paseo del Espolón 1|49800||th0|2d3||8
+Julian|h|2||Calle Dominicos 53|49800||14t|wzz||8
+La Casa De Las Flores|h|2||Calle LA ANTIGUA 14|49800|||||8
+La Solana de Sanzoles|mh||||||ssp|10l|o
+Palacio Rejadorada|h|||Calle Rejadorada|49800||thk|2dx|o
+Pirata Street Food|h|1||Plaza Bollos de Hito 8|49800|||||8
+Valbusenda Hotel Bodega & Spa|h|5||Carretera PELEAGONZALO-TORO|49800||t71|1la||8

@@ -1,0 +1,7 @@
+@es_santjoandespi|41.2|1.9|es|Sant Joan Despí
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Novotel Sant Joan Despí|h|4|161|Carrer TV3 2|08970|||||3
+Barcelona Gate|h|4|90|Carrer Maria Tarrida 6-7|08970|||||3
+Exe Barcelona Gate|h|4|90|Carrer de Maria Tarrida 6|08970||1a7|164|o
+Chavarria|h||9|Carrer Domènec 41|08970|||||3
+Hesperia Sant Joan|ap|3|128|Carrer Josep Trueta 2|08970||||m|3

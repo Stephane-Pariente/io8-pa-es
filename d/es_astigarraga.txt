@@ -1,0 +1,9 @@
+@es_astigarraga|43.1|-2.1|es|Astigarraga
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Astigarraga|pe|||Oialume Bidea, 28|20000||1c9|14q||11
+Beizama|pe|||Ergobia plaza, 12|20115|||||11
+Hotel Astigarraga|h|2||Oialume, 24|20115||1c9|14q||11
+Sagarlore|h|||Petritegi bidea 3|20115||1hh|18h|o
+Sagarlore Hotela|h|2||Petritegi bidea, 3|20115|||||11
+Santiagomendi aterpetxea|ah||||||1ci|1al|o
+Txingurri|pe|||Donostia Ibilbidea, 90|20115||1e1|15c||11

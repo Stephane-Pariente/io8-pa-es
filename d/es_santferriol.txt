@@ -1,0 +1,7 @@
+@es_santferriol|42.1|2.5|es|Sant Ferriol
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Spa Sant Ferriol|h|4|12|Urbanització de Sant Ferriol 0|17850|||||3
+Coll de Jou|h||6|Edifici La Miana s/n|17854|||||3
+Can Maholà|mh||||||y6|1mf|o
+Mas Gircós|mh|||Carretera d'Olot|17850||ym|1dk|o
+Auberge de jeunesse (nom non renseigné)|ah||||||10y|10u|mo

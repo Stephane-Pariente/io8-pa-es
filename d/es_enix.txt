@@ -1,0 +1,3 @@
+@es_enix|36.7|-2.7|es|Enix
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirador Del Cabo|h|4|160|Ctra Nal 340 - El Palmer|04729||xl|1am||1

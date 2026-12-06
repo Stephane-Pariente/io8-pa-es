@@ -1,0 +1,6 @@
+@es_pajaresdepedraza|41.0|-4.1|es|Pajares de Pedraza
+Casa rural La Casa de mis Padres|h||6||||126|1vm|o
+Casa Rural Inma|mh|4|5||||1bq|15k|o
+Casa Rural La Canaleja y Los Enebrales|h||5||||123|1vl|o
+Casa del tío Marcelo|h||4|Calle del Río 11|40184||1a8|1wb|o
+Casa Rural Navega|mh||||||1bg|14e|o

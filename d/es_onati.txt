@@ -1,0 +1,18 @@
+@es_onati|42.8|-2.6|es|Oñati
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Arregi Landetxea|mh|||Garagaltza auzoa 21|20560||1qv|1c9|o
+Borda Arantzazu|h||||||1di|1le|o
+Etxe Aundi|h|2||Torreauzo, 10|20569||1vq|1bu||11
+Goiko-benta|pe|||Arantzazu Auzoa, 12|20567||1e0|1k9||11
+Hotel Arantzazuko Ostatua|h||||||1ds|1k4|o
+Hotel Sindika Otxoa|h|||Arantzazu auzoa 11|20567||1dh|1kd|o
+Iraipe Ongi Hotel|h|1||Kale Zaharra 19|20560|||||11
+Ongi Hotela|h||||||1t5|1fl|o
+Santuario De Aranzazu|h|3||Arantzazu 8|20567|||||11
+Sindika|h|1||Arantzazu Auzoa 11|20567|||||11
+Soraluze|h|2||Uribarri Auzoa, 16|20568|||||11
+Soraluze Hotela|h|||Uribarri auzoa 16|20568||1pg|1e3|o
+Torre Zumeltzegi|h|3||Zumeltzegi kalea, 11|20560|||||11
+Zumeltzegi dorrea hotela|h|3|||||1td|1g0|o
+Araozko ostatua|ap|||Araotz auzoa 5|20560||1ha|141|mo
+Hôtel (nom non renseigné)|h|||Arantzazu auzoa 8|20567||1ds|1k5|mo

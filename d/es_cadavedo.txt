@@ -1,0 +1,12 @@
+@es_cadavedo|43.4|-6.6|es|Cadavedo
+Albergue de Peregrinos|ah||2||||143|1lj|o
+Apartamentos rurales Ca Xuacu|h||||||15h|1go|o
+Astur-Regal|h||||||16e|1pf|o
+Casa Roja|h|3|||||14q|1nd|o
+Torre de Villademoros|h|3|||||162|1kx|o
+Apartamentos Casaina|ap||||||15k|1nz|mo
+Casa Carín|ch||||||14v|1jz|mo
+Casa Family Astour|ch||||||15m|1o1|mo
+Casa rural La Coronda|ch||||||16a|1ny|mo
+El Oligo|ap||||||14y|1ne|mo
+Los Campos|ch||||||15q|1ns|mo

@@ -1,0 +1,4 @@
+@es_elguincho|28.2|-16.9|es|El Guincho
+El Patio|h|||Finca Malpaís 11|38458||1cz|18p|o
+Malpais Trece|h|||Finca Malpaís 13|38458||1d2|18o|o
+Vivienda Vacacional Las Nubes|ap|||Calle Lomo León 69|||18v|16d|mo

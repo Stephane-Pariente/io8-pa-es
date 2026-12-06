@@ -1,0 +1,4 @@
+@es_gombren|0|0|es|Gombrèn
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Xesc|h||22|Plaça Roser 1|17531|||||3
+Santuari de Montgrony|h||8|Lloc Santuari de Montgrony 0|17531|||||3

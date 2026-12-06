@@ -1,0 +1,7 @@
+@es_loradelrio|36.5|-6.4|es|Lora Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Alamo|h|2|18|Carretera Lora-carmona Km. 2|41440|||||1
+El Palacio De Los Leones|h|2|12|Calle Federico Garcia Lorca Nº 9|41440|||||1
+Palacio De Los Leones|h|2|11|Calle Garcia Lorca Nº 9|41440||rs|1c4||1
+Hostal La Portuguesa|h|1|9|Av De La Cruz 15|41440||53j|mtt||1
+Chalet (nom non renseigné)|ch||||||51i|mxj|mo

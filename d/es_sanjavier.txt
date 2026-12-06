@@ -1,0 +1,23 @@
+@es_sanjavier|37.5|-1.0|es|San Javier
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Albohera|h|||Calle Marín, Esquina Bolarín|30720||2a6|1hx||12
+AluaSun Doblemar|h|4||Gran Vía de La Manga|30380||1im|204|o
+Apartmentos Pegán|h||||||29x|1ih|o
+El Marino|h|||Muñoz|30720||2aa|1ih||12
+K-hito|pe|||López Peña|30720|||||14
+La Obrera|pe|||Zarandona|30720||2a0|1ii||14
+La Ribeira|h||||||2a7|1ij|o
+Lido|h|||Calle Conde Campillo, 1|30720|||||12
+Luabay Abity Spa|h||||||1x0|20l|o
+Madrid|h|||Zarandona|30720|||||12
+Manida|pe|||Muñoz|30720|||||14
+Mar Mediterráneo|h|||del Mediterránero, Esquina C/ Farallón|30720||2bz|1gh||12
+Mar Menor|h|||Avenida del Mar Menor, 4|30720||2b3|1gv||12
+Nenico|pe|||Calle Principe, 8|30730|||||14
+Olmos|pe|||Carretera de La Unión, 10|30730|||||14
+Ribera|h|||Explanada de Barnuevo|30720|||||12
+Trabuco|h|||Mar Menor|30720||2b0|1gw||12
+Calle Nectarina, 11, 30592 Torre-Pacheco, Murcia, Spain|ap|||Calle Nectarina 11|30592||2g0|sh|mo
+Hôtel (nom non renseigné)|h||||||2ao|1ie|mo
+Hôtel (nom non renseigné)|h||||||2b1|1im|mo

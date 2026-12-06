@@ -1,0 +1,6 @@
+@es_gualchos|36.6|-3.5|es|Gualchos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Costa Del Sol|pe||38|Cl Plaza De España 2|18740|||||1
+Iberico|h|1|28|Cr Malaga-almeria 30|18740||y3|11v||1
+La Ventera|h|||Carretera de Motril a N-340 (Castell de Ferro)|||13a|tm|o
+Aula Rural Pico del Aguila|ch||||||10d|s4|mo

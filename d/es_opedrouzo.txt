@@ -1,0 +1,24 @@
+@es_opedrouzo|42.8|-8.6|es|O Pedrouzo
+Albergue O Trisquel|ah||68|Rúa do Picón 1|15821||t7|1ud|o
+Albergue O Burgo|ah||10|Avenida de Lugo 47|15821||uc|1uz|o
+Albergue Mirador de Pedrouzo|ah||8||||tq|1uo|o
+Pensión Maribel|mh||7|Rúa dos Mollados 23|15821||tf|1t1|o
+Pensión O Muíño|mh||7|Rúa do Muíño 3|15821||tc|1tv|o
+Albergue Cruceiro do Pedrouzo|ah||5|Avenida da Igrexa 7|15820||sl|1tx|o
+Albergue Edreira|ah||4|Rúa da Fonte 19|15821||sv|1ul|o
+Albergue Xunta de Arca do Pino|ah||4|Avenida de Lugo 30|15821||tr|1v0|o
+Albergue Porta de Santiago|ah||3|Avenida de Lugo 11|15821||t8|1u8|o
+Pensión A Solaina|mh||3|Rúa do Picón 3|15821||t8|1ul|o
+Albergue Otero|ah||2|Rúa de Forcarei 2|15821||t7|1tq|o
+REM Hostel|ah||1|Avenida da Igrexa 7|15820||sq|1tw|o
+Che|mh||||||u7|1iy|o
+Hotel Restaurante Bello|h||||||yw|1ja|o
+Noja Rooms|ah||||||t0|1tr|o
+Pensión 9 de Abril|mh|||Avenida de Santiago 7|15821||sy|1tp|o
+Pensión Arca|mh|||Rúa dos Mollados 25|15821||tg|1t1|o
+Pensión Lo|mh|||Rúa dos Mollados 43|15821||tl|1tg|o
+Pensión Pedrouzo|ah||||||sw|1th|o
+Pensión Residencial Platas|h||||||tn|1uv|o
+Pensión Una Estrella Dorada|mh||||||t7|1ua|o
+Santaia|ah||||||s7|1tw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||sv|1ul|mo

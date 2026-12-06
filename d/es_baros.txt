@@ -1,0 +1,5 @@
+@es_baros|42.4|-0.7|es|Barós
+Barosse|mh||5|Calle Estiras 4|22712||14s|1br|o
+Casa Pirineos|mh|||Avenida de San Pedro 1|22712||13i|1ix|o
+El Caserío de Fatas|h|||Calle Santa Eulalia 5|22714||10n|1oh|o
+Brisa de Jaca|ap|||Avenida de Mocholín 8A|22712||152|1c2|mo

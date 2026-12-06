@@ -1,0 +1,19 @@
+@es_valldemossa|39.5|2.4|es|Valldemossa
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Continental Valldemossa|h|4|58|Carretera VALLDEMOSSA-DEIA, MA10, KM 68, S/N. 07170 VALLDEMOSSA, Mallorca|07170|||||5
+Vistamar|h||16|VALLDEMOSSA-ANDRAITX KM2, S/N. 07170 VALLDEMOSSA, Mallorca|07170|||||5
+Can Uetam|h|4|1|Camí ANTIC A PALMA, 3. 07170 VALLDEMOSSA, Mallorca|07170|||||5
+Allotjaments Serra de Tramuntana|h||||||1mc|1pl|o
+Apart Hotel Valldemossa|ap|||Carrer de Catalina Homar 11|07170||1md|1pm|o
+Can Marió|h|||Carrer de n'Uetam 8|07170||1md|1py|o
+Cas Papà|h||||||1m7|1px|o
+Ca´s Garriguer|h||||||1lu|1gz|o
+Continental|h||||||1td|1n4|o
+Son Viscos|h|||Carretera Vieja de Valldemossa|07170||1ko|1r9|o
+Valldemossa|h||||||1ll|1pz|o
+es Petit Hotel|h|||Carrer de n'Uetam 1|07170||1me|1q6|o
+sa Vall|h|||Camí de Son Escanelles 19|||1mj|1r7|o
+Cas Galgo|ch||||||1n7|1pi|mo
+Hôtel (nom non renseigné)|h||||||1ko|1s0|mo
+Hôtel (nom non renseigné)|h||||||1ik|1qr|mo
+Son Niu vell|ch||||||1l7|1ql|mo

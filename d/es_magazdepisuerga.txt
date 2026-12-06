@@ -1,0 +1,4 @@
+@es_magazdepisuerga|0|0|es|Magaz de Pisuerga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Restaurante Ceres|h|1||Plaza ESPAÑA 12|34220|||||8
+Hotel Europa Centro|h|4||Urbanización CASTILLO DE MAGAZ 1|34220|||||8

@@ -1,0 +1,5 @@
+@es_valdeavellanodetera|0|0|es|Valdeavellano de Tera
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alborada Del Valle|h|4||Calle CALLEJUELAS|42165|||||8
+Cebollera Hr|h|3||Calle PALOMAR 2|42165|||||8
+Teratermal|h|4||Calle REAL 20|42165|||||8

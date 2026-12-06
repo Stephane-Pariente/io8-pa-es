@@ -1,0 +1,4 @@
+@es_avia|0|0|es|Avià
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Roda|h||11|Carretera C-26, km 143,225-Casa Sobrestrada s/n|08610|||||3
+Hostal Rural Espais|h||10|Carretera C-26, km 142.5 -Casa Sobrestrada s/n|08610|||||3

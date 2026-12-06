@@ -1,0 +1,4 @@
+@es_sarrion|35.9|-5.8|es|Sarrion
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Atalaya|h|2|14|Ctra. Sagunto-burgos, Km 82|44460|||||7
+El Asturiano|h|2|14|Ctra. Sagunto-burgos, Km. 84|44460||vt|1ih||7

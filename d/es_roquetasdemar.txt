@@ -1,0 +1,53 @@
+@es_roquetasdemar|36.6|-2.8|es|Roquetas De Mar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Best Sabinal|h|4|505|Av. Las Gaviotas, S/n|04740||10e|1ei||1
+Evenia Zoraida Park|h|4|448|Avenida Mariano Hernandez Nº 131|04740|||||1
+Moon Dreams Portomagno|h|4|382|Paseo Maritimo - Aguadulce|04720|||||1
+Alua Golf Trinidad|h|4|377|Urb. Playa Serena|04740||yb|1cc||1
+Mediterraneo Bay|h|4|365|Cl Pez Espada, (urb.roquetas)|04740||12h|1fn||1
+Hotel Alegria Colonial Mar Aquafun|h|4|353|Plaza Malta Nº 1|04740||1br|1id||1
+Evenia Zoraida Garden|h|4|342|Avda. Mariano Hernández, Nº 131|04740|||||1
+Playacapricho|h|4|323|Urb. P. Serena, Parc. 10 H|04740|||||1
+Playasol Aquapark &spa Hotel|h|4|316|C/ José Mª Rosell, S/n (urb. Playa Serena)|04740|||||1
+Protur Roquetas Hotel & Spa|h|5|294|Avda. Playa Serena, Nº 93|04740||xw|1bo||1
+Hotel Roquetas El Palmeral|h|3|270|Avenida Mediterraneo Nº S/n|04720||111|1ds||1
+Playadulce|h|4|238|Urb. Aguadulce|04720||1li|1qr||1
+Diverhotel Roquetas|h|4|207|C/ Sierra Nevada, Nº 41|04740||zm|1cu||1
+Hotel Fénix Family by ALEGRIA|h|4|197|Paseo Central Nº 42|04740|||||1
+Don Angel|h|4|152|Av Juan Carlos I, 258-260 - Playa Romanilla|04740|||||1
+Bluesea Brisa Roquetas|h|4|149|Carretera Faro Sabinal Nº 421|04740|||||1
+Playalinda|h|4|130|Urb. Playa Serena|04740|||||1
+Hotel Ele Andarax|h|3|108|C/ Santa Fe, S/n (aguadulce)|04720|||||1
+Hotel Moon|h|4|74|Puerto Deportivo- Aguadulce|04720|||||1
+Fragata|pe||30|Av. Sabinal Nº 65|04740|||||1
+Juan Pedro|pe||30|Plaza Pl. De La Constitucion, S/n Nº 11|04740||19r|1fh||1
+Mirablau|h|1|24|Cl Juan De Austria, 21 - Aguadulce|04720|||||1
+Juan De Austria I|h|1|15|Cl Alfaguara, 10 (aguadulce)|04720|||||1
+Juan De Austria Ii|h|1|14|Av Carlos Iii, 150 (aguadulce)|04720|||||1
+Airbag|pe||11|C/ Alborán, S/n (esq. C/ Alhucemas)|04740|||||1
+Moya|h|1|10|Cl La Norieta, 1|04740|||||1
+Apartahotel Arena Center|h||||||yk|1bh|o
+Apartahotel La Minería|h||||||104|1e6|o
+Apartahotel Neptuno|h||||||yq|1bs|o
+Aparthotel Aguadulce|h||||||1ns|1s9|o
+B&B Hotels|h|2|||||1nw|1ja|o
+Hostal El Faro|h||||||169|1hc|o
+Hostal Presidente|h||||||ym|1b4|o
+Hotel Ath Roquetas de Mar|h||||||12d|1e5|o
+Hotel Fénix Family|h||||||yw|1bi|o
+Hotel Neptuno|ap|4||Paseo Central, A-24 Playa Serena|04740|||||1
+Hotel Playa Capricho|h|4|||||yj|1cn|o
+Hotel Playa Linda|h||||||yz|1cx|o
+Hotel Playa Luna|h|4|||||xs|1bm|o
+Hotel Playa Sol|h|4||Avenida de Playa Serena|||ys|1cr|o
+Hotel Portomagno|h|||Paseo Marítimo de Aguadulce|||1mm|1rx|o
+Hotel Zoraida Garden|h||||||137|1fv|o
+Hotel Zoraida Park|h||||||12x|1fp|o
+Residencia de Tiempo Libre|h||||||1na|1ry|o
+Aguadulce|ap|3||Av. Carlos Iii, 348 (aguadulce)|04720||||m|1
+Apartamentos Venecia|ap||||||zg|1cm|mo
+Arena|ap|4||Paseo Central, S/n - Playa Serena|04740||||m|1
+Bahia Serena|ap|4||Av. Gaviotas (playa Serena)|04740||y3|1bz|m|1
+Best Roquetas|ap|4||Avda. Playa Serena, Nº 95|04740||xo|1be|m|1
+Penthouse Roquetas de Mar|ap|||Plaza de Sor Dolores 1|||18s|1h3|mo
+duplex|ch||||||22j|147|mo

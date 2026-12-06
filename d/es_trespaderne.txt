@@ -1,0 +1,9 @@
+@es_trespaderne|42.7|-3.6|es|Trespaderne
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Jose Luis|ah|1|27|Carretera BILBAO 25|09540||sq|1mq|o
+El Priorato|h||7|Calle Mayor 43|09540||sh|1lf|o
+Don Baldomero|h|3|5|Calle Trascasa, 13|09549||102|1xj|o
+Casa La Sonrisa|mh|||Calle Santiago 7|09212||100|2cs|o
+Hotel Rural El Priorato De Trespaderne|h|4||Calle MAYOR 43|09540|||||8
+Casa Rural Chez Pitu|ch||4||||13t|1ei|mo
+El Balcón Tobalinés|ch|3|||||sm|23y|mo

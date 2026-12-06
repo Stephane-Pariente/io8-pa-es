@@ -1,0 +1,30 @@
+@es_viveiro|43.5|-7.8|es|Viveiro
+Albergue Xuvenil de Area|ah||||||1ge|1oy|o
+Areal|h||||||14n|1e9|o
+As Areas I|h|2|||||1bk|1gw|o
+As Areas III|h||||||1c3|1fr|o
+Complexo Alameda|h|2|||||1im|1qh|o
+Hostal Vigo|mh||||||15o|1j7|o
+Hotel Augadoce|h|2|||||1g8|1p4|o
+Hotel Boa Vista|h||||||1eb|1mq|o
+Hotel Dolusa|h||||||1bj|1gi|o
+Hotel Ego|h|4|||||1fm|1oz|o
+Hotel El Millón|h||||||1e7|1mr|o
+Hotel Galaico|h|2|||||1cz|1fm|o
+Hotel Las Sirenas|h||||||1d8|1fl|o
+Hotel Thalasso Cantábrico|h|4|||||1de|1fj|o
+Hotel Vila|h||||||195|1lm|o
+Morgana|mh||||||1aj|1j3|o
+Oli Vita Hostel|ah|||Avenida Nicolás Cora Montenegro 76|27850||192|1lo|o
+Pazo da Trave|h||||||10v|1fj|o
+Pensión Nuevo Mundo|mh||||||18y|1l1|o
+Viveiro Hotel Urban|h|3|||||189|1kd|o
+Apartamentos Experiencia Mi Tesoro|ap||||||11k|1ef|mo
+Apartamentos Minas de Silvarosa|ap|||2|27869||15o|1du|mo
+Appartement touristique (nom non renseigné)|ap|||Rúa Alonso Pérez 26a|27869||17x|1kd|mo
+Casa Xan|ch||||||18z|28h|mo
+Duerming Park Viveiro|ap||||||1ax|1hu|mo
+Duerming Sea View Viveiro|ap||||||1c1|1fu|mo
+Edificio Mansión del Indiano II|ap||||||19z|1iu|mo
+O Rincón de Mercedes|ch||||||190|28j|mo
+Viveiro Centro con Parking|ap|||Rúa Alonso Pérez 26a|27869||17x|1kd|mo

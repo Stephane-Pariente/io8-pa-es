@@ -1,0 +1,10 @@
+@es_duenas|41.7|-4.7|es|Dueñas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Un Lugar En La Vecilla|ah|2|10|Avenida VALORIA 3|34210||1c0|17o|o
+Camino Real De Dueñas|h|3||Avenida AVDA. VALLADOLID, S/N S/N|34210|||||8
+Hotel Camino Real|h|3|||||18q|15f|o
+La Pirámide|mo||||||14x|136|o
+Las Piramides|mo|1||Carretera CTRA. BURGOS-PORTUGAL, KM. 97,5|34210|||||8
+Zamorano|h|2||Carretera CTRA BURGOS-PORTUGAL, KM 96|34210||17v|156||8
+Casa Rural Las Calzadas|ch||4|Avenida Valladolid 5|34210||1by|17e|mo
+Casa rural La Villa es Bella|ch||3||||1ct|16z|mo

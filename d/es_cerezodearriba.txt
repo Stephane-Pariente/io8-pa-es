@@ -1,0 +1,5 @@
+@es_cerezodearriba|41.1|-3.6|es|Cerezo de Arriba
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Cason De La Pinilla|h|3||Calle RINCONADA S/N|40592|||||8
+El Mirador del Hayedo|ah||||||14z|15t|o
+La Pinilla|h|2||Zona ESTACION DE ESQUÍ LA PINILA PARCELA Nº 2|40592||su|zj||8

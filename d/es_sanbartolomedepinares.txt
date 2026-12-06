@@ -1,0 +1,5 @@
+@es_sanbartolomedepinares|40.4|-4.7|es|San Bartolomé de Pinares
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Tío Peguero|mh||5|Calle de la Paloma 37|05267||142|192|o
+Casa Rural El Molino|mh|||Calle de la Iglesia 14|05267||13w|18j|o
+El Patio|h|1||Calle PALOMA 69|05267|||||8

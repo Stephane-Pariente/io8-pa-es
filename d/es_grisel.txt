@@ -1,0 +1,2 @@
+@es_grisel|41.7|-1.9|es|Grisel
+Castillo de Grisel|h||8|Calle del Castillo 1|50513||1bp|1by|o

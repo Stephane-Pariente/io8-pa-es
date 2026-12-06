@@ -1,0 +1,21 @@
+@es_losllanosdearidane|28.4|-18.1|es|Los Llanos De Aridane
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Sol Elite La Palma|h|4|308|Punta Del Pozo,|38760|||||2
+Valle Aridane|h|3|42|Glorieta C. Olivares, 3|38760||1zr|1f3||2
+Benahoare|h|3|18|Las Adelfas , 8|38760||1zb|1gl||2
+Edén|h|1|18|Ángel, 1|38760|||||2
+El Porvenir|pe|1|11|Fernandez Taño, 3|38760||202|1gk||2
+Vazdekis|pe|2|9|Montaña Tenisca, S.N.|38760|||||2
+Amberes|h|2|7|General Franco, 13|38760|||||2
+Montemar|pe|1|6|La Jurona, 47|38760|||||2
+Apartamentos Adjovimar|h|||Calle Pedro Miguel Hernandez Camacho 52|||1y9|1gf|o
+El Drago|mh||||||1g3|1ij|o
+El Dragon|h||||||1hj|1ir|o
+Los Picachos|mh|||Camino Los Picachos 120|38760||1fl|1j4|o
+Vagamundo Hostel|ah||||||201|1g7|o
+Villa Puerto Naos|h||||||1hb|1hb|o
+Casa Sansofé|ap|||Calle Sansofé 19|38760||1yz|1i6|mo
+Casa el Monte|ch||||||20x|1ix|mo
+Casitas Las Pereras|ch|||Camino Las Pereras 9|38760||212|1ix|mo
+Las Papayeras|ch||||||20w|1ix|mo
+Villamar Paradise Garden|ch|||Camino Verdugo 24|38759||1in|1h3|mo

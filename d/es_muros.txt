@@ -1,0 +1,3 @@
+@es_muros|42.6|-9.2|es|Muros
+Hostal-Restaurante Arnela II|h||||||yc|1i4|o
+Apartamentos Manuel Rey|ap||9|Camiño ao faro de Monte Louro 19|15291||160|x3|mo

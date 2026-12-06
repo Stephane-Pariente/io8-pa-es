@@ -1,0 +1,8 @@
+@es_elpuertodesantamaria|36.4|-6.4|es|el Puerto de Santa María
+Petit Palace Santa María|h|4|66|Avenida de la Bajamar|11500||1ht|1bu|o
+Crisol Monasterio San Miguel|h|4||Calle Virgen de los Milagros 27|11500||1k6|1db|o
+Duques de Medinaceli|h|5|||||1ky|1dr|o
+Hotel Puerto Bahía|h|3||Avenida de la Paz 38|11500||1dp|1ce|o
+Los Duendes|ah||||||1rd|1rt|o
+Pensión Boutique Casa Número 6|h|||Calle San Bartolomé 14|11500||1j6|1bp|o
+Puerta de Algadir|h|||Avenida del Rey Felipe VI|||1rf|1jy|o

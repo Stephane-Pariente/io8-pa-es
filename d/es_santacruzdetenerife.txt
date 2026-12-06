@@ -1,0 +1,25 @@
+@es_santacruzdetenerife|28.0|-16.9|es|Santa Cruz de Tenerife
+Albergue Montes de Anaga|ah||||38129||48s|5ed|o
+Apartamentos Bruja|h|||Av. de Bélgica 11|||3l6|4vv|o
+Casanaga|ah|||Calle el Cabo 15|||4ew|5fd|o
+Chamorga Casa Rural|mh|||Camino La Piedra del Barranco 7|38129||4ed|5qa|o
+Hotel Anaga|h|2|||||3lc|50v|o
+Iberostar Heritage Grand Mencey|h|5||Doctor José Naveiras 38|38004||3nw|4zp|o
+Ona Sueño Azul|h|||Duate|38678||10o|wz|o
+Pension Padron|ah||||||3lb|4v9|o
+Pensión Mova|h|2|||||3n9|50s|o
+Résidence Marazul del Sur|h|||Calle, Carr. Playa San Juan, 1|||14q|u1|o
+Central lofts|ap||10|Calle de Imeldo Serís 13|38003||3la|50w|mo
+Mv32|ap||2|Calle Manuel Verdugo 32|38006||3m2|4vz|mo
+Apartamento Vacacional La Rosa 81|ap||1|Calle de la Rosa 81|38001||3nn|514|mo
+Anagate|ap||||||4f9|5ic|mo
+Appartement touristique (nom non renseigné)|ap||||||4c1|5ah|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||3nk|516|mo
+Benavides 5|ap|||Calle Benavides 5|38004||3mj|4y3|mo
+Camino Lomo los Lirios 33A|ap|||Camino Lomo los Lirios 33A|||4az|59k|mo
+Casa Inma|ch|||Calle las Piedrillas 1|||4em|5el|mo
+Casa Rural A Morena|ch||||||47g|515|mo
+Choso|ap|||Avenida Islas Canarias 106|38007||3le|4vl|mo
+Cuban House|ap||||||4bt|59b|mo
+Lomo Blanco 4|ap|||Lomo Blanco 4|||4c4|5ae|mo
+Yahi Ascencion|ap|||Calle Maestro Estany|||3hu|4qj|mo

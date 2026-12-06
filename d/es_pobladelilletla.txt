@@ -1,0 +1,13 @@
+@es_pobladelilletla|42.1|1.8|es|Pobla de Lillet, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Pericas|h||17|Carrer Furrioles Altes 2|08696||140|1cs||3
+Santuari de Falgars|h||16|Carrer Santuari de Falgars s/n|08696|||||3
+Pensió Ca La Carme|h||9|Carrer Verger 7|08696|||||3
+La Cerdanya|h||8|Plaça Fort 5|08696|||||3
+Ca la Carme|mh||||||142|1cb|o
+El Castell|mh||||||143|1cg|o
+Habitacions Fonda Cerdanya|mh||||||149|1ck|o
+Hostal de les Fonts|ah||||||1dl|1ky|o
+Hostatgeria de Falgars|ah||||||zd|14c|o
+Catllaràs|ap||2||||142|1cv|mo
+Picancel|ap||1||||142|1cv|mo

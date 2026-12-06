@@ -1,0 +1,9 @@
+@es_vilademuls|42.0|2.6|es|Vilademuls
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Casa Anamaria|h|4|21|Barri Serra s/n|17833||16a|1un||3
+Sausa|h|3|20|Carretera N-II KM 732|17468|||||3
+Hostal Rural Can Maret|h||10|Carretera N II Km 734|17468||u3|2b3|o
+Maret|h||8|Carretera França KM 734|17468|||||3
+Can Què|ah||||||1dw|1i2|o
+Can Vicens|mh||||||sw|1yz|o
+Mas Alba|mh||||||wv|28e|o

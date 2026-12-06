@@ -1,0 +1,11 @@
+@es_sanandresdelrabanedo|0|0|es|San Andrés del Rabanedo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alfageme|h|2||Plaza De La Huerta, 1-2|24010|||||8
+Alfageme|h|2||Plaza PLAZA LA HUERTA, 1|24010|||||8
+Ancar|pe|||Menendez Pidal, 16|24010|||||8
+Bella|h|1||Santiago Apostol , 8|24010|||||8
+Bernesga I|pe|||Avenida SAN IGNACIO DE LOYOLA, 62|24010|||||8
+El Abuelo|h|1||Los Mesones (trobajo),6-8|24010|||||8
+Hospederia Riaño|h|2||C/truebano, 12|24010|||||8
+La Gargola|h|1||Gran Capitan, 7-9|24010|||||8
+Soto|h|2||Carretera LEON-ASTORGA, KM. 5|24010|||||8

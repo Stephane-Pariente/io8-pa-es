@@ -1,0 +1,9 @@
+@es_escalante|43.3|-3.7|es|Escalante
+Albergue de Peregrinos “El Ferial”|ah||||||y4|1d8|o
+Hotel Las Solanas|h|||Calle Puente Somaza|39795||11r|1ff|o
+Hotel San Román de Escalante|h|||Barrio Baranda 22|39795||14u|1bx|o
+Casa Sarin|ch||||||14w|1aq|mo
+Casa de Mareas|ch|||Calle de Ramón y Cajal 8|39795||11x|1fo|mo
+El Rincón de Escalante|ch|||Barrio Baranda 2|39795||150|1a7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||yx|1d8|mo
+Posada La Rivera de Escalante|ch|||Paseo de La Rivera 1|39795||11p|1fw|mo

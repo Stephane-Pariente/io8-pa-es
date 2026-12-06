@@ -1,0 +1,9 @@
+@es_labajos|40.6|-4.8|es|Labajos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Llano|pe|||Ctra. Coruña, Km. 95|40146|||||8
+Fuentes|pe|||Carretera N-6 KM 96|40146||1v8|256||8
+Fuentes|h|1||Carretera N-6 KM 96|40146||1v8|256||8
+Posada Real Hostería del Mudéjar|h||||||1v3|1d8|o
+Casa Aurora|ch||||||29o|1or|mo
+Casa Rural Molino de Los Gamusinos|ch||||||160|1xw|mo
+Chalet (nom non renseigné)|ch||||||29s|1ot|mo

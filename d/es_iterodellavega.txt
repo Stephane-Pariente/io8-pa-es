@@ -1,0 +1,4 @@
+@es_iterodellavega|42.1|-4.4|es|Itero del la Vega
+Albergue Puente Fitero|ah||2|Calle Santa María 3|34468||1ft|145|o
+Albergue Municipal de Itero de la Vega|ah||1|Plaza de la Iglesia|34468||1fx|139|o
+Albergue Hogar del Peregrino|ah|||Calle Santa María 17|34468||1ga|13g|o

@@ -1,0 +1,4 @@
+@es_padul|0|0|es|Padul
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Isdiuw|h|1|16|Avda. Andalucia, 90|18640|||||1
+El Cruce|pe||11|Cr Bailen-motril Km. 154|18640|||||1

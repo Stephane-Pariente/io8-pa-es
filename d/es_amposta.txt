@@ -1,0 +1,19 @@
+@es_amposta|40.5|0.4|es|Amposta
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+HCC Hotel Montsià|h|2|52|Avinguda Ràpita 8|43870||1mu|1e0||3
+Mediterrani Blau|h|2|20|Carrer Eucaliptus 1|43870||17o|2xj||3
+L'Algadir del Delta|h|3|15|Ronda Els Pins 27-29|43549||14t|27y||3
+Ciutat Amposta|h|3|13|Avinguda Josep Tarradelles 41-43|43870||1ki|1ez||3
+Bajo Ebro Can Bolet|h||8|Carretera N-340 Km 1079|43870|||||3
+Marjal|h|4|7|Carrer l'Encanyissada/Fortalesa s/n|43549|||||3
+Lo Hotel Del Poblet|h|2|4|Carrer de l'Ebre 13|43549|||||3
+Albergue Delta|ah||3|Calle Mayor 87|||1bd|2pw|o
+Marjal Allotjaments Suites Premium|h|4|2|Carrer Cinta 24|43549|||||3
+Alberg L'Encanyissada|ah||||||14e|27s|o
+Ca La Pilar|mh||||||14g|27t|o
+Casa Amadeo|mh||||||14k|27l|o
+Casa Rural lo Segador|mh|||Carrer Major 14|||14h|280|o
+Llar Casa Laura|mh||||||14f|27v|o
+Mar d'espills|h|4|||||14x|279|o
+Lo Balconet del Delta|ap||||||1mn|1bu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a2|203|mo

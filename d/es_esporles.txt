@@ -1,0 +1,11 @@
+@es_esporles|39.5|2.4|es|Esporles
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Posada Del Marques|h|4|17|URBANITZACIO ES VERGER,S/N, S/N. 07190 ESPORLES, Mallorca|07190||13l|19z||5
+S´hostal D´esporles|h|1|9|ESPANYA, 8. 07190 ESPORLES, Mallorca|07190||1at|1d6||5
+Ca na Susi|mh||||||19e|1uv|o
+Can Torna|h||||||198|1hx|o
+Loftotel Canet|h|||Carretera de Esporles, Km. 1,|07190||17k|1rk|o
+sa Fita|ah|||carrer Joan Riutort 49|07190||1ad|1dq|o
+Hôtel (nom non renseigné)|h||||||17q|1bt|mo
+Hôtel (nom non renseigné)|h||||||192|1ft|mo
+La Bellesa|ch||||||1b7|1cy|mo

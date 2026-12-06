@@ -1,0 +1,11 @@
+@es_puebladealfindenla|41.5|-0.9|es|Puebla De Alfinden (la)
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Alfinden|h|3|57|Barrio Nuevo, 45|50171||110|13u||7
+Aragon|h|2|40|Crta. Nii, Km.333,400 Pol.r.a.|50171|||||7
+Chane|h|2|22|Eras Altas, 10|50171|||||7
+Alaman|h||12|Mayor, 20|50171||75d|1tg||7
+Casa Ventura|mh||3|Calle Mayor 1|22830||7ck|218|o
+Albergue de Peregrinos Ena|ah||||||7b6|1lk|o
+Casa Rural de Rasal|mh||||||6rh|2g0|o
+Maison d'hôtes (nom non renseigné)|mh|||Calle Sufrimiento Aragonés 9|22830||7cd|21a|mo
+Motel (nom non renseigné)|mo||||||10l|156|mo

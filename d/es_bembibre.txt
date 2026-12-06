@@ -1,0 +1,6 @@
+@es_bembibre|0|0|es|Bembibre
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Carmen|h|1||Calle ELOY REIGADA, S/N|24300|||||8
+Nruta Ponferrada|h|2||Calle CAMINO REAL, Nº 1|24318|||||8
+Tio Pepe|h|1||Calle BARRIO PUENTE NUEVO, S/N|24300|||||8
+Tio Pepe Ii|h|2||Carretera ANTIGUA NACIONAL VI, S/N.|24300|||||8

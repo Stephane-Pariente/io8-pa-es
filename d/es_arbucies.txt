@@ -1,0 +1,13 @@
+@es_arbucies|41.6|2.3|es|Arbúcies
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Montsoliu|h||30|Carrer Camprodon 90|17401||1nj|1oo||3
+Torres|h|3|8|Carrer Camprodon 14|17401|||||3
+Hotel Les Agudes|h|1|7|Carretera GI-552, KM 16,3|17401|||||3
+Can Marlet|h||||||1e0|1mx|o
+El Molí de Can Aulet|mh||||||1v8|1ns|o
+Font de Llops|mh||||||1ht|1jb|o
+el Vilar|mh||||||1m2|1eb|o
+Casa Modernista|ch||||||1nv|1o4|mo
+Casa del 1634|ch||||||1o2|1nk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kd|220|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hr|1jb|mo

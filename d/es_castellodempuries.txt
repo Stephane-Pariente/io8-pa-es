@@ -1,0 +1,25 @@
+@es_castellodempuries|40.8|-4.3|es|Castelló d'Empúries
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Castell Blanc|h|3|69|Sector Sector Aeroclub 56|17487||b9q|1l5d||3
+Ampuria Inn Hotel|h|3|43|Carrer Puigmal 5|17486||b9r|1l4r||3
+Port Salins|h|4|42|Carrer Fages de Climent 10-15|17487||b5j|1lb4||3
+Hotel Restaurant Empòrium|h|3|40|Carrer SANTA CLARA 31|17486|||||3
+Hotel All I Oli|h|2|37|Carrer de la Paborderia 41|17486|||||3
+Silvia|h|2|33|Sector Sector Puigmal 14|17486|||||3
+Canet|h|2|22|Plaça Joc de la Pilota 2|17486||b94|1kwh||3
+Hotel Palau Macelli S.l.|h|4|14|Carrer del Carbonar 1|17486|||||3
+De la Moneda|h|4|11|Carrer Peixeteries Velles 5|17486||16r|1bj||3
+El Racó de Castelló|h||10|Avinguda Generalitat 12|17486|||||3
+Portofino|h||9|Sector Sector Portofino 1|17487|||||3
+Masia Rural Ca la Caputxeta|h||8||||b6y|1kw7|o
+Casa Clara|h|2|7|Carrer Fruita 27|17486|||||3
+Boutique Hotel Comtal Empúries|h|4|||||b7i|1kw0|o
+Hotel Adrenalin|h||||||b9g|1l4t|o
+Hotel Ca La Sílvia|h||||||b90|1l4y|o
+Hotel Don Felipe|h||||||165|1bp|o
+Hotel Emporium|h|3||Carrer de Santa Clara 31|17486||b8f|1kww|o
+Hotel Palau Macelli|h|4||Carrer del Carbonar 6|17486||b9c|1kwz|o
+La Zamarriega|h||||||16n|17z|o
+Vent de Garbí|h|||Avinguda de Joan Carles I|||b5m|1lam|o
+Xon's Playa|ap|3|205|Passeig Pompeu Fabra s/n|17487||||m|3
+El Mirador del Alcázar|ap||||||170|1a5|mo

@@ -1,0 +1,13 @@
+@es_peguerinos|40.5|-4.4|es|Peguerinos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Casa de la Cueva|ah||||05239||101|1mh|o
+Campamento «Peñas Blancas»|ah||||||14z|1pc|o
+Casa Rural El Olival|h||||||x5|y1|o
+Hospedería Santa Cruz|h||||||136|1uq|o
+Hotel El Espinar|h|3|||||1rl|19r|o
+Las Buenas Costumbres|h|4||Carretera PEGUERINOS-ALTO DE LOS LEONES, KM. 1 - POLIGONO 1 - PARCELA 18|05239|||||8
+Sierramar|h|1||Calle REAL 33|05293|||||8
+Albergue Ecotono|ch||4||02539||144|1ba|mo
+Alojamiento Turístico La Solana|ap||||||x7|y3|mo
+Casa Rural Isabelae|ch|||Avenida de Madrid|05239||za|19e|mo
+Casa Rural Los Ciegos|ch|||Calle de José Bergamín 5|05239||13f|1as|mo

@@ -1,0 +1,9 @@
+@es_portdesoller|39.6|2.5|es|Port de Sóller
+Hotel Eden Sóller|h|4|152|moll d'Es Través 26|07108||1ia|1iv|o
+Hotel Eden Nord Soller|h|3|109|Carrer Mestral 5|07108||1je|1iq|o
+Fergus Style Soller Beach|h|3||Carrer de la Marina 4|07108||1in|1im|o
+Pure Salt|h|||camí del Far|07108||1h5|1gn|o
+Salino|h|||camí del Far|07108||1hf|1gp|o
+Chalet (nom non renseigné)|ch||||||1hi|1gp|mo
+Chalet (nom non renseigné)|ch|||Camí del Far 14|07108||1ho|1fp|mo
+Villa Es Faro|ap||||||1h9|1gv|mo

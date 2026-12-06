@@ -1,0 +1,10 @@
+@es_viladrau|41.7|2.2|es|Viladrau
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal-Restaurant La Guineu|h||36||||1d6|145|o
+La Guineu|h|1|32|Carrer Masia La Guineu s/n|17406|||||3
+Hostal de la Glòria|h|3|22|Carrer Torreventosa 12|17406||14l|1hu||3
+Bofill|h||21|Carrer Sant Marçal 2|17406||14u|1gy||3
+Masia del Montseny|h|1|10|Passeig Pietat 14|17406|||||3
+Gandhara Propieties,sl|h||9|Carrer Doctor Ariet 6|17406|||||3
+Xalet La Coromina|h|3|8|Carretera de Vic 6|17406||15f|1gt||3
+Collesplanes|mh||||||1gt|1sz|o

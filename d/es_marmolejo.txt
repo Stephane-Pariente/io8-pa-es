@@ -1,0 +1,9 @@
+@es_marmolejo|37.9|-4.3|es|Marmolejo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Marmolejo Spa Hotel|h|4|54|Cl Calvario 101|23770|||||1
+Hostal De Ciudad Plaza|h|1|11|Plaza Amparo|23770|||||1
+Hostal La Paz|h|1|10|Calle Nuestra Señora De La Paz Nº 2|23770|||||1
+Hotel Boutique Casa Del Agua|h|2|10|Calle Divino Maestro Nº 37|23770|||||1
+Hostal Central Marmolejo|h|1|8|Calle Cruz Nº 2|23770|||||1
+Hostal Plaza|h|||Plaza de la Virgen del Amparo 2|23770||14f|zw|o
+Pensión Virgen de la Cabeza|mh||||||151|zr|o

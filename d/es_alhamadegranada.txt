@@ -1,0 +1,15 @@
+@es_alhamadegranada|36.8|-4.2|es|Alhama De Granada
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Balneario Alhama De Granada|h|3|105|Cl Balneario De Alhama S/ 0|18120|||||1
+Baño Nuevo|h|1|66|Cl Balneario De Alhama S/ 0|18120|||||1
+Los Caños De La Alcaiceria|h|2|37|Ctra. Velez, Km. 10|18120||16w|1b0||1
+El Ventorro|h|1|29|Ctra. Jatar, Km, 2|18120|||||1
+" Aqui Te Quiero Ver "|pe||8|Cl Las Delicias 21|18120|||||1
+Ana|h|2|8|Ctra. Granada, 8|18120|||||1
+Al-andalus|pe||7|Cl Pilas De Algaida, 13|18120|||||1
+Baños Árabes Balneario de Alhama|h|||Carretera del Balneario|18120||1oo|1oa|o
+Chalet (nom non renseigné)|ch||||||129|1e3|mo
+Chalet (nom non renseigné)|ch|||Valparaiso|||11x|1d9|mo
+Chalet (nom non renseigné)|ch|||Valparaiso|||11m|1dm|mo
+Chalet (nom non renseigné)|ch||||||12d|1di|mo
+Hôtel (nom non renseigné)|h||||||1f5|1od|mo

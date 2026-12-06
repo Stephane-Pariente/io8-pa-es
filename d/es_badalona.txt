@@ -1,0 +1,23 @@
+@es_badalona|41.3|2.1|es|Badalona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Salles Hotels Marina Badalona|h|4|181|Carrer d' Eduard Maristany 226|08912|||||3
+Hotel Badalona Tower|h||142|Avinguda de Navarra 4-6|08911||17f|15f|o
+Rafaelhoteles Badalona|h|4|142|Avinguda Navarra 6-8|08911|||||3
+Miramar|h|3|48|Carrer Santa Madrona 60|08911||15r|16o||3
+Hostal Solimar|h||39|Carrer Caritat 29|08911||15x|15w||3
+Pensió|h||22|Carrer Madrid 10|08913|||||3
+La Costa|h||17|Avinguda Alfons XIII 611|08918|||||3
+El Mesón|h||15|Carrer Víctor Balaguer 23|08910|||||3
+Hostal El Pescador|h||14|Carrer Eduard Maristany 87|08912|||||3
+Hostal Estudios|h||14|Carrer Torras i Bages 117|08912|||||3
+Hostal Badaloni|h|2|11|Carrer Baldomer Sola 57|08912||14i|12d||3
+Barcelona Corona Hostal|h||10|Avinguda Alfons XIII 568|08913||11d|wz||3
+Hostal Badalona|h|2|10|Carrer Coll i Pujol 143|08917||163|12l||3
+Hostal|h||9|Carrer Pi i Gibert 52|08913|||||3
+Can Mir Badalona|h||8|Passatge DE VENTOS MIR 9|08912|||||3
+Hotelito Boutique Badalona|ap|2|5|Carrer de Ribas i Perdigó 3|08911||153|15k||3
+Hotelito Boutique Carrer del mar|ap|2|4|Carrer de Mar 110|08911|||||3
+Be Dream Hostel Barcelona|ah|||Avinguda d'Alfons XIII 28B|08912||143|11z|o
+Casa Janssen|mh|||Carrer de Saragossa 89-91|||151|11w|o
+Hotel Marina Badalona|h|||Carrer d'Eduard Maristany 227|08912||126|13l|o
+Maison d'hôtes (nom non renseigné)|mh|||Carrer d'El Escorial 25|08913||11s|vy|mo

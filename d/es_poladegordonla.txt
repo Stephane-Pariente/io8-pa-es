@@ -1,0 +1,9 @@
+@es_poladegordonla|42.7|-5.8|es|Pola de Gordón (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos de Buiza|ah||1||||1h7|vw|o
+15 De Mayo|pe|||Calle AZORIN 17 1º D|24600||16w|10c||8
+Alojamiento Cuatro Estaciones|pe|||Calle CONSTITUCION 77|24600|||||8
+Bicis & Vacas|h|1||Calle CAPITÁN LOZANO 37|24600|||||8
+El Arenal|pe|||Calle ARENAL 4 2|24600|||||8
+Fontañan|h|2||Avenida CONSTITUCION 169|24600||17n|yl||8
+Rabokan|pe|||Carretera CTRA PANTANO DE LUNA S/N (CTRA. BEBERINO-GERAS)|24608|||||8

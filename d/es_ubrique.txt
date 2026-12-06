@@ -1,0 +1,9 @@
+@es_ubrique|36.5|-5.8|es|Ubrique
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ocurris|h|2|34|Av Solis Pascual 51|11600|||||1
+Sierra De Ubrique|h|3|27|Parcela T2 Del Pp1|11600||17t|2pt||1
+Casa Rural Haza de los Fresnos|ah|||Avda. Pantano de los Hurones|11600||1aj|2ho|o
+Casa Rural Molino Cruz|mh|||Camino de Fátima|11600||1bt|2l6|o
+Hotel Ocuris|h|2||Calle Doctor Solís Pascual 51|11600||1db|2pu|o
+La casita de la abuela Isabel|mh||||||1d3|2rn|o
+Cortijo de Rojitán|ch||||||yi|1iw|mo

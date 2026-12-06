@@ -1,0 +1,86 @@
+@es_vejerdelafrontera|36.1|-6.2|es|Vejer De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal La Janda|h|1|34|Calle Hermanos Machado Nº 16|11150|||||1
+Convento San Francisco|h|3|25|Pl Plazuela, S/n|11150||15aa|h5q||1
+Casa Del Califa (la)|h|2|20|Plaza De España, 15|11150|||||1
+Arcos (los)|h|1|19|CARRETERA N-340 Km 39|11150|||||1
+Paso (el)|h|3|19|C.n.340, Km.36|11150|||||1
+Mirador (el)|h|1|17|Cañada De San Lazaro, 39|11150|||||1
+Nomadas Vejer|h|2|15|CARRETERA VEJER-BARBATE Km 3.7|11150|||||1
+Sindhura|h|3|15|Patria, S/n|11150||1cq|1gx||1
+Fonda Antigua (la)|h|1|14|Calle San Filmo Nº 14|11150|||||1
+Aire Vejer Hostal|h|1|12|Lugar Barca De Vejer Nº 0|11150|||||1
+Buenavista|h|1|12|Cl Manuel Machado, 4|11150|||||1
+La Botica De Vejer|h|1|12|Canalejas, 13|11150||16g|1tv||1
+V...|h|1|12|Calle Rosario Nº 11-13|11150|||||1
+Nexo Surf House|h|2|11|Cl El Palmar S/n 0|11159|||||1
+Francisco Alferez|h|1|10|El Palmar, S/n|11150|||||1
+Luz|h|1|10|Avda. Buenavista, Nº 32|11150|||||1
+Casa Lunarito|mh||9|Calle San Filmo 2|11150||16q|1su|o
+Reyes|pe||9|El Palmar, S/n|11150|||||1
+Aura|h|2|8|Calle Corredera Nº 21|11150|||||1
+Pajaro Verde (el)|h|1|8|Lugar Rio Conilete Nº S/n|11159|||||1
+Casa Bonhomia|pe||7|CALLE Corredera Nº 2|11150||16u|1u3||1
+Casa Shelly Hospederia|pe||7|Calle Eduardo Shelly Nº 6|11150||16o|1tl||1
+Hospederia Albariza|h||7|Calle Rosario 25|11150||16f|1tr|o
+Paquito|pe||7|Pago El Soto, S/n|11150||12oh|mcw||1
+Francisco|h|1|6|Po Playa El Palmar 0|11159|||||1
+Ilusion (la)|h|1|6|Playa El Palmar, S/n|11150|||||1
+La Posada Hospedería|h|1|6|Cl Los Remedios, 21|11150|||||1
+Alhania|mh||||||163|1sv|o
+Apartamento Casabelén|mh||||||16i|1so|o
+Apartamentos Rurales Las Cabezadas|h||||||12ob|mdq|o
+Casa Rural La Morada del Cura|h||||||1590|gwj|o
+El Paso|h|3|||||18d|1uk|o
+Hospederia Convento San Francisco|h|3|||||16s|1t3|o
+Hostal Buenavista, Vejer de la Frontera|ah|||Calle Manuel Machado 4|11150||16k|1se|o
+Hostal La Posada|h|||Avenida Los Remedios 21|11150||16z|1sw|o
+Hostal Venta Restaurante Batato|mh||||||16k|1vl|o
+Hostaluz|ah||||||15l|1s8|o
+Palacio de los Condes|h||||||1580|h4h|o
+Casa La Pileta|ch||6||||16n|1tq|mo
+El Nogal|ch||6||||1571|h6x|mo
+El Tilo|ch||6||||156z|h6r|mo
+Casa la Costanilla|ch||5||||16m|1tq|mo
+Nómada Hostel And Backpackers|x||5|Camino De Guerrero Nº 273|11159||||m|1
+Siete Balcones y un Patio|ch||5||||16o|1tn|mo
+El Ciprés|ch||4||||156z|h6t|mo
+El Madroño|ch||4||||1571|h6v|mo
+El Endrino|ch||3||||1571|h6w|mo
+El Olivo|ch||3||||156z|h6s|mo
+Casa El Atelier|ch||2||||16o|1t8|mo
+Casa Andrea|ch||1||||16l|1ts|mo
+Apartamentos Rey San|ap|2|||||16r|1t0|mo
+Bekkeh|ch||||||16t|1to|mo
+Callejon de la gata|ch|||Calle Cabo del Arroyo|19223||12oi|mcr|mo
+Casa Almacén|ch||||||13h|247|mo
+Casa Buganvilla|ch||||||13g|24g|mo
+Casa Calle Alts|ch||||||16o|1sv|mo
+Casa El Molino|ch||||||15g|1r6|mo
+Casa Establo I|ch||||||13j|248|mo
+Casa Establo II|ch||||||13j|249|mo
+Casa Eva|ap|||Calle Trece Rosas 14|||16y|1s4|mo
+Casa Grande|ch||||||13g|24f|mo
+Casa Joya|ch||||||16h|1te|mo
+Casa Juan Bueno|ch||||||16i|1td|mo
+Casa Rural Cerezas y Miel|ch||||||12oj|mdo|mo
+Casa San Lázaro|ch||||||176|1s8|mo
+Casa Sultan|ch||||||zw|1rt|mo
+Casa Turco|ap|||Cañada Ancha finca el Tejar nº 15 A, 11150 Vejer de la Frontera, Cádiz 15 A|11150||1a6|1sz|mo
+Chalet (nom non renseigné)|ch||||||16c|1ss|mo
+Chalet (nom non renseigné)|ch||||||16r|1sy|mo
+Chalet (nom non renseigné)|ch||||||16e|1u1|mo
+Chalet (nom non renseigné)|ch||||||16x|1tf|mo
+Chalet (nom non renseigné)|ch||||||16h|1tf|mo
+Chalet (nom non renseigné)|ch||||||16e|1um|mo
+Chalet (nom non renseigné)|ch||||||16t|1ur|mo
+Chalet (nom non renseigné)|ch||||||179|1s9|mo
+Chalet (nom non renseigné)|ch||||||14s|1se|mo
+Chalet (nom non renseigné)|ch||||||164|1sa|mo
+El Castillo|ch||||||zx|1rs|mo
+El Cobijo de Vejer|ch||||||16r|1ss|mo
+La Atalaya de Vejer|ch||||||16r|1st|mo
+Las Almenaras de Vejer|ch||||||16e|1uc|mo
+Patern Hills|ch||||||xa|1nq|mo
+Puro Vejer|ch||||||16s|1u7|mo
+The Wooden Cabin|ch||||||139|24i|mo

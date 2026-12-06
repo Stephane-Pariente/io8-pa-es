@@ -1,0 +1,5 @@
+@es_ronquilloel|37.5|-6.3|es|Ronquillo, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Desembarco|h|1|8|Avenida Andalucia Nº 6|41880||1pq|ya||1
+Antigua estación de El Ronquillo|h||||||1dd|vr|o
+Albergue Municipal De El Ronquillo|x||12|CARRETERA Comarcal C- 421 Km 1|41880||||m|1

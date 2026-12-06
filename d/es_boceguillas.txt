@@ -1,0 +1,4 @@
+@es_boceguillas|0|0|es|Boceguillas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Rya|h|2||Carretera NACIONAL I, KM 117|40560|||||8
+Las Casitas|ap|2||Autovia DEL NORTE, SALIDA 115-118|40560||||m|8

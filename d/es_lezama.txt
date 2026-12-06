@@ -1,0 +1,4 @@
+@es_lezama|42.9|-3.1|es|Lezama
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Caserío Iruaritz|h||5||01450||10b|12k|o
+Matsa|h|2||Aretxalde Auzoa 153|48196|||||11

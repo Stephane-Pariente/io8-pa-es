@@ -1,0 +1,6 @@
+@es_zizurmayorzizurnagusia|42.6|-1.8|es|Zizur Mayor / Zizur Nagusia
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ardoi|h|||Belascoain 30|31180|||||10
+El Rincón de San Fermín|pe|1||Belascoain 32 Bajo|31180|||||10
+Exe Zizur Pamplona|h|4||Etxesakan 3|31180||1h1|to||10
+Martín Pérez|pe|1||Zizurrertea 9|31180|||||10

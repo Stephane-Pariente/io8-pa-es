@@ -1,0 +1,12 @@
+@es_lubian|41.9|-7.5|es|Lubián
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+A Cruz da Touza|h||||||sc|41y|o
+Albergue da Vilavella|ah||||||144|3pj|o
+Albergue de peregrinos|ah||||||11e|4m8|o
+Casa rural La Pachaca|h||||||11d|4kr|o
+Hotel Restaurante Padornelo|h||||||11d|52j|o
+Hotel Spa Vilavella|h||||||12e|3qd|o
+La Casa De Irene|h|3||Calle San Sebastián 15|49570|||||8
+Padornelo|h|1||Carretera Nacional 525 km 104|49570||btt|12e||8
+Porta Galega|mh||||||12q|3sa|o
+Val Dos Pigarros|h|2||Avenida Fabrega Coello 52|49570||11m|4kp||8

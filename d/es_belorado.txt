@@ -1,0 +1,19 @@
+@es_belorado|42.3|-3.4|es|Belorado
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Jacobeo|h|2|16|Avenida DE BURGOS 3|09250||x0|1lx|o
+Belorado|h|1|11|Avenida Burgos 30|09250||wt|1k1|o
+Albergue A Santiago|ah||8|Camino Redoña|09250||wt|1o9|o
+Centro de Turismo Rural Verde Ancho|h||7|Calle el Corro 11|09250||xf|1mt|o
+A - Santiago|pe|||Camino Los Paules (Camino Redoña) S/N|09250|||||8
+Albergue El Caminante|ah|||Calle Mayor 36|09250||xj|1mi|o
+Albergue El Salto|ah|||Camino de los Cauces|09250||vx|1jd|o
+Albergue Municipal El Corro|ah|||Calle Mayor 68|09250||x9|1ms|o
+Albergue de Peregrinos Cuatro Cantones|ah|||Calle Hipólito López Bernal 10|09250||xo|1m6|o
+Casa Verdeancho|h|||Calle el Corro 11|09250||xb|1mr|o
+El Caminante|pe|||Calle MAYOR 36|09250|||||8
+Hotel Rural Verdeancho|h|3||Calle Corro 11|09250|||||8
+La Huella Del Camino|h|1||Calle Mayor, 49|09250||xl|1mm||8
+Ojarre|pe|||C/ Santiago, Nº 18|09250|||||8
+Pensión Casa Waslala|pe|||Calle MAYOR 57|09250||xi|1mm||8
+Refugio Parroquial de Belorado|ah|||Barrio de El Corro|09250||xi|1ms|o
+Toñi|pe|||Calle REDECILLA DEL CAMPO, 7 1º B|09250||x8|1lj||8

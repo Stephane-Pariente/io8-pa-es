@@ -1,0 +1,4 @@
+@es_ucero|0|0|es|Ucero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Altos De Ucero|h|1||Calle Eruelas 9|42317|||||8
+El Balcon Del Cañon|h|3||Calle CASTILLO 1|42317|||||8

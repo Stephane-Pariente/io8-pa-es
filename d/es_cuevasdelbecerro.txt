@@ -1,0 +1,4 @@
+@es_cuevasdelbecerro|36.7|-5.2|es|Cuevas Del Becerro
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural El Castillejo|h|2|17|Avenida Las Eras Nº S/n|29470||1bs|16r||1
+Hôtel (nom non renseigné)|h||||||1bv|15r|mo

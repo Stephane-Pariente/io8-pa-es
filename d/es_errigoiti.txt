@@ -1,0 +1,8 @@
+@es_errigoiti|43.1|-2.9|es|Errigoiti
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Zallobante Aterpetxea|ah||6||48309||1rv|1ee|o
+Albergue Caserío Pozueta|mh||||||1kd|1ce|o
+Albergue de Peregrinos Gerekiz|ah||||||1jg|18p|o
+Elizetxe|pe|||Elexalde, 9|48309|||||11
+Errigoiti|h|1||Elexalde, 9|48309|||||11
+Etxezuri|ch||||||1nh|1c7|mo

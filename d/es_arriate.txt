@@ -1,0 +1,4 @@
+@es_arriate|0|0|es|Arriate
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel & Spa Plaza Arriate|h|3|16|Plaza De La Constitucion 26|29350|||||1
+El Chozo|pe||8|Av Andalucia 0|29350|||||1

@@ -1,0 +1,20 @@
+@es_fuenlabrada|40.1|-4.0|es|Fuenlabrada
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Avenida De España|h|3||AVDA España 18|28941||1hd|1k2||9
+B&B Hotel|h||||||1in|1em|o
+B&b Hotel Fuenlabrada|h|3||CALLE de Valparaíso 12|28944|||||9
+ByB HOTEL Madrid Fuenlabrada Retail Park|h|3||CALLE de Móstoles 109|28002|||||9
+Castilla|h|||CALLE de Lima 1|28944|||||9
+Ciudad De Fuenlabrada|h|3||Ctra M-506 16,200|28941||1cg|1ug||9
+H2 Fuenlabrada|h|2||Ctra M-506 20,700|28946||1ca|1w1||9
+Hotel Egido Las Provincias|h|||Calle de Zaragoza 4|28941||1hz|1l5|o
+Hotel Gema Fuenlabrada|h|4||Calle de Valparaíso 12|28944||1f3|1nq|o
+Hotel La Cantueña|h|3||Ctra De Toledo Km 18700 18700|28946||18e|1tz||9
+Hotel Las Provincias|h|3||CALLE de Zaragoza 4|28941|||||9
+Ibis Hotel|h||||||1ca|1w7|o
+Ibis Madrid Fuenlabrada|h|2||Ctra M-506 20,60|28946|||||9
+Lcb Hotel Fuenlabrada|h|4||CALLE de Hungría 8|28943||1ep|1j7||9
+Paloma|h|||PLAZA de Poniente 2|28944|||||9
+hotel ibis Fuenlabrada|h|||m-506 dirección villaviciosa de Odín a pinto km 20.7|28941||1c5|1wa|o
+Casa De Huéspedes|x|||CALLE Delicias 5|28944||||m|9
+Plaza escandinavia|ap||||||1h0|1ho|mo

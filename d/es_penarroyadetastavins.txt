@@ -1,0 +1,9 @@
+@es_penarroyadetastavins|40.6|-0.2|es|Peñarroya de Tastavins
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Tastavins|h||9|Calle Aragon 27|44586|||||7
+Santuario Virgen De La Fuente|h||5|Ermita Virgen De La Fuente,s/n|44586|||||7
+Hotel Tastavins Restaurante Cafetería|h||||||17k|1uj|o
+Pensión La Lonja|h||||||xk|1ig|o
+Cal Ferrer d'Herbers|ch||||||xn|1il|mo
+Casa Castillo|ch|||Calle Castillo 28|44586||177|1v0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xj|1ih|mo

@@ -1,0 +1,4 @@
+@es_almenardesoria|0|0|es|Almenar de Soria
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alba|h|2||Calle REAL 11 BAJO|42130|||||8
+Jirani|h|2||Castillejos, 2|42130|||||8

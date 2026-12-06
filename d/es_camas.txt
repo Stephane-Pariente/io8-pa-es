@@ -1,0 +1,6 @@
+@es_camas|37.2|-6.2|es|Camas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+IGH Vega de Triana|h|3|79|Calle Averroes 1|41900||1du|1bm|o
+Hotel Alamillo|h|3|62|Calle La Montaña Nº 25|41900|||||1
+Hotel Jm Camas|h|2|28|C/ de la SANTA CRUZ Nº 9|41900|||||1
+El Cruce|pe||21|Plaza Del Almendro, 1|41900|||||1

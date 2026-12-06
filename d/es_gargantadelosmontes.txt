@@ -1,0 +1,4 @@
+@es_gargantadelosmontes|40.8|-3.8|es|Garganta de los Montes
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+La Casona del Valle|ah|||Pasaje del Cañuelo S/N|28743||wf|wk|o
+Quercus Tierra|h|||PLAZA de San Pedro 11|28743||xu|v0||9

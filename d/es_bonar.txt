@@ -1,0 +1,10 @@
+@es_bonar|42.7|-5.6|es|Boñar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Fernández Córdoba|ah||||||1cf|1j5|o
+Hostal Nisin|mh||||||19y|24o|o
+Hosteria Casa Ines|h|1||Avenida AVDA. CONSTITUCION, 64|24850||1ab|24t||8
+Hosteria-spa Loft Boñar|h|1||C/juan Antonio Fernandez, 28-30|24850|||||8
+Hotel rural monasterio de Ara-Mada|h||||||w5|29m|o
+Nisi|h|1||Calle HERMINIO RODRIGUEZ, 3|24850|||||8
+Casa rural Casa del Sol|ch||||||1d4|2fj|mo
+Hostal restaurante Las Hoces|ch||||||176|1g4|mo

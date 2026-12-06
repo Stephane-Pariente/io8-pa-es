@@ -1,0 +1,57 @@
+@es_gijonxixon|43.3|-5.8|es|Gijón/Xixón
+La Polar|h|2|24|Avenida de Juan Carlos I|33212||1uq|ya|o
+Hotel Valdés|h||11|Avenida de Galicia 1|33212||1us|wl|o
+La Ermita de Deva|h||7||||1kw|1if|o
+Albergue Palacio de San Andrés de Cornellana|ah||||||1oc|11j|o
+Albergue Universitario Cimadevilla|ah||||||1wa|11z|o
+Albor|h|1|||||1uy|110|o
+Apartamentos Casa Nicasia|h||||||1sg|1t5|o
+Artiem Asturias|h||||||1p8|1u5|o
+Goodhouse Hostel|mh||||||1v4|115|o
+Hospedaje Don Pelayo|ah|||Calle San Bernardo 22|33201||1vl|129|o
+Hostal San Félix|ah|||Calle Donato Argüelles 19|33206||1uk|11n|o
+Hotel 44|h|3|||||1uu|vo|o
+Hotel AC Los Ferranes|h|4|||||1pp|wp|o
+Hotel Abba Playa Gijon|h|4|||||1v0|17k|o
+Hotel Alcomar|h|3||Calle Cabrales 24|33201||1vg|12i|o
+Hotel Arbeyal|h|3|||||1u2|tu|o
+Hotel Asturias|h|4|||||1w6|128|o
+Hotel Avenida|h|||Calle Robustiana Armiño 4|||1un|10g|o
+Hotel Begoña Centro|h|3|||||1ts|12p|o
+Hotel Begoña Park|h|4|||||1wb|18s|o
+Hotel Blue Santa Rosa|h|3||Calle Santa Rosa 4|33201||1vl|11x|o
+Hotel Camagüey|h||||||1uv|wc|o
+Hotel Casona de Jovellanos|h|||Plaza de Jovellanos|||1w9|125|o
+Hotel Castilla|h|||Calle Corrida 50|||1un|11x|o
+Hotel Gijón|h|3|||||1v5|10w|o
+Hotel Hernán Cortés|h|4||Calle de Fernández Vallín 5|33201||1uj|128|o
+Hotel La Boroña|h|4|||||1m3|tb|o
+Hotel La Colina|h|3||Camino de la Colina del Cuervo|||1y2|1fl|o
+Hotel Mirador de Deva|h||||||1je|1i2|o
+Hotel Myro|h|2||Calle Francisco Rodríguez Álvarez 4|33201||1wm|11r|o
+Hotel Môderne|h||||||1v8|10y|o
+Hotel NH Gijón|h|4|||||1uu|17q|o
+Hotel OCA Palacio de La Llorea Golf|h||||||1oi|1pv|o
+Hotel Pathos|h|3|||||1vu|123|o
+Hotel Posada de Roces|h||||||1ls|uv|o
+Hotel Quinta Duro|h|||Camín de Les Quintes 384|||1ng|1gs|o
+Hotel Robledo|h|3||Calle Alfredo Truán 2|33205||1u1|12b|o
+Hotel Rural La Corolla|h||||||1sv|1rp|o
+Hotel Silken Ciudad de Gijón|h|4||Calle Bohemia 1|33207||1tt|yq|o
+Hotel Villa San Remo|h|2|||||1q3|1tk|o
+Hotel Villa de Gijón|h||||||1o7|ym|o
+Hotel rural Son de Mar|h||||||1sr|1qp|o
+La Quinta del Ynfanzón|h||||||1nj|1jb|o
+Marqués de San Esteban|h|3|||||1vh|11c|o
+Parador del Molino Viejo|h|4|||||1tj|18g|o
+Pasaje|h|3|||||1vo|11k|o
+Playa de Poniente|h|2|||||1v1|106|o
+Príncipe de Asturias|h|4||Calle Manso 2|||1up|15p|o
+Rey Pelayo|h|4|||||1tl|17h|o
+Suite 1907 Gijón|h|||Calle Dominguez Gil-Hurlé 7|||1va|12c|o
+Surf Hostel|ah|||Camino de Las Higueras 62|||1wf|19a|o
+Surfhouse Gijon|mh||||||1sx|16w|o
+hotel Begoña Playa|h|1||Calle Ezcurdia 88|||1uc|157|o
+Amanecer Cantábrico VUT-5496-AS|ap||3|Calle Jovellanos 1|33202||1v9|130|mo
+Hôtel (nom non renseigné)|h||||||1ta|13a|mo
+Hôtel (nom non renseigné)|h||||||1s4|t0|mo

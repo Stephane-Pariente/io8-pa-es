@@ -1,0 +1,29 @@
+@es_ubeda|37.9|-3.5|es|Ubeda
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Rl Ciudad De Ubeda|h|4|96|Cronista Juan De La Torre, S/n|23400||wi|wg||1
+Rosaleda De Don Pedro|h|4|49|C/ Obispo Toral, 2|23400||uj|10i||1
+La Paz|h|2|44|Cl Andalucia 1|23400||vx|zb||1
+Palacio De Ubeda|h|5|38|Calle Juan Pasquau Nº 4|23400||uj|105||1
+Parador De Turismo De Ubeda|h|4|36|Plaza Vazquez De Molina Nº S/n|23400|||||1
+Hotel Arco Ubeda|h|3|29|Calle Risquillo Bajo Nº 1|23400|||||1
+Hotel Yit El Postigo|h|4|26|Calle Postigo Nº 3|||u9|zt||1
+Sevilla|pe||23|Av. Ramon Y Cajal 7|23400||vf|yf||1
+Maria De Molina|h|3|20|Plaza Del Ayuntamiento, S/n|23400||u3|10e||1
+Hotel Don Juan Boutique|h|4|15|Calle Don Juan Nº 6|23400||v1|zn||1
+Victoria|pe||15|Cl Alamino 5|23400|||||1
+Alvar Fañez|h|4|11|C/ Juan Pasquau, Nº 5|23400||ug|105||1
+Hotel Fuente Redonda Luxury|h|2|10|Calle Trillo Nº 3|23400|||||1
+Nueve Leyendas|h|3|9|Plaza Lopez Almagro, Nº 3|23400||u7|10s||1
+Hotel Alvaro De Torres|h|1|8|Plaza Alvaro De Torres, Nº2|23400||ug|108||1
+Palacio De La Rambla|h|2|8|Pl Marques De La Rambla 1|23400||uf|zm||1
+Hotel Juancaballo|h|1|7|Calle San Cristóbal Nº 17|23400|||||1
+Santa Maria De Ubeda|h|1|6|C/ Prior Monteagudo, Nº 1|23400|||||1
+Afan De Ribera|h|2|5|C/ Afán De Ribera, Nº 4|23400||tu|109||1
+Casa De Luna Y Sol|h|1|4|Calle Luna Y Sol Nº 1|23400|||||1
+Hotel Ordoñez Sandoval|h|2|4|Calle Antonio Medina Nº 1|23400||ue|zq||1
+Hotel Arcco|h|3||Avenida de la Libertad 1|23400||wj|118|o
+Parador de Úbeda|h|||Plaza de Vázquez de Molina 2|23400||u3|10v|o
+Santa María|h|||Calle de Prior Monteagudo 1|23400||tr|10g|o
+Apartamentos del Prior|ap|||Calle del Prior Blanca 8|23400||up|zt|mo
+Hôtel (nom non renseigné)|h|||Calle de Luna y Sol 1|23400||u0|100|mo
+Palacio del Agua|ap|||Calle de Don Antonio Medina 7|23400||ue|zt|mo

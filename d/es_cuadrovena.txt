@@ -1,0 +1,9 @@
+@es_cuadrovena|43.2|-5.3|es|Cuadroveña
+Hotel Casona del Sella|h||14||||1go|wa|o
+El Hogarín de Arriondas|h||4||33540||1eo|rx|o
+Coviella Hotel Rural|h|||Lugar Coviella 53|||1gq|zi|o
+Hotel El Texu|h||||||1dt|yl|o
+Hotel La Estrada|h|2|||||1gy|vw|o
+Hotel La Guindal|h|2||Calle Texu 3|||1e2|wf|o
+Hotel Vega del Sella|h||||||1f3|ze|o
+Los Acebos Arriondas|h|3|||||1f5|wl|o

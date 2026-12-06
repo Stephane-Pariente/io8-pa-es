@@ -1,0 +1,44 @@
+@es_carboneras|36.8|-6.8|es|Carboneras
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Carboneras Cabo De Gata|h|4|33|C/ Mojacar, Nº 14 (parcelas 17,18 Y 19 De La Ua-1)|04140|||||1
+El Dorado|h|2|29|Camino Viejo De Garrucha, 24|04140||1l3|11w4||1
+El Trebol|h|3|25|Cl Didion, 8|04140|||||1
+Felipe|pe||25|Cl Sorbas, 7|04140|||||1
+Tio Felipe|h|2|25|C/. San Antonio, 11|04140|||||1
+Juan Carlos|h|1|19|Av Garrucha, 23|04140||1k9|11vl||1
+Bf Rooms Carboneras|h|1|16|Cl Pescadores, 9|04140|||||1
+Miramar|pe||15|Cl Goleta, 2|04140|||||1
+Don Felipe|h|2|13|Cl Sorbas, 13|04140|||||1
+San Antonio|h|1|13|Calle Pescadores 11|04140||1ik|11uy|o
+Hernandez|pe||12|Cr Mesa Roldan|04140||acj|tv||1
+Hostal La Isla|h|1|12|Calle La Balsa Nº 7|04140|||||1
+Hostal Las Palmas I|h|1|12|Calle Baden Nº 3|04140|||||1
+Hotel Riad Equilicua|h|1|12|Paraje Los Ventorrillos Nº 18|04140|||||1
+Aires Del Mar|h|1|10|Camino Viejo Garrucha Nº 5|04140|||||1
+Donde Caparros|h|2|10|Cl. Paseo Maritimo, 101|04140|||||1
+El Trebol|h|1|10|AVENIDA GARRUCHA Nº - Calif.Nº 58|04140|||||1
+Hostal San Andres|h|1|10|Cl Poniente, 15|04140|||||1
+Las Palmas|h|2|10|C/ Litoral, S/n|04140||1i5|11u5||1
+Mediterraneo|pe||10|Cl Bajada Del Mar, 11|04140|||||1
+Alborán|h|2|9|C/ Pedro Cazorla Escánez, Esq. Paseo Marítimo|04140||1ig|11uv||1
+Carmen|pe||9|Cl Pintor Ribera, 10|04140|||||1
+Sol Y Playa|pe||6|Plaza Encarna Sanchez, 9|04140|||||1
+La Mar De Sueños|h|2|5|Calle Ramblica Del Pozo Nº 4|04140|||||1
+CaSabah|h||4|Calle Lawrence de Arabia 254|04140||1hp|11s9|o
+"Hotel Rural la Fontanilla"|h||||||alc|14d|o
+Albegue "San Francisco"|h||||||a6s|1zh|o
+Alojamiento Rural Mirador de Fuentes|mh||||||9rj|209|o
+Casa Rural "La Fuente"|h||||||a6t|23m|o
+Casa Rural "La Jara y el Romero"|h||||||a6j|237|o
+Castillo de Segura|h||||||a7b|22k|o
+Chácara|h||||||aao|tf|o
+Hostal "El Chiquinino"|h||||||ad3|u8|o
+Hostal "Mira Park"|h||||||ada|um|o
+Hostal Restaurante Mayma|ah|2|||||9qb|17c|o
+Hotel "Cristina"|h||||||ais|14e|o
+Hotel "Sierra Fregenal"|h||||||ajk|15l|o
+Hotel Convento San Diego|h||||||9rv|1yh|o
+Auberge de jeunesse (nom non renseigné)|ah||||||9s5|14a|mo
+El Galán II|ap|||Calle Palangre 2|||1jd|11vt|mo
+Hôtel (nom non renseigné)|h||||||9rj|208|mo
+Maison d'hôtes (nom non renseigné)|mh||||||9qy|17q|mo

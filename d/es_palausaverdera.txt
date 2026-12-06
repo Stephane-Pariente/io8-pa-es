@@ -1,0 +1,5 @@
+@es_palausaverdera|0|0|es|Palau-saverdera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Boutique Niu de Sol|h|3|8|Carrer Nou 34|17495|||||3
+L'Hostalet de Palau|h||5|Carrer Església 6-8|17495|||||3
+Mas Cusi|ap|4|7|Carrer del Cap de Creus 12|17495||||m|3

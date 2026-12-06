@@ -1,0 +1,6 @@
+@es_borrenes|42.3|-6.9|es|Borrenes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Cornatel Medulas|h|3||Plaza AYUNTAMIENTO 3|24443|||||8
+El Lagar De Las Medulas|h|1||Calle LEIRANCOS 6|24444||19q|168||8
+La Solana del Abuelo Andrés|h|1||Calle Curraladas 11|24444|||||8
+O Palleiro Do Pe Do Forno|h|1||Calle SAN PABLO 2|24444|||||8

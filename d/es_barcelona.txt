@@ -1,0 +1,1205 @@
+@es_barcelona|28.5|-18.1|es|Barcelona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Arts Barcelona|h||494|Carrer Marina 19-21|08005|||||3
+W Barcelona|h|5|477|Plaça Rosa dels Vents 1|08039||2ran|4ck4||3
+Hotel Sofia|h||466|Plaça de Pius XII 4|08034|||||3
+Hotel Gran Melià Torre Melina|h|5|432|Avinguda Diagonal 661-671|08028|||||3
+Hilton Diagonal Mar|h|4|431|Passeig Taulat 262-264|08019|||||3
+Moxy Barcelona|h|4|414|Carrer MALLORCA 1-23|08014||2rdk|4c71||3
+Barceló Sants|h|4|377|Plaça Països Catalans s/n|08014||2rdh|4c61||3
+Leonardo Royal Hotel Barcelona Forum|h|4|368|Passeig Taulat 278|08019|||||3
+Barcelona Princess|h|4|364|Avinguda Diagonal 1|08019||2rmc|4cs2||3
+Catalonia Barcelona Plaza|h|4|347|Plaça Espanya 6-8|08014|||||3
+Melià Barcelona|h|5|333|Avinguda Sarrià 50|08029||2rgv|4c6s||3
+Barcelona Apolo Affiliated by Melia|h|4|314|Avinguda Paral·lel 57-59|08004|||||3
+Hotel Acta Voraport|h|2|313|Carrer RAMON TURRO 169 Bis|08005||2rj3|4cn2||3
+Nh Collection Constanza|h|4|308|Carrer DEU I MATA 69-99|08029|||||3
+Motel One Barcelona Ciutadella|h|1|301|Passeig de Pujades 11|08018|||||3
+The Social Hub Barcelona Poblenou|h|4|293|Carrer Cristóbal de Moura 49|08019|||||3
+Hilton Barcelona|h|4|290|Avinguda Diagonal 589-591|08014||2rg7|4c3w||3
+Eurostars Grand Marina Hotel|h|5|288|Carrer Moll de Barcelona s/n|08039||2rbh|4chl||3
+Majestic|h|5|274|Passeig Gràcia 68|08008|||||3
+Intercontinental Barcelona|h|5|273|Avinguda Rius i Taulet 1-3|08004||2rbq|4cac||3
+Novotel Barcelona City|h|4|264|Avinguda Diagonal 201|08018||2rke|4ckg||3
+SB Diagonal Zero|h|4|262|Avinguda Eduard Maristany 1|08019||2rmp|4csc||3
+Hotel Nobu Barcelona|h|5|259|Avinguda DE ROMA 2-4|08014||2rdo|4c6x||3
+NH Collection Gran Hotel Calderón|h|5|255|Rambla Catalunya 26|08007|||||3
+Travelodg Barcelona Poblenou|h|1|250|Carrer Llull 170-176|08005|||||3
+Travelodge Poblenou|h||250||||2rjb|4cn8|o
+Sofitel Skipper Barcelona|h|5|241|Avinguda Litoral 10|08005|||||3
+The Hoxton|h||240||||2rkc|4ck7|o
+The Hoxton, Poblenou|h|4|240|Avinguda Diagonal 205|08018|||||3
+H10 Marina Barcelona|h|4|235|Avinguda Bogatell 64-68|08005||2rhf|4ckv||3
+Sb Glow|h|4|235|Carrer Badajoz 148-154|08018||2rjy|4ckg||3
+Le Meridien Barcelona|h||233|Carrer Rambla 111|08001||2res|4ces||3
+Ilunion Barcelona|h|4|224|Carrer Ramon Turró 196-198|08005||2rj1|4cnl||3
+Catalonia Ramblas|h|4|221|Carrer Pelai 28|08001||2rfc|4cdo||3
+Ibis|h|2|213||||2rhw|4cl1|o
+Ibis Styles Barcelona City Bogatell|h|2|213|Carrer Llull 71|08005|||||3
+Ilunion Les Corts Spa|h|4|213|Carrer CARRER DEL CARDENAL REIG 11|08028||2rd4|4byw||3
+Renaissance|h|5|211|Carrer Pau Claris 122|08009|||||3
+Catalonia Sagrada Família|h|3|205|Carrer Aragó, 569 bis-579 569 Bis|08026||2rlj|4cit||3
+Rialto|h|3|205|Carrer Ferran 42|08002||2rec|4cgc||3
+Leonardo Royal Hotel Barcelona Fira|h|4|204|Carrer dels Alts Forns 40|08038|||||3
+NH Sants Barcelona|h|4|203|Carrer Numància 72-74|08029|||||3
+Catalonia Atenas|h|4|201|Avinguda Meridiana 151|08026||2rmf|4cj5||3
+Barceló Hotel Atenea Mar|h|4|191|Passeig Garcia Faria 37-47|08019|||||3
+Occidental Atenea Mar|h|4|191|Passeig de Garcia Fària 37|08019||2rk0|4cq7|o
+Pere IV|h|4|191|Carrer Pallars 128-130|08018|||||3
+Hotel Indigo Barcelona Plaza España|h|4|189|Gran Via de les Corts Catalanes 322|08004|||||3
+Ibis budget Barcelona Center|h|1|189|Carrer dÀvila 66|08005||2rii|4clp||3
+Barceló Raval|h|4|186|Rambla Raval 17-21|08001||2rdi|4ceg||3
+Holiday Inn Express Barcelona City 22@|h|3|186|Carrer Pallars 203|08005|||||3
+Labtwentytwo Barcelona, a Tribute Portfolio Hotel|h|4|185|Carrer del Perú 102|08018|||||3
+Radisson Blu 1882 Hotel, Barcelona Sagrada Familia|h|4|182|Carrer CORSEGA (480-492) 480-49|08025|||||3
+SB Icària Barcelona Hotel|h|4|180|Avinguda Icària 195|08005||2rhl|4cmn||3
+Hotel Barcelona Condal Mar|h|4|178|Carrer CristÃ³bal de Moura 138|08019|||||3
+Front Maritim|h|4|177|Passeig Garcia Faria 69|08019|||||3
+Vincci Bit|h|4|177|Carrer Josep Pla 69|08019||2rmi|4cq5||3
+1898|h|4|169|Carrer La Rambla 109|08002|||||3
+Barcelona Universal|h|4|167|Avinguda Paral.lel 76-80|08001||2rcg|4ce3||3
+Hotel Me Barcelona|h|5|164|Carrer CASP 1-13|08010|||||3
+Melia Barcelona Sky|h|4|162|Carrer Pere IV 272-286|08005||2rl1|4cn4||3
+Golden Hotel Barcelona|h|4|160|Carrer d'Àvila 135-139|08018||2rjd|4ckc|o
+ZT The Golden Hotel Barcelona|h|4|158|Carrer Avila 135|08018|||||3
+Hcc Hotel Montblanc|h|3|157|Via Laietana 61|08003||2rfx|4cfi||3
+Hesperia Presidente|h|4|156|Avinguda Diagonal 570|08021||2rhq|4c8q||3
+Hotel Alimara Barcelona|h|4|156|Carrer de Berruguete 126|08035||2rss|4c8b||3
+Hotel Kimpton Vividora|h|5|156|Carrer DUC 15|08002|||||3
+Hotel Four Points By Sheraton Barcelona Diagonal|h|4|154|Avinguda Diagonal 161|08018||2rkt|4clu||3
+Paxton Barcelona|h|4|153|Carrer de Llull 160|08005|||||3
+Autohogar|h|3|152|Avinguda Paral·lel 64|08001|||||3
+BARCELO CONDAL HOTELES, S.A. Occidental Barcelona 1929|h|3|152|Carrer de la Diputació 2|08014|||||3
+Hotel Seventy|h|4|152|Carrer de Còrsega 344|08037|||||3
+Kimpton Vividora Barcelona|h|5|151|Carrer del Duc 15|08002||2rf9|4cf6|o
+Avenida Palace|h|4|150|Carrer Gran Via Corts Catalanes 605|08007|||||3
+Hotel Spa Villa Olimpic@ Suites|ap|4|150|Carrer Pallars 121-125|08018|||||3
+ZT Hotel & Spa Villa Olímpica Suites|h|4|150|Carrer de Pallars 121;125|08018||2rim|4cko|o
+Eurostars Cristal Palace|h|4|148|Carrer Diputació 257|08007||2rgi|4cdh||3
+Catalonia Plaça Catalunya|h|4|147|Carrer Bergara 11|08002||2rfj|4ce2||3
+Grand Hotel Central|h|5|147|Via Laietana 30|08003|||||3
+Ibis Barcelona Plaça Glories 22@|h|2|147|Carrer Ciudad de Granada 99|08005|||||3
+Gran Hotel Havana|h|4|145|Gran Via de les Corts Catalanes 647|08010||2rhb|4cf4||3
+NH Podium|h|4|145|Carrer Bailèn 4-6|08010|||||3
+Hotel Vincci Marítimo|h|4|144|Carrer de Llull 340|08019||2rll|4cq9||3
+Ibis Meridiana|h|2|143|Passeig Andreu Nin 31|08016|||||3
+4 Barcelona|h|4|142|Carrer Doctor Trueta 164|08005|||||3
+Oriente Atiram Hotel|h|3|142|Carrer Rambla 45-47|08001|||||3
+Catalonia Park Güell|h|3|141|Carrer Mare de Déu del Coll 10|08023||2rna|4c7k||3
+Sercotel Caspe|h|4|141|Carrer Casp 103-109|08013||2rhr|4cgm||3
+Hotel Abba Sants|h|4|140|Carrer de Numància 32|08029||2rei|4c69||3
+NH Collection Barcelona Podium|h|4|140||||2rh2|4cgs|o
+Andante|h|3|134|Avinguda Drassanes 23-25|08001||2rcu|4cfb||3
+Barcelona Center|h|4|132|Carrer Balmes 103-105|08008||2rh0|4cbl||3
+Negresco Princess|h|4|129|Carrer Roger de Lluria 16|08010||2rgq|4cfa||3
+Nh Diagonal Center|h|4|129|Carrer Álaba 94-96|08018||2rit|4cks||3
+Olivia Balmes|h|4|128|Carrer Balmes 115-117|08008||2rh6|4cbe||3
+Colón|h|5|125|Avinguda de la Catedral 7|08002|||||3
+Rívoli Ramblas|h|4|125|Carrer Rambla 128|08002|||||3
+Catalonia Eixample 1864|h|4|124|Carrer Roger de Lluria 60|08009||2rhl|4ce6||3
+H10 Casanova|h|4|124|Carrer Gran Via Corts Catalanes 559|08011||2rez|4cbz||3
+Hotel Claris and Spa|h||124|Carrer de Pau Claris 150|08009||2rhs|4cda||3
+Royal Passeig de Gràcia|h|4|124|Passeig Gràcia 84|08008||2rhu|4ccg||3
+El Palace|h||120|Carrer Gran Via Corts Catalanes 668|08010|||||3
+Mandarin Oriental Barcelona|h||120|Passeig Gracia 36-38-40|08008|||||3
+Gestion Urbana Only You, S.l.|h|5|119|Plaça CATALUNYA 10 - 11|08002|||||3
+Royal|h|4|119|Carrer Rambla 117|08002|||||3
+Astoria|h|3|117|Carrer París 203|08036|||||3
+Derby|h|4|117|Carrer Loreto 21|08029|||||3
+Alexandra Barcelona Hotel, Curio Collection By Hilton|h|4|116|Carrer Mallorca 251|08008||2rhg|4cc7||3
+Catalonia Barcelona 505|h|4|115|Carrer Muntaner 505|08022|||||3
+Rafael Diagonal Port|h|4|115|Carrer Lope de Vega 4|08005|||||3
+Olivia Plaza|h|4|113|Plaça Catalunya 19|08002||2rfi|4cev||3
+Balmes|h|4|111|Carrer Mallorca, 216 216|08008||2rgv|4cbl||3
+Principal|h|3|111|Carrer Junta del Comerç 8-12|08001||36ok|30fs||3
+Hotel Catalonia Boulevard|h|4|110|Carrer del Rosselló 249|08008|||||3
+Monument Hotel|h|5|109|Passeig DE GRACIA 75|08008||2rhm|4cce||3
+Ilunion Auditori|h|3|108|Carrer Sicilia 166|08013||2ri8|4chp||3
+Jazz|h|3|108|Carrer Pelai 3|08001|||||3
+Exe Plaza Catalunya|h|5|107|Ronda de la Universitat 18|08007||2rfo|4cdu||3
+NH Barcelona Stadium|h|4|106|Travessera Corts 150|08028||2re6|4c2n||3
+Atenea Barcelona Aparthotel|ap|4|105|Carrer Joan Güell 207-211|08028|||||3
+Axel|h|4|105|Carrer Aribau 33|08011||2rfu|4cbw||3
+Casa Fuster|h|5|105|Passeig Gràcia 132|08008||2riu|4cb9||3
+Europark|h|3|105|Carrer Aragó 323-325 323|08009||2rib|4cek||3
+Sercotel Rosellón|h|4|105|Carrer del Rosselló 390|08025|||||3
+Silken Ramblas|h|4|105|Carrer Pintor Fortuny 13|08001||2rem|4cek||3
+Balmoral|h|4|103|Via Augusta 5|08006||2ria|4cag||3
+Husa L'Illa|h|4|103|Avinguda Diagonal 555|08029|||||3
+Petit Palace Opera Garden|h|4|103|Carrer Boqueria 10|08002|||||3
+U232|h|4|102|Carrer Comte Urgell 232|08036|||||3
+H10 Cubik|h|4|101|Via Laietana 69|08003||2rg0|4cfg||3
+H10 Madison|h|4|101|Carrer DOCTOR JOAQUIM POU 2-4-6|08002||2rfh|4cg2||3
+Hotel Leonardo Gran Via|h|3|100|Carrer DIPUTACIO 100|08015|||||3
+Leonardo Hotel Barcelona Gran Via|h|3|100|Carrer de la Diputació 100|08015||2re3|4cae|o
+Occidental 414 Diagonal|h|4|100|Avinguda DIAGONAL 414|08037|||||3
+The Barcelona EDITION|h||100|Avinguda de Frances Cambó 14|08003||2rfg|4cgq||3
+Best Western Alfa Aeropuerto|h|4|99|Lloc Franca-carrer K s/n|08040|||||3
+Hotel Rec Barcelona - Adults Only|h||99|Carrer del Rec Comtal 19|08003||2rgl|4cha|o
+Regina|h|4|99|Carrer Bergara 2-4|08002|||||3
+The Level at Melia Barcelona Sky|h|5|99|Carrer Pere IV 272|08005|||||3
+rec|h|3|99|Carrer Rec Comtal 17-19|08003|||||3
+Arc La Rambla|h|3|98|Carrer Rambla 19|08002|||||3
+Grupotel Gran Via 678|h|4|98|Carrer Gran Via Corts Catalanes 678|08010||2rh9|4cfc||3
+Od Barcelona|h|5|98|Carrer Aragó 300|08009||2rhm|4cdw||3
+H10 Itaca|h|4|97|Avinguda Roma 22|08015||2re2|4c7s||3
+Evenia Rosselló|h|4|94|Carrer Rosselló 191|08036||2rh5|4cai||3
+H10 Universitat|h|4|94|Ronda Universitat 21|08007||2rfp|4cdm||3
+Ilunion Bel Art|h|4|94|Carrer Lepant 406|08025||2rm6|4ceg||3
+Oasis|h|2|94|Plaça Pla del Palau 17|08003|||||3
+Ohla Eixample|h|5|94|Carrer Còrsega 289-291|08008||2rhu|4cau||3
+Hotel Sant Pau|h|3|93|Carrer SANT ANTONI M CLARET 173|08041||2rn8|4cgp||3
+HCC Hotel Taber|h|3|92|Carrer Aragó 256|08007||2rgq|4ccp||3
+Hotel Catalonia La Maquinista|h|4|92|Carrer de la Ciutat d'Asunción 35|08030||2rub|4cmv||3
+Lleó|h|3|92|Carrer Pelai 22-26|08001|||||3
+Mímic|h|2|92|Carrer Arc del Teatre 58|08001|||||3
+Picasso K + K|h|4|92|Passeig Picasso 26-30|08003|||||3
+Almanac|h||91|Avinguda GRAN VIA DE LES CORTS CATALANES 619-621|08007||2rgs|4cee||3
+H10 Art Gallery|h|4|91|Carrer Enric Granados 62|08008||2rh4|4cay||3
+HCC Hotel St. Moritz|h|4|91|Carrer Diputació 262 Bis|08007||2rgv|4ce3||3
+Hotel Pulitzer|h|4|91|Carrer Bergara 8|08002||2rfg|4ce4||3
+Park Hotel|h|3|91|Avinguda Marquès de l'Argentera 11|08003|||||3
+SiR Victor Hotel|h|5|91|Carrer ROSELLO 265|08008||2ria|4cc2||3
+Catalonia Born|h|4|90|Carrer Rec Comtal 16-18|08003||2rgh|4che||3
+Vilamarí|h|2|90|Carrer VILAMARÍ 34-36|08015||2rcw|4c9p||3
+The One Barcelona|h||89|Carrer Provença 277|08037|||||3
+Ramblas Barcelona|h|3|88|Carrer Rambla 33|08002|||||3
+Room Mate Carla|h|4|88|Carrer Mallorca 288|08037||2ric|4cdh||3
+Silken Concordia|h|4|88|Avinguda Paral.lel 115|08004|||||3
+Sunotel Club Central|h|4|88|Carrer València 157-159|08011|||||3
+Two by Axel|h|4|87|Carrer Calàbria 90-92|08015|||||3
+Via Augusta|h|2|87|Carrer Via Augusta 63|08006||2rjc|4c9f||3
+Hotel Almirante|h|4|86|Via Laietana 42|08003|||||3
+Hotel ILUNION Almirante|h|4|86|Via Laietana 42|08003||2rfg|4cgc|o
+Sagrada Família|h|3|86|Carrer Còrsega 541|08025|||||3
+H10 Metropolitan|h|4|85|Rambla Catalunya 7-9|08007|||||3
+Hostal Sans|h||85|Carrer Antoni de Capmany 82|08014||2rcf|4c4z||3
+Vincci Mae|h|4|85|Avinguda Diagonal 596|08021||2rhj|4c7v||3
+Acevi Villarroel|h|4|84|Carrer villarroel 106|08011|||||3
+Aranea|h|3|84|Carrer Consell de Cent 444|08013||2riv|4cg6||3
+B-hotel|h|3|84|Carrer Gran Via Corts Catalanes 389-391|08015|||||3
+Catalonia Barcelona Beach|h||84|Carrer d'Espronceda 6|08005||2rjr|4cpp|o
+Catalonia Diagonal Centro|h|4|84|Carrer Balmes 142-146|08008||2rhn|4cax||3
+Gravina|h|3|84|Carrer Gravina 12|08001|||||3
+Hotel Catalonia Barcelona Beach (ab Hotel Hesperia del Mar)|h|4|84|Carrer d Espronceda 6|08005|||||3
+Ibis Styles Barcelona Centre|h|2|84|Carrer Provença 340|08037||2riq|4cdd||3
+Pestana Arena Barcelona|h|4|84|Carrer Consell de Cent 51-53|08014|||||3
+Ronda House|h|3|84|Carrer Sant Erasme 19|08001|||||3
+Catalonia Avinyó|h|3|83|Carrer Lleona 12|08002||2re4|4cgc||3
+Catalonia Portal de l'Angel|h|3|83|Avinguda Portal de l'Àngel 15-17|08002||2rfa|4cfc||3
+Cotton House|h|5|83|Carrer Gran Via Corts Catalanes 670|08010|||||3
+Cotton House Hotel, Autograph Collection|h||83||||2rh1|4cf3|o
+Barcelona Hotel Colonial|h|4|82|Via Layetana 3|08003|||||3
+Hotel España|h|4|82|Carrer SANT PAU 9-11|08001|||||3
+Best Western Premier Hotel Dante|h|4|81|Carrer Mallorca 181|08036||2rge|4cat||3
+Gótico|h|4|81|Carrer Jaume I 14|08002||2req|4cgu||3
+NH Barcelona Eixample|h|3|81||||2rfh|4ca5|o
+NH Eixample|h|3|81|Carrer València 105-107|08011|||||3
+NH Les Corts|h|3|81|Travessera Corts 292|08029||2rfu|4c59||3
+Room Mate Anna|h|4|81|Carrer Aragó 271|08007||2rhc|4cdb||3
+Viladomat|h|3|81|Carrer Viladomat 197|08015||2res|4c9h||3
+Acta City 47|h|4|80|Carrer Nicaragua 47|08029|||||3
+H10 Urquinaona Plaza|h|4|80|Plaça Urquinaona 2|08010||2rgc|4cf9||3
+Hotel Barcelona Catedral|h|4|80|Carrer dels Sagristans 2|08002||2rf5|4cg0||3
+Ibis Barcelona Centro|h|2|80|Carrer Nàpols 230|08013||2rjk|4cf9||3
+Petit Palace Eixample|h|4|80|Gran Via de les Corts Catalanes 570, 572|08011||2rew|4cca|o
+Sunotel Aston|h|3|80|Carrer de París 101 - 107|08029|||||3
+Sunotel Central|h|4|80|Carrer Gran Via Corts Catalanes 570-572|08002|||||3
+Ònix Fira|h|3|80|Carrer Llançà 30|08015|||||3
+Catalonia La Pedrera|h|4|79|Carrer Còrsega 368|08037|||||3
+H10 Montcada|h|3|79|Via Laietana 24|08003||2rez|4cgw||3
+AC Sants|h|4|78|Passeig Sant Antoni 36-40|08014||2rd3|4c5x||3
+Grums Barcelona|h|4|78|Carrer Palaudaries 26|08004|||||3
+HCC Hotel Regente|h|4|78|Rambla Catalunya 76|08007||2rh7|4ccf||3
+Hotel Ciutat De Barcelona|h|3|78|Carrer de la Princesa 33|08003||2rff|4chm||3
+Mercure Barcelona Condor|h|4|78|Via AUGUSTA 127|08006||2rjc|4c7p||3
+Nouvel|h|3|78|Carrer Santa Anna 18-20|08002||2rf9|4cf0||3
+Vincci Gala|h|4|78|Ronda Sant Pere 32|08010||2rgf|4cfw||3
+Granados 83|h|4|77|Carrer Enric Granados 83|08008||2rh2|4caw||3
+San Agustín|h|3|77|Plaça Sant Agustí 3|08001|||||3
+Condado|h|3|76|Carrer Aribau 201|08021||2ri4|4c8v||3
+Attica21 Barcelona Mar|h|4|75|Carrer Provençals 10|08019|||||3
+Easyhotel Barcelona La Sagrera|h|1|75|Carrer dels Bofarull 4|08027|||||3
+Hotel Miramar Barcelona|h|5|75||||2rb3|4cey|o
+Miramar|h||75|Plaça Carlos Ibañez 3|08038|||||3
+Catalonia Passeig de Gràcia|h|4|74|Carrer Gran Via Corts Catalanes 644|08007|||||3
+Gran Hotel Medinaceli|h|4|74|Plaça Medinaceli 7-8|08002||2rd9|4cgy||3
+Hotel Condes De Barcelona|h|4|74|Passeig DE GRÀCIA 73|08008||2rhj|4cch||3
+La França Travellers|h|2|74|Carrer de la França Xica 40|08004||2rbm|4cb4||3
+Ohla Barcelona|h|5|74|Carrer Via Laietana 49|08003||2rfq|4cfq||3
+Praktik Bakery|h|1|74|Carrer Provença 279|08037|||||3
+Zenit Borrell|h|4|74|Carrer Comte Borrell 208|08029||2rfh|4c9g||3
+Gaudí|h|3|73|Carrer Nou de la Rambla 12|08001|||||3
+Alma Barcelona|h||72|Carrer MALLORCA 269|08008||2rht|4cco||3
+Del Mar|h|3|72|Plaça Pla de Palau 19|08003|||||3
+The Corner|h|4|72|Carrer Muntaner 110|08036||2rga|4cau||3
+Arcelon Hotel|h|4|71|Carrer MALLORCA 661|08027||2rnd|4ck2||3
+Catalonia Catedral|h|4|71|Carrer Arcs 10|08002||2rf5|4cfu||3
+Hesperia Barri Gòtic|h|3|71|Carrer Ample 31|08002|||||3
+Zènit Barcelona|h|4|71|Carrer Santaló 8|08021|||||3
+Gran Hotel La Florida|h||70|Carretera DE VALLVIDRERA AL TIBIDABO 83-93|08035|||||3
+HCC Lugano|h|3|70|Avinguda del Paral·lel 172|08015||2rcg|4cak|o
+Hotel Catalonia La Boqueria|h|4|70|Carrer de l Hospital 26|08001||2re1|4cf4||3
+Hotel Lugano|h|3|70|Avinguda del Paral·lel 172|08015|||||3
+Antibes|h|2|69|Carrer Diputació 394|08013|||||3
+Catalonia Mikado|h|3|68|Passeig Bonanova 58|08017||2rk8|4c2n||3
+Hostal Operaramblas|h||68|Carrer Sant Pau 20|08001|||||3
+Atrium Palace|h|4|67|Carrer Gran Via Corts Catalanes 656|08010||2rgt|4cer||3
+Casa Bonay|h|4|67|Carrer Gran Via Corts Catalanes 700|08010|||||3
+Cram|h|4|67|Carrer Aribau 54|08011|||||3
+Glòries|h|3|67|Carrer Padilla 173|08013||2rjn|4ci6||3
+Gerard|h|4|66|Carrer Ausias March 34|08010|||||3
+Paral.lel|h|2|66|Carrer Poeta Cabanyes 5-7|08004||2rcc|4cdi||3
+Room Mate Pau|h|3|66|Carrer Fontanella 7|08010||2rfx|4cf1||3
+Catalonia Rigoletto|h|4|65|Carrer Sabino de Arana 22-24|08028||2rfd|4c27||3
+Eurostars BCN Design|h|5|65|Passeig Gracia 29-31|08007|||||3
+Hotel Casa Luz|h|2|65|Ronda Universitat 1|08007||2rfj|4cd4||3
+Duquesa de Cardona|h|4|64|Passeig Colom 12|08002||2rdr|4chg||3
+Hotel Praktik Vinoteca|h|1|64|Carrer de Balmes 51|08007||2rgd|4ccg||3
+Mothern Bypillow|h|3|64|Ronda de Sant Pere 15|08010|||||3
+Sansi Pedralbes|h|4|64|Avinguda Pearson 1-3|08034|||||3
+Catalonia Gran Vía Bcn|h|4|63|Gran Via CORTS CATALANES 550|08011|||||3
+Indigo Barcelona|h|4|63|Gran Via de les Corts Catalanes 629|08010|||||3
+Sant Gervasi|h|3|63|Carrer Sant Gervasi de Cassoles 26-30|08022||2rkn|4c5x||3
+The Mirror Barcelona|h|4|63|Carrer Corsega 255|08036|||||3
+Hotel Exe Laietana Palace|h|4|62|Via Laietana 17|08003||2rep|4ch5||3
+Arya Hotel|h|3|61|Carrer Sants 383-385|08028|||||3
+Catalonia Magdalenes|h|4|61|Carrer Magdelenes 13-15|08002||2rfh|4cfu||3
+Gran Hotel Barcino|h|4|61|Carrer JAUME I 6|08002||2ren|4cgq||3
+Guillermo Tell|h|4|61|Carrer Guillem Tell 49|08006|||||3
+Petit Palace Museum|h|4|61|Carrer Diputació 250|08007||2rg7|4cdb||3
+1881 Barcelona Gran Rosellón Hotel|h|4|60|Carrer Rosellón 174|08036|||||3
+Bonanova Park|h|2|60|Carrer Capità Arenas 51|08034||2rhe|4c1z||3
+Internacional Ramblas Atiram Hotel|h|1|60|Carrer la Rambla 78|08002|||||3
+Turín|h|3|60|Carrer Pintor Fortuny 9|08001|||||3
+Yurbban Passage|h|4|60|Carrer Trafalgar 26|08010||2rg8|4cg7||3
+America|h|4|59|Carrer Provença 195|08008|||||3
+Amister|h|4|59|Avinguda Roma 93-95|08029|||||3
+Arenas Atiram Hotel|h|4|59|Carrer del Capità Arenas 20|08034|||||3
+Ciutadella Barcelona|h|4|59|Avinguda Marquès de l'Argentera 4|08003||2rev|4cin||3
+Leonardo Boutique Hotel Sagrada Familia|h|3|59|Carrer Mallorca 606|08026|||||3
+Peninsular|h|1|59|Carrer Sant Pau 34|08001|||||3
+Rondas Lesseps|h|4|59|Carrer Ballester 77-81|08023|||||3
+Catalonia Square|h|4|58|Ronda Sant Pere 9|08010||2rg6|4cex||3
+Granvía|h|3|58|Carrer Gran Via Corts Catalanes 642|08007||2rgk|4cef||3
+H10 Port Vell|h|4|58|Carrer Pas de Sota Muralla 9|08003||2re8|4cie||3
+Hostal Barcelona|h||58|Carrer Roser 40|08004|||||3
+Barcelona House|h|3|57|Carrer Escudellers 19|08002|||||3
+Barcelona House|h|3|57|Carrer Escudellers 19|08002|||||3
+Caledonian|h|3|57|Carrer Gran Via Corts Catalanes 574|08011||2rey|4ccb||3
+Eurostars Mitre|h|3|57|Carrer Bertran 9-15|08023|||||3
+Mesón de Castilla Atiram Hotel|h|2|57|Carrer Valldonzella 5|08001|||||3
+soho house|h|5|57|Plaça Duc de Medinaceli (Ps. Colom, 20) 4|08002|||||3
+Allegro Barcelona|h|3|56|Carrer del Rosselló 205|08008|||||3
+Lihsa Hoteles Sa|h|3|56|Carrer de Calatrava 32|08017|||||3
+Lloret|h|1|56|Carrer Rambla 125|08002||2rf5|4cem||3
+Midmost|h|4|56|Carrer Pelai 14|08001|||||3
+Yurbban Trafalgar|h|3|56|Carrer Trafalgar 30|08010|||||3
+Ikonik Ramblas|h|4|55|Carrer La Rambla 22|08002|||||3
+Raval House|h|3|55|Carrer de l' Hospital 101|08001|||||3
+Sansi Diputació|h|4|55|Carrer Diputació 234-236|08007||2rg3|4cd1||3
+Smart Room Barcelona|h||55|Carrer Olzinelles 56-58|08014|||||3
+Cuatro Naciones|h|2|54|Carrer Rambla 40|08002||2rdm|4cfz||3
+Hotel Casa Teva|h|1|54|Carrer del Marquès de Barberà 22|08001|||||3
+Ona Mosaic|h||53|Rambla de Catalunya 84|08007|||||3
+Villa Emilia|h|4|53|Carrer Calabria 115-117|08015||2rdu|4ca4||3
+Hotel Condal|h|3|52|Carrer Boqueria 23|08002||2re7|4cfq||3
+Roma Reial|h|1|52|Plaça Reial 11|08002||2rdt|4cg6||3
+Sense especificar|h|2|52|Carrer Pelai 62|08001|||||3
+Wilson Boutique|h|4|52|Avinguda Diagonal 568|08021||2rhs|4c92||3
+Comercio|h|1|51|Carrer Escudellers 15|08002||27s3|3whx||3
+Evenia Rocafort|h|3|51|Carrer Rocafort 23-25|08015||2rcq|4cb0||3
+Hotel Casa Sagnier|h|5|51|Carrer Rambla Catalunya 104|08008|||||3
+Montecarlo|h|4|51|Carrer Rambla 124|08002|||||3
+Soho|h|3|51|Carrer Gran Via Corts Catalanes 543-545|08011|||||3
+Atlantis|h|3|50|Carrer Pelai 20|08001||13j|1aj||3
+NH Sant'Angelo|h|3|50|Carrer Consell de Cent 74|08015|||||3
+Regencia Colón|h|3|50|Carrer Sagristans 13-17|08002|||||3
+Suizo|h|3|50|Plaça Del Ángel 12|08002|||||3
+Vía Sants Hotel Barcelona, Tapestry Collection by Hilton|h|4|50|Carrer de Nicaragua 5|08029||2re7|4c75||3
+Abba Rambla Hotel|h|3|49|Rambla Raval 4C|08001|||||3
+Catalonia Castellnou|h|3|49|Carrer Castellnou 61|08017||2ric|4c32||3
+Catalonia Roma|h|3|49|Avinguda Roma 31|08029||2reb|4c7w||3
+Moderno|h|3|49|Carrer Hospital 11|08001||2re2|4cfb||3
+One shot Arago|h|3|49|Carrer d Aragó 257|08007|||||3
+Chi|h|3|48|Carrer Gran Via Corts Catalanes 455|08015|||||3
+Eurostars Anglí|h|4|48|Carrer Anglí 60|08017|||||3
+Hostal Levante|h||48|Carrer Baixada de Sant Miquel 2|08002|||||3
+Hotel Entenza|h|3|48|Carrer Equador 20|08029|||||3
+Prisma|h|2|48|Avinguda Josep Tarradellas 119-121|08029|||||3
+Roger de Lluria|h|4|48|Carrer Roger de Llúria 28|08010||2rgw|4cf3||3
+Serhs del Port|h|3|48|Avinguda Paral.lel 40|08001||2rce|4cf9||3
+Cantón|h|1|47|Carrer Nou de Sant Francesc 40|08002||2rdd|4cgt||3
+Catalonia Albéniz|h|3|47|Carrer Aragó 591-593|08026|||||3
+Century Park|h|3|47|Carrer València 154|08011|||||3
+Citypark Pelai|h|2|47|Carrer Pelai 1|08001|||||3
+Santa Marta|h|2|47|Carrer General Castaños 14|08003|||||3
+Teatre Auditori|h|3|47|Carrer Ribes 71|08013|||||3
+Constanza|h|2|46|Carrer Bruc 33|08010||2rh0|4cfd||3
+H10 Catalunya Plaza|h|3|46|Plaça Catalunya 7|08002||2rfq|4ce5||3
+Eurostars Monumental|h|4|45|Carrer Consell de Cent 498-500|08013|||||3
+Guitart Grand Passage|h|4|45|Carrer Muntaner 212|08036||2rhj|4c96||3
+H10 Casa Mimosa|h|4|45|Carrer Pau Claris 179|08037|||||3
+Hotel Eurostars Gaudí|h|4|45||||2rji|4cgz|o
+Ikonik Anglí|h|4|45||||2rk8|4c1m|o
+Mil.lenni|h|4|45|Ronda Sant Pau 14|08001|||||3
+Onix Liceo|h|3|45|Carrer Nou de la Rambla 36|08001||2rd9|4cfe||3
+Sant Antoni|h|3|45|Carrer Consell de Cent 476|08013|||||3
+Sixtytwo Barcelona|h|4|45|Passeig Gràcia 62|08007|||||3
+Benidorm|h||44|Carrer Rambla 37|08002|||||3
+Cortes|h|2|44|Carrer Santa Anna 25|08002|||||3
+Hostal Residencia Europa|h||44|Carrer Boqueria 18|08002|||||3
+Ofelias|h|4|44|Carrer Llança 24|08015||2rcw|4c92||3
+Reding|h|3|44|Carrer Gravina 5-7|08001|||||3
+WellCome Boutique Hotel|h|4|44|Carrer Girona 158|08037|||||3
+Antiga Casa Buenavista|h|4|43|Ronda de Sant Antoni 84|08001||2rev|4ccw||3
+Banys Orientals|h|3|43|Carrer Argenteria 37|08003|||||3
+Casa Volver|h|1|43|Carrer La Rambla 129|08002|||||3
+Gran Derby|h|4|43|Carrer Loreto 28|08029|||||3
+Abbot|h|4|42|Avinguda Roma 23|08029|||||3
+Acta Bcn 40|h|2|42|Carrer Joaquim Costa 40|08001||2rei|4cdf||3
+Casa Barceló Hostel|ah||42|Carrer de Còrsega 226|08036||2rh6|4ca2|o
+Comte|h|2|42|Carrer Diputació 142|08015|||||3
+Hostal La Terrassa|h||42|Carrer Junta del Comerç 11|08001||2rds|4cey||3
+Hotel Well and Come|h|4|42|Carrer de Girona 158|08037||2rj4|4cdc|o
+The Praktik|h||42|Carrer Diputació 325|08009|||||3
+Catalonia Port|h|4|41|Carrer Ample 1|08002||2rdf|4cgz||3
+Hostal París|h|1|41|Carrer Cardenal Casañas 4|08002||2re7|4cfj||3
+Acta Splendid|h|3|40|Carrer Muntaner 2|08011|||||3
+Cataluña|h|2|40|Carrer Santa Anna 22-24|08002||2th1|3ow0||3
+Ciutat Vella|h|3|40|Carrer Tallers 66|08001||2rf6|4cdn||3
+Continental|h|3|40|Carrer Rambla 138|08002|||||3
+Generator Barcelona|h|1|40|Carrer Còrsega 373|08037||2rj3|4cci||3
+H Top BCN City|h|1|40|Travessera Gràcia 380-384|08025|||||3
+Jardí|h||40|Plaça Sant Josep Oriol 1|08002|||||3
+Onix Rambla|h|3|40|Rambla Catalunya 24|08007||2rgd|4cdk||3
+Sense especificar|h|2|40|Carrer de Cabanes 34|08004|||||3
+htop BCN City|h|2|40|Travessera de Gràcia 380|08025||2rme|4cfg|o
+Aparthotel Nàpols**|ap|2|39|Carrer de Nàpols 116|08013|||||3
+Upper Diagonal|h|4|39|Passeig Manuel Girona 7|08034||2rgq|4c12||3
+jaume I|h|1|39|Carrer Jaume I 11|08002||2rep|4cgq||3
+Casa Elliot|h|4|38|Carrer SEPULVEDA 180|08011|||||3
+Casa Pince|h|2|38|Carrer Ferran 21|08002|||||3
+Fernando|h||38|Carrer Ferran 31|08002|||||3
+Miami|h||38|Carrer Verge 16|08001|||||3
+Serhs Carlit|h|3|38|Carrer Diputació 383|08013|||||3
+H10 Racó del Pi|h|3|37|Carrer Pi 7|08002||2rep|4cfm||3
+Hotel Praktik Èssens|h|2|37|Passeig Passeig de Gràcia 24|08007|||||3
+Petit Palace BCN|h|4|37|Carrer Roger de Llúria 21|08010|||||3
+Praktik Rambla|h||37|Rambla Catalunya 27|08007||2rgb|4cdf||3
+Regàs|h||37|Carrer Regàs 10-12|08006|||||3
+AC Irla|h|3|36|Carrer Calvet 40-42|08021|||||3
+Denit|h|3|36|Carrer Estruc 24-26|08002|||||3
+Hotel Bypillow Maragall|h|2|36|Passeig Maragall 103|08041|||||3
+Radio|h||36|Carrer Sant Vicenç 39|08001|||||3
+The Moods Oasis|h|3|36|Travessera de Gràcia 72|08006||2rij|4c9d||3
+Àmbit Barcelona|h|4|36|Carrer Roger de Llúria 17|08010|||||3
+Actual|h|3|35|Carrer Rosselló 238|08008|||||3
+HOTEL BRICK (antigo Hotel Climent)|h|1|35|Gran Via de les Corts Catalanes 304|08004|||||3
+Petit Palace Junior|h|2|34|Avinguda de Sarrià 9|08029||2rgh|4c87|o
+Sunotel Junior|h|2|34|Avinguda SARRIA 9|08029|||||3
+Alguer Nou|h|2|33|Passatge Pere Rodríguez 20|08028|||||3
+La Paloma|h||33|Carrer Paloma 24-26|08001|||||3
+Paseo de Gracia|h|1|33|Passeig Gràcia 102|08008||2ri7|4cc2||3
+Trànsit|h|1|33|Carrer Rector Triadó 82|08014||2rda|4c73||3
+BCN Port|h||32|Avinguda Paral.lel 15|08004|||||3
+Bestprice Diagonal|h|1|32|Avinguda Diagonal 70|08019||2rm2|4cpn||3
+Bagués|h|5|31|Carrer Rambla 105|08001||2rek|4cez||3
+Chic Basic Born|h|3|31|Carrer Princesa 50|08003|||||3
+Raval Rooms|h||31|Carrer Hospital 149-155|08001|||||3
+Coronado|h|1|30|Carrer Nou de la Rambla 134|08004||2rby|4ce2||3
+Eurostars Ramblas Boqueria|h|3|30|Carrer Rambla 91-93|08002|||||3
+Hostal Mare Nostrum|h||30|Carrer Sant Pau 2|08001|||||3
+Limehome|h|3|30|Carrer de Fontcoberta 4|08034|||||3
+Marvi|h|2|30|Carrer Pelai 6|08001|||||3
+San Ramón|h||30|Carrer Sant Ramon 15|08001||1psp|2tzq||3
+California|h|3|29|Carrer Rauric 14|08002|||||3
+Hamsa House Hotel|h||29|Carrer Nou de Zurbano 4|08002|||||3
+Hostal Barcelona Rambla|h||29|Carrer Nou de la Rambla 50|08001|||||3
+Hostal Ramos|h||29|Carrer Hospital 36|08001|||||3
+Hotel BESTPRICE Maragall|h|1|29|Carrer SEGLE XX 3|08041||2rpj|4cgw||3
+Hotel Fornos|h|2|29|Carrer COLON 2|08002||2rdp|4cfx||3
+Hotel Primero Primera|h|5|29|Carrer Doctor Carulla 25|08017||2rjg|4c3d||3
+Médicis|h|2|29|Carrer Castillejos 340|08025||2rma|4cff||3
+Villanueva|h||29|Plaça Reial 2|08002|||||3
+Barcelona Gotic|h||28|Carrer Avinyó 42|08002|||||3
+Dalia Ramblas|h|3|28|Carrer Sant Pau 22|08001|||||3
+Hostal HMB|h||28|Carrer Francisco Giner 5|08012|||||3
+Inglés|h|1|28|Carrer Boqueria 17|08002||2re7|4cfn||3
+The Serras|h||28|Passeig Colom 9|08002|||||3
+Hostal Rembrandt|h||27|Carrer Portaferrissa 23|08002|||||3
+Lourdes|h||27|Carrer Princesa 14|08003|||||3
+Mercer Barcelona|h|5|27|Carrer Lledó 7|08002||2rei|4ch2||3
+Niu Barcelona|h|3|27|Rambla Raval 8|08001|||||3
+Palermo|h||27|Carrer Boqueria 21|08002||2re7|4cfp||3
+Acacia Aparthotel|ap|4|26|Carrer Comte Urgell 194|08036|||||3
+Casa Gracia Aparthotel|ap|1|26|Passeig de Gràcia 114|08008|||||3
+Flor Parks|h|3|26|Carrer Rambla 70|08002||2re0|4cfo||3
+Hostal Ballestero|h||26|Carrer Manuel Sancho 2|08016|||||3
+Laumon|h|3|26|Carrer Monlau 8-10|08027|||||3
+Belvillage|h||25|Carrer Diputació 453|08013|||||3
+Call|h|1|25|Carrer Arc de Sant Ramon del Call 4|08002|||||3
+Casa Camper|h|4|25|Carrer Elisabets 11|08001|||||3
+Colors|h|1|25|Carrer Campoamor 79|08031||2rt4|4ca1||3
+Coral|h||25|Carrer Calella 1|08002|||||3
+Hostal Abrevadero|h||25|Carrer Vila i Vilà 79|08004|||||3
+Bestprice Gracia|h|1|24|Carrer Martí 122|08024||2rm1|4cc0||3
+Gat Raval|h||24|Carrer de Joaquín Costa 44|08001|||||3
+Hostal Cèntric|h||24|Carrer Casanova 13|08011||2reh|4ccf||3
+Hostal River|h||24|Carrer Sant Pau 15|08001|||||3
+Hotel La Pau|h|4|24|Carrer de Josep Anselm Clavé 17|08002|||||3
+Nuevo Colón|h||24|Avinguda Marquès de l'Argentera 19|08003|||||3
+Toc Hotel Las Ramblas|h|1|24|Carrer del Carme 25|08001|||||3
+Musik Boutique Hotel|h|3|23|Carrer Sant Pere Més Baix 62|08003||2rfz|4cgw||3
+Brustar Sant Pau Aristol|h|3|22|Carrer Cartagena 369|08025|||||3
+Neri|h|5|22|Carrer Sant Sever 5|08002|||||3
+The Wittmore|h|5|22|Carrer Riudarenes 7|08002||2re2|4ch8||3
+Aparthotel Bonanova|ap|3|21|Carrer Bisbe Sivilla 7|08022||2rkv|4c55||3
+Limehome Barcelona|h|3|21|Carrer Besalú 82|08026|||||3
+Lirio|h||21|Carrer Nou de Sant Francesc 23-25|08002|||||3
+Nou Raval|h||21|Carrer Hospital 107|08001|||||3
+Omnium|h|2|21|Carrer Bruc 42|08010|||||3
+Q|h||21|Ronda Sant Pere 22|08010|||||3
+Toc|h|1|21|Carrer Gran Via Corts Catalanes 580|08011|||||3
+Atlas|h|3|20|Carrer Cardenal Casañas 11|08002|||||3
+Hostal Apolo|h||20|Carrer Lafont 1-3|08004|||||3
+Hotel 54 Barceloneta|h|3|20|Passeig Joan de Borbó 54|08003|||||3
+Hotel Brummell|h|4|20|Carrer Nou de la Rambla 174|08004||2rbh|4cdl||3
+Layetana|h||20|Plaça Ramon Berenguer el Gran 2|08002|||||3
+Market|h|3|20|Passatge Sant Antoni Abad 10|08015|||||3
+Palmera|h|2|20|Carrer Jerusalem 30|08001||2reb|4cer||3
+Residencia 45|h||20|Carrer Tallers 45|08001|||||3
+Turó de Vilana|h|4|20|Carrer Vilana 7|08017|||||3
+Continental Palacete|h|3|19|Rambla Catalunya 30-32|08007||2rgh|4cdc||3
+Green House Hotel|h|2|19|Carrer de Lepant 143|08013|||||3
+Hostal Fina|h||19|Carrer de la Portaferrissa 11|08002|||||3
+Barcelona City Hotel-Universal|h|1|18|Carrer Aragó 281|08009||2rhh|4cdg||3
+Casa Trafalgar|h|1|18|Ronda Sant Pere 24|08010||2k30|333i||3
+Hostal Conde Guell|h||18|Carrer Comte de Güell 32|08028|||||3
+Hostal El Putxet|h||18|Carrer Ballester 13|08023|||||3
+Hosteria Grau|h|2|18|Carrer Ramelleres 27|08001||2rf2|4ce2||3
+Hotel Do Plaça Reial|h||18|Plaça Reial 1|08002||2rds|4cfx||3
+Hotel La Casa Del Sol|h|3|18|Carrer de Maspons 11|08012|||||3
+La Ciudadela|h|1|18|Passeig de Lluís Companys 2|08018|||||3
+Norma|h||18|Carrer Gran de Gràcia 87|08012|||||3
+Outsite Barcelona|h||18|Carrer Simó Oller 1|08002|||||3
+Standbyme Ramblas|h||18|Carrer rambla 100|08002|||||3
+Vaganto Hotel S.l.|h||18|Carrer d'en Fontrodona 1|08004|||||3
+Hostal Baires|h||17|Carrer Avinyó 37|08002|||||3
+Hotel Everest|h|2|17|Travessera de Gràcia 441|08025||2rmi|4cfh||3
+Lausanne|h||17|Avinguda Portal de l'Àngel 24|08002||2rff|4cfd||3
+Orleans|h||17|Avinguda Marquès de l'Argentera 13|08003||2rf0|4cil||3
+Solarium|h||17|Carrer Guàrdia 13|08001|||||3
+The Moods Catedral|h||17|Plaça de Ramon Berenguer el Gran 2|08002|||||3
+Toledano|h|1|17|Carrer Rambla 138|08002||2rf7|4cer||3
+Turisol|h||17|Passatge Escudellers 7|08002|||||3
+Aneto|h|1|16|Carrer Carme 38|08001|||||3
+Bienestar|h||16|Carrer Quintana 3|08002||2re5|4cfs||3
+Hostal Oliva|h||16|Passeig Gràcia 32|08007|||||3
+Hotel Vasanta|h||16|Carrer Casp 31|08010||2rgt|4cf8||3
+Magatzem 128|h||16|Carrer Calàbria 128|08015|||||3
+Mirlo Barcelona Hotel|h|5|16|Avinguda del Tibidabo, 32 (Roman Macaya,7) 32|08022|||||3
+Peiró|h||16|Carrer Lafont 1-3|08004|||||3
+Picasso|h||16|Carrer Rambla 25|08002|||||3
+Portugal|h||16|Carrer de Josep Anselm Clavé 27|08002||2rd7|4cgu||3
+Santo Domingo|h||16|Carrer Sant Domènec del Call 3-5|08002|||||3
+Travesera|h|2|16|Travessera Dalt 121-123|08024|||||3
+Triunfo|h|1|16|Passeig Picasso 22|08003||2cy7|4gwa||3
+Abac restaurant hotel|h||15|Avinguda Tibidabo 1|08022|||||3
+Center Gran Via|h|1|15|Carrer Gran Via Corts Catalanes 573|08011|||||3
+Hostal Baler Scp|h||15|Carrer Torre den Damians 11|08014|||||3
+Hostal Lesseps|h||15|Carrer Gran de Gràcia 239|08012|||||3
+Hostal Santa Anna|h||15|Carrer de Santa Anna 23|08002||2wla|4kcw||3
+Las Flores|h||15|Carrer Rambla 79|08001|||||3
+Lyon|h|1|15|Carrer General Castaños 6|08002|||||3
+Mozart|h||15|Carrer Mozart 15|08012|||||3
+Venècia|h||15|Carrer Junta del Comerç 13|08001|||||3
+Alba|h|3|14|Carrer Hospital 83|08001|||||3
+Alberdi|h||14|Carrer Torrent de l' Olla 95|08012|||||3
+Boutique Hostemplo|h|3|14|Passatge Gaiolà 19|08013||2rjp|4cfi||3
+Chic Basic Tallers|h||14|Carrer Tallers 82|08001||2rf8|4cd2||3
+Ciudad Condal|h||14|Carrer Mallorca 255|08008|||||3
+Coolrooms Malda|h||14|Carrer DEL PI 5|08002|||||3
+Elkano|h||14|Carrer Elkano 78|08004||2rc5|4cbv||3
+Lleida|h||14|Carrer Còrsega 201|08036|||||3
+Pelayo|h|1|14|Carrer Pelai 9|08001|||||3
+Residencia Militar Cristóbal Colón|h||14||||2rcs|4cgc|o
+Sol y K|h||14|Carrer Cervantes 2|08002|||||3
+Alamar|h||13|Carrer Comtessa de Sobradiel 1|08002|||||3
+Argó 305|h||13|Carrer Valencia 305|08010|||||3
+Barcelona Center Inn|h||13|Carrer Gran Via Corts Catalanes 688|08010|||||3
+Casa rural Almiral De La Font.|mh|5|13||||2qmq|49j5|o
+Hostal Ambos Mundos|h||13|Plaça Reial 10|08002||2d2v|4grs||3
+Hostal Drassanes|h||13|Carrer Ample 7|08002|||||3
+Hostal LK Barcelona|h||13|Carrer Consell de Cent 30|08014|||||3
+Hostal Ruta de Francia|h||13|Carrer Castillejos 204|08013||2rke|4chw||3
+Hotel Rekord|h|4|13|Carrer MUNTANER 352|08021|||||3
+Mari Luz Eva|h||13|Carrer Palau 4|08002|||||3
+Parisien|h||13|Carrer Rambla 114|08002|||||3
+Que Tal|h||13|Carrer Mallorca 290|08037|||||3
+Barcelona 226|h||12|Carrer Aribau 226|08006|||||3
+Casa Mathilda|h||12|Carrer Roger de Lluria 125|08037|||||3
+Delfos|h||12|Ronda Sant Antoni 61|08011||2rf3|4cct||3
+El Puchi Barcelona|h||12|Carrer Gran Via Corts Catalanes 576|08011|||||3
+Goya|h||12|Carrer Pau Claris 74|08010|||||3
+Gracia Garden|h||12|Carrer Gran de Gràcia 14|08012|||||3
+Hostal Eden|h||12|Carrer Balmes 55|08007|||||3
+Hostal Live Barcelona|h||12|Carrer Gran Via Corts Catalanes 547|08004||2rer|4cbq||3
+Hostal Mont Thabor|h||12|Carrer Rambla 86|08002|||||3
+Hostal Sofia|h||12|Avinguda de Roma 1-3|08029|||||3
+Hotel Lincoln Lounge|h|3|12|Carrer de Lincoln 13|08006|||||3
+Mihlton Barcelona|h||12|Carrer Rosselló 231|08008|||||3
+Nitzs BCN|h||12|Carrer Calella 1|08002|||||3
+Rio De Castro|h||12|Avinguda del Paral·lel 119|08004|||||3
+The Moods|h||12|Rambla Catalunya 84|08008|||||3
+Albi|h||11|Carrer Avinyó 58|08002|||||3
+Amra|h||11|Carrer CASPE 28|08010||2rgi|4cez||3
+Barcelona Fifteen|h||11|Carrer Fontrodona 15|08004|||||3
+Bella Lola|h||11|Passeig Gràcia 115|08008|||||3
+Blanc Guesthouse|h||11|Carrer Tuset 27|08006|||||3
+Bèjar 2|h||11|Carrer Bèjar 37|08014|||||3
+Capitol|h||11|Carrer Rambla 138|08002||2rf6|4cer||3
+Casa Bella Gracia|h||11|Carrer de Sant Agustí 4|08012|||||3
+Casa Gràcia|h|1|11|Passeig Gràcia 116 Bis|08008|||||3
+Fontanella Green House|h||11|Via Laietana 71|08003|||||3
+Francia|h||11|Carrer Rera Palau 4|08003|||||3
+Hostal Aslyp 114|h||11|Avinguda Josep Tarradellas 114|08029|||||3
+Hostal BCN Ramblas|h||11|Carrer Rambla 96|08002|||||3
+Hostal Central Barcelona|h||11|Carrer Diputació 346|08013||2rib|4cg1||3
+Hostal Felipe II|h||11|Carrer Mallorca 329|08037|||||3
+Hostal Razio Central Station BCN|h||11|Carrer Hospital 93|08001|||||3
+Petit Príncep|h||11|Avinguda Diagonal 578|08021||2rhn|4c8i||3
+Som Nit Born|h||11|Carrer Reina Cristina 13|08003|||||3
+Som Nit Triomf|h||11|Carrer Trafalgar 39|08010|||||3
+som nit triomf|h||11|Carrer Trafalgar 39|08010|||||3
+Amra Barcelona Gran Via|h||10|Gran Via CORTS CATALANES 682|08010|||||3
+BacHome Terrace BB|h||10|Carrer Bruc 14|08010|||||3
+Barcelona City Centre|h||10|Carrer Balmes 60|08007|||||3
+Gimón|h||10|Carrer Mallorca 537|08026|||||3
+Ginebra|h|1|10|Rambla Catalunya 1|08007|||||3
+Girona|h||10|Carrer Girona 24|08010||2rh3|4cg0||3
+Hostal BCN46|h||10|Carrer Roger de Llúria 46|08009|||||3
+Hostalín Barcelona|h||10|Carrer Gran Via Corts Catalanes 657|08010|||||3
+Hostemplo|h||10|Carrer Sicília 276|08013||2rjl|4cfu||3
+Le Palacete by Sweet|h|3|10|Carrer Legalitat 10|08024|||||3
+Marina Folch|h|1|10|Carrer Mar 16|08003|||||3
+Martinval|h||10|Carrer Bruc 117|08009|||||3
+Medical Home Barcelona Madrid Sl|h||10|Gran Via de les Corts Catalanes 660|08010|||||3
+Pillow Ramblas|h||10|Passatge Banca 2-4|08002|||||3
+Sant Antoni Hostal - Sustainable tourism|h||10|Carrer de Villarroel 47|08011|||||3
+Som Nit Port Vell|h||10|Carrer Reina Cristina 2|08003|||||3
+Barcelona City North|h||9|Carrer Saragossa 95-97|08006|||||3
+Betrés|h||9|Carrer Breda 3-5|08029|||||3
+Brustar Centric|h|2|9|Ronda Sant Pere 60|08010|||||3
+Canigó|h||9|Passatge Flaugier 31|08041||2rnm|4cgi||3
+Circa 1905|h||9|Carrer Provença 286-288|08008|||||3
+Ecozentric|h||9|Carrer Balmes 23|08007||2rfy|4cd0||3
+Ella Hostel Gran Via|h||9|Carrer de Girona 39|08010|||||3
+Girona|h||9|Carrer Girona 24|08010||2rh3|4cg0||3
+Hostal Nova Barcelona|h||9|Rambla de Badal 65|08014||2raj|4c48||3
+Hostal Valls|h||9|Carrer Laforja 82|08021|||||3
+Hostalet de Barcelona|h||9|Carrer Casanova 155|08036|||||3
+Hostalin Barcelona Passeig de Gràcia|h||9|Passeig Gràcia 78|08008|||||3
+Khronos|h||9|Carrer Mallorca 285|08037|||||3
+Palacio|h||9|Passeig Isabel II 10|08003|||||3
+Romay|h||9|Carrer Avinyó 58|08002|||||3
+Somnio Hostel|h||9|Carrer Diputació 251|08007|||||3
+The Grand Margot House|h|3|9|Passeig Gràcia 46|08007|||||3
+Annex|h|1|8|Carrer Jaume I 8-10|08002|||||3
+BCN Condal Apartments|h||8|Carrer de Còrsega 546|08025|||||3
+Barcelona Centro|h||8|Carrer Pau Clarís 104|08009||2rgw|4ced||3
+Barna Hostal|h||8|Rambla Catalunya 102|08008|||||3
+Canadiense|h||8|Baixada Sant Miquel 1|08002|||||3
+Canaletas|h||8|Carrer Rambla 133|08002|||||3
+Casablanca|h||8|Via Laietana 23|08003|||||3
+Cien|h||8|Carrer Consell de Cent 278|08007|||||3
+Fashion House|h||8|Carrer Bruc 13|08010|||||3
+Hostal Acropolis|h||8|Carrer Verdi 254|08024|||||3
+Hostal Barcelona Travel|h||8|Carrer Aragó 224|08011|||||3
+Hostal Central|h||8|Ronda Universitat 11|08011|||||3
+Hostal Eixample|h||8|Carrer Ausias Marc 19|08010|||||3
+Hostal Hill|h||8|Carrer Provença 323|08037|||||3
+Hostal Santcarlo|h||8|Plaça Urquinaona 5|08010|||||3
+House|h||8|Carrer Constitució 36|08014|||||3
+Inn Ninot Barcelona, S.L.|h||8|Carrer de Muntaner 175|08036|||||3
+Izara|h||8|Ronda Sant Pere 7|08010|||||3
+Iznajar|h||8|Carrer Carme 38|08001|||||3
+La Calma|h||8|Carrer Lleona 8|08002|||||3
+La Casita Amarilla|h||8|Carrer Padua 83|08006|||||3
+LeMar|h||8|Carrer d' Enric Granados 44|08008|||||3
+Madrazo|h||8|Carrer Madrazo 103|08021|||||3
+Monrooms Barcelona|h||8|Carrer Mare de Deu del Coll 14|08023||2rlq|4c91||3
+Noya|h||8|Carrer Rambla 133|08002|||||3
+Teruel|h||8|Plaça Bonsuccés 6|08001||2kcq|3za1||3
+The 8 BedBreakfast Barcelona|h||8|Carrer Aragó 281|08009|||||3
+Thesuites|h||8|Carrer Pau Claris 72|08010|||||3
+wander|h||8|Carrer Montserrat 13|08001|||||3
+Anba|h||7|Ronda de Sant Pere 27|08010|||||3
+BacHome Barcelona BB|h||7|Carrer Bruc 96|08009|||||3
+Barcelona City Seven|h||7|Carrer Aribau 233-235|08006|||||3
+Bresus|h||7|Carrer Sant Pere més Alt 61|08003|||||3
+Bèjar|h||7|Carrer Béjar 36-38|08014|||||3
+Casa de Barca|h||7|Carrer Girona 4|08010|||||3
+Cerdanya Pensió|h||7|Carrer Girona 35|08010|||||3
+Colmenero|h||7|Carrer Petritxol 12|08002|||||3
+Dani|h||7|Carrer Tallers 9|08001|||||3
+Feelathome Casa Bertrand|h||7|Carrer del Consell de Cent 276|08007|||||3
+Forget Me Not Plus 1|h||7|Carrer Balmes 129 Bis|08008|||||3
+Forget Me Not Plus 2|h||7|Carrer Balmes 129 Bis|08008|||||3
+Goya Principal|h||7|Carrer Pau Claris 74|08010|||||3
+Hostal Agua Alegre|h||7|Carrer Roger de Lluria 47|08009|||||3
+Hostal Excellence|h||7|Carrer Santa Anna 27|08002|||||3
+Hostal del Palau|h||7|Carrer Sant Pere Mes Alt 6|08003|||||3
+La Casa de Antonio|h||7|Carrer Gran Via Corts Catalanes 584|08011|||||3
+Mimi Las Ramblas|h||7|Carrer Nou de la Rambla 1|08001|||||3
+Natura Barcelona|h||7|Carrer Roger de Lluria 33|08009|||||3
+Pension Arosa|h||7|Avinguda del Portal de l'Àngel 14|08002|||||3
+Retrome|h||7|Carrer de Girona 85|08009|||||3
+Suitesbarcelona|h||7|Rambla Catalunya 103|08008|||||3
+Umma Barcelona BedBreakfast Boutique|h||7|Avinguda Diagonal 433B|08036|||||3
+Urgell Premium 18|h||7|Carrer Comte Urgell 18|08011|||||3
+AinB|h|2|6|Carrer Muntaner 4|08011|||||3
+Albergue Delfos|h||6|Ronda de Sant Antoni 61|08011|||||3
+Alogar|h|2|6|Carrer Laforja 98-100|08021||2rid|4c7o||3
+Aris|h||6|Carrer Fontanella 14|08010|||||3
+Barcelona Center Inn|h||6|Carrer Bailèn 47|08010|||||3
+Barcelona City Street|h||6|Carrer Dènia 34|08006|||||3
+Boutique Barcelona|h||6|Carrer Pau Claris 145|08009|||||3
+Casa Llimona|h|2|6|Carrer de Roger de Llúria 42|08009|||||3
+Ciudadela|h||6|Carrer Comerç 33|08003|||||3
+Ella Hostel Ramblas|h||6|Carrer dels Tallers 6|08001|||||3
+Hostal Caballero San Juan - Ramblas Rooms|h||6|Passeig Sant Joan 1|08010|||||3
+Hostal Centro 2|h||6|Carrer Balmes 83|08036|||||3
+Hostal Ciudad Condal 2|h||6|Carrer Mallorca 253|08008|||||3
+Hostal Eden II|h||6|Carrer Balmes 55|08007|||||3
+Hostal Eden III|h||6|Carrer Balmes 55|08007|||||3
+Hostal Oliveta|h||6|Carrer Poeta Cabanyes 18|08004||2rc5|4cdb||3
+Hostal Plaza Goya Bcn 1|h||6|Carrer Sepúlveda 187|08011|||||3
+Hostal Poble Nou|h||6|Carrer Taulat 30|08005||2fg0|4jil||3
+Lazza|h||6|Carrer Indústria 81|08025|||||3
+Limonaia 2|h||6|Carrer Rosselló 242|08008|||||3
+Limonaia 3|h||6|Carrer Rosselló 242|08008|||||3
+Oliveta|h||6|Carrer Poeta Cabanyes 16-18|08004||2rc5|4cdb||3
+Pillow Rooms|h||6|Ronda Sant Pere 70|08010|||||3
+Portbou|h||6|Carrer Comerç 29|08003||2zgm|4k17||3
+Brustar Gòtic|h||5|Ronda Sant Pere 53|08010|||||3
+Hostal Live Barcelona 2|h||5|Carrer Gran Via Corts Catalanes 547|08004|||||3
+Hostal Sofia2|h||5|Avinguda de Roma 1|08029|||||3
+Laramond Barcelona Rooms|h||5|Carrer de Malgrat 40|08016|||||3
+Limonaia 1|h||5|Carrer Rosselló 242|08008|||||3
+Luxor BCN|h||5|Carrer Teodora Lamadrid 4|08022|||||3
+Luxtal|h||5|Carrer Tarragona 177|08014|||||3
+Luxtal 1-23|h||5|Carrer Mallorca 1-23|08014|||||3
+My Pillow Guesthouse|h||5|Carrer de Malgrat 40|08016|||||3
+Pensió Bertolin|h||5|Carrer del Carme 116|08001|||||3
+Absolut|h||4|Carrer de Casanova 72|08011|||||3
+Ally's Guest House Barcelona|h||4|Carrer Bruc 150|08037|||||3
+Ally's Guest House III|h||4|Carrer Bruc 150|08037|||||3
+Antonio Moreno|h||4|Carrer Valencia 583|08026||2rls|4cim||3
+Bailen Green House|h||4|Carrer Bailèn 188|08037|||||3
+Barcelona Rooms 294|h||4|Carrer Roger de Flor 294|08025|||||3
+Bcn NiceCozy|h||4|Carrer Chapí 83-85|08031|||||3
+Bed Break|h||4|Carrer Diputació 327|08009|||||3
+Bed stayup Gràcia|h||4|Carrer Gran de Gràcia 26|08012|||||3
+Bruc|h||4|Carrer BRUC 65|08009|||||3
+Brustar Sagrada Família|h||4|Carrer Roger de Flor 215|08025|||||3
+Ca la Maria Barcelona BedBreakfast|h||4|Carrer Corsega 284|08008|||||3
+Cami|h||4|Carrer de Casp 22|08010|||||3
+Casa Balmes|h||4|Carrer Balmes 60|08007||2rgv|4cbl||3
+Casa Maca Guest House|h|1|4|Carrer Bruc 146|08037||2ril|4cdd||3
+Casa Maca Guest House 3|h|1|4|Carrer Bruc 146|08037|||||3
+Casa Maca Guest House 4|h|1|4|Carrer Bruc 146|08037|||||3
+Casa Vilaró|h||4|Avinguda Coll del Portell 67|08024|||||3
+Casp Green house|h||4|Carrer de Casp 39|08010|||||3
+Consell|h||4|Carrer Consell de Cent 185|08015|||||3
+Don Fabrizzio|h||4|Gran Via CORTS CATALANES 435|08015|||||3
+Eos|h||4|Carrer Gran Via Corts Catalanes 575|08011|||||3
+Front Arc|h||4|Ronda de Sant Pere 53|08010|||||3
+Good-Home|h||4|Carrer Rosselló 254|08037|||||3
+Hostal BCN Llúria|h||4|Carrer Roger de Llúria 46|08009|||||3
+Hostal Centro|h||4|Carrer de Balmes 83|08008|||||3
+Hostal Diagonal|h||4|Avinguda Diagonal 369|08037||2ril|4cc7||3
+Hostal Ginebra Lux|h||4|Rambla Catalunya 1|08007|||||3
+Hostal Muntaner II|h||4|Carrer Muntaner 175|08036|||||3
+Hostalin Barcelona|h||4|Carrer Diputació 346|08013|||||3
+Hostalin Barcelona Diputació 2|h||4|Carrer Diputació 346|08013|||||3
+Hotel Boutique 2015|h|2|4|Ronda Universitat 9|08007|||||3
+House By Pillow|h|1|4|Carrer Rubio i Ors 3|08041|||||3
+Jardinets Guest House|h|1|4|Carrer Bruc 84|08009||2rhs|4cei||3
+La Casa Gran BedBreakfast|h||4|Avinguda Diagonal 439|08036|||||3
+Laforja|h||4|Carrer Laforja 63|08021|||||3
+Lima|h||4|Carrer Fontanella 16|08010|||||3
+Lumine Luxury Suites|h||4|Carrer Balmes 129|08008|||||3
+Martina|h||4|Carrer Bailen 42|08010||34z1|2snr||3
+Petit|h||4|Carrer Laforja 67|08021|||||3
+Plaza de Goya 2|h||4|Carrer Sepúlveda 187|08011|||||3
+Retrome|h||4|Carrer de Girona 81|08009|||||3
+Retrome|h||4|Carrer de Girona 81|08009|||||3
+Serennia Exclusive Rooms|h|2|4|Ronda Universitat 9|08007|||||3
+The Conica Deluxe Bed Breakfast|h||4|Carrer Corsèga 271|08008|||||3
+The Corner 592|h||4|Carrer Gran Via Corts Catalanes 592|08007|||||3
+The5rooms|h||4|Carrer Pau Claris 72|08010||2rge|4cf3||3
+Violeta Boutique|h||4|Carrer Casp 38|08010|||||3
+Violeta Boutique 2|h||4|Carrer Casp 38|08010|||||3
+Zoorooms|h||4|Carrer Mallorca 209|08036|||||3
+Aribau|h||3|Carrer Aribau 37|08011||2rfx|4cbu||3
+Casa Balmes 2|h||3|Carrer Balmes 60|08007|||||3
+Exprés 1|h||3|Carrer Riera Sant Miquel 74|08006|||||3
+Exprés 3|h||3|Carrer Riera Sant Miquel 74|08006|||||3
+Exprés 4|h||3|Carrer Riera Sant Miquel 74|08006|||||3
+Hostal Ginebra Superior|h||3|Rambla Catalunya 1|08007|||||3
+Hostalin Barcelona 2|h||3|Carrer Gran Via Corts Catalanes 657|08010|||||3
+The Streets|h||3|Carrer del Consell de Cent 322|08009|||||3
+Brummell|h||2|Carrer Nou de la Rambla 176|08004||2rbh|4cdl||3
+Casa Filomena|h||2|Carrer Major de Sarrià 95|08017|||||3
+Exprés|h||2|Carrer Riera Sant Miquel 74|08006|||||3
+Exprés 2|h||2|Carrer Riera Sant Miquel 74|08006|||||3
+08028 Apartments|h|||Carrer de Can Bruixa 6|08028||2rer|4c3r|o
+128 magatzem|h||||||2re3|4c9y|o
+360 Hostel Arts & Culture|ah|||Ronda de Sant Pere 56|||2rgq|4cgo|o
+360 Hostel Barcelona|ah|||Carrer Bailèn 7|||2rh0|4cgn|o
+ABaC|h|5|||||2rma|4c59|o
+AC Marriott Victoria Suites|h||||||2rgd|4c10|o
+AKO Aparthotel|h||||||2rfg|4cc2|o
+Acacia|h||||||2rfz|4c9d|o
+Acevi Villaroel|h||||||2rfb|4cay|o
+Air bnb|mh||||||2rmr|4chw|o
+Airbnb2|h|||Carrer de l'Hospital|08001||2rdu|4cef|o
+Alberg Arc House|ah|||Carrer de Buenaventura Muñoz 16|08018||2rgv|4cik|o
+Alberg Barcelona and You|ah|||Carrer de Lepant 237|||2rk6|4cgv|o
+Alberg Be Barcelona Sagrada Familia|ah|||Carrer de Sicília 402,404|||2rl4|4cds|o
+Alberg Bed And Bike|ah|||Carrer de la Diputació 360|||2rij|4cga|o
+Alberg Campus del Mar|ah|||Passeig de Joan Salvat Papasseit 4|||2reh|4cke|o
+Alberg Coroleu House|ah||||||2rsg|4cjd|o
+Alberg Des Artistes|ah|||Gran Via de les Corts Catalanes 716|||2ri8|4cgn|o
+Alberg Don Moustache|ah|||Carrer de Girona 33|08010||2rh8|4cfp|o
+Alberg Fabrizzios Terrace Barcelona|ah|||Carrer de Girona 49|||2rhi|4cfa|o
+Alberg Hostel Barcelona Pere Tarrés|ah|||Carrer de Numància 149-151|||2rfz|4c4f|o
+Alberguinn - Sants Youth Hostel|ah||||||2rdo|4c4p|o
+Allotjament Logístico-militar Caserna del Bruc|ah||||||2rfg|4bxv|o
+Alternative Creative Youth Hostel|ah|||Ronda Universitat 17|||2rfo|4cdj|o
+Amistat City Hostel Barcelona|ah||||||2roi|4cjc|o
+Angla Boutique Apartments|h||||||2rf3|4caw|o
+Ant Hostel|ah|||Passeig de Pujades 17|||2rgp|4cir|o
+Apartaments Casanova|h|||Carrer de Casanova 12|||2reg|4ccg|o
+Apartaments Ciutat Vella|h|3|||||2ref|4cff|o
+Aparthotel Allada|ap|||Carrer d'Allada-Vermell 6-8|08003||2rfp|4chi|o
+Aparthotel Augusta|h||||||2rjr|4c8l|o
+Aparthotel Eric Vökel Gran Vía Suites|h|||Gran Via de les Corts Catalanes 454|08015||2rdh|4cab|o
+Aparthotel Mariano Cubí|h|4||Carrer de Marià Cubí 62-64|||2riu|4c8u|o
+Aparthotel República|ap||||||2riq|4cls|o
+Aparthotel Silver|h|||Carrer de Bretón de los Herreros 26|08012||2rjy|4c9b|o
+Apartments La casa de les Lletres|mh|||Plaça d'Antonio López 6|08002||2re4|4chp|o
+Appartamento|h||||||2rhy|4c94|o
+Aramunt Aparthotel|h||||||2rfq|4cbn|o
+Arc hotel Irla|h||||||2rhw|4c77|o
+Art City Hostel|ah|||Rambla de Catalunya 64|||2rgz|4cco|o
+Atenea Calabria|h||||||2re1|4c9w|o
+Atiram Hotels Tres Torres|h|3|||||2rjc|4c3i|o
+Auto Hogar|h||||||2rcg|4ce8|o
+Axel TWO Barcelona|h||||||2rdj|4cap|o
+Ayre Hotel Gran Via|h|||Gran Via de les Corts Catalanes 322-324|||2rby|4c89|o
+Ayre Hotel Rosellón|h|||Carrer del Rosselló 390|08025||2rkn|4cfc|o
+Azul B&B|ah|||Carrer de València 340|||2rih|4ceb|o
+BCN Home|h|||Carrer de la Junta del Comerç 13|08001||2rdr|4cez|o
+BCN Montjuïc|h|3|||||2rb2|4c7e|o
+BCN Sport Hostels|ah|||Carrer del Perill 24-26|08012||2rj9|4ccc|o
+BCN Urban Hotels Gran Rosellon|h||||||2rh5|4cap|o
+BCN Urban Hotels del Comte|h|||Carrer de la Diputació 142-148|||2rej|4caz|o
+BLESS Barcelona|h|5||Plaça de Catalunya 10|08002||2rfz|4cee|o
+BUHO Boutique Hotel|h|||Gran Via de les Corts Catalanes 660|08010||2rgv|4ceu|o
+Backpackers|ah|||Carrer de la Diputació 323|||2rhl|4cew|o
+Barcelona Central Garden|ah|||Carrer de Roger de Llúria 41|||2rha|4ced|o
+Barcelona Century Hotel|h|||Carrer de València 154|||2rfi|4cad|o
+Barcelona Dreams|h|||Carrer de Josep Anselm Clavé 4|08002||2rd6|4cgw|o
+Barcelona Pool House|h|||Avinguda del Tibidabo 23|08022||2rmt|4c4t|o
+Barcelona Xanascat|ah|||Passeig de la Mare de Déu del Coll 41-51|08023||2rno|4c80|o
+BarcelonaGO Hotel & Apartments|h||||||2riw|4cik|o
+Barceló Antenea Mar|h||||||2rk0|4cq6|o
+Bed and Art|ah|||Ronda de Sant Pere 25|||2rgi|4cfs|o
+Bed and Beach|h||||||2rhp|4cme|o
+Bedmates|ah||||||2rc6|4ce1|o
+Best 4 Barcelona|h|4|||||2ri8|4cn5|o
+Black Swan Hostel|ah|||Carrer Ali Bei 15|08010||2rgx|4cgo|o
+Blue Barcelona 2|ah|||Via Augusta 65|||2rje|4c9d|o
+Born Barcelona Hostel|ah|||Ronda de Sant Pere 68|08010||2rgv|4ch3|o
+Bruc & Bruc|ah|||Carrer de Mallorca 290|||2ric|4cdi|o
+Buba House Hostel Barcelona|mh||||||2rgq|4cch|o
+Building|ah|||Riera Blanca 219|||2ra4|4c42|o
+Bypillow 20|h|||Carrer del Cardenal Casañas 11|||2rec|4cfi|o
+Bypillow Mothern Barcelona|h||||||2rg7|4cf1|o
+Campus de Mar|ah||||||2rei|4cke|o
+Casa Boutique|mh|||Carrer de Pau Claris 145|08009||2rhn|4cd9|o
+Casa Camper Barcelona|h|||Carrer d'Elisabets|||2rep|4ce5|o
+Casa Gardenia|ah||||||2rdm|4cdk|o
+Casa Kessler Barcelona|ah|||Carrer d'Enric Granados 30|||2rgo|4cbl|o
+Casa de Ana|ah|||Carrer d'Enric Granados 15-17|||2rfz|4ccc|o
+Casa de Isabel|mh||||||2rpp|4cfy|o
+Casa del Mediterráneo|ah|||Carrer de València 226|||2rgk|4cbr|o
+Castro Exclusive Residences|h||||||2rjw|4cez|o
+Casual Colours Barcelona|h|||Avinguda de Josep Tarradellas 119|08029||2rgb|4c72|o
+Catalonia Gràcia|h|4||Carrer de Còrsega 368|||2riz|4ccg|o
+Center Ramblas|ah|||Carrer de l'Hospital 63|||2rdx|4cer|o
+Central & Basic Universitat|ah|||Carrer de Joaquín Costa 44|08001||2rek|4cdc|o
+CityPark Sant Just|h|4||Carretera Reial 132|08960||2rdt|4bj5|o
+Club 29|h|||Passeig de Gràcia 29-31|||2rgs|4cdh|o
+Corral d'en Capdet|h||||||2qj7|49bn|o
+Curious|h|||Carrer del Carme 25|||2ref|4cep|o
+Depto BCN|h||||||2rf5|4ceu|o
+Ding dong Express|h|||Carrer de la Riera de Sant Miquel 74|08006||2riz|4ca5|o
+Dream Cube Hostel|ah||||||2rgr|4c6j|o
+Dàlia Rambles|h||||||2rdt|4cfc|o
+EXE Campus|h|||Vila Universitària Campus de la UAB Cerdanyola del Vallès|08193||2sb2|4btw|o
+Easy Hotel|h|||Carrer dels Bofarull 4|||2rni|4cjj|o
+Edifici Blanc|h||||||2sb3|4bu1|o
+El Palauet Barcelona|h|5||Passeig de Gràcia 113|||2rih|4cbb|o
+Ella hostel|h||||||2rhb|4cfl|o
+Eurohotel Diagonal Port|h||||||2rjj|4cpd|o
+Eurostars via la|h||||||2rer|4ch6|o
+Fabrizzio's Petit|ah|||Carrer del Bruc 65|08009||2rhl|4cel|o
+Factory Gardens Hostel Barcelona|ah|||Carrer de Provença 318|08037||2ric|4ccv|o
+Factory Hostels Barcelona|ah|||Carrer de Molist 5|||2rms|4cau|o
+Fonda Chavarria|ah|||Carrer d'en Domènec 41|08970||2rb4|4bjl|o
+Gallery|h|4|||||2rhz|4cbk|o
+Garden House Hostel Barcelona|ah||||||2rtd|4cc3|o
+Gothic Cathedral Apartments|h||||||2re2|4ch4|o
+Gran Hotel Central|h|5||Via Laietana 30|08003||2rf5|4cgo|o
+Grand Hyatt Barcelona|h|5||Plaça de Pius XII 4|08028||2rfh|4c1k|o
+Green District Residència d'Estudiants|ah||||||2sa0|4bss|o
+Grupotel Gravina Hotel|h||||||2rfa|4cdg|o
+H La Paloma Boutique|h|||Carrer de la Paloma 24|08001||2rec|4ccy|o
+H10 Metrepolitian|h||||||2rfy|4cdx|o
+HG City Suites|h|||Via Augusta 89|08006||2rjk|4c90|o
+HO Casa Mimosa|h||||||2ria|4ccf|o
+Happy Apartments|h||||||2rdj|4cfq|o
+HelloBCN Hostel|ah|||Carrer de Lafont 8-10|08004||2rc1|4ceb|o
+HeyLola! Hostel|ah|||Carrer de Salvà 36|08004||2rbx|4cde|o
+Hilton Diagonal Mar Barcelona|h|4|||08019||2rlo|4cru|o
+Hip Hostel Barcelona|ah|||Carrer del Torrent de l'Olla 98|||2rjq|4cbb|o
+Hip Karma Hostel|ah|||Ronda de Sant Pere 39|08010||2rgp|4cgb|o
+Hitel Onix Fira|h||||||2rcy|4c8z|o
+Hogar PyG|mh|||Carrer de Pasteur 31|||2roa|4cbp|o
+Hola Hostal Eixample|ah|||Carrer de Nàpols 149-151|||2rih|4cgk|o
+Holiday Inn|h||||08005||2rjt|4cm9|o
+Home Around Barcelona|mh|||Carrer d'Enric Granados 97|||2rha|4cal|o
+Hostal B&C BCN|ah|||Carrer de Còrsega 546|08025||2rl7|4cfe|o
+Hostal Be Ramblas|h||||||2rd3|4cf9|o
+Hostal Berlín|mh||||||1psq|2tzq|o
+Hostal Boutique Khronos|h|||Carrer de Mallorca 285|08037||2ri9|4cda|o
+Hostal El Ninot|mh||||||2rh3|4c9m|o
+Hostal Kabul|ah|||Plaça Reial 17|||2rdp|4cg0|o
+Hostal Liwi|ah|||Carrer del Taquígraf Martí 24|08028||2rf9|4c3n|o
+Hostal Mayerling Centro|ah|||Ronda de Sant Pere 22|08010||2rgc|4cfo|o
+Hostal Ona Barcelona|ah||||||2ri6|4cf1|o
+Hostal Poblenou B&B|ah|1|||||2riu|4co5|o
+Hostal R. Ramos|h||||||2re1|4cez|o
+Hostal Sant Carlo|h|||Plaça d'Urquinaona 5|08010||2rgf|4cfd|o
+Hostal Sant Ramón|ah|1|||||2rd7|4cf4|o
+Hostalhouse|mh|||Carrer de la Constitució 36|08014||2raz|4c5a|o
+Hostel Bruc Barcelona|ah|||Carrer del Bruc 123|08037||2rih|4cdg|o
+Hostel Plaza Catalunya|ah|||Carrer de la Diputació 251|||2rgb|4cd7|o
+Hostel Sun and Moon|ah|||Carrer de Ferran 17|||2re2|4cfx|o
+Hotel Actual Boutique|h|3||Carrer del Rosselló 238|08008||2ri8|4cc3|o
+Hotel Albéniz|h||||||2rlm|4ciy|o
+Hotel América Barcelona|h|4||Carrer de Provença 83|08008||2rh2|4cb2|o
+Hotel Arts|h||||||2rfp|4clu|o
+Hotel Atenea|h|||Carrer de Joan Güell 207-211|08028||2rfh|4c37|o
+Hotel Attica 21|h|4||Carrer de Provençals 10|08019||2rkr|4cq7|o
+Hotel Ayre Casp|h|1||Carrer de Casp 103|08013||2ri9|4ch7|o
+Hotel Balkonis|h||||08011||2rdr|4ccb|o
+Hotel Barbara|h||||||2rd6|4cez|o
+Hotel Barcelona 1882|h||||||2rkg|4ceh|o
+Hotel Barcelona Condal Mar Affiliated By Meliá|h|4|||||2rmt|4cpg|o
+Hotel Best Western Hotel 54 Barceloneta|h|4|||||2rcz|4cjt|o
+Hotel Brick|h|||Gran Via de les Corts Catalanes 304|||2rbo|4c7y|o
+Hotel Casa Lit Barcelona by Ona|h|||Carrer de l'Arc del Teatre 58|08001||2rcj|4cfd|o
+Hotel Catalonia Barcelona|h|||Carrer de Muntaner 505|||2rk8|4c5g|o
+Hotel Catalunya|h|||Carrer de Santa Anna 24|08002||2rfb|4cf1|o
+Hotel Centre|h||||||2rdy|4bfr|o
+Hotel Ciudadela Parc|h|||Passeig de Pujades 5|08018||2rgf|4cid|o
+Hotel Colonial|h|4||Via Laietana 3|08003||2ref|4chj|o
+Hotel Espanya|h|4||Carrer de Sant Pau 9-11|08001||2rdr|4cfe|o
+Hotel Grums|h||||||2rbt|4cf4|o
+Hotel Hesperia Metropol|h|||Carrer Ample 31|08002||2rdw|4chb|o
+Hotel Husa Arenas|h||||||2rgp|4c2g|o
+Hotel Indigo|h|||Gran Via de les Corts Catalanes 629|||2rgw|4cem|o
+Hotel Limonaia|h|2||Carrer del Rosselló 242|08008||2ria|4cc6|o
+Hotel MidMost Barcelona|h|4||Carrer de Pelai 14|||2rfd|4cdf|o
+Hotel Millenni|h|4|||||2rco|4cdr|o
+Hotel NH Constança|h|||Carrer de Deu i Mata 69|08029||2rga|4c56|o
+Hotel Neri Relais & Chateaux|h|5||Carrer de Sant Sever 5|08002||2reo|4cg2|o
+Hotel Occidental|h|||Avinguda Diagonal 414|||2rit|4cd4|o
+Hotel Occidental Barcelona 1929|h||||||2rcj|4c8c|o
+Hotel Oriente|h||||||2rdp|4cfo|o
+Hotel Paxton|h|4||Carrer de Llull|||2rj6|4cmz|o
+Hotel Pelayo Barcelona|h|1||Carrer de Pelai 9|08001||2rff|4cdl|o
+Hotel Praktik Garden|h|||Carrer de la Diputació 325|08009||2rhm|4cex|o
+Hotel Ramblas|h||||||2rdi|4cfw|o
+Hotel Ronda Lesseps|h|4||Carrer de Ballester 77-81|08023||2rls|4c8f|o
+Hotel Sansi|h||||||2rhi|4byc|o
+Hotel Sant Agusti|h|||Plaça de Sant Agustí|||2rdz|4cez|o
+Hotel Sercotel Abbot|h||||||2re7|4c7m|o
+Hotel Serhs Rivoli Rambla|h||||||2rez|4cex|o
+Hotel Sofitel|h||||||2rfe|4cli|o
+Hotel Suites Avenue|h|5||Passeig de Gràcia 83|08008||2rhr|4cca|o
+Hotel Suites Center Barcelona|h||||||2ris|4cbd|o
+Hotel Torre Macaya|h||||||2rn4|4c4t|o
+Hotel Victoria Palace|h|||Carrer de Roger de Llúria 42|08009||2rh5|4cen|o
+Hotel chic&basic Ramblas|h||||||2rcy|4cfw|o
+Hoteles Catalonia|h|||Carrer de Còrsega 323,325|||2rij|4cbq|o
+INNSiDE by Meliá Barcelona Apolo|h|4||Avinguda del Paral·lel 57-59|08001||2rcb|4cer|o
+ITC Barcelona|h|2|||||2rfg|4cda|o
+Ibis Plza. Glòries 22|h||||||2rjm|4cla|o
+Icon Bcn|h|4||Carrer de Roger de Llúria 21|08002||2rgs|4cew|o
+Ideal Sants|ah|||Carrer de Berlín 58|||2rew|4c6g|o
+Ideal Youth Hostel|ah|||Carrer de la Unió 12|||2rdp|4cfj|o
+Itaca|ah|||Carrer de Ripoll 21|||2rf9|4cg2|o
+K+K Hotel Picasso|h||||||2rfm|4cig|o
+Korea Hostel|ah|||Gran Via de les Corts Catalanes 628|||2rg6|4cdw|o
+La Pau hotel boutique|h||||||2rd3|4cgs|o
+La casa de Antonio Boutique Rooms|h||||||2rf5|4cck|o
+LabTwentytwo|h|||Carrer del Perú 102|08018||2rlu|4cm4|o
+Lamaro Hotel|h|4||Avinguda de la Catedral 7|08002||2rf6|4cg4|o
+Lenin Hostel|ah|||Carrer de València 278|||2rhi|4cd1|o
+Leo rams|mh||||||2rgl|4cff|o
+Leonardo Boutique Hotel Barcelona Sagrada Familia|h||||||2rme|4ciw|o
+Leonardo Hotel Las Ramblas|h|3||Carrer de la Junta del Comerç 8,10,12|||2rdt|4ceu|o
+Leonardo Royal Hotel|h||||||2rm5|4cs4|o
+Live and Dream|h||||||2rbw|4c5k|o
+LivingRoom City Center Hostel|ah|||Carrer de Girona 46|08009||2rhk|4cfd|o
+Lugarus Beach|h||||||2rj3|4cp1|o
+Lumine suites|ah||||||2rhe|4cb5|o
+ME Hotel|h||||||2rgb|4cej|o
+MH Apartments|h|||Carrer de València 425|08013||2rjx|4cg5|o
+MH Apartments Urban|h|||Avinguda de Mistral 61|||2rcn|4cac|o
+Mambo Tango Youth Hostel|ah||||||2rc6|4cdg|o
+Mandarin Oriental|h|5||Passeig de Gràcia 38-40|08007||2rgy|4cdp|o
+Marbela apartments|mh||||||2rer|4c5q|o
+Marina apt|ah||||||2rg3|4c6c|o
+May Ramblas Hotel|h||||||2re7|4cfi|o
+Mediterranean Youth Hostel|ah||||||2rht|4cf7|o
+Medium City|h|||Carrer de Nicaragua 43, 45|||2ren|4c6i|o
+Meeting Point Hostels|ah|||Carrer del Vallespir 20|||2rdf|4c5l|o
+Mellow Hostel Barcelona|ah|||Carrer d'Aguilar 54|08032||2rqj|4ce6|o
+Meson Castilla|h|2||Carrer de Valldonzella 5|||2rf3|4cdl|o
+Mh Apartments Family|h|||Carrer del Rosselló 448|08025||2rld|4cga|o
+Miam|h|||Carrer de València 423|08013||2rjx|4cg4|o
+Mihlton Hotel|h||||||2rhn|4cb8|o
+Mosaic by Ona Hotels|h|||Rambla de Catalunya 84|08008||2rhb|4cc9|o
+Motel One|h|||Passeig de Pujades 11-13|08018||2rgm|4cim|o
+NH Sants|h|||Carrer de Numància 74|08029||2rf2|4c5n|o
+NH Sants Center|h|||Carrer de l'Equador 20|08029||2rfe|4c6e|o
+Napols Apart;Aparthotel Nàpols|h|||C Nàpols 116|08013||2ri1|4ch9|o
+No Limit Hostel Central|ah|||Carrer del Consell de Cent 355|||2rh2|4cdl|o
+No Limit Hostel Graffiti|ah|||Carrer d'Aragó 527-529|||2rl3|4cib|o
+Nuevo Triunfo|h|||Carrer de Cabanes 34|08004||2rbw|4cej|o
+Numa Brio|mh||||||2riv|4cb3|o
+One Shot|h||||||2rh1|4ccv|o
+Onefam Batlló Hostel Barcelona|ah|||Carrer de Casanova 52|08011||2rf2|4cbs|o
+Onefam Les Corts Hostel Barcelona|ah|||Passatge del Regent Mendieta 5|08028||2rd0|4c1q|o
+Onefam Paralelo Hostel Barcelona|ah|||Carrer de Salvà 62|08004||2rbm|4cd7|o
+Onefam Ramblas Hostel Barcelona|ah|||Carrer d'Albareda 6|08004||2rc1|4cfr|o
+Onefam Sants Hostel Barcelona|ah|||Carrer de Casteràs 9|08028||2rc7|4c3k|o
+Opera Ramblas Hostal|h|2||Carrer Sant Pau 20|||2rdu|4cfd|o
+Palace Hotel Barcelona|h||||||2rgy|4cf2|o
+Pamplona|h||||||2d2v|4grz|o
+Paraiso Hostel|ah|||Ronda De Sant Pau 55-57|08015||2rd2|4cd1|o
+Park Hotel Barcelona|h|3||Avinguda del Marquès de l'Argentera 11|08003||2rey|4cik|o
+Pars Teatro Hostel|ah|||Carrer d'Albareda 12|||2rc2|4cfp|o
+Pensió Cerdanya|mh|||Carrer de Girona 35|08010||2rha|4cfn|o
+Pensión Juan|mh||||||1pso|2tzs|o
+Pensión Peiró et Hostal Apolo|ah||||||2rc2|4cef|o
+Petit Palace Aston|h|3||Carrer de París 101-103-105-107|08029||2rgf|4c8a|o
+Petit Palace Boquería Garden|h|4||Carrer de la Boqueria 10|08002||2re5|4cfo|o
+Petit Palace Trencadis|h|4||Carrer de València 157|08011||2rg1|4cav|o
+Pillow One Hostal|ah||||||2rcz|4cg0|o
+Piulet Hostel|ah|||Carrer d'Enric Granados 30|||2rgn|4cbk|o
+Pol & Grace Hotel|h|4||Carrer de Guillem Tell 49|08006||2rjt|4c8d|o
+Primavera Hostel|ah|||Carrer de Mallorca 330|||2riu|4ce5|o
+Rambla Apartments|h||||||2rdn|4cfy|o
+Renaissance Barcelona Hotel|h|||Carrer de Pau Claris 122|08009||2rhb|4cdv|o
+Residencia Albergue Studios|ah|||Carrer de la Duquessa d'Orleans 56B|08034||2rjb|4c0c|o
+Residencia San Marius|mh|||Carrer de Muntaner 507|08022||2rkb|4c5e|o
+Residència Erasmus Gràcia|h||||||2rl1|4c9t|o
+Residència Salesiana Martí-Codolar|ah|||Avinguda del Cardenal Vidal i Barraquer 15|08035||2rrc|4c93|o
+Residència d'estudiants|ah||||||2rfr|4chp|o
+Rock Palace Hostel|ah||||||2rgp|4cc1|o
+Rocket Hostels Gràcia|ah|||Carrer de la Mare de Déu del Coll 59|||2rm4|4c8l|o
+Romm Mate Gerard|h||||||2rgz|4cgb|o
+Room Mate Emma Hotel|h|3||Carrer del Rosselló 205|08008||2rhb|4car|o
+Room018BCN|ah||||||2re2|4c3k|o
+SM Hotel Teatre Auditori|h|||Carrer de Ribes 71|08013||2rjb|4cih|o
+Safestay Barcelona Gothic|ah|||Carrer dels Vigatans 5|08003||2rey|4ch9|o
+Safestay Passeig de Gracia Barcelona|ah|||Passeig de Gràcia 33|08008||2rgt|4cde|o
+Sallés Hotel Pere IV|h|4|||08018||2rih|4cks|o
+Samy Home|ah||||||2rej|4chv|o
+Sant Jordi Hostel Rock Palace|ah|||Carrer de Balmes 75|||2rgo|4cc2|o
+Sant Jordi Hostel Sagrada Familia|ah||||||2rm2|4ch2|o
+Sehrs Carlit|h|||Carrer de la Diputació 383|08013||2rik|4cg6|o
+Senator|h||||||2rd4|4byw|o
+Sensation authentic gracia|h|||Travessera de Gràcia 343|||2rle|4cdt|o
+Serras Hotel Barcelona|h|5|||||2rdu|4chj|o
+Sixties Rambla|h|||Passatge de Gutenberg 7|||2rcx|4cfw|o
+Sixtytwo|h|||Passeig de Gràcia 62|||2rhe|4cd2|o
+Sleep Green|ah|||Ronda de la Universitat 15|08007||2rfm|4cdf|o
+SmartRoom|h||||08014||2rbk|4c5c|o
+Son Roca Ribes Guest House|mh|||Carrer el Fonoll 27|08810||2qnb|49mc|o
+Sound hostel|ah|||Carrer Nou de la Rambla 91|||2rcm|4cet|o
+Splendid Hotel|h|||Carrer de Muntaner 2|08011||2rex|4ccn|o
+St. Christopher's Inn|ah||||||2rfi|4cdw|o
+TOC Hostel Barcelona|ah||||||2rf4|4cch|o
+Tailor's Hostel|ah|||Carrer de Sepúlveda 146|||2re8|4cby|o
+The Buda House|ah|||Carrer d'Aragó 237|||2rgq|4cch|o
+The Loft Hostel|ah|||Carrer de Provença 318|08037||2ric|4ccv|o
+The Mirror|h|||Carrer de Còrsega 255|||2rhf|4ca9|o
+The Old House|h||||||1psx|2tzd|o
+The One|h||||||2ria|4ccm|o
+Torre Melina Gran Meliá|h|||Avinguda Diagonal 661, 671|08028||2re2|4bxj|o
+TwentyTu Hi-Tech Hostel|ah|||Carrer de Pamplona 114|08018||2rj1|4cjp|o
+UNITE hotel|ah||||||2rgu|4clv|o
+Urbany Hostel BCN GO|ah|||Gran Via de les Corts Catalanes|||2rf2|4cc4|o
+Urbany Hostel Barcelona|ah||||||2rl9|4cj4|o
+Vilana Hotel|h|||Carrer de Vilana, 7, 5 7, 5|08017||2rko|4c35|o
+Voraport. Actahoteld|h||||||2rj2|4cn4|o
+Yeah Barcelona Hostel|ah||||||2rjd|4cd2|o
+Yurban Hotel|h|3||Carrer de Trafalgar 30|||2rg9|4cg9|o
+Yurbban Ramblas|h|||La Rambla 129|08002||2rf6|4cek|o
+Zenit Hotel|h|||Carrer de Santaló 8|||2rhy|4c86|o
+Zero Barcelona|ah||||||2rjg|4coh|o
+ambitbcn|h|4||Carrer de Roger de Llúria 17|||2rgs|4cf1|o
+casa Margarita|mh||||||2rq5|4c9n|o
+casa Nathaly|mh||||||2rui|4chc|o
+chic&basic Born Boutique Hotel|h|3||Carrer de la Princesa 50|08003||2rfo|4ci0|o
+chic&basic Habana Hoose Hotel|h|3||Carrer de l'Argenteria 37|08003||2reu|4chc|o
+chic&basic Velvet Hotel|h|3||Carrer del Consell de Cent 72|08015||2rdi|4c92|o
+chic&basic Zoo Hotel|ah|1||Passeig de Picasso 22|08003||2rfq|4cib|o
+els Sumidors|h||||||2qmh|49a3|o
+equity point sea|ah||||||2rcj|4ck2|o
+freehostels|ah||||||2rg6|4c7h|o
+ibis Barcelona Meridiana|h|||Passeig Andreu Nin 9|08016||2rt6|4cht|o
+les Piques|h||||||2qv0|49do|o
+new york|ah|||Carrer d'en Gignàs 6|||2rdy|4ch9|o
+sant jordi alberg hostel|ah||||||2rh5|4cep|o
+Catalonia Park Putxet|ap|4|152|Carrer Putxet 68-74|08023||2rld|4c7g|m|3
+Citadines|ap|3|131|Carrer Rambla 122|08002||2rev|4cey|m|3
+Naitly Barcelona Poblenou|ap|4|97|Carrer Carrer de Sancho de Ávila 32|08018||2rin|4cjv|m|3
+Mariano Cubí|ap|4|67|Carrer Marià Cubí 62-64|08006||||m|3
+AC Victoria Suites|ap|4|58|Carrer Beltrán i Rózpide 7-9|08034||||m|3
+Hg City Suites Barcelona|ap|4|58|Via Augusta 89|08006||||m|3
+BCN-Montjuic Servicios Inmobiliarios|ap|3|57|Carrer Sant Fructuós 64-74|08004||||m|3
+Amílcar|ap|1|49|Carrer Amílcar 118-116|08032||||m|3
+Azul|ap|3|39|Carrer Gran Via Corts Catalanes 327|08014||2rbu|4c7w|m|3
+Libere Barcelona Sant Antoni|ap|2|38|Ronda de Sant Antoni 49|08011||||m|3
+Arai|ap|4|31|Carrer Avinyo 30|08001||||m|3
+Augusta|ap|3|30|Carrer Lincoln 32-34|08006||||m|3
+Bertran|ap|3|30|Carrer Bertran 150|08023||||m|3
+Midtown Apartments|ap||30|Carrer de Casp 35|||2rgw|4cfe|mo
+Ako Suite|ap|4|28|Carrer Diputació 195|08011||||m|3
+Aramunt|ap|3|25|Carrer Muntaner 60|08011||||m|3
+Duquesa Suites|ap|4|20|Plaça Antoni Lopez 5|08002||2re3|4chq|m|3
+Apartamentos Ramblas 108|ap|3|18|Carrer Rambla 106-108|08002||||m|3
+Allada|ap|3|17|Carrer Allada Vermell 6-8|08003||||m|3
+murmuri residence mercader|ap|4|14|Passatge mercader 13|08008||||m|3
+Edifici La República|ap|4|13|Carrer de Pujades 120|08005||||m|3
+Dreamkeys, Apartments Suites|ap|3|12|Avinguda Diagonal 578|08021||||m|3
+Angli-78|ap|2|10|Carrer d' Anglí 74-78|08017||||m|3
+Sense especificar|ap|2|9|Carrer Ausias March 25|08010||||m|3
+Murmuri Residence|ap|2|5|Passatge Concepció 13|08008||2rhr|4cbr|m|3
+Casa Saltor|ap|2|2|Carrer Gran Via Corts Catalanes 558|08011||||m|3
+Flats Rent Store|ap|1|2|Avinguda Diagonal 320 Bis|08013||||m|3
+AB Apartamentos Barçelona|ap|||Passeig de Sant Joan 40|||2rhm|4cgo|mo
+AinB Sagrada Familia Apartments|ap||||||2ri8|4chh|mo
+Apartament Barcelona|ap|||Avinguda del Paral·lel 75|||2rcc|4ce1|mo
+Apartamentai|ap||||||2rf0|4cc3|mo
+Apartamentos La Meridian|ap||||||2rrg|4ci7|mo
+Apartaments A Barcelona|ap|||Gran Via de les Corts Catalanes 628|||2rg6|4cdw|mo
+Apartaments Barcelona|ap|||Gran Via de les Corts Catalanes 558|||2req|4cc0|mo
+Apartment Building|ap|||Carrer de Lleida 31|08004||2rbq|4caj|mo
+Apartments Sant Jordi Fontanella|ap|||Carrer de Fontanella 15|||2rg1|4cf7|mo
+Apartments in Barcelona|ap|||Carrer de Jaume I 13|08002||2req|4cgs|mo
+Appartement|ch|||Carrer de la Independència 317|||2rlv|4chp|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de la Independència 287|||2rlm|4ci2|mo
+Appartement touristique (nom non renseigné)|ap|||Gran Via de les Corts Catalanes 765 3 2|||2rju|4cii|mo
+Appartement touristique (nom non renseigné)|ap||||||2rdh|4cgo|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer de València 409|||2rjz|4cg5|mo
+Appartement touristique (nom non renseigné)|ap||||||2rd3|4cfn|mo
+Appartement touristique (nom non renseigné)|ap||||||2rjl|4c50|mo
+Appartement touristique (nom non renseigné)|ap||||||2rf9|4cah|mo
+Appartement touristique (nom non renseigné)|ap||||||2rgj|4c6s|mo
+Appartement touristique (nom non renseigné)|ap||||||2rgt|4cck|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer d'Aribau 160|||2rh8|4ca6|mo
+Appartement touristique (nom non renseigné)|ap||||||2rh0|4ch2|mo
+Appartement touristique (nom non renseigné)|ap||||||2rfw|4c9t|mo
+Aragó 312 apartments|ap||||||2rhu|4ce7|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2rsa|4cfo|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Carrer Gran de Gràcia 17|||2riw|4cay|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2rin|4civ|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2rkx|4ceb|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2reh|4ckc|mo
+BcnStop Parc Güell|ap|||Carrer de Bolívar 17|08023||2rlz|4c88|mo
+BcnStop Sagrada Familia|ap|||Travessera de Gràcia 441-445|08025||2rmi|4cfi|mo
+Carrer de Padilla 154|ap|||Carrer de Padilla 154 154|08013||2rjj|4cig|mo
+Carrer de los Castillejos|ap||||||2rm8|4cfk|mo
+Casa en Barcelona|ap|||Carrer de Sant Pasqual Bailón 6C|08027||2rqy|4ch1|mo
+Caterina 22@|ap|||Passatge d'Olivé i Maristany 4|08005||2rkx|4cod|mo
+Colmenan Numa|ap|||Ronda del General Mitre 238|||2rkx|4c8p|mo
+Cosmo Apartaments Sants|ap|||Passeig de Sant Antoni 30|08014||2rd2|4c5u|mo
+Cosmo Apartments|ap||||||2rd0|4c5n|mo
+Cosmo Apartments Casanova|ap|||Carrer de Casanova 87|08011||2rfi|4cb3|mo
+Cozy Rambla Cataluna|ap||||08011||2rg5|4cb8|mo
+Deco Apartments|ap|||Avinguda Diagonal 506|||2ri2|4ca3|mo
+Durlet Apartments|ap||||||2rj3|4cox|mo
+Fayçal maison|ap||||||2rl2|4chr|mo
+Feelathome Apartments|ap|||Carrer de Vilardell 16-18|||2rc8|4c6t|mo
+Guest House Barcelona Bruc|ap|||Carrer del Bruc 94|08009||2rhv|4cec|mo
+Happy People Maragall|ap|||Passeig de Maragall 367-369|08032||2rqz|4cdi|mo
+Happy People Sagarda Familia Gaudí|ap|||Carrer de Sardenya 306|08013||2rk1|4cfx|mo
+Happy People Sagrada Familia Apartments|ap|||Carrer de Còrsega 703|08026||2rmv|4chi|mo
+Hôtel (nom non renseigné)|h||||||2ris|4c8p|mo
+Hôtel (nom non renseigné)|h|||Carrer de Ballester 21|||2rl3|4c7n|mo
+Hôtel (nom non renseigné)|h||||||2rek|4cbi|mo
+Hôtel (nom non renseigné)|h||||||2reg|4cde|mo
+Hôtel (nom non renseigné)|h|||Carrer dels Tallers 69|08001||2rf4|4cdr|mo
+Hôtel (nom non renseigné)|h||||||2rck|4cax|mo
+Hôtel (nom non renseigné)|h||||||2rd3|4cfu|mo
+Hôtel (nom non renseigné)|h||||||2rdn|4cgb|mo
+Hôtel (nom non renseigné)|h||||||2rbo|4cb3|mo
+Hôtel (nom non renseigné)|h||||||2rdx|4cez|mo
+Jazz BCN Apartments|ap|||Carrer de la Indústria 207|08041||2rmk|4cgi|mo
+Kailas|ap||||||2rjw|4c9v|mo
+Karina|ap|||Carrer de València 282|08007||2rhj|4cd3|mo
+Kim Rent appartament|ap|||Carrer de Josep Serrano 4|08024||2ro0|4cbp|mo
+Leonardo Boutique Barcelona|ap||||||2rmc|4cj1|mo
+Long Stay Barcelona|ap||||||2rm1|4chq|mo
+MH Apartamens Liceo|ap||||||2rdi|4cff|mo
+MH Apartaments Ramblas|ap||||||2rdf|4cfj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer de Murillo 18|08004||2rbv|4cca|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avinguda de Josep Tarradellas 46|||2reu|4c70|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer de les Caputxes 3|||2reo|4chu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer del Consell de Cent 96|08015||2rdt|4c9e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Passeig de la Mare de Déu del Coll|||2rq5|4c9h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer del Duc|||2rew|4cfh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2rdj|4chd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2rda|4c9s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer de Roger de Llúria 110|08037||2rib|4cd4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2rk0|4cp8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2rkh|4cme|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2rep|4cav|mo
+Marquet Beach Apartments|ap||||||2rj6|4coc|mo
+Mauricio|ap||||||2rkn|4cf3|mo
+Monturiol|ap||||||2rm4|4cks|mo
+Nice room from Ettore|ap|||Carrer Ample 51|||2re4|4chh|mo
+Nou de Sant Francesc|ap|||Carrer Nou de Sant Francesc 23|||2rdg|4cgq|mo
+Ola Living|ap|||Carrer d'Aribau 228|||2ri0|4c95|mo
+Residència universitària Aleu|ap||||||2rew|4c01|mo
+Rizwan bahi home|ap|||Carrer dels Còdols|||2rdq|4cgt|mo
+Signature Apartments Diagonal|ap||||||2rhz|4c96|mo
+Sixtyfour|ap||||||2rhf|4cd0|mo
+Stay Together|ap||||||2rch|4cdt|mo
+Sweet Inn Sants|ap|||Carrer de Sants 19|08014||2rcf|4c68|mo
+Urban District Apartments|ap||||||2rj5|4coy|mo
+Zoe's Apartaments|ap|||Carrer de Marià Aguiló 85|||2rjp|4cnt|mo
+aRC House|ap|||Carrer de Sant Pere Màrtir 18|||2rj2|4cb7|mo
+chez Anais|ap||||||2rnf|4ci5|mo
+líbere|ap|||Ronda de Sant Antoni 49|||2ren|4ccr|mo
+Сozy apartaments near sagrada familia|ap|||Carrer de València 409|08013||2rjs|4cfv|mo

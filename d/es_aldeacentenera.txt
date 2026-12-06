@@ -1,0 +1,9 @@
+@es_aldeacentenera|39.4|-5.8|es|Aldeacentenera
+Casa Rural la Coraja|mh||||||z1|1c0|o
+Apartamento rural El Nido de la Collalba|ap||||||150|287|mo
+Apartamentos Rurales El Mirlo Azul|ch||||||159|281|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||yh|1a5|mo
+Casa Rural El Caserón|ch|||Calle de la Libertad 4|10251||zi|1aj|mo
+Casa Rural El Cine|ch||||||1v9|16e|mo
+Casa Rural La Jara de las Villuercas|ch||||||14z|287|mo
+Casa Rural Llano del Pino|ch||||||1xl|14j|mo

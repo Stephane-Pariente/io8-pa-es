@@ -1,0 +1,17 @@
+@es_banyalbufar|39.5|2.3|es|Banyalbufar
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Baronia|h|2|36|Carrer BARONIA, 16. 07191 BANYALBUFAR, Mallorca|07191|||||5
+sa Baronia|h||36||07191||1g2|1n6|o
+Sa Coma|h|3|32|Camí DES MOLI, 3. 07191 BANYALBUFAR, Mallorca|07191||1gi|1n7||5
+Son Margalida|h|5|29|Carrer MAJOR, 49. 07191 BANYALBUFAR, Mallorca|07191|||||5
+Son Bunyola|h|4|27|Finca Son Bunyola, carretera Ma-10, km., 83. 07191 BANYALBUFAR, Mallorca|07191|||||5
+Son Borguny|h||7|Carrer Borguny 1|07191||1fy|1nl|o
+Ca Madò Paula|h||||||1ga|1ng|o
+Can Busquets|h|||Carrer Miramar 24|07191||1g4|1oy|o
+Margalida|h|||Carrer Major 49|07191||1gb|1o0|o
+Planícia|mh||||||1bj|1l9|o
+Chalet (nom non renseigné)|ch||||||1gv|1xk|mo
+Hôtel (nom non renseigné)|h||||||1hz|1v3|mo
+Sa Terra Rotja|ch||||||1i3|1xg|mo
+Son Riera|ch||||||1dg|1ie|mo
+sa Punta de s'Àguila|ch||||||1iu|1vo|mo

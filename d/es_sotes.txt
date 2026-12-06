@@ -1,0 +1,3 @@
+@es_sotes|42.2|-2.8|es|Sotés
+La Casa de Sotés|mh||4|Calle Conde de Garay 45-47|26371||1j6|1ip|o
+Albergue de Peregrinos San Martin|ah|||Calle San Miguel 67|26371||1iw|1ip|o

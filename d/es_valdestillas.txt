@@ -1,0 +1,5 @@
+@es_valdestillas|41.3|-5.0|es|Valdestillas
+Albergue de Serrada|ah|||Calle Constitución 5|47231||17y|12c|o
+Alojamiento Mesón Taquita|h|||Calle Real 212|47240||1g6|1re|o
+La Cántara|ch|||Calle Mijail Gorbachov 22|47231||18t|13g|mo
+Las Gavias|ch|||Avenida de Ramón y Cajal 28|47230||vx|1mk|mo

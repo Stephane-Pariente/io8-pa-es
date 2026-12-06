@@ -1,0 +1,16 @@
+@es_baena|37.5|-4.5|es|Baena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Claveles|pe||10|Juan Valera, Nº 15|14850||mre|guv||1
+Albergue Ruta de la lana|ah||||||mef|gvc|o
+Albergue de peregrinos Ruta de la Lana|ah||||||mef|gvb|o
+Hacienda Fuente de la Salud|h||||||t0|1fb|o
+Hostal Cañamares|h||||||mrp|hfv|o
+Hotel La Casa Grande|h||||||wa|1dv|o
+Hotel Rural El Rosal|h||||||mre|gvu|o
+Hotel Río Escabas|h||||||mrp|hgb|o
+Albergue Ruta Del Califato|x||30|Coro, 7 Y 9|14850||vf|1bv|m|1
+APARTAMENTOS CRUCE de CAMINOS|ap||||||w7|1dj|mo
+Apartamentos Turísticos El Yugo|ap||||||mrk|gvu|mo
+Chalet (nom non renseigné)|ch||||||mug|hig|mo
+Fuente del Arca|ch||||||mrp|hgw|mo
+La Antigua Fábrica|ch||||||mpv|gv8|mo

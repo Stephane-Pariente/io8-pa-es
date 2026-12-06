@@ -1,0 +1,26 @@
+@es_benicassimbenicasim|36.6|-9.0|es|Benicàssim/benicasim
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Intelier Orange|h|4|405|Avenida Gimeno Tomás, 9|12560|||||4
+Hotel Trinimar|h|4|175|Avenida Ferrandis Salvador, 184|12560|||||4
+Intelier Bonaire|h|4|82|Avenida Gimeno Tomás, 3|12560||qjc|1xu4||4
+Palasiet Thalasso Clinic&hotel|h|4|78|Calle Pontazgo, 11-12|12560|||||4
+Hotel Montreal|h|3|70|Calle Les Barraques, 5|12560|||||4
+Vista Alegre|h|2|68|Avenida Barcelona, 71|12560|||||4
+Tramontana|h|2|65|Paseo Ferrandis Salvador, 6|12560|||||4
+Voramar|h|4|54|Paseo Pilar Coloma, 1|12560|||||4
+Hotel Albades|h|4|53|Calle Concejal Juan Bonet Tarrega, 1|12560|||||4
+Bersoca|h|2|52|Avenida Jaime I, 217|12560||qjq|1xuj||4
+Torre, La|h|1|44|Calle Estatut, 14|12560||qnc|1xxe||4
+Garamar Ii|h|2|40|Calle Secretario Chornet, 24|12560|||||4
+Bulevard|h|3|37|Calle Cristobal Colon, 6|12560||qmw|1xx5||4
+Hotel Sunna Benicassim|h|3|36|Calle Leopoldo Querol, 3|12560|||||4
+Avenida|h|1|30|Avenida Castellon, 2|12560|||||4
+Eco Avenida|h|2|30|Calle Cuatro Caminos, 1|12560||qnk|1xx5||4
+Canada|h|2|22|Calle La Pau, 1|12560|||||4
+Bosquemar|h|1|18|Calle Sto. Tomas, 73|12560||19ct|ts||4
+Beni|h|1|11|Calle Santo Tomas, 147|12560|||||4
+Dos Puertas|pe||9|Calle Bayer, 22|12560||sg|16j3||4
+Solea House Hotel|h|3|8|Calle Los Dolores, 16|12560|||||4
+Hotel Servigroup Trinimar|h|4|||||qh0|1xsf|o
+Finca Los Pinos|ap|2|26|Calle Mas Vell, 4|12560||||m|4
+Apartamentos Puente De Hierro|ap|1|14|Calle San Antonio, 13|12560||||m|4

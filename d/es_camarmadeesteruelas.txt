@@ -1,0 +1,5 @@
+@es_camarmadeesteruelas|40.4|-3.5|es|Camarma de Esteruelas
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hostal Torrejón|ah||||||1vs|18w|o
+Vilches|pe|||AVDA Juan Ferreras 20|28816|||||9
+Auberge de jeunesse (nom non renseigné)|ah|||Avenida de Juan Ferreras 20|28816||168|y7|mo

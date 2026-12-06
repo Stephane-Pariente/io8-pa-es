@@ -1,0 +1,3 @@
+@es_mataelpino|40.6|-4.1|es|Mataelpino
+Hotel y Balneario BlueSense Sierra de Madrid|h|3|38|Calle del Guerrero 5|28492||10k|14f|o
+Albergue municipal|ah||||||11h|16t|o

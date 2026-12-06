@@ -1,0 +1,37 @@
+@es_santasusanna|41.5|2.5|es|Santa Susanna
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Aqua Hotel Aquamarina Spa|h|4|547|Avinguda Mar 16|08398|||||3
+Atzavara Hotel & Spa *****|h|5|465|Avinguda DEL MAR 8-12|08398||10w|1oy||3
+Tahití Playa|h|4|459|Passeig Maritim s/n|08398||11l|1qq||3
+Florida Park|h|4|354|Avinguda Mar 17|08398||11k|1pq||3
+Aqua Hotel Onabrava Spa|h|4|350|Avinguda Mar 6|08398||10m|1og||3
+Hotel Indalo Park|h|4|308|Avinguda del Mar 19|08398||11n|1q2||3
+Mercury|h|4|299|Avinguda Mar 2|08398|||||3
+Caprici Verd|h|4|266|Avinguda Mar 3|08398||10f|1nz||3
+Hotel Riviera|h|4|249|Avinguda Mar 21|08398|||||3
+Caprici|h|4|238|Passeig Marítim s/n|08398|||||3
+Caprici Beach Hotel & Spa|h|4|237|Passeig Marítim|08398||zy|1nu|o
+Don Ángel|h|3|226|Avinguda Mar 14|08398||116|1pc||3
+Hotel Alhambra|h|4|216|Avinguda del Mar 19|08398||11o|1qb||3
+Top Royal Sun|h|4|216|Passeig Marítim s/n|08398|||||3
+htop Royal Sun|h|4|216|Passeig Marítim s/n|08398||11b|1qa|o
+Santa Susanna Resort|h|3|215|Carretera N-II KM 673|08398|||||3
+Santa Susanna Affiliated by FERGUS|h|3|214|Carretera de Barcelona Km. 673|08398||11v|1nv|o
+Aqua Hotel Montagut Suites|h|4|186|Carrer Torrentó de Can Gelat s/n|08398||11s|1pz||3
+Serhs Sant Jordi|h|3|175|Avinguda Mar 22|08398|||||3
+checkin sirius|h|4|161|Avinguda Mar 18|08398|||||3
+Hotel DWO Sirius|h||151|carrer del Pla de la Torre 18|08398||11l|1pw|o
+Alegria Mar Mediterània|h|4|128|Passeig Marítim s/n|08398|||||3
+htop Royal Sun Suites|h||106|Carrer de la Marina 1|08398||11y|1q5|o
+Odissea Park Aparthotel|ap|4|65|Carrer Pla de Torres s/n|08398|||||3
+Don ángel sport spa & congress center|h|4|50|Avinguda del Mar 13|08398|||||3
+Hostal Can Feliu|h||20|Carretera N-II KM 672,5|08398|||||3
+ALEGRIA Mar Mediterranea|h|||Carrer dels Pins|||119|1q7|o
+Alegria El Mar|h||||||10d|1ns|o
+Aquamarina & Spa|h|4|||08398||11c|1pk|o
+Can Rosich|h|||Camí De La Riera|08398||14w|1ih|o
+htop Summer Sun|h|3||Avinguda del Mar s/n|08398||11u|1qi|o
+Montemar Marítim|ap|4|187|Avinguda Mar 5|08398||10j|1o8|m|3
+H Top Royal Sun Suites|ap|4|106|Carrer Marina 1|08398||||m|3
+Apt. Thalassa|ap||||||11g|1qj|mo
+Odissea Park Apt.|ap|4||Avinguda del Mar 15|08398||119|1pd|mo

@@ -1,0 +1,10 @@
+@es_amorebietaetxano|43.0|-2.9|es|Amorebieta-Etxano
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Konbenio Hotela|h|2|9|Konbenio kalea 7|48340||1p8|1au|o
+Agroturismo Ibarra|h|||Ibarra auzoa 7|48340||1n1|1e4|o
+Asieran|pe|||Barrio Euba, 4|48340|||||11
+Bide Ondo|pe|||Berna Auzoa 4|48340||1fy|1pi||11
+Etxano Agroturismo|h|||Etxano auzoa 5|48340||1qn|1g6|o
+Euba|h|3||Euba Auzoa A z.g.|48340|||||11
+Harrison Etxea|h|2||San Pedro 12|48340||1pn|1a1||11
+Konbenio|h|2||Konbenio 7|48340|||||11

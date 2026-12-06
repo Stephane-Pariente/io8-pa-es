@@ -1,0 +1,4 @@
+@es_selgua|41.8|-0.2|es|Selgua
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Forniés|pe||7|C/ Del Medio|22415||100|2gq||7
+Casa Bergallo|mh||||||18g|1iw|o

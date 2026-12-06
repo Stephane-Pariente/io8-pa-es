@@ -1,0 +1,21 @@
+@es_vegadevalcarce|42.5|-7.1|es|Vega de Valcarce
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Valcarce|h|3|50|Carretera MADRID-CORUÑA, KM. 418|24524||18d|1fe|o
+Albergue Municipal Vega de Valcarce|ah||7|Calle Panadelo|24520||19z|16z|o
+Albergue turístico Valle do Seo|ah||3||||157|1iw|o
+A Casa Do Ferreiro|h|1||Calle CAMINO DE SANTIAGO 41|24526||1bf|wl||8
+Albergue El Paso|ah|||Antigua N-VI 6|24520||19w|16d|o
+Albergue Santa Maria Magdalena|ah|||Ctra. Antigua N-VI 57|24520||19o|17g|o
+Albergue Sarracín|ah|||Antigua Carretera Nacional VI 32|24520||19j|182|o
+Albergue Virgen de la Encina|ah|||Calle Juan Pablo II|24520||19b|16g|o
+Ambasmestas|h|3||Carretera ANTIGUA NACIONAL VI 29|24524|||||8
+Camynos|h|2||Carretera CR ANTIGUA NACIONAL VI, 43|24524|||||8
+Casa Polin|pe|||Calle CAMINO DE SANTIAGO 8|24523|||||8
+El Capricho De Josana|h|3||Camino DE SANTIAGO S/N|24526|||||8
+El Paraiso Del Bierzo|h|2||Calle CTRA. GENERAL S/N 1|24526|||||8
+El Peregrino|h|1||Carretera ANTIGUA N-VI, S/N.|24524|||||8
+El Recanto|h|1||Calle CARRETERA NACIONAL VI 83|24520||19t|18c||8
+Fernandez|pe|||Plaza PLAZA DEL AYUNTAMIENTO , Nº 16|24520|||||8
+La Pandela|pe|||Calle CAMINO DE SANTIAGO 39 A|24526|||||8
+Las Rocas|pe|4||Carretera ANTIGUA NACIONAL VI, CAMINO DE SANTIAGO|24520|||||8
+Vega de Valcarce|h|||Antigua Carretera Nacional VI 53|||19o|17e|o

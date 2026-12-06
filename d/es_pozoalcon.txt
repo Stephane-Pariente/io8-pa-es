@@ -1,0 +1,16 @@
+@es_pozoalcon|37.5|-3.1|es|Pozo Alcon
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" El Hornico"|h|1|68|Pantano De La Bolera, S/n|23485|||||1
+Ciudad De Pozo Alcon|h|2|33|Avenida Avda. Ntra. Sra. De Los Dolores Nº 72|23485||1jy|19x||1
+Los Nogales|h|4|31|Paraje Las Hoyas, S/n|23485|||||1
+Hotel Rural Los Nogales|h|4|29|Carretera de Pozo Alcón a Huéscar|23485||1wu|1gk|o
+Alojamiento Rural Dehesa Del Rincón|h|3|13|Carril Arroyo Guazalamanco, Km.4|23485|||||1
+Hostal Rural Grela|h|1|13|Avenida De La Bolera Nº 10|23485|||||1
+Italiano|pe||10|Avda. De La Bolera, Nº 117|23485|||||1
+Hostal Avenida|h|1|5|Avda. Ntra. Sra. Dolores, Nº 6|23485|||||1
+Casa Rural El Parral II|mh||3|Calle Villacarrillo, Paraje Terraplé 23|23485||1il|1c7|o
+Apartahotel Al Alba|h||||||1jm|1a0|o
+Hostal Restaurante Grela|h||||||1jt|1a9|o
+Hotel Rural Dehesa del Rincón|ah|||Camino Arroyo Guazalamanco, Km 4|23485||294|1hr|o
+Cortijo Río Guadalentín|ch||||||1kk|1gl|mo
+Hôtel (nom non renseigné)|h||||||1tt|1e7|mo

@@ -1,0 +1,4 @@
+@es_calatorao|0|0|es|Calatorao
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+280 Zaragoza|h|2|40|Ctra. N-ii, Km. 280,100|50280|||||7
+26 Labrador.es|h|3|12|Finca La Granja De "el Cabildo|50280|||||7

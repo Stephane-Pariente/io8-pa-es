@@ -1,0 +1,8 @@
+@es_poladelena|43.0|-6.0|es|Pola De Lena
+Albergue de Peregrinos San Martín|ah||2||||17z|1b3|o
+Alojamiento Casa del Abad|mh||||||te|1e6|o
+Doña Gaudiosa|h||||||1bf|1a5|o
+Hospedaje Senda del Huerna|mo||||||t9|1e9|o
+Hotel Lena|h||||||171|1c4|o
+Hotel Ruta de la Plata|h||||||184|1bg|o
+Apartamentos El Aramo|ap|||Arzobispo Blanco 6|33630||17m|1bc|mo

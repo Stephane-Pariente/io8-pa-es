@@ -1,0 +1,394 @@
+@es_valencia|27.6|-15.9|es|València
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Novotel Valencia Lavant|h|4|370|Avenida Pio Xii, 4|46009||2jo0|3bo0||4
+Eurostars Rey Don Jaime|h|4|314|Avenida Baleares, 2|46023|||||4
+Melia Valencia|h|4|303|Avenida De Las Cortes Valencianas, 52|46015||2js2|3bla||4
+Sorolla Palace|h|4|271|Avenida Cortes Valenciana, 58|46015||2jsc|3bl9||4
+Primus Valencia|h|4|261|Calle Menorca, 22|46023||2jht|3c0n||4
+Las Arenas|h|5|253|Calle Eugenia Viñes, 22-24|46011|||||4
+Sh Valencia Palace|h|5|238|Paseo De La Alameda, 32|46023||2jkk|3bwr||4
+Alameda Plaza|h|4|200|Paseo Alameda, 38|46023||2jjd|3bxb||4
+Valencia Oceanic|h|4|197|Calle Pintor Maella, 35|46023||2jhz|3c01||4
+Nh Center|h|4|192|Calle Ricardo Micó, 1|46009|||||4
+Senator Parque Central|h|4|192|Plaza Manuel Sanchis Guarner, 1|46006||2jhs|3bsd||4
+Only You Valencia|h|5|191|Plaza Rodrigo Botet, 5|46002||2jlm|3bsj||4
+Barceló Valencia|h|4|187|Avenida Francia, 11|46023||2jip|3byp||4
+Eurostars Acteon|h|4|187|Calle Vicente Beltran Grimal, 002|46023||2jjg|3c01||4
+Ilunion Aqua 4|h|4|184|Calle Luis García Berlanga, 19-21|46023||2jhd|3c0j||4
+Ac Hotel Valencia|h|4|174|Avenida Francia, 67|46023||2ji5|3c14||4
+Nh Las Artes|h|4|174|Calle Instituto Obrero De Valencia, 28|46013||2jh9|3bxf||4
+Turía|h|4|169|Calle Profesor Beltran Báguena, 2|46009|||||4
+Malcom And Barret|h|3|168|Calle Ausias March, 59|46013||2jfv|3btm||4
+Puerta Valencia|h|4|156|Avenida Cardenal Benlloch, 28|46021|||||4
+Ilunion Valencia 3|h|3|154|Calle Valle De Ayora, 5|46015||2jr8|3bm1||4
+Ilunion Valencia 4|h|4|150|Calle Valle De Ayora, 1|46015|||||4
+Nh Ciudad De Valencia|h|3|149|Avenida Del Puerto, 214|46023||2jj8|3c1a||4
+Valencia Center|h|4|139|Avenida Francia, 33|46023||2jii|3bzl||4
+Ilunion Aqua 3|h|3|135|Calle Luis García Berlanga, 19-21|46023||2jhc|3c0m||4
+The Westin Valencia|h|5|135|Calle Amadeo De Saboya, 16|46010|||||4
+Port Feria Valencia|h|4|127|Calle Cullera, 67|46035||2jum|3bf0||4
+B&b Hotel Valencia Arena|h|3|125|Avenida Ausias March, 99|46013|||||4
+Dwo Valencia|h|4|125|Avenida Del Puerto, 129|46022||2jjp|3c0c||4
+Nh Las Ciencias|h|3|121|Calle Instituto Obrero, 26|46013|||||4
+Eurostars Gran Valencia|h|4|109|Calle Valle De Ayora, 3|46015||2jr8|3bm2||4
+Medium Valencia|h|4|103|Avenida Amado Granell Mesado, 48|46013||2jha|3bvt||4
+Holiday Inn Express Ciudad De Las Ciencias|h|3|100|Calle Escritor Rafael Ferreres, 22|46013|||||4
+Vincci Lys|h|4|100|Calle Martínez Cubells, 5|46002||2jks|3bsk||4
+Dimar|h|4|95|Avenida Gran Via Marques Del Turia, 80|46005|||||4
+Melia Plaza|h|4|95|Plaza Ayuntamiento, 4|46002||2jli|3bry||4
+B&b Hotel Valencia Alcasser|h|2|92|Calle Pedrapiquers, 4|46290|||||4
+One Shot Puerta Ruzafa|h|4|92|Calle Colon, 2|46004|||||4
+Sh Colon|h|4|91|Calle Colon, 6|46004||2jkh|3bso||4
+One Shot Palacio Reina Victoria|h|4|85|Calle Barcas, 4|46002|||||4
+Catalonia Excelsior|h|4|83|Calle Barcelonina, 5|46002||2jlm|3bs9||4
+Vincci Palace|h|4|76|Calle La Paz, 42|46003||2jlz|3btj||4
+Casual Valencia Vintage|h|2|75|Calle Barcelonina, 1|46002|||||4
+Sercotel Valencia Ruzafa|h|4|73|Carrer de Cuba 4|46006||2jj7|3brr|o
+Axel Hotel Valencia|h|4|72|Calle Roteros, 25|46002|||||4
+Beleret|h|3|70|Calle Campamento, 76|46035||2jtq|3bel||4
+Kramer|h|3|70|Avenida Campanar, 90|46015||2jo8|3bnd||4
+Renasa|h|3|69|Avenida Cataluña, 5|46010||2jng|3bxy||4
+Ibis Budget Valencia Centro Puerto|pe||68|Calle Juan Verdeguer, 29|46024||2ji5|3c35||4
+Vincci Mercat|h|4|68|Calle Linterna, 31|46001||2jls|3bre||4
+Palau De La Mar|h|5|66|Avenida Navarro Reverter, 14|46004|||||4
+Venecia Plaza Centro|h|2|66|Plaza Ayuntamiento, 3|46002||2jlg|3brx||4
+Zenit Valencia|h|4|66|Calle Bailen, 8|46007||2jkc|3brn||4
+Estimar|h|4|65|Calle Pintor Sorolla, 17|46002|||||4
+Parador De Turismo El Saler|h|5|64|Avenida De Los Pinares, 151|46012|||||4
+Sh Ingles.|h|4|63|Calle Marqués De Dos Aguas, 6|46002||2jm1|3bsm||4
+Universidades|h|3|63|Calle Doctor Vicente Zaragoza, 13 Bajo|46020|||||4
+Olympia Consul Del Mar|h|3|62|Avenida Puerto, 39|46021||2jke|3bxu||4
+Palacio Santa Clara|h|4|60|Calle Pascual Y Genis, 22|46002|||||4
+Medium Conqueridor|h|4|59|Calle Cervantes, 9 Y 11|46007|||||4
+Rh Sorolla Centro|h|3|58|Calle Convento Santa Clara, 5|46002||2jkq|3bsb||4
+Grand Hotel Centenari Autograph Collection|h|5|52|Plaza Ayuntamiento, 25|46002|||||4
+Villacarlos|h|3|51|Avenida Del Puerto, 60|46023||2jk8|3by0||4
+Hospederia Del Pilar|pe||50|Plaza Del Mercado, 19|46001|||||4
+El Rincon|pe||48|Calle De La Cardá, 11|46001|||||4
+One Shot Colon 46|h|3|48|Calle Colon, 46|46004||2jl0|3bth||4
+Puerta De Serranos|h|4|48|Calle Blanquerias, 4|46003||2jnt|3bs1||4
+Neptuno|h|4|47|Paseo Neptuno, 2-4|46011||2jjc|3c6u||4
+Nh Collection Valencia Colon|h|4|47|Calle Colon, 32|46004|||||4
+Casual Valencia De La Musica|h|2|45|Calle Padilla, 4|46001|||||4
+L&h Gran Via Valencia|h|4|44|Gran Vía Fernando El Catolico, 63|46008|||||4
+Continental|h|2|43|Calle Correos, 8|46002|||||4
+Petit Palace Plaza De La Reina|h|3|43|Calle De L'abadia De Sant Martí, 3|46002||2jm3|3bsf||4
+Sea You Port Valencia|h|4|42|Plaza Tribunal De Las Aguas, 5|46011|||||4
+Petit Palace Ruzafa|h|3|41|Calle Sueca, 14|46006||2jj7|3bs6||4
+Casual Valencia Del Cine|h|2|39|Calle Convento De San Francisco, 7|46002||2jkx|3brs||4
+Numa Valencia La Xerea|h||36|Calle Gobernador Viejo, 9|46001||2jmg|3btc||4
+Arena Zone Valencia Hotel|h|3|35|Avenida Antonio Ferrandis, 18|46013|||||4
+Casual Socarrat Valencia|h|3|35|Calle Paz, 38|46003|||||4
+Sol Playa|h|2|35|Paseo Neptuno, 54|46011||2jjv|3c6r||4
+You & Co Jardin Botanico-quart|h|3|35|Calle Doctor Peset Cervera, 6|46008|||||4
+Bypillow Sinfonia|h||34|Calle Baron De San Petrillo, 10|46020||2jpf|3bwk||4
+Helen Berger|h|4|34|Calle Nave, 3|46003|||||4
+Helen Berger Hotel & Bar|h|4|34|Carrer de les Comèdies 22-24|46003||2jlv|3bt6|o
+Hq Arena Hotel|h|3|34|Calle Angel De Villena, 24 B|46013|||||4
+Mediterráneo|h|3|34|Avenida Barón De Cárcer, 45|46001|||||4
+Cosmo|h|3|33|Calle Maria Cristina, 18|46003|||||4
+Saman Boutique Hotel|h|4|33|Calle Industria, 10|46006||2jjj|3c18||4
+Palacio Vallier|h|5|30|Plaza Manises, 7|46003|||||4
+You & Co Saler Beach Boutique|h|3|30|Avenida Pinares, 10|46012|||||4
+Marques House|h|4|29|Calle Abadia De San Martin, 10|46002||3due|2izw||4
+Ad Hoc Monumental|h|3|28|Calle Boix, 4|46003|||||4
+Ciencias Rooms|h|1|28|Calle Instituto Obrero De Valencia, 20|46013|||||4
+Blayet|h|1|27|Avenida Gaviotas, 17|46012|||||4
+Andres|h|1|26|Calle Anguilera, 7|46012|||||4
+Petit Palace El Remei|h|4|26|Carrer del Gravador Esteve 36|46004||2jkx|3bux|o
+Soho Boutique Turia|h|4|26|Calle Grabador Esteve, 36|46004|||||4
+Arena Select|h|3|25|Avenida Antonia Select, 16|46013||2jfj|3bw3||4
+Blanq Carmen Hotel|h|3|25|Calle Blanquerias, 11|46002||2jo0|3brt||4
+Carohotel Palacio Marques De Caro|h|5|25|Calle Almirante, 14|46003|||||4
+Casa Del Patriarca|pe||25|Calle Salva, 12|46002||2jlo|3bt2||4
+Nwt Central Station Valencia|pe||25|Calle Bailen, 18 - 1º|46007|||||4
+San Lorenzo Catedral|h|3|25|Calle Purisima, 14|46001||2jmr|3brs||4
+The Little Corner B&b|h|1|25|Avenida Suecia, 27|46010||2jmq|3bww||4
+Bestprice|h|2|24|Calle Beato Nicolas Factor, 22|46007|||||4
+Casa Bassa|h|3|24|Avenida Neptuno, 16-18|46011|||||4
+La Barraca|h|1|24|Paseo De Neptuno, 36|46011||2jjq|3c6s||4
+Mythic Boutique Bed & Breakfast|pe||24|Calle Poeta Monmeneu, 16 Bajo|46009|||||4
+Valencia Suits You|pe||23|Calle Ximénez De Sandoval, 8|46003|||||4
+Cosyrooms Embajador|h|1|22|Calle Embajador Vich, 5|46002|||||4
+Lindala|pe||22|Calle Ernesto Anastasio, 46|46011||2jjq|3c3w||4
+Maison Primado|pe||22|Avenida Primado Reig, 189 B|4602|||||4
+Sohotel Valencia|ap|2|22|Gran Vía Germanias, 32|46006|||||4
+Valencia Mercat|h|4|22|Calle Musico Vicente Peydro, 9-11|46001|||||4
+Villarreal|h|3|22|Calle Angel Guimerá, 58|46008||32v0|2qm3||4
+Ad Hoc Carmen|h|2|21|Calle Samaniego, 20|46003||2jnb|3bs5||4
+Balandret|h|3|21|Paseo Neptuno, 20|46011|||||4
+Oliveira Rooms|pe||21|Calle Virués, 6|46002|||||4
+The Original Domino House|pe||21|Calle Islas Canarias, 51|46023|||||4
+Cosyrooms Bolseria|h|1|20|Calle Monjas, 4|46001|||||4
+Moontels Colon|h||20|Calle Isabel La Catolica, 9-1ª|46004||2jky|3btr||4
+Sundos Feria Valencia|h|2|20|Calle Cullera, 75|46035|||||4
+Abastos|h|1|19|Calle Alberique, 19|46008|||||4
+Dormavalencia Reino|h||19|Avenida Reino De Valencia, 88|46006|||||4
+Moratin|pe|2|19|Calle Moratin, 15|46002|||||4
+Pathos By Mimood Aparthotels|ap|4|19|Calle Democracia, 65 B|46018|||||4
+Antigua Morellana|h|1|18|Calle En Bou, 2|46001||2jmi|3brw||4
+Cosyrooms Tapineria|h|1|18|Calle Tapineria, 13|46001|||||4
+El Globo|h|1|18|Paseo Neptuno, 44|46011|||||4
+Evalia Rooms|pe||18|Calle Fray Juan Monzo, 7|46006|||||4
+Hografic Hotel|h|2|18|Avenida Jacinto Benavente, 25|46005|||||4
+Home Youth|pe||18|Calle Lonja, 4|46001||2jmg|3bro||4
+Malvarrosa Beach Rooms|h|2|18|Paseo Neptuno, 34|46011|||||4
+Zalamera|pe||18|Calle Pelayo, 44|46007|||||4
+Alkazar|h|1|17|Calle Mosén Femades, 11|46002|||||4
+Home Backpackers|pe||17|Plaza Vicente Iborra, S/n|46001||2jn6|3bqv||4
+Hospedaje Cama Del Mar|pe||17|Calle Bello, 6|46024|||||4
+Miramar|h|2|17|Avenida Neptuno, 32|46011|||||4
+Sh Suites Palace|h|3|17|Plaza Margarita Valldaura, 2|46002|||||4
+Alicante|pe||16|Calle Ribera, P 2|46002|||||4
+Md Modern Jardines|pe||16|Calle Mestre Racional, 23|46005|||||4
+Suites Rooms Valencia|pe||16|Avenida Perez Galdos, 12-entr 1|46007||2jjd|3bp5||4
+El Coso Del Mar|h|3|15|Avenida Neptuno, 12|46011|||||4
+Jero|pe||15|Calle Convent De Santa Clara, 3|46002|||||4
+Dormavalencia Hostal|h|1|14|Avenida Cardenal Benlloch, 63-b-1ª|46021||2jlg|3by3||4
+Habitaciones Barra 89|pe||14|Avenida Gaspar Aguilar, 89 1º|46017|||||4
+Osito Hub|pe||14|Calle Poeta Mas Y Ros, 110-112|46002|||||4
+Blanq Comedias|pe||13|Calle Comedias, 21|46003|||||4
+Casual Valencia De Las Civilizaciones|h|1|13|Calle Félix Del Río, 3|46025|||||4
+Md Design Hotel Portal Del Real|h|2|13|Calle Boix, 3|46003|||||4
+Nalu Valencia|h||13|Calle La Sangre, 9-1ª|46002|||||4
+Petit Conqueridor|h|2|13|Calle Cervantes, 4|46007|||||4
+Balcon Al Mar|h||12|Calle Juan Jose Sister, 1-1ª|46024||1ho|1g3||4
+Casa Clarita|h||12|Calle Avellanas, 10|46003|||||4
+El Cid|pe||12|Calle Cerrajeros (manyans), 13|46001|||||4
+Gabbeach|h|3|12|Paseo Neptuno, 30|46011|||||4
+Nest Style Valencia|h|3|12|Avenida Del Puerto, 77|46021|||||4
+Rous|pe||12|Avenida Peset Aleixandre, 34-1ª|46019|||||4
+Yours Boutique|pe||12|Calle Cuba, 19|46006|||||4
+B&b Hi Valencia Boutique|pe||11|Plaza Alfonso El Magnanimo, 1- 1º|46003|||||4
+Bird House|pe||11|Avenida Puerto, 47|46021|||||4
+Bisbal|h||11|Plaza Brujas, 3|46001|||||4
+Casual Natura Valencia|h|1|11|Calle Pintor Vilaprades, 14|46008|||||4
+Catalina Suites|h|3|11|Calle San Fernando, 9|46001||2jlz|3brz||4
+Optimus Comfort Campoamor 101|h||11|Calle Campoamor, 101|46022|||||4
+Osito Hub Ii|pe||11|Calle Poeta Masy Ros, 106-108|46022|||||4
+Palacios Rooms|pe||11|Calle Daoiz Y Velarde, 6|46021|||||4
+Reina 12|pe||11|Plaza De La Reina, 12-1ª|46001|||||4
+Residencial Rr|h|1|11|Calle Campamento, 84-86|46035|||||4
+19-30|h|2|10|Calle Convento Jerusalen, 30|46007|||||4
+Nanit|pe||10|Calle Jj Domine. Entresuelo, 13|46011|||||4
+On Dormire Valencia|h|2|10|Calle Ruben Vela, 23|46006|||||4
+Plaza View Premium Rooms|pe||10|Plaza Ayuntamiento, 7|46001|||||4
+Stella Maris|pe||10|Plaza Tribunal De Las Aguas, 3-2|46011||30ia|4057||4
+Valencia Lounge|pe||10|Calle Cadirers, 11|46001|||||4
+El Siglo|h|3|9|Plaza Santa Catalina, 11|46001|||||4
+Hotelito Boutique Valencia Estacion|ap|2|9|Calle Bailen, 66|46007|||||4
+Lindala Natural|pe||9|Calle Ernesto Anastasio, 62|46011|||||4
+Marina Boutique|pe||9|Calle Marina Boutique, 139|46011|||||4
+Moontels|h||9|Carrer del Mossén Femenia|||2jj2|3bt9|o
+Piermont House|pe||9|Calle Pelayo, 24|46007|||||4
+Tartessos|pe||9|Pasaje Sangre, 5-2-2|46001|||||4
+Waksman|pe||9|Avenida Doctor Waksman, 29|46006|||||4
+Brugada Home|pe||8|Calle Cerrajeros, 9|46001|||||4
+Cabanyal Rooms|pe||8|Avenida Marti De Grajales, 9|46011|||||4
+El Mercat|pe||8|Paseo Peu De La Creu, 5-2ª|46001||2c5x|3cvz||4
+Guadalaviar|pe||8|Calle Guadalaviar, 5-1ª|46009|||||4
+Maritim Apartahotel|ap|1|8|Calle Vicente Brull, 73|46011|||||4
+Nomad Haux|pe||8|Calle Poeta Mas Y Ros, 7|46021|||||4
+Opera House Valencia|pe||8|Calle Enrique Viedma Vidal, 2-1º|46023||2jja|3bxf||4
+Ottoh|pe||8|Calle Santisimo, 5|46003|||||4
+Pamphylia|h|3|8|Paseo Neptuno, 40|46011|||||4
+7 Moons|pe||7|Calle Navarro Reverter, 13-1ª|46004|||||4
+Citysuites|h||7|Calle Martin El Humano, 28-1ª|46008|||||4
+Cozy Rooms|pe||7|Calle Loriguilla, 3-5|46025|||||4
+Host Home Valencia|h||7|Calle Vitoria, 3|46002|||||4
+Innsa|pe||7|Calle Baja, 48|46003|||||4
+Jamaica|pe||7|Calle Bailen, 16|46007|||||4
+Mh Rosa|pe||7|Calle Mayor De Nazaret, 25|46024|||||4
+Moreno Rooms|pe||7|Calle Francisco Moreno Usedo, 20-bj|46018|||||4
+My Little Loft Mariola|pe||7|Calle Mariola, 11|46006|||||4
+North Station|pe||7|Avenida Giorgeta, 50 B|46007|||||4
+Reina 107|pe||7|Calle Reina, 107|46011|||||4
+Roca 26|pe||7|Calle Roca 26, 26|46007|||||4
+Rooms Jose Aguilar|pe||7|Calle Jose Aguilar, 8 Bajo|46022|||||4
+Ruzafa Rooms|pe||7|Calle Cadiz, 92-13ª -16|46006|||||4
+Suites By Eric Olsan|pe||7|Calle Florista, 66|46015|||||4
+Suites By Eric Olsan Ii|pe||7|Calle Florista, 113-bj-dch|46015|||||4
+Blanq Ruzafa|pe||6|Calle Denia, 13|46006|||||4
+Canovas Rooms|pe||6|Plaza Canovas, 2|46005||2o97|2y73||4
+City Garden B&b|pe||6|Calle General Prim, 1-1º-1ª|46005|||||4
+Cool Lofts Valencia|pe||6|Calle Lepanto, 6|46008|||||4
+Forata Lofts|pe||6|Calle Forata, 15-bj|46017|||||4
+Hulot B&b Valencia|pe||6|Calle Poeta Liern, 16|46003|||||4
+L'esplai Valencia|pe||6|Calle Luis Vives, 5 2º 2ª|46003|||||4
+Marques De Caro|pe||6|Calle Marques De Caro, 11-1ª|46003|||||4
+Optimus Comfort|pe||6|Calle De La Fusta / Madera, 9|46022||2jj9|3c2g||4
+Serreria Rooms By Florit Ii|pe||6|Calle Manuela Estelles (locales 4 Y 5), 87 Bajo|46022|||||4
+Suites Puerto Valencia|pe||6|Avenida Puerto, 257|46011|||||4
+B&b Hi Valencia Canovas|pe||5|Calle Cirilo Amorós, 82-6ª|46004|||||4
+Bergamot House|pe||5|Calle Santisimo, 7|46003|||||4
+Casablanca|pe||5|Calle Pedro De Luna, 3 Bajo|46017|||||4
+El Patio De La Reina|pe||5|Calle Reina, 176|46011|||||4
+La Plata Rooms|pe||5|Avenida La Plata, 59|46006|||||4
+Lola Suites|pe||5|Calle Motilla Del Palancar, 4|46019|||||4
+Mediterraneo Stay|pe||5|Calle Reina, 28 Bajo|46011|||||4
+Russafa|pe||5|Calle Padre Perera, 5-1ª|46006|||||4
+Valencia Loft|pe||5|Calle Guillem De Anglesola, 6 Bajo|46022|||||4
+A Casa Martinez|pe||4|Avenida Reino De Valencia, 57-1ª|46005|||||4
+Blue House Valencia|pe||4|Calle Felipe Rinaldi, 11-b|46019|||||4
+La Novieta|h|3|4|Calle Vicent Lleo, 25|46006|||||4
+Rubio Rooms|pe||4|Calle Trafalgar. Local 11, 42 Bajo|46023|||||4
+The 153 Hotel|ap|2|4|Calle San Vicente Martir, 153|46007|||||4
+Valencia Life Juan Llorens|pe||4|Calle Juan Llorens, 5|46008|||||4
+Cool Lofts Valencia Alameda|pe||3|Calle Finlandia, 3 Bajo Dch|46010|||||4
+Special Suites By Eric Olsan|pe||3|Calle Garbi, 20 Bj Dcha|46015|||||4
+Yard Patraix|pe||3|Calle Churat Y Sauri, 9-bj-dcho|46018|||||4
+Abc You|pe||2|Calle Taquígrafo Martí, 10|46005|||||4
+Jams Capital|pe||2|Calle Fortaleny, 1|46035|||||4
+Nomad Haux Puerto|pe||2|Calle Puente De Astilleros, 1-b-iz|46024|||||4
+Pitiusas Rooms|pe||2|Calle Octavio Vivent Escultor, 3|46023|||||4
+Serreria 13|pe||2|Calle Manuela Estelles, 87|46022|||||4
+Special Suites By Eric Olsan Ii|pe||2|Calle Garbi, 10, 10-bj-dcha|46015|||||4
+Valencia Life Campoamor|pe||2|Calle Campoamor, 65|46022|||||4
+Vlc Ponce De Leon|pe||2|Calle Fray Pedro Ponce De Leon, 5-bj-izq|46006|||||4
+ABCyou|mh||||||2jjw|3btp|o
+Aila II Boutique Hotel|h|||Carrer de Fermín Galán i García Hernández 72|46100||2jwo|3bhc|o
+Almorada Cabins|ah|||Carrer de Bernat Descoll 65|46026||2jfv|3bqu|o
+Apartamentos Alma|h||||||2jmq|3bqh|o
+Apartamentos Navio|mh||||||2jp7|3bp0|o
+Arena Zone Hotel|h|||Avinguda d'Antonio Ferrandis (Actor) 18|46013||2jfh|3bvz|o
+B&b|h|3||Avinguda d'Ausiàs March 99|46013||2jeh|3bud|o
+Balneario Resort Las Arenas|h|5||Calle Eugenia Viñes 22|46011||2jkb|3c6o|o
+Balneario de la Concepción|h||||||2igu|34ed|o
+Beach & Arts Hostel Valencia|ah|||Carrer d'Eivissa 17|46024||2jih|3c29|o
+Blanq Marina Suites|h|||Carrer de la Fusta 13|46022||2jje|3c2i|o
+Camplus Valencia Tower|h|||Carrer de la Canaleta 1|46100||2jtk|3blj|o
+Cantagua hostel|ah|||Carrer de Vicente Lleó 28|46004||2jhw|3btw|o
+Caro Hotel|h||||||2jmw|3bta|o
+Casa Gustares|mh||||||32qq|2qxl|o
+Casa de Raquel|h|||Carrer de Bailén 4 2°, 4°|46007||2jkg|3brp|o
+Casual Socarrat|h|||Carrer de la Pau 38|46003||2jm1|3bte|o
+Casual Vintage Valencia|h||||||2jlm|3bs4|o
+Central Rooms Valencia Downtown - Bruno Apartments CoLiving|h|||Carrer de Vives Liern 10|||2jjj|3bra|o
+City Garden Bed and Breakfast|mh||||||2jjb|3btj|o
+Conqueridor|h||||||2jkp|3bqt|o
+Cosimo Hotel & Bar|h||||46001||2jm1|3brw|o
+Cosy Rooms Bolsería|h||||||2jmp|3br2|o
+Dormavalencia hostel|ah||||||2jj4|3bw1|o
+El Coso Del Mar Restaurant/Hotel|h|||Passeig de Neptú 12|46011||2jjh|3c6u|o
+Estimar Valencia|h|4||Carrer del Pintor Sorolla 17|46002||2jlo|3bt8|o
+Exe Rey Don Jaime|h|4||Avinguda de les Balears 2|||2jjc|3bxo|o
+Feetup Hilux Hostel|ah||||||2jms|3brf|o
+Guest House Out Travelers|h|||Calle de Juan Llorens 60|||2jl9|3bom|o
+Holiday Inn Express|h|||Carrer de l'Escriptor Rafael Ferreres 22|46013||2jg1|3bx4|o
+Hostal Cosy Rooms Tapinaria|h|||Carrer de la Tapineria 13|||2jmk|3bs3|o
+Hostal El Pilar|ah|||Plaça del Mercat 19|||2jmn|3br7|o
+Hotel BESTPRICE Valencia|h||||||2jio|3boc|o
+Hotel Blanq Gran Via|h|||Carrer de Fèlix Pizcueta 20|46004||2jk5|3bt6|o
+Hotel Olympia Universidades|h|||Carrer del Doctor Vicent Zaragozà|||2jph|3bvs|o
+Hotel Valencia Feria|h||||||2jue|3be8|o
+Hulot Hostel|ah|||Carrer del Poeta Liern 16|46003||2jmk|3btq|o
+Jose homestay|ah||||||2jkn|3bqj|o
+Kasa Katia Guest House|mh|||Carrer de Don Juan de Austria 11|46002||2jlc|3bta|o
+La Sierra|h||||||32v0|2qlr|o
+Limin Hostel Capsules|ah|||Carrer de la Fusta 27|46022||2jjl|3c2m|o
+MD Modern Hotel|h|||Carrer del Mestre Racional 23|46005||2jjm|3bw6|o
+Malvarrosa Plaza|h|||Avda. de la Malvarrosa 17|||2jmv|3c5i|o
+Marina Atarazanas|h|4|||||2jio|3c43|o
+Mythic Valencia|h|||Carrer del Poeta Monmeneu 16|46009||2jot|3bs1|o
+NALU Boutique Rooms|h||||||2jld|3bru|o
+NH Valencia Center|h|||Carrer de Ricardo Micó 1|46009||2jo8|3bp4|o
+One Shot Mercat 09|h|||Calle Músico Vicente Peydró 9|||2jlt|3brn|o
+Palacio Santa Clara Autograph Collection|h|||Carrer de Pascual i Genis 22|||2jks|3bsr|o
+Parker The Urban Flats|h|||Carrer d'Espinosa 13|46008||2jlq|3bpl|o
+Pensión Universal|mh||||||2jld|3bsg|o
+Plaza Picasso|h||||||2jn2|3bm2|o
+Purple Nest Hostel|ah|||Plaça de Tetuan 5|46003||2jmi|3btv|o
+Quart Youth Hostel|ah|||Carrer de Guillem de Castro 64|46001||2jm4|3bq2|o
+Red Nest Hostel|ah|||Carrer de la Pau 36|46003||2jm2|3bte|o
+Residencia Universitaria Religiosas de Maria Inmaculada|ah|||Carrer del Trinquet de Cavallers 10|46003||2jmm|3bt5|o
+Room00|ah|||Carrer de Samaniego 18|||2jnc|3bs6|o
+Russafa Youth Hostel|ah||||||2jj6|3bte|o
+SH Suite Palace|h||||||2jm5|3bsi|o
+SOM by The Venue Hostel|ah|||Carrer del Mestre Racional 4|46005||2jjd|3bvs|o
+Saint Ferdinand Rooms & Breakfast|h||||||2jm0|3bs1|o
+Silken Puerta Valencia|h|4|||||2jks|3bxy|o
+Sol Amadores|h|||Calle Tenerife 11|||1hv|1fh|o
+Starhome|h||||||2jl9|3bsu|o
+Sweet Continental Hotel|h|2||Carrer de Correus 8|||2jl5|3bsn|o
+Sweet Otel|h|||Conde de Montornes 8|46010||2jmb|3btk|o
+The River Hostel|ah||||||2jmx|3bto|o
+The Westin|h|||Calle Amadeo de Saboya 16|||2jm1|3bwc|o
+Tres Cepas|ah|||Passeig de Neptú 22|46011||2jjk|3c6s|o
+UP! hostel|ah|||Carrer de Xàtiva 24|46007||2jjy|3bro|o
+Urban Youth Hostel|ah||||||2jis|3c2w|o
+Valenciaflats Torres de Quart|h|||Carrer de Palomar 12|||2jmt|3bqj|o
+Vilasira Rooms & Wines|h|||Cv-475 8|46310||2j9w|34ir|o
+ding dong hôtel|h|||Carrer de l'Ambaixador Vich 5|||2jlw|3bse|o
+hotspot valencia hostel|ah||||||2jlk|3bqk|o
+my hotel|ah||||||2jhi|3c0v|o
+rsoors|mh|||Avinguda dels Germans Machado|46019||2jt5|3brw|o
+Kora Lluna|ap|3|428|Calle Arquitecto Alfaro, 44|46011||2jjs|3c3q|m|4
+Livensa Living Studios Valencia Marina Real|ap|2|350|Calle Francisco Cubells, 7|46011||||m|4
+Livensa Living Studios Valencia Viveros|ap|1|254|Calle Ruaya, 9|46009||||m|4
+Nido Malvarossa|ap|2|252|Avenida De Los Naranjos, 16|46011||||m|4
+B48 Valencia Feria|ap|3|140|Avenida De Las Ferias, 2|46035||||m|4
+Palau Apartments Valencia|ap|1|69|Calle Antigua Senda De Senent, 4|46023||||m|4
+Valencia Alameda|ap|4|35|Paseo Alameda, 41|46023||||m|4
+San Lorenzo Boutique|ap|3|34|Plaza San Lorenzo 2 (continuación C/ Navellos)|46003||||m|4
+Limehome Valencia Calle San Jacinto|ap|1|32|Calle San Jacinto, 18|46008||||m|4
+Limehome Valencia Pare Palau I Quer|ap|1|29|Calle Pare Palau I Quer, 22|46009||||m|4
+Mon Suites Jardin De Ayora|ap|2|28|Calle Berenguer Mallol, 38|46022||2jjt|3c0y|m|4
+The Valentia Corretgeria|ap|4|27|Calle Corretgeria, 28|46001||2jml|3bs7|m|4
+Numa Valencia El Carmen|ap|2|26|Calle De La Corona, 16|46003||||m|4
+Plaza Del Mercado|ap|4|25|Plaza Del Mercado, 45|46001||2jm6|3brt|m|4
+Smartr Valencia Turia|ap|2|24|Avenida Tirso De Molina, 13|46009||||m|4
+Citysuites Valencia Marina|ap|2|23|Calle Maderas, 11-13|46022||||m|4
+Dorm4you Arena2 Apartments|ap|2|23|Calle Vicent Miguel Carceller, 32 Bj|46026||||m|4
+The Valentia Cabillers|ap|4|21|Calle Cabillers, 3|46003||2jml|3bsl|m|4
+Lime Home Valencia Calle Antonio Ferrandis|ap|1|19|Calle Antonio Ferrandis, 6|46013||||m|4
+Dorm4you Arena Apartments|ap|2|16|Calle Pintor Sabater (torre Norte), 20 Bj|46013||||m|4
+Limehome Valencia Xativa 20|ap|1|15|Calle Xativa, 20|46002||||m|4
+Motus Boutique Apartments|ap|2|15|Paseo Facultades, 10|46021||||m|4
+Feten|ap|2|12|Calle Caballeros, 32-34|46001||||m|4
+Libere Valencia Abastos|ap|1|12|Calle Alberique, 10|46008||||m|4
+Espai Verd|ap|1|11|Calle Real De Gandia, 3|46020||||m|4
+Sorolla Urban Suites|ap|2|11|Calle Font Rotja, 8|46007||||m|4
+Stancia Benimaclet|ap|2|11|Calle Real De Gandia, 1|46020||||m|4
+The Atelier Lofts|ap|2|11|Calle Vidal De Blanes, 17-19 B|46024||||m|4
+Vlc Reina 168|ap|1|11|Calle Reina, 168|46011||||m|4
+Libere Valencia Jardin Botanico|ap|1|10|Calle Lepanto, 28|46008||||m|4
+Moontels Mercado De Ruzafa|ap|2|10|Calle Cura Femenia, 4|46006||||m|4
+Iberis|ap|2|9|Calle Doctor Zamenhoff, 17|46008||||m|4
+Be Gonfre Flats|ap|1|8|Calle Maestro Aguilar, 28|46006||||m|4
+Citysuites Valencia Universidades|ap|2|8|Avenida Primado Reig, 102|46010||||m|4
+Vlc Host Dr Sumsi|ap|1|8|Calle Doctor Sumsi, 40|46005||||m|4
+Art Homes Lavadero|ap|1|7|Calle Clero, 12-bajo D|46006||||m|4
+Arena By Astiblanco|ap|2|6|Calle Amado Granell Mesado, 67 Bj Iz|46013||||m|4
+Gulliver Suites|ap|2|6|Avenida Antiguo Reino De Valencia, 94-bj|46006||||m|4
+Imprenta Sorolla By Concept|ap|1|5|Avenida Giorgeta, 23|46007||||m|4
+Th La Marina Real|ap|2|4|Calle Padre Porta, 11|46024||||m|4
+Vista Hermosa Suites|ap|2|4|Calle Vinaroz, 8-bajo Izq|46020||||m|4
+Visitval Flats|ap|2|3|Calle Islas Canarias, 140 Bj-izq|46023||||m|4
+Alcoy|ap|||Carrer d'Alcoi 1|46004||2jjn|3brx|mo
+Apartamentos Core Suites València|ap|||Avinguda de França 31|46023||2jih|3bzi|mo
+Apartamentos Wallace Valencia|ap|||Carrer de Moratín 13|||2jlh|3bsb|mo
+Apartaments València Centre|ap||||||2jmk|3bpy|mo
+Appartement touristique (nom non renseigné)|ap|||Avinguda de Valladolid 38A|||2jqf|3bx3|mo
+Appartement touristique (nom non renseigné)|ap||||||2jh6|3bwn|mo
+Appartement touristique (nom non renseigné)|ap||||||2jnd|3bqz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2jjs|3btn|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2jlm|3byz|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2jlp|3bwu|mo
+Carrer del Mar, 26|ap|||Carrer de la Mar 26|||2jm9|3bt4|mo
+Chalet (nom non renseigné)|ch|||Carrer de Finestrat 23|46009||2ji4|3bvy|mo
+Edificio Garrigues|ap|||Carrer de les Garrigues 4|||2jlh|3bri|mo
+El Mirador|ch||||||32qj|2qxu|mo
+Hôtel (nom non renseigné)|h||||||2jm1|3bql|mo
+Hôtel (nom non renseigné)|h||||||2jha|3bvr|mo
+Hôtel (nom non renseigné)|h||||||2jhv|3c0m|mo
+Hôtel (nom non renseigné)|h|||Carrer de Bilbao 38|46009||2jqc|3btf|mo
+La Más Bonita|ap|||Carrer del Pare Lluís Navarro 3|46011||2jjc|3c4v|mo
+Macflats Valencia Puerto|ap|||Carrer de Josep Aguirre 35|46011||2jiy|3c3z|mo
+Pepe flats|ap|||Carrera de la Fonteta de Sant Lluís 30|46006||2jhk|3bte|mo
+Piso en el centro|ap|||Carrer de Viana 18|46001||2jm4|3bqk|mo
+Plaza Redonda Flats|ap|||Plaça de Lope de Vega 1|46001||2jma|3bs1|mo
+SleekLofts|ap|||Carrer de Manuel Andrés 19|46024||2jez|3c3z|mo
+So De Mar|ap|||Carrer del Pare Lluís Navarro 51|46011||2jjs|3c4x|mo
+Unik Apartments|ap|||Carrer de la Bosseria 31|||2jms|3br3|mo
+Valencia Murillo Apartments|ap|||Carrer de Murillo 13|||2jmn|3bqm|mo
+berider rent & roll (jose)|ap||||||2jmu|3brs|mo

@@ -1,0 +1,50 @@
+@es_vigo|42.0|-8.9|es|Vigo
+Coia|h|4|126|Rúa Sanxenxo 1|36209||1ow|16w|o
+NH Collection Hotels|h|4|108|Rúa García Barbón 17-19|36201||1tz|1ee|o
+Occidental Vigo|h|4|104|Vía Norte 10|36204||1sy|1g0|o
+Hotel Zenit Vigo|h|4|92|Avenida da Gran Vía 1|36204||1t3|1f0|o
+Hotel Silken Axis|h|4|72|Rúa María Berdiales 22|36203||1t3|1eb|o
+Sercotel Tres Luces|h|3|72|Rúa Cuba 19|36204||1sm|1ex|o
+Motel Caribe|mo||55|Rúa da Cañiza 41|36213||1m7|14z|o
+Hotel Maroa|h|4|47|Rúa Pablo Morillo 6|36201||1un|1di|o
+Hotel Panton|h|2|41|Rúa de Lepanto 18|36201||1t8|1fa|o
+Hotel del Mar|h|2|35|Rúa de Luis Taboada 34|36201||1uo|1dq|o
+Hotel Compostela|h||30|Rúa García Olloqui 5|36201||1um|1cr|o
+Agua de Mar|h|4|28|Rúa de Lepanto 12|36201||1t8|1f7|o
+Albergue de Vigo|ah||7|Rúa da Ribeira do Berbés 5|36202||1u1|1bj|o
+Hostel Real4|ah||1|Rúa Real 4|||1ug|1c6|o
+AC Hotel|h|||Rúa Cánovas del Castillo 28|36202||1up|1cq|o
+Albergue de Peregrinos O Freixo|ah||||||1g1|187|o
+Arsus Urban Hotel|h|2||Rúa de Lepanto 8|36201||1t7|1f5|o
+B&B Hotel Vigo|h|||Rúa de Alfonso XIII 11|||1te|1fb|o
+Casa Eli|mh||||||1ud|1ik|o
+Celta|h|||Rúa de México 22|||1sq|1f9|o
+Eurostars Mar de Vigo|h|4||Avenida de Beiramar 57|36202||1s6|19x|o
+Exe Vigo|h||||||1sv|1fl|o
+Gran Hotel Nagari|h|||Praza de Compostela 21|36201||1ul|1dm|o
+Hesperia Vigo|h|4||Avenida da Florida 60|36210||1nv|189|o
+Hostal Ancla Dorada|ah|||Rúa dos Irmandiños 2|36201||1te|1ew|o
+Hostal Casais|mh||||||1t8|1f9|o
+Hostal La Colegiata|ah|||Praza da Igrexa 3|36202||1uf|1c9|o
+Hostal Plaza|ah|||Rúa de Urzáiz 75|36204||1st|1fx|o
+Hotel Atlántico Vigo|h|2||Rúa García Barbón 35|36201||1tw|1eq|o
+Hotel Avión|h|||Estrada de Redondela 3|36318||1s4|211|o
+Hotel Ciudad de Vigo|h|4||Rúa Concepción Arenal 5|36201||1ur|1dq|o
+Hotel El Bosque|h|||Rúa de San Xoán 48|||1ou|226|o
+Hotel Inffinit|h|||Rúa de Marques de Valladares 8|36201||||o
+Hotel Junquera|h|||Rúa Uruguai 19|36201||||o
+Hotel Los Galeones|h|4||Avenida de Madrid 21|36204||1ra|1ep|o
+Hotel Náutico|h|||Rúa de Luis Taboada 28|36201||1un|1dl|o
+Hotel OCA Ipanema|h|3||Rúa Alcalde Vázquez Varela 31,33|36204||1sb|1ff|o
+Hotel Puerta Gamboa|h|||Rúa Gamboa 12|36202||1ue|1cm|o
+Hotel Samil|h|4|||||1np|yz|o
+Hotel Vigo Plaza|h||||||1tj|1ct|o
+Kaps Hostel Vigo|h|4||Rúa Emilia Pardo Bazán 12|36204||1r7|1ec|o
+La Suite|h|||Rúa de Tomás Alonso 245|36208||1q5|164|o
+Lapplandia Hostel|ah|||Rúa de Manuel Núñez 22|36203||1t5|1dr|o
+Ogalia|h|2|||||1t8|1f6|o
+Pensión Residencia Buenos Aires|mh|||Rosalia de Castro 6|||1u5|1e8|o
+Pensión Vista Alegre|mh|||Rúa Martín Alonso Pinzón 16|36208||1q6|15j|o
+Residencia Xuvenil Altamar|ah|||Rúa Cesáreo González 4|36210||1oq|1ap|o
+Apartamentos Turísticos Samil Costa|ap|||Avenida de Samil|||1lj|yl|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1tf|1f1|mo

@@ -1,0 +1,5 @@
+@es_villardelayegua|40.6|-7.0|es|Villar de la Yegua
+Hotel Domus Real Fuerte de la Concepción|h|4|35||||sn|1id|o
+Casa Rural Miraconcha|ch||||||yb|2ap|mo
+Casa Rural Siega Verde I|ch|||Calle el Tejar 14|37488||yz|29z|mo
+Casa Rural Siega Verde II|ch|||Calle el Tejar 18|37488||z1|29x|mo

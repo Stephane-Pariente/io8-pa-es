@@ -1,0 +1,6 @@
+@es_monrealdeariza|41.1|-2.3|es|Monreal De Ariza
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Ciudad Arcobriga|h|3|22|Crta. N-ii, Km. 186|50291||1lq|1dc||7
+Alojamiento|mh||18||||199|xd|o
+Hospedería|mh||17||||18u|y5|o
+Alberque Tierras de Frontera|ah||||||1ms|1vk|o

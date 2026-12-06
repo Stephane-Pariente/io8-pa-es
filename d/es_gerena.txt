@@ -1,0 +1,3 @@
+@es_gerena|0|0|es|Gerena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo El Esparragal|h|3|21|Autopista Autovia A-66 Salida 795|41860|||||1

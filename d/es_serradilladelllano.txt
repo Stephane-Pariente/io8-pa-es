@@ -1,0 +1,6 @@
+@es_serradilladelllano|40.4|-6.5|es|Serradilla del Llano
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Pasil|h|2||Calle LA FUENTE 8|37530|||||8
+CTR El Pasil|ch|||Calle de la Fuente 9|37530||rt|13i|mo
+Casa Rural 3enraya & Spa|ch|||Calle de las Aguas 28|37530||sc|13w|mo
+Casa Rural Altanera|ch|||Calle del Villar 32|37530||sg|143|mo

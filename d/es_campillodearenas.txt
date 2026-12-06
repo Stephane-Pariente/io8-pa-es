@@ -1,0 +1,4 @@
+@es_campillodearenas|0|0|es|Campillo De Arenas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Becerra Restaurante Santa Lucia|h|2|32|Autovia A-.44 Km. 67|23130|||||1
+Nueva Frontera|pe||20|Cr N. 323, Pkm. 68|23130|||||1

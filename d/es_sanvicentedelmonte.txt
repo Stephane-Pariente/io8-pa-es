@@ -1,0 +1,4 @@
+@es_sanvicentedelmonte|43.1|-4.5|es|San Vicente del Monte
+Albergue juvenil San Vicente del Monte|ah||||39592||1g9|1hp|o
+Posada Rural La Bolera|h|||Barrio San Vicente del Monte 44|39592||1fz|1hs|o
+Casa de campo|ch||||||1lt|1i7|mo

@@ -1,0 +1,23 @@
+@es_loscristianos|27.9|-16.9|es|Los Cristianos
+Big Sur|h|4|167|Avenida de Juan Carlos I 28|38650||15g|1g0|o
+Comodoro|h||166|Avenida de Juan Carlos I 30|38650||15d|1g7|o
+Beverly Hills Suites|h|||Calle Rodeo 9|38650||168|1i8|o
+Castle Harbour Resort|h||||||175|1ia|o
+Club Tenerife|h|||Calle los Ángeles|||16f|1in|o
+Dive resort Ocean Dreams|ah||||||15r|1fh|o
+Guayero|h|||Avenida de Juan Carlos I 26|38650||15k|1fx|o
+Hotel Bahia Colon|h|||Calle la Paloma 3|38650||162|1ed|o
+Las Fuentes|h||||||160|1dm|o
+Los Alisios|h||||||17f|1ha|o
+Los Arcos|h||||||17g|1hv|o
+Oasis Mango|h||||||176|1hz|o
+Ona Los Claveles|h|||Calle Andorra 2|28650||179|1ho|o
+Pension Casa Maravillas|h|||Calle Juan XXIII 34|||162|1e2|o
+Pensión Casa Blanca|ah|||Calle Ramón Pino 28|||16a|1eb|o
+Pensión La Paloma|h|||Paseo Berlín 7|||163|1ea|o
+Pensión Playa|h|||Calle la Paloma 9|||162|1ea|o
+Pensión Teresa|ah|||Calle Ramón Pino 44|||168|1e4|o
+Pensión Venezuela|ah|||Avenida de Suecia 26|||168|1ea|o
+Cristianmar|ap||||||15j|1fo|mo
+Jardines Canarios|ap||||||157|1gq|mo
+Jardines Del Sur|ap||||||15d|1gn|mo

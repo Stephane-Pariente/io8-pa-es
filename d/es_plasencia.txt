@@ -1,0 +1,13 @@
+@es_plasencia|39.9|-6.3|es|Plasencia
+Azar|h|3|486|Carretera Nacional Gijón - Sevilla, Km. 474|10600||tt|1fq|o
+Hotel Ciudad de Plasencia|h|3|76||||sy|1ed|o
+Exe Alfonso VIII|h|4|55|Avenida de Alfonso VIII 32|10600||zw|1mn|o
+Palacio Carvajal Girón|h|4|28|Plaza del Ansano 1|10600||zt|1lx|o
+Albergue Santa Ana|ah|||Plaza de Santa Ana 3|10600||10m|1my|o
+Albergue Turístico Vía Cáparra Confort|ah|||Calle Real 2|||1mz|1nk|o
+Alpemar|ah|||Avenida de Salamanca 36|10600||12o|1lu|o
+Casa Rural Vía Cáparra Superior|h|||Calle de la Torre 32|||1na|1ni|o
+Hotel Ciudad del Jerte|h||||||16n|1ya|o
+Hotel Dora|h|||Ronda del Salvador 37|10600||10q|1mb|o
+Hotel Los Álamos|h|||Avda. Martín Palomino|10600||we|1in|o
+Parador Nacional de Plasencia|h||||||zx|1l8|o

@@ -1,0 +1,75 @@
+@es_peniscolapeniscola|39.9|-8.9|es|Peñíscola/peníscola
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Peñiscola Plaza Suites|h|4|615|Avenida Papa Luna, 156|12598|||||4
+Papa Luna|h|4|551|Avenida Papa Luna, 6|12598||3kx|1zrw||4
+Gran Hotel Peñiscola|h|4|437|Avenida Papa Luna, 136|12598||3sy|1zuh||4
+Peñiscola-palace|h|4|238|Avenida Papa Luna, 34|12598||3nj|1zsu||4
+Prado|h|4|205|Avenida Papa Luna, 3|12598|||||4
+Rh Casablanca Suites|h|4|140|Avenida Papa Luna, 113|12598|||||4
+R.h Don Carlos & Spa|h|4|91|Calle Maestro Bayarri, 10|12598|||||4
+Hosteria Del Mar|h|4|86|Avenida Papa Luna, 18|12598||3ma|1zsc||4
+Hotel Y Spa Castillo De Peñiscola|h|4|85|Avenida Papa Luna, 5|12598||3ki|1zrw||4
+Felipe Ii|h|2|52|Avenida Papa Luna, 32|12598||3nf|1zsq||4
+Maria Cristina|h|4|51|Avenida Papa Luna, 8|12598|||||4
+Hey Peñiscola|h|3|50|Avenida Papa Luna, 64|12598|||||4
+Sunday's Beach Hotel|h|2|50|Avenida Papa Luna, 64|12598|||||4
+Rh Boutique Portocristo|h|4|48|Avenida Papa Luna, 2|12598|||||4
+Jaime I|h|3|47|Avenida Pigmalion, 3|12598|||||4
+La Cabaña|h|2|40|Avinguda De La Mar, 29|12598|||||4
+Playa|h|2|39|Avenida Del Mar, 32,33|12598|||||4
+Blason Junior|h|1|28|Avenida Estación, 4|12598|||||4
+Marina|h|2|28|Avenida De España, 42|12598|||||4
+Mare Nostrum|h|1|24|Calle Molino, 4|12598||3jm|1zsk||4
+Cabo De Mar|h|2|23|Avenida Del Mar, 1|12598|||||4
+Herasu|h|1|22|Avenida Estacion, 15|12598|||||4
+Duna Hotel Boutique|h|2|21|Avenida Del Mar, 35|12598|||||4
+Susy|h|1|18|Avenida Estación, 18|12598|||||4
+Hotel Tio Pepe|h|2|17|Avenida España, 32|12598|||||4
+Bodegon|h|1|15|Avenida Papa Luna, 77|12598||3pk|1ztj||4
+Boutique La Mar|h|3|14|Calle Porteta, 16|12598|||||4
+Rio Mar|h|2|13|Avenida Del Mar, 36|12598|||||4
+Habitaciones Ferrer|pe||12|Avenida Estacion, 33|12598|||||4
+Hostal Aranda|h|1|12|Calle Castello Y Tarrega, 5|12598||dpg|148e||4
+Casa Juanita|pe||11|Calle Escuelas, 4|12598|||||4
+Hotel Barra Alta|h|2|11|Calle Calderadas, 8|12598|||||4
+Bed And Breakfast Knysna Boutique Rooms|pe||10|Calle Santa Barbara, 13|12598|||||4
+Estrella Del Mar|h|2|10|Avenida Del Mar, 31|12598|||||4
+Muva Beach|h|1|10|Calle Porteta, 5|12598|||||4
+Xulos Rooms & Suites|h||10|Calle Jaume I, 29|12598|||||4
+Casa Castell|pe||9|Calle Solet, 3|12598|||||4
+Chiki|pe||9|Calle Mayor, 5|12598|||||4
+Hostal Boutique La Mar Serena|h||9|Calle Playa, 9|12598|||||4
+Joanna Hotel & Wellness|h|2|9|Calle Principe, 4|12598|||||4
+Ananda Beach Rooms|pe||7|Calle Mayor, 12|12598|||||4
+Hostal Portal Fosc Suites|h||7|Calle San Vicente, 35|12598|||||4
+Pension Living One Bed & Breakfast|pe||7|Calle Argentina, 42|12598|||||4
+Hostal La Plaza|h||6|Plaza De Armas, 7|12598|||||4
+Just Style El Mañico|pe||6|Avenida Papa Luna, 15|12598|||||4
+Just Style El Mañico Ii|h|2|6|Calle Marjals (edificio Romana Ii, Piso 1), 6|12598|||||4
+La Garita|h|1|6|Calle Santos Martires, 1 - 3|12598||i7b|11e||4
+Dios Esta Bien|pe||5|Calle San Roque, 22-24|12598|||||4
+Hostal Boutique Olvido 22|h||5|Calle Olvido, 22|12598|||||4
+Hostal Peñiscola|h||5|Calle La Paz, 3-5|12598||3t4|1zl2||4
+La Sepia Boba|pe||5|Calle La Paz, 2|12598|||||4
+Luz De Azahar|pe||5|Camino De Santa Magdalena, 24|12598||3qa|1zm9||4
+Respirar|h|1|5|Calle Principe, 7|12598|||||4
+La Parcela|pe||4|Calle Santa Barbara, 26|12598||1ei|xia||4
+Pension Mirazul|pe||4|Calle Olvido, 25|12598|||||4
+Almar Suites|h||3|Calle Saiz De Carlos, 44|12598|||||4
+Blancos Rooms|pe||3|Calle Nueva, 9|12598|||||4
+El cruce|h||||||dph|145g|o
+Hey|h||||||3p0|1ztc|o
+Hotel Prado II|h||||||3kg|1zrp|o
+Knysna Boutique Rooms|h|||Carrer de Santa Bàrbara 13|||3j7|1ztk|o
+Peñíscola Placa Suites|h|4|||||3u5|1zv3|o
+Sole|ah||||||do8|148b|o
+Agora Spa Y Resort|ap|4|315|Calle Huerto, 8|12598||3jc|1zqt|m|4
+Acuazul|ap|4|236|Avenida Papa Luna, 47|12598||||m|4
+Acuasol|ap|4|155|Calle Barcelona, 4|12598||||m|4
+Puerto Mar|ap|3|68|Calle Irlanda, 2-4|12598||3l7|1zpt|m|4
+Mar De Cristal|ap|1|7|Calle Pescadores, 3|12598||||m|4
+Acualandia|ap|4||Avenida Papa Luna, 96|12598||||m|4
+Apartamentos Tamarindos Peñiscola|ap|||Avinguda del Papa Luna 168|||3ul|1zvm|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1na|x24|mo
+Hôtel (nom non renseigné)|h||||||3ji|1zsx|mo
+Los Palmitos|ap|||Avinguda de Dinamarca 42|12598||3m3|1zof|mo

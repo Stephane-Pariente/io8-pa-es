@@ -1,0 +1,9 @@
+@es_castejondes0s|42.4|0.3|es|Castejón De S0s
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Diamó|h|3|13|Camino Arasan|22466||vh|1hk||7
+Albergue Escuela de Liri|ah||||22466||11f|1lg|o
+Borda Guallart|ah||||||xo|19r|o
+Hostal Casa Juan|mh||||||va|1gf|o
+Apartamentos Arasan|ap|||Calle la Fuente 11|22466||yp|1m8|mo
+Apartamentos Llorens|ap||||||yn|1m2|mo
+Casa Caseta|ap|||Calle la Iglesia 4|22466||yg|1mj|mo

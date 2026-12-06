@@ -1,0 +1,44 @@
+@es_ponferrada|41.5|-6.8|es|Ponferrada
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Temple|h|4|112|Avenida de Portugal 2|24403||82u|1i3|o
+Ac Ponferrada|h|4|60|Avenida AVDA ASTORGA, 2|24400||83h|1oa|o
+Novo|h|3|56|Carretera CTRA NAL VI, KM. 386|24400||88y|1ja|o
+El Castillo|h|3|48|Avenida AVDA DEL CASTILLO 115|24400||81m|1lq|o
+Nirvana|ah|2|45|Calle C/ LAGO CARUCEDO, 12|24402||843|1k0|o
+Alda Centro Ponferrada|h|3|40|Avenida PUEBLA 44|24402||834|1ka|o
+Ponferrada Plaza|h|3|40|Calle CALLE ESCRITORES, 6|24400||83l|1hk|o
+Aroi Ponferrada|h|4|39|Calle C/MARCELO MACIAS, 4|24400||82w|1j9|o
+Aroi Bierzo Plaza|h|3|34|Calle PLAZA DEL AYUNTAMIENTO, 4-5|24400||82l|1m3|o
+Albergue Guiana|ah||20|Avenida del Castillo 112|24400||81p|1me|o
+Los Templarios|h|2|18|Florez Osorio, 3|24400||82e|1lu|o
+Rio Selmo|h|2|17|C/rio Selmo, 22|24402||834|1ki|o
+Hostal Virgen de la Encina|h||13|Calle Comendador 4|24401||823|1lp|o
+Rabel|h|1|10|Avenida AV. DEL CASTILLO, 84|24400||825|1nd|o
+Albergue Alea|ah||4|Calle Teleno 33|24402||82r|1oi|o
+Albergue de Peregrinos San Nicolás de Flüe|ah|||Calle Obispo Camilo Lorenzo 2|24401||81t|1nb|o
+Bergidum (cerrado Temporalmente)|h|3||Avda. De La Plata, 4|24400|||||8
+Camino Médulas I|h|2||Avenida PORTUGAL-LA MARTINA 359|24403|||||8
+Cavadas|h|2||C/ La Herreria 3 Y 4|24414|||||8
+Delicias|pe|||Las Delicias, 24|24400||16c|19hq||8
+Dtransit|h|1||Autovia AUTOVIA A-6, Pk. 390|24400|||||8
+El Almendro De Maria|h|2||C/real, 56|24490|||||8
+El Almendro De Maria|h|4||Calle REAL 56|24490|||||8
+El Ancla|h|2||Avenida GALICIA 59|24400|||||8
+El Jardin De Vikera|h|1||Calle C/ VIKERA, 6|24491|||||8
+Hostal Conde De Lemos|h|1||Avenida DE GALICIA 85|24404|||||8
+Hostal Monteclaro|h|1||Avenida ANTONIO CORTES 24|24411|||||8
+Hotel Celuisma Ponferrada|h|4|||||862|1gv|o
+Hotel Ciudad De Ponferrada|h|4||Avenida RONDA NORTE, 5|24400|||||8
+La Encina|h|2||Calle COMENDADOR, 4|24401||evn|fe0||8
+La Madrileña|h|1||Calle ANTOLIN LOPEZ PELAEZ, 4|24400||82z|1jv||8
+Las Cuatro Estaciones|h|1||Calle LA FUENTE S/N|24414|||||8
+Leonisa Macias|pe|||Almeria, 5|24400|||||8
+Morredero|h|2||Calle REAL 3|24414|||||8
+San Antonio|pe|||Avenida PORTUGAL 8|24400|||||8
+San Miguel|h|1||Calle LUCIANA FERNANDEZ 2|24400|||||8
+San Miguel Ii|pe|||Calle JUAN DE LAMA 14|24400||82m|1kg||8
+Temple Ponferrada|h|4||Avenida PORTUGAL 2|24400|||||8
+Valcarce|pe|||Calle TRUCHAS, 9-1º|24400|||||8
+Valle Del Silencio|h|3||Calle EL CONDE 3|24415|||||8
+Apartamentos Turísticos Los Arroyos|ap||||||830|1iz|mo
+Guiana Apartamentos Turísticos|ap|||Calle Gil y Carrasco 21|24401||81v|1lk|mo

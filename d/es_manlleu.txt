@@ -1,0 +1,4 @@
+@es_manlleu|0|0|es|Manlleu
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Torres|h|1|17|Passeig Sant Joan 40-42|08560|||||3
+Fonda Can Xaran|h||14|Carrer Vendrell 15|08560|||||3

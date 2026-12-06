@@ -1,0 +1,3 @@
+@es_sedella|0|0|es|Sedella
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Casa Pinta|h|1|7|Cr Canillas-sedella Pk.17.5 0|29715|||||1

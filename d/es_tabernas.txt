@@ -1,0 +1,11 @@
+@es_tabernas|36.9|-2.5|es|Tabernas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia Del Desierto|h|3|21|Ctra. Nal. 340, Km.478 (paraje Oro Verde)|04200||1ey|1g4||1
+Calatrava I|pe||13|Ctra. Nal. 340, Km.478|04200|||||1
+Avenida|h|1|9|Av Andalucia, 8|04200|||||1
+El Puente|h|2|6|C/ Miguel Usero, 1|04200|||||1
+Hotel Los Olivos|h||||||2el|1ze|o
+Jardín del Desierto|ah||||||15v|ui|o
+Chalet (nom non renseigné)|ch||||||1az|te|mo
+Cortijo del Montañés|ch||||||18a|t3|mo
+Hôtel (nom non renseigné)|h||||||1fv|1rv|mo

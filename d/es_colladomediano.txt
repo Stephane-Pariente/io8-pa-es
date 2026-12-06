@@ -1,0 +1,5 @@
+@es_colladomediano|40.5|-4.2|es|Collado Mediano
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Apartahotel CollaRubio|ap|||Calle León 4|28450||1i1|1cy|o
+Collarubio|h|1||CALLE León 4|28450|||||9
+La Torre|h|||PASEO de los Rosales 48|28450|||||9

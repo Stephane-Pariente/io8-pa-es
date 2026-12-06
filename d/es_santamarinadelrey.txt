@@ -1,0 +1,5 @@
+@es_santamarinadelrey|0|0|es|Santa Marina del Rey
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Molino Del Sol|h|2||Calle MOLINO GALOCHAS S/N|24393|||||8
+Marcos|pe|||Carretera DE ORBIGO 39|24393|||||8
+Victoria|h|2||Ctra. Órbigo, 1|24393|||||8

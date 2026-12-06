@@ -1,0 +1,9 @@
+@es_ger|41.2|1.0|es|Ger
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Martri|h|2|9|Carrer Major 39|17539|||||3
+El Jaç|h|2|8|Carrer Andreu Xandri s/n|17539||1cz|192||3
+Cal Cardús|h||||||1cz|18h|o
+Cal Reus|mo|||Travessia Quatre Cantons|17539||9cc|6ir|o
+El Molí Oleari|h||||||1cx|18p|o
+Ermitatge de Quadres|h||||||95j|6gg|o
+Fonda Bohemia Riuot|h||||||1d8|18f|o

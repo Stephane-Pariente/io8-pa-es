@@ -1,0 +1,4 @@
+@es_gibraleon|43.1|-7.0|es|Gibraleon
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Nuestra Señora Del Carmen|pe||10|C/ Rufa Rosado, Nº 1|21500|||||1
+Occidente|pe||10|C/san Juan, Nº 3|21500||wr|ye||1

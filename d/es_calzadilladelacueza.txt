@@ -1,0 +1,3 @@
+@es_calzadilladelacueza|42.2|-5.0|es|Calzadilla de la Cueza
+Albergue Municipal de Calzadilla de la Cueza|ah||2|Calle Mayor 1|34309||zu|1iw|o
+Albergue Camino Real|ah|||Calle Trasera Mayor 2|34309||zt|1iv|o

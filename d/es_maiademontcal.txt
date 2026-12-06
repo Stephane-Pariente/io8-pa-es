@@ -1,0 +1,5 @@
+@es_maiademontcal|42.0|2.6|es|Maià de Montcal
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Mas Pere Pau|h|3|16|Urbanització DE BRUGUERS MAS PERE PAU S/N|17851||1j3|11y||3
+La Fustana|h||4|Carrer Girona 22-24|17851||1p7|14p||3
+Can Solanas|mh|||Carrer de Sant Sebastia 48|||19v|14n|o

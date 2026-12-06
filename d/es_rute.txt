@@ -1,0 +1,5 @@
+@es_rute|0|0|es|Rute
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Maria Luisa|h|3|35|Ctra. Lucena-loja, Km. 22|14960|||||1
+Cortijo La Prensa|h|3|12|Cv-70 Arroyo Las Tijeras|14960|||||1
+Hostal El Parque|h|1|7|CALLE DEL MERCADO Nº 4 Esc. 3 Plta/Piso 00 Pta/Letra 2|14960|||||1

@@ -1,0 +1,14 @@
+@es_castellnoudebages|41.7|1.6|es|Castellnou de Bages
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Del Buc|h||6|Carrer Arquitecte Joan Miras 1|08251|||||3
+Cal Segudet|h|3|5|Cases Cal Segudet s/n|08251||yo|1tv||3
+El Racó de les Voltes|mh||1||||19p|24o|o
+Cal Panxeta|mh||||||1hq|2d7|o
+Casa de colònies la Figuera|mh||||||11q|1ss|o
+Dom Bosco colònies i esdeveniments|ah|||Plaça de l’Església|||119|1tt|o
+La Païssa|mh||||||1qt|27q|o
+Mas Collades|mh||||||1dv|2bl|o
+els Plans de Cornet|mh||||||1cc|2d5|o
+Cal Flequer|ch||||||wi|1vu|mo
+Chalet (nom non renseigné)|ch||||||1qq|27r|mo
+Mas Gras|ch||||||tq|1e9|mo

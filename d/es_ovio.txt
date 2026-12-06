@@ -1,0 +1,4 @@
+@es_ovio|43.3|-5.1|es|Ovio
+Apartamentos Ovio|mh||||||14n|1b2|o
+Hotel Oviu|h||||||14n|1am|o
+Hotel Rural Casa L'Atalaya|h||||||15n|1b5|o

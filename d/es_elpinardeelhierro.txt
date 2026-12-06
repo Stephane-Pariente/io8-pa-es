@@ -1,0 +1,9 @@
+@es_elpinardeelhierro|27.5|-18.1|es|El Pinar De El Hierro
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Parador de El Hierro|h|3|47|Las Playas 15|||1od|13c|o
+Lua|h|2|11|C/Travesía Del Pino, 64 -El Pinar|38914||1ka|wy||2
+Sur Restinga|pe|2|7|El Varadero, 6|38917||133|xf||2
+El Casino Antiguo|mh||||||1nb|yi|o
+El Elevador|ch||1||||1aj|yq|mo
+Appartement touristique (nom non renseigné)|ap||||||1mg|yl|mo
+Appartement touristique (nom non renseigné)|ap||||||1l3|we|mo

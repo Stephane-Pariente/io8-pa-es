@@ -1,0 +1,11 @@
+@es_pesqueradeduero|41.5|-4.3|es|Pesquera de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Envero|h||7|Calle del Cazo 16|47315||13b|13s|o
+Albergue Hosting Duero|ah|||Calle Ribera 10|47315||136|14b|o
+Envero|h|3||Calle CAZO 16|47315|||||8
+Hotel Rural la Cantamora|h|||Carretera de Valbuena de Duero 12|47315||12v|12q|o
+La Cantamora|h|3||Carretera VALBUENA 12|47315|||||8
+La Posada de Pesquera|h|||Calle Arrabal Eras 1|47315||136|13z|o
+Las Villas De Pesquera|h|4||Calle REAL 148|47315|||||8
+Casa Rural Casa Rueda|ch|||Calle Plazuela|47315||133|13t|mo
+Casa Rural Los Boteros|ch|||Calle Real 56|47315||13k|14b|mo

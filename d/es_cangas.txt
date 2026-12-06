@@ -1,0 +1,13 @@
+@es_cangas|42.1|-9.0|es|Cangas
+Airiños|h|3|56|Avenida Eugenio Sequeiros 30|36940||19j|1oe|o
+Pensión Belén|mh|2|7||||19n|1oq|o
+Hollywood|h||||||19z|1p8|o
+Hotel & Apartamentos Rodeiramar 2A|h|||Avenida de Ourense 76|36940||194|1s0|o
+Hotel H4 Cangas|h|||Rúa Granxa do Tobal 34|36949||17w|1kk|o
+Hotel Las Vegas|h|||Avenida de Pontevedra 4|36940||178|1lx|o
+Hotel Playa|h|||8ª Travesía Ourense|36940||18y|1s0|o
+Jucamar|h|2||Avenida de Marín 5|36940||19q|1p5|o
+O Cañizo|h||||||17z|1bw|o
+Areal de Viño|ch||||||17d|1bg|mo
+As Casiñas|ch||||||1aq|1r1|mo
+Bungalows Nerga|ap||||||181|1be|mo

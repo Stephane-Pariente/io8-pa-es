@@ -1,0 +1,5 @@
+@es_benirrama|38.7|-0.3|es|Benirrama
+La Ruta Naranja|mh||||||13e|10r|o
+Cal Rull|ch|||Carrer Major 1|||109|se|mo
+Casa Rural El Raconet|ch||||||10k|sl|mo
+Casa Rural La Torreta|ch|||Carrer de Baix 18|||10l|sl|mo

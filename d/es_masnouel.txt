@@ -1,0 +1,8 @@
+@es_masnouel|41.3|2.1|es|Masnou, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Torino|h|1|11|Carrer de Pere Grau 21|08320||1e2|1pg||3
+Càmping Masnou|h||9|Carrer Camil Fabra 33|08320|||||3
+Hotel Restaurante Llar de Capitans|h|3|6|Passeig de Prat de la Riba 48|08320|||||3
+Aparta Hotel|ap|2|5|Carrer de Montgat 21|08320|||||3
+Museu dels Angels|h||||||1hn|1hs|o
+Cam Maresme|ap|2|2|Carrer de Sant Cristòfol 34|08320||||m|3

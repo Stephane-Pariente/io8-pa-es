@@ -1,0 +1,6 @@
+@es_brunete|37.7|-1.6|es|Brunete
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Brunete|h|||PASEO Boadilla del Monte 25|28690|||||9
+Julian|h|||PASEO de Ronda 2|28690||14t|1d3||9
+La Ermita|h|1||CALLE Miguel de Cervantes 2|28690|||||9
+Ronda|x|||PASEO de Ronda 14|28690||||m|9

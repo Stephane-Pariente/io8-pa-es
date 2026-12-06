@@ -1,0 +1,5 @@
+@es_arenalel|0|0|es|Arenal (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Centro Tematico De La Naturaleza Lo Alto|h|4||Paraje LA MATA|05416|||||8
+El Manantial De Gredos|h|2||Calle CARRETERA ARENAS DE SAN PEDRO, Nº 42|05416|||||8
+Los Molinillos|h|4||Calle CTRA. DE MOMBELTRÁN 23|05416|||||8

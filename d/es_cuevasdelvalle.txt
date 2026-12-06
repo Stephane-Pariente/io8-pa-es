@@ -1,0 +1,8 @@
+@es_cuevasdelvalle|40.1|-5.2|es|Cuevas del Valle
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Abejaruco|h|3|10||||1kd|1gq|o
+Abejaruco|h|3||Carretera NACIONAL 502, K.M. 61,550|05414|||||8
+Donde Estela|h|2||Calle CARRETERA DE AVILA 13|05414|||||8
+El Paraiso De Gredos|h|3||Carretera CTRA. AVILA-TALAVERA DE LA REINA 28|05414||1hy|1h6||8
+El Rinconcito De Gredos|h|4||Calle QUEMADILLOS 2|05414|||||8
+Real 79|h|1||Calle C/REAL, Nº 79|05414|||||8

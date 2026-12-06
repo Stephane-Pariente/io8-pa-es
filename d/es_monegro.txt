@@ -1,0 +1,3 @@
+@es_monegro|42.9|-4.2|es|Monegro
+Albergue La Torre|ah||||||193|vl|o
+Casa Elisa Monegro|mh|||Carretera CA-171 Km 8,300 15|39292||ul|1a5|o

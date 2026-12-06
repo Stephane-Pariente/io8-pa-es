@@ -1,0 +1,4 @@
+@es_camarenadelasierra|0|0|es|Camarena De La Sierra
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Esmeralda|h|1|11|C/ Balneario, 32|44459|||||7
+El Olmo|h||9|C/ El Olmo, 23|44459|||||7

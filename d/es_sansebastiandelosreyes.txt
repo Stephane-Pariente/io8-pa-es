@@ -1,0 +1,18 @@
+@es_sansebastiandelosreyes|40.4|-3.8|es|San Sebastián de los Reyes
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+AC Hotel by Marriott San Sebastian de los Reyes|h|||Avenida del Cerro del Águila 15|28709||14v|1fw|o
+Ac San Sebastian De Los Reyes|h|4||AVDA del Cerro del Águila 15|28703|||||9
+B&B Hotel Aeropuerto T4|h|4|||||12s|1ga|o
+ByB HOTEL Madrid Aeropuerto T4|h|4||CALLE Luis Pasteur S/N|28703|||||9
+Holiday Inn|h||||||177|1gr|o
+Holiday Inn Express|h|2||Avenida de los Pirineos|28702||176|1gr|o
+Holiday Inn Express San Sebastian De Los Reyes|h|2||AVDA de los Pirineos S/N|28703|||||9
+Juan Xxiii|h|||CALLE de Silvio Abad 12|28703|||||9
+Praderon|h|2||CALLE de la Isla de la Palma 8|28703|||||9
+Sb Express Madrid Norte|h|3||PASEO Europa 11|28702||17z|1fr||9
+Sercotel De Los Reyes|h|3||PLAZA de Ciudad Real 2|28702||18r|1ay||9
+Sierra|h|||AVDA de la Sierra 23|28701|||||9
+Buenos Aires|x|||CALLE Bilbao 23|28701||||m|9
+Casa de Huéspedes|x|||AVDA del Cerro del Águila 2|28703||||m|9
+El Faro|x|||CALLE de Manuel Jiménez 19|28701||||m|9
+Fuente De Luz|x|||Calle Esperanza Abad 36|28701||||m|9

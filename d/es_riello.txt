@@ -1,0 +1,4 @@
+@es_riello|0|0|es|Riello
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Gran Hotel Pandorado|h|4||Calle CARRETERA LE-493 LA MAGDALENA-RIOSCURO KM 57.5 0|24132|||||8
+La Magia De Las Nubes|pe|||Calle UNICA 20|24197|||||8

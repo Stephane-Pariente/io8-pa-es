@@ -1,0 +1,28 @@
+@es_noja|43.3|-3.7|es|Noja
+Hotel Liber  Spa|h||117|Avenida de los Santos Mártires 4|39180||1gy|1d2|o
+Hotel Arillo|h|2|62||||1dw|1ef|o
+Hotel Las Olas|h||29|Paseo de Tregandín 4|||1dy|1eh|o
+Hostal Virginia|h||16||||1er|1ey|o
+Albergue|mh||||||1bn|1ho|o
+Hotel Azcona|h|1||Calle del Arco 26|39180||1ec|1at|o
+Hotel Gala|h||||||1gh|1am|o
+Hotel Hoya|h||||||1ha|1cm|o
+Hotel Las Dunas|h||||||1ha|1cc|o
+Hotel Los Juncos|h|2||Calle de Castrejón|||1gj|1ab|o
+Hotel Maria del Mar|h|||Calle de la Panadería 20|39180||1dc|1dp|o
+Hotel Torre Cristina|h||||||1hm|1db|o
+Hotel Viadero|h|4|||||1e0|1cu|o
+Hotel Zenit Mar|h||||||1e6|1e3|o
+Los Nogales|h|||Avenida del Ris|||1ev|1bd|o
+Moon Dreams Noja|h|3||Avenida de Ris|39180||1g8|1bd|o
+Pelayo Noja|h||||||1ed|1dc|o
+Pension Dorada|h||||||1gn|1bn|o
+Apartamentos El Pinedo|ap||||||1hm|1d0|mo
+Apartamentos Maritimo Ris|ap||||||1h7|1ca|mo
+Apartamentos Pineda|ap||||||1hi|1cv|mo
+Apartamentos Quinto Sueño|ap||||||1h1|1do|mo
+Apartamentos Regollera|ap||||||1gw|1bp|mo
+Apartamentos Suaces|ap||||||1gp|1a0|mo
+Apartamentos Torre Cristina|ap||||||1h0|1ds|mo
+Hôtel (nom non renseigné)|h||||||1gk|1a8|mo
+Posada de Soano|ch||||||1ec|175|mo

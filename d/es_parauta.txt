@@ -1,0 +1,5 @@
+@es_parauta|0|0|es|Parauta
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Rincon Taurino|pe||8|Cr C-339.p.k. 10,5 0|29451|||||1
+La Ventilla|h|1|8|Carretera Ronda-san Pedro Km 10|29400|||||1
+Venta El Navacillo|pe||5|Cr Ronda-san Pedro Alcantara 0|29451|||||1

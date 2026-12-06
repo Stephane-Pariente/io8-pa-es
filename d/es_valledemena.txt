@@ -1,0 +1,5 @@
+@es_valledemena|0|0|es|Valle de Mena
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arria|pe|||Calle DOCTOR BUSTAMANTE 56|09580|||||8
+Foramontanos|h|2||Calle del Medio 14|09580|||||8
+Hotel Don Pablo|h|2||Barrio Mercadillo de Mena s/n|09588|||||8

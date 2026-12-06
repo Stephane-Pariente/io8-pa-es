@@ -1,0 +1,12 @@
+@es_garray|41.7|-2.6|es|Garray
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Denario|h|4|10|Calle RAMON BENITO ACEÑA 20|42162||vz|16y|o
+Doña Paula|h|3||Calle RAMÓN BENITO ACEÑA 3|42162|||||8
+Hostal Goyo|h|2||Calle GARREJO 7|42162|||||8
+Hostal Goyo Garray|ah|2|||||vr|16n|o
+La Posada De Numancia|h|2||Calle RAMON BENITO ACEÑA 34|42162||w7|174||8
+Los Sestiles|h|3||Calle OLMILLOS 4 BIS|42153|||||8
+Pension Abel|pe|||Calle CALLE RETOGENES 1|42162|||||8
+Pico De Los Haces|h|2||Calle REAL 36|42153|||||8
+Casa Rural Julito|ch||||||w5|172|mo
+Casa Rural La Noguera|ch||||||th|1m1|mo

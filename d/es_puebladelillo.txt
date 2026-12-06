@@ -1,0 +1,17 @@
+@es_puebladelillo|42.2|-5.5|es|Puebla de Lillo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue La Mina|ah||6|Carretera Puebla de Lillo a San Isidro. LE-331|24855||6fv|1fa|o
+Hotel La Mina|h||6|Carretera Puebla de Lillo a San Isidro. LE-331|24855||6fy|1fc|o
+Casa Federico|pe|||Calle REAL S/N|24855|||||8
+Casa Rural La Cervatina|mo||||24855||68t|1qg|o
+El Ausente|pe|||Puerto PUERTO DE SAN ISIDRO|24855|||||8
+El Tropezon|h|1||Ctra. De Tarna, S/n|24857||198|1ap||8
+Hostal Café Bar Ruta del Porma|mh||||||68e|1qo|o
+La Picota|h|1||Carretera BOÑAR-PUERTO DE TARNA 35|24857|||||8
+Madrid|pe|||Calle FELIX RODRIGUEZ DE LA FUENTE, 16|24855||684|1q9||8
+Olga Ii|h|1||Carretera GENERAL PUERTO DE TARNA 38|24857|||||8
+Pico Agujas|h|1||Calle ESTACION INVERNAL DE SAN ISIDRO|24855||6nt|y2||8
+Ruta Del Porma|h|2||C/emiliano A. Sanchez Lombas, 36|24855|||||8
+Susaron|pe|||Calle EMILIANO ALONSO SANCHEZ LOMBAS 25|24855||67x|1ra||8
+Toneo|h||||||6o0|yi|o
+Las Chozas de Francisca|ch||||24855||69p|1q1|mo

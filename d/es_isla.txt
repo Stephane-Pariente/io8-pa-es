@@ -1,0 +1,30 @@
+@es_isla|43.3|-3.7|es|Isla
+Hotel Isla Bella Spa|h|3|62|Avenida de Juan Hormaechea Cazón 2|39195||1ir|17r|o
+Hotel Astuy|h|3|53|Avenida Juan Hormaechea Cazón 1|39195||1in|17z|o
+Hotel Campomar|h|3|41||||1k5|y2|o
+Hotel Pelayo Isla|h|2|27|Avenida Juan Hormaechea Cazón 22|39195||1ij|17c|o
+Hospedaje Javier|mh||18||||1hp|108|o
+Albergue municipal del Camino de Santiago del Norte|ah||3|Barrio El Hoyo 15|39195||1hk|104|o
+Apartamentos Spa Casco Historico de Isla|h|||Barrio El Hoyo 8A|39195||1hm|10o|o
+Hospedaje El Marinero|mh|||Avenida Juan Hormaechea Cazón 28|39195||1ij|172|o
+Hospedaje Verdemar|mh|||Bº Ordaleso 9|||1j5|zj|o
+Hostal Isla Playa|h||||||1ii|16y|o
+Hostería San Emeterio|h|||Avenida Juan Hormaechea Cazón 29|39195||1i0|162|o
+Hotel Apartamentos La Bolera de Isla|ap|||Avenida de Juan Hormaechea 100|39195||1h7|15c|o
+Hotel Benimar|h|||Avenida Juan Hormaechea 5|39195||1ig|17o|o
+Hotel Cándano|h|1||Avenida Juan Hormaechea 24|39195||1ih|176|o
+Hotel Estrella del Norte|h|4||Avenida Juan Hormaechea 21|39195||1i7|16d|o
+Hotel Isabel|h|2|||||1ia|16i|o
+Hotel Villa|h|||Calle El Pozo de la Cava 2|39195||1h4|15w|o
+Los Arces de Isla Hotel/Apartamentos|h|||Calle El Corrillo 9|39195||1ir|16s|o
+Playa La Arena|h||||||1ke|yg|o
+Posada Rural Paraiso Iris|mh|||Calle Los Hulgueros 1|39195||1i5|15f|o
+Villas El Mirador de Isla|h|||Barrio El Hoyo|39195||1hz|zc|o
+Apartamentos Playa de los Barcos|ap||12|Avenida de Juan Hormaechea Cazón 1|39195||1io|17p|mo
+Apartamentos De la Hoz|ap|3||Avenida Juan Hormaechea 9|39195||1ie|17d|mo
+Apartamentos Dos Torres|ap|||Barrio El Hoyo 1|39195||1hz|10r|mo
+Apartamentos Madera y Mar|ap|||Barrio Calleja 8|39195||1jr|15z|mo
+Apartamentos Solamaza|ap|||Barrio El Corrillo 9|39195||1io|15w|mo
+Hospedaje Casa Manuel|ap|||Barrio La Maza 2|39195||1hv|11h|mo
+Los Ánades, Apartamentos Turísticos|ap|||Barrio El Buen Gusto 5|39195||1i0|15d|mo
+Posada Las Anjanas de Isla|ch|||Gracedo 10|39195||1j9|13c|mo

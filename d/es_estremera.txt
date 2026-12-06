@@ -1,0 +1,4 @@
+@es_estremera|0|0|es|Estremera
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Rincon De Higuerlop|h|||CALLE de la Iglesia 25|28595|||||9
+El Convento|x|||CALLE de Teresa Fuentes Camacho 6|28595||||m|9

@@ -1,0 +1,4 @@
+@es_paretsdelvalles|0|0|es|Parets del Vallès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Parera|h||16|Carrer Sant Joan Bosco 6-8|08150|||||3
+Parets Els Pins|h|1|12|Avinguda Catalunya 2|08150|||||3

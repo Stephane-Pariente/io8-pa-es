@@ -1,0 +1,6 @@
+@es_villaralbo|41.2|-5.9|es|Villaralbo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Aurelia|h|3||Carretera DEL RIO 52|49159||29t|1o7||8
+Casa Rural "El Cascajal"|ah||||||174|1cn|o
+Hostal 711|ah||||||2jc|28c|o
+Hotel el Convento|h|4|||||2lo|26y|o

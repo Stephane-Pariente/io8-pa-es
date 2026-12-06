@@ -1,0 +1,60 @@
+@es_soria|41.3|-4.1|es|Soria
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Leonor Miron|h|4|32|Paseo PASEO DEL MIRON, S/N|42005||3md|cno|o
+La Vitorina|h|1|20|Paseo DE LA FLORIDA 35|42004||3mk|clz|o
+Noctis Hotel|h||18|Calle Paraje San Marcos 13|42005||3ci|cd8|o
+Boutique Hotel Castilla|h|2|8|Calle Claustrilla 5|42002||3kv|clf|o
+El Rincon De Gala|h|2|7|Venerable Palafox, 9|42001||3lp|ck4|o
+Hostal Caballeros|h|1|6|Calle CABALLEROS 25|42004||3kq|clk|o
+Hostal Centro Soria|h|2|6|Plaza Mariano Granados 2|42001||3kz|cl6|o
+Douris Temple|ah|2|5|Camino Monte De Las Animas, 7|42005||3lr|cpc|o
+Alba|h|2|3|Paseo SANTA BÁRBARA 13|42001||3mh|ck7|o
+Abaco|h|1||Paseo DE LA FLORIDA 35 1º|42004|||||8
+Abaster|h||||||3lb|clw|o
+Alda Ciudad De Soria|h|3||Calle ZARAGOZA, S/N|42004||3mg|cij||8
+Alda Rio Duero|h|2||Calle JOSE LUIS PALOMAR 8|42001|||||8
+Alda Soria Rooms|h|2||Calle NAVAS DE TOLOSA 21|42001|||||8
+Alfonso Viii|h|4||Calle ALFONSO VIII 10|42003|||||8
+Alvi|h|2||Calle ALBERCA, 2|42003|||||8
+Apolonia|h|3||Calle PUERTAS DE PRO 5|42002|||||8
+Arevacos|h|2||Calle CLEMENTE SAENZ 8 BIS|42002||3mh|clw||8
+Brasil|h|1||Callejón DE SAN CLEMENTE 3|42002|||||8
+Cadosa|h|3||Carretera CTRA. N-122, KM. 148|42005|||||8
+Campos De Castilla|h|3||Calle REAL 1|42190||3qt|cis||8
+Casa Diocesana Pio Xii|h|1||Calle SAN JUAN 5|42002|||||8
+Castilla|h|2||Calle CLAUSTRILLA 5|42001|||||8
+Centro|h|1||Plza. Mariano Granados, 2|42001|||||8
+Cortabitarte|h|3||Calle COLLADO 6|42005|||||8
+Dauria Suites HA|h|||Ronda de Eloy Sanz Villa|42003||3kh|cke|o
+Dwo Abaster|h|3||Plaza bernardo robles 5|42002|||||8
+El Palacio Suites By Standby|h|2||Calle PUERTAS DE PRO 1 1|42002|||||8
+El Pregonero Urban Suites|h|1||Callejón DEL PREGONERO 1|42001|||||8
+Finca San Marcos|h|4||Paraje SAN MARCOS 13|42005|||||8
+Herradores|pe|||Plaza RAMON BENITO ACEÑA 2 1º DCHA|42002|||||8
+Hostal Eras de Santa Bárbara|h|2|||||3mx|cjt|o
+Hostal La Posada|h|1||Plaza SAN CLEMENTE 6|42002|||||8
+Hostal Machado|h|1||Calle PEÑON 3|42005|||||8
+Hostal San Andres|h|2||Calle EDUARDO SAAVEDRA 24|42004|||||8
+Hostel Soria|h|||Calle de las Navas de Tolosa 21|42001||3li|cjp|o
+Hosteria Solar De Tejada|h|2||Calle CLAUSTRILLA, 1|42002|||||8
+Hotel &spa Convento San Francisco|h|4||Calle NICOLÁS RABAL 19|42003||15u|ye||8
+Hotel Alameda Centro|h|4||Plaza RAMON Y CAJAL 5 BJ|42002||3kv|cld||8
+Hotel Apartamento Collado 34|ap|2||Calle COLLADO 34|42002|||||8
+Hotel Green Cadosa|h|3|||||3ki|d31|o
+Hotel San Juan|h|2||Calle san juan 6|42003|||||8
+La Terraza De La Rota|pe|||Calle ROTA DE CALATAÑAZOR 4 1|42001|||||8
+La Venta De Valcorba|h|2||Carretera NACIONAL 122 KM.147|42005|||||8
+La Vieja Cantina|mh||||||2m6|bgw|o
+Los Cabañeros|h|2||Calle REAL 21|42190|||||8
+Parador "Antonio Machado"|h|4|||||3ki|co8|o
+Parador De Soria|h|4||Parque PARQUE DEL CASTILLO S/N|42005|||||8
+Quinta Mangas Verdes|mh||||||2m9|bfo|o
+Ruiz|h|2||Calle NUMANCIA 49|42001|||||8
+San Francisco|h||||||3kn|cka|o
+Santa Barbara|h|1||Paseo SANTA BARBARA 5 1º C|42005|||||8
+Santa Maria De Nazaret|h|1||Plaza Tirso de Molina 11|42004|||||8
+Soria Plaza Mayor|h|2||Plaza MAYOR 10|42002||3kp|cmc||8
+Viena|h|2||Calle GARCIA SOLIER, 1|42001|||||8
+Dauria Suites|ap|4||Calle RONDA ELOY SANZ VILLA 2 BIS|42003||||m|8
+Hôtel (nom non renseigné)|h|2||Calle Puertas de Pro 5|42002||3l1|cld|mo
+Hôtel (nom non renseigné)|h||||||3ko|d0w|mo

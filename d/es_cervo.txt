@@ -1,0 +1,4 @@
+@es_cervo|43.5|-7.6|es|Cervo
+Casa do Mudo|h|||25|27891||189|1fb|o
+Hostal Klein|mh||||||1g7|127|o
+Chalet (nom non renseigné)|ch|||Urb. Rio Cobo Acceso 19|27891||1ed|19m|mo

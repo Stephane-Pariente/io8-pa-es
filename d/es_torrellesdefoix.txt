@@ -1,0 +1,14 @@
+@es_torrellesdefoix|41.2|1.4|es|Torrelles de Foix
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Arianel·la de Can Coral|h||6|Avinguda Can Coral s/n|08737|||||3
+Mas els Igols|h||6|Barri la Berna-Masia Magí Po s/n|08737|||||3
+Can Japet|mh||5|Carrer de Sant Quintí 7|08737||1ge|1b6|o
+Ca la Laia|mh||3|Carrer del Nord 6|08737||1gf|1b2|o
+Ca la Rosa|mh||||||1ez|1qi|o
+Ca la Trini|mh|||Carrer del Raval 4|08737||1g9|1b1|o
+Cal Sala Habitación Rural|mh|||Carrer del Raval 60|08737||1fv|1c3|o
+Casa de Colònies Can Penyafort|ah||||||1nh|zd|o
+El Castell|mh|||Plaça de les Moreres 10|08737||1g5|1as|o
+L'Arianel·la|mh||||||1jp|1d3|o
+Cal Pau Cruset|ap|3|8|Cases CAL PAU CRUSET s/n|08737||1k5|1l8|m|3
+La casa del vino|ap||||||1om|14v|mo

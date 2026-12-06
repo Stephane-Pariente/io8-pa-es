@@ -1,0 +1,34 @@
+@es_mazarron|37.4|-4.9|es|Mazarrón
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+#15|Instituto de Turismo de la Región de Murcia, Hostal (14/02/2024)
+Hotel Dos Playas (30° Hotels)|h|4|138||||18o|rzi|o
+Ramada Resort|h|3|119||||1ak|s1o|o
+Albergue Puntas de Calnegre|mh||||||ua|qz8|o
+Alborán|h|||Concha Candau|30860|||||12
+Alegría Dos Playas|h|||Avda José Alarcón Palacios 79-81|30860|||||12
+Atrium Hotel|h|||Antonio Segado del Olmo|30877||3pb|yf||12
+Bahía|h|||Playa de la Reya, s/n|30860|||||12
+Casa Koot|mh|||calle Dilligencia 36-1|||1u9|rls|o
+Costa|pe|||del Pino|30870|||||14
+Costa Ii|h|||Calle San Juan, s/n|30870|||||12
+Egea I|pe|||Trafalgar|30860|||||14
+Egea Ii|pe|||Sierra del Carche, Ordenación Bahía|30860||1a0|s2d||14
+Guillermo Ii|h|||Calle Carmen, 7|30870||1j9|roa||12
+IMAS Las Colonias|ah||||||1cc|sjx|o
+La Cumbre|h|||La Cumbre, Parcela 1|30860||wv4|v33||12
+La Galerica|h|||Trafalgar|30860|||||12
+La Línea|pe|||San Isidro|30860|||||14
+La Venta|pe|||Avenida Narciso Yepes, s/n|30860|||||14
+Los Cisnes|pe|||Sierra de Cazorla|30860||1a2|s2n||14
+Playa Grande|h|||El Castellar|30860||18g|rvd||12
+Playasol|h|||Velero|30877||1af|rqj||12
+Ramón|h|||Constitución|30870|||||12
+Residencia El Peñasco - IMAS|ah||||||1bb|s4b|o
+Sensol|h|||Camposol. C/ Aljibe|30879||237|rca||12
+Sosiego Hostal De Mar|h|||Calle Corredera|30860|||||15
+Ureña|pe|||Aire|30860|||||14
+Apartamentos Oasis de las Palmeras|ap||||||19k|rnz|mo
+Apartamentos Pueblo Salado|ap||||||18s|s07|mo
+Casa Colorá|ch||||||1ke|r7x|mo
+Casa de la paera|ch|||carretera a la azohia 2|30868||18d|ss0|mo

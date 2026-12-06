@@ -1,0 +1,7 @@
+@es_villaverdedemedina|41.0|-5.3|es|Villaverde de Medina
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+CTR Dona Elvira|h||||||2k6|1o6|o
+El Jaraiz De Don Marciano|h|4||Calle DE LA IGLESIA 32|47465||2d4|24j||8
+El Caño|ch|||Calle Caño 85|47500||2kf|1p2|mo
+La Cañada|ch|||Calle Ronda Poniente|47480||1i5|15t|mo
+La Ruina|ch||||||2jn|1pb|mo

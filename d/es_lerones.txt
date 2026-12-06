@@ -1,0 +1,4 @@
+@es_lerones|42.9|-4.7|es|Lerones
+Posada Valle del oso|h||15|Mayor|||1ir|12s|o
+La Torre de Perrozo|h||||||1oo|13d|o
+Posada Rural El Hoyal|ch|||Barrio La Gloria|||1d1|17g|mo

@@ -1,0 +1,9 @@
+@es_manzanareselreal|40.6|-4.0|es|Manzanares el Real
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue Peña Sacra|ah|||Camino de la Peña Sacra|28410||11m|xu|o
+El Tranco|h|||CALLE del Tranco 4|28410|||||9
+El Yelmo|h|||AVDA de la Pedriza 67|28410|||||9
+La Pedriza|h|2||CALLE del Urumea 8-10|28410||z1|115||9
+Mirador La Maliciosa|h|||AVDA de la Pedriza 60|28410|||||9
+Parque Real|h|2||CALLE del Padre Damián 4|28410||z7|11p||9
+Casa Rural Mirador La Maliciosa|ch||||||11g|yg|mo

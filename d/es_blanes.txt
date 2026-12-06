@@ -1,0 +1,33 @@
+@es_blanes|40.0|-2.1|es|Blanes
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Esplèndid|h|3|397|Carrer Olivers s/n|17300|||||3
+Hotel Beverly Park|h|4|201|Carrer de Mercè Rodoreda 7|17300||pli|yf||3
+Pimar Spa|h|3|177|Passeig S'Abanell 8|17300|||||3
+Pi-Mar|h|3|175|Passeig de S'Abanell 8|17300||cva|11pd|o
+Blaumar|h|4|174|Carrer Mercè Rodoreda 5|17300|||||3
+Boix Mar|h|3|155|Carrer Enric Morera 5|17300|||||3
+Blaucel|h|4|138|Avinguda Vila de Madrid 27|17300||ct9|11ns||3
+Mar Ski|h|3|120|Passeig S'Abanell 4|17300|||||3
+Hotel Horitzó|h|4|109|Passeig de s'Abanell 11|17300||cv8|11pb||3
+Stella Maris|h|3|90|Carrer Vila de Madrid 18|17300||ctu|11nv||3
+Costa Brava|h|3|76|Carrer Anselm Clavé 48|17300||cxs|11pu||3
+Petit Palau|h|4|55|Carrer Lluís Companys 19|17300|||||3
+Hostal Isabel|h||42|Carrer JOSEP TARRADELLAS 56|17300|||||3
+Hostal Miranda|h||39|Carrer Josep Tarradellas 50|17300|||||3
+Doll|h||30|Passeig Pau Casals 70-71|17300|||||3
+Hostal Regina|h||29|Carrer Esperança 47-49|17300|||||3
+Setmanes|h||23|Carrer Antiga 26|17300|||||3
+Hostal Los Maños|h||18|Carrer Aragó 1|17300||vs|ahp||3
+Bonavista|h||16|Carrer Valldolig 2|17300|||||3
+La Barca|h||16|Carrer Jaume I 11|17300|||||3
+Casa Indiana Hotel Boutique|h|4|10|Passeig de Dintre 2|17300|||||3
+Sa Malica|h||10|Carrer Sant Andreu sa Palomera 2|17300|||||3
+Apartments Europa|h|3||Carrer Lluís Companys 23-25|17300||cv6|11o0|o
+Blau Mar|h|4||Carrer de Mercé Rodoreda 5|17300||ct4|11nq|o
+Can Setmanes by CozyCatalonia Hostal Central|h||||||cxb|11q2|o
+Casa Indiana|h|4|||||cwp|11qm|o
+MarSki|h||||||cve|11pf|o
+Stelamaris|h||||||cus|11oe|o
+Apartaments AR Muntanya Mar|ap|||Carrer del Maresme 3|17300||cw5|11pg|mo
+Appartement touristique (nom non renseigné)|ap||||||cv3|11od|mo
+piso natura|ap||||||cyq|11rd|mo

@@ -1,0 +1,37 @@
+@es_sessalines|39.2|-4.3|es|Ses Salines
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Club Colonia De Sant Jordi|h|4|395|ESTANYS, SN. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Romantica|h|4|241|Carrer CARABELA, 4. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Marques|h|4|191|MOLI DE SA SAL, S/N. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||wc6|1ho||5
+Iberostar Selection Es Trenc|h|5|145|Plaça CRISTOFOL COLON, S/N. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||ww|1k7x||5
+Tres Playas|h|4|137|Carrer ESMERALDA, 6. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||y8|1k7r||5
+Universal Grand León & Spa|h|5|127|Carrer SOL, S/N. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||xg|1k8n||5
+Honucai|h|4|78|Carrer BONANÇA, 1. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||we|1kaw||5
+Isla De Cabrera|h|4|75|Carrer ROCIO, S/N. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Cabo Blanco|h|4|66|CARAVEL·LA, 2. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Boutique Hotel El Coto|h|5|50|Carrer PRIMAVERA, 8. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Villa Chiquita|h|5|41|Carrer ESMERALDA, 14. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||yg|1k7w||5
+Bluewaterhotel|h|3|32|Passeig DE LA ROSA, 14. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Ca´n Bonico|h|4|29|SANT BARTOMEU, 8. 07640 Salines (Les), SES SALINES, Mallorca|07640|||||5
+Martorell|h|3|29|Carrer CERVANTES, 2. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||wp|1ka6||5
+Es Turo|h|4|17|Carrer CAS PERETS, S/N. 07640 Salines (Les), SES SALINES, Mallorca|07640||16m|1kxi||5
+Doris|h|1|16|ESTANQUES 56, S/N. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Boutique Hotel Colonial|h|3|10|Carrer GABRIEL ROCA, 9. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Playa|h|2|8|MAJOR, 25. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638|||||5
+Albergue de Peregrinos Jesús Otero|ah||2||||wcc|1i3|o
+Blau Colònia Sant Jordi|h|4||Camí dels Estanys 3|07638||xy|1kaw|o
+Can Bonico|h||||||12r|1kr5|o
+Casa Octavio|mh||||||wcf|1i2|o
+Fontsanta|h||||||16w|1kg0|o
+Hostal Colonial|mh||||||vz|1ka9|o
+Posada|h||||||wcw|1i0|o
+Sa Carrotja|h||||||13z|1kob|o
+Sant Francesc d’Assís|ah||||||vl|1kab|o
+Villa Station|h|3||Carrer Mestral 3|07640||138|1ks7|o
+s'Hort de Can Carrió|h||||||16s|1kvr|o
+s'Hort des Turó|h||||||10f|1kh0|o
+Apartamentos Estanques|ap|||Carrer Estanys 33|07638||wf|1ka3|mo
+Hostal cololnial|ap||||||w0|1kaf|mo
+Hôtel (nom non renseigné)|h||||||10h|1kc6|mo
+Isla De Cabrera|ap|4||MARQUES DEL PALMER, S/N. 07638 Colònia De Sant Jordi, SES SALINES, Mallorca|07638||||m|5
+Pizà|ap||||||vl|1kak|mo

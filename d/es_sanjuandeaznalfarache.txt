@@ -1,0 +1,3 @@
+@es_sanjuandeaznalfarache|37.2|-6.2|es|San Juan De Aznalfarache
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ilunion Alcora Sevilla|h|4|401|Cr San Juan Tomares Km 1|41920||1b9|1ah||1

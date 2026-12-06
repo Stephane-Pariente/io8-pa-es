@@ -1,0 +1,5 @@
+@es_merindaddesotoscueva|0|0|es|Merindad de Sotoscueva
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Blablao|pe|||Calle San Juan Bautista, 7|09557|||||8
+Casona De Sotoscueva|h|3||Calle Real 27|09568|||||8
+Hotel Izarbe|h|4||Poblado LA PARTE DE SOTOSCUEVA 17|09568|||||8

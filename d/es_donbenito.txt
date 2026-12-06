@@ -1,0 +1,9 @@
+@es_donbenito|38.8|-6.2|es|Don Benito
+Hostal "Fuente de la Magdalena"|h||||||1mt|1g6|o
+Hostal El Paraíso|h||||||19f|2ra|o
+Hotel Finca la Desa|h||||||2mr|22o|o
+Hotel Triana|h||||||2nc|24d|o
+Hotel Vegas Altas|h|4|||||174|2hb|o
+Hotel Veracruz|h|2||Avenida de las Vegas Altas 105|06400||19s|2v0|o
+Pensión El Olivo|mh|||Avenida de las Vegas Altas 109|06400||19s|2v6|o
+Tierra Restaurante Hotel|h|2|||||1bj|2j3|o

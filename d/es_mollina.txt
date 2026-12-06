@@ -1,0 +1,11 @@
+@es_mollina|36.9|-4.9|es|Mollina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada De Jose Maria El Tempranillo|h|3|34|Ctra.archidona-alameda, Km.708|29532|||||1
+El Molino De Saydo|h|2|32|Cr Sevilla Malaga K 146 0|29130|||||1
+Fortes La Nuit|h|2|13|Avda. Del Limonar, 23|29532|||||1
+Hostal Deportes Paco|h||||||1ns|1je|o
+Kanada&ma|h||||||12d|1c8|o
+La Nuit|h|||Avenida del Limonar 19|29532||1p3|1v9|o
+Molino Saydo|h|2||Autovía de Andalucía|29532||1ju|21r|o
+Chalet de Espe!|ch||||||12l|1zm|mo
+Domicilio Particular|ch|||Calle de los Nogales 4|29532||1op|1us|mo

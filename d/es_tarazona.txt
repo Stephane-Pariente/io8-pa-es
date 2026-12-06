@@ -1,0 +1,9 @@
+@es_tarazona|41.7|-1.9|es|Tarazona
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Brujas Irues|h|2|56|Avda. Teresa Cajal, 24|50500||1hr|1do||7
+La Fonda Bed & Breakfast|h|2|17|C/ Marrodan, 17 Y C/ Cañuelo,|50500|||||7
+Encanto Tarazona|h|3|16|Plaza España, 9, Bis|50500||1l1|1c2||7
+Santa Agueda|h||11|Visconti, 26|50500|||||7
+La Merced De La Concordia|h|4|7|Pza. La Merced, 2|50500|||||7
+La Fonda B&B|h||||||1kt|1cd|o
+Torre Chiguita|mh|||Calle Carrera de Borja 2|||1jt|1dc|o

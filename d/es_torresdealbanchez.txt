@@ -1,0 +1,3 @@
+@es_torresdealbanchez|0|0|es|Torres De Albanchez
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural Zahara De Los Olivos|h|2|16|Avda. Andalucia, 175|23391|||||1

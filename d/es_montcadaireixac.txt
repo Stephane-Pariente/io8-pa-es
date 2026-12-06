@@ -1,0 +1,6 @@
+@es_montcadaireixac|41.3|2.0|es|Montcada i Reixac
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sercotel Ciutat de Montcada|h|4|105|Carrer Verdi 12|08110||1ib|1e6||3
+Hotel Montcada|h|1|44|Carrer Beat Oriol s/n|08110|||||3
+Ventura|h||13|Carrer Àngel Guimerà 18|08110|||||3
+ApartHotel Montcada|h|||Carrer Beat Oriol 26|08110||1h2|1eo|o

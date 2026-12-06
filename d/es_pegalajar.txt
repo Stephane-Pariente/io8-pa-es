@@ -1,0 +1,10 @@
+@es_pegalajar|37.5|-3.8|es|Pegalajar
+Albergue de Acogida|ah||||||27l|1g1|o
+Alojamiento Rural "Casa Gasparico"|mh||||||11x|186|o
+Apartamentos Rurales "Mezquita de Mágina"|mh||||||11k|18f|o
+Casa Rural "El Cantón"|mh||||||119|185|o
+Casa Rural "Pan Si Llevas"|mh||||||11w|18f|o
+Hotel Restaurante El Oasis|mo||||||1dx|1c4|o
+Villa Rosario|mh||||||22g|24t|o
+Alojamiento rural Huerto del Francés|ch|||Paseo del Puerto 16|23110||1vr|18n|mo
+Cortijo de Bornos|ch||||||1ht|20q|mo

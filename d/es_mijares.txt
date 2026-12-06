@@ -1,0 +1,9 @@
+@es_mijares|40.1|-5.1|es|Mijares
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Camino de las Estrellas|h||17||||1ub|1gp|o
+Barbacedo|h|2|15|Carretera AVILA-CASAVIEJA 68|05461||1j0|219|o
+Casa Doña Ligia|h|2||Travesía AYUNTAMIENTO 7|05461|||||8
+La Posada|h|2||Esquinilla, 9|05461||1ip|20p||8
+Apartamento rural|ap|||Calle de San Sebastián 31|05461||1ji|21l|mo
+Casa Ligia|ch|||Travesía del Ayuntamiento 7|05461||1ir|20w|mo
+Casa Rural El Labradero|ch||||||1dp|1ws|mo

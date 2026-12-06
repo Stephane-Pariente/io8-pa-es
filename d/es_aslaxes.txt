@@ -1,0 +1,5 @@
+@es_aslaxes|43.0|-8.0|es|As Laxes
+Albergue A Lagoa|ah||||||wh|1d3|o
+Albergue de Peregrinos|ah||||||vm|17p|o
+O Abrigo|ah||||||vb|16f|o
+Auberge de jeunesse (nom non renseigné)|ah||||||10u|1cm|mo

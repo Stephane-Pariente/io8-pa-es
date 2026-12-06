@@ -1,0 +1,102 @@
+@es_santantonideportmany|38.8|1.1|es|Sant Antoni de Portmany
+NYX Hotel|h|4|209||||1bj|1ks|o
+OKU Ibiza|h|5|185|Camí des Portixol 2|07820||1h0|1hy|o
+The Red|h||118||||1e2|1l1|o
+The Blue Apartments|h||40|Carrer de Ramón y Cajal 1|07820||1e2|1kx|o
+Sa Clau|h||34|Carrer del Progrés 1|07820||1dy|1ki|o
+The Purple Hotel|h||28|Carrer d'Antoni Riquer 23|07820||1ee|1jt|o
+Abrat|h||||||1fq|1ip|o
+Adelino|h||||||1f5|1kf|o
+Alicante|h||||||1f2|1kk|o
+Amistat|ah||||||1fa|1jf|o
+Ap. El Moro|h|||Avinguda d'Isidor Macabich 15|07820||1fh|1j6|o
+Ap. Poniente Playa|h|||Carrer de Velázquez 8|07820||1fb|1iz|o
+Apolo|h|||Carrer de Francisco de Goya 5|07820||1ax|1mm|o
+Arenal|h|3||Avinguda del Doctor Fleming 16|07820||1cr|1lv|o
+Atalaya|h||||||1fi|1ju|o
+Azul|h||||||1f1|1j7|o
+Azuline Hotel Llevant|h||||||1e7|1kz|o
+Baleàric|h||||||1f3|1ji|o
+Base Hotel|h||||||1e2|1kb|o
+Bellamar|h||||||1b9|1l1|o
+Blau Parc|h||||||1fb|1is|o
+Bonito Ibiza|h|||Carrer Des Molí 9|07820||1bj|1lk|o
+Can Pepis|h||||||1k4|1zk|o
+Casita Blanca|h|||Carrer de Menéndez Pidal 14|07820||1fb|1kv|o
+Central Park|h||||||1dy|1lg|o
+Cervantes|h||||||1et|1k2|o
+Cisne|mh|||Carrer de Vara de Rey 7|07820||1e6|1k5|o
+Coixet Plaza|h||||||1f6|1kv|o
+Cubanito|h||||||1gn|1hv|o
+Dinamarca|h||||||1ey|1kn|o
+El Progreso|h|||Carrer del Progrés 40|07820||1en|1km|o
+Es Cucons|h||||||1rw|1oz|o
+Es Pla|h|||Avinguda de Portmany 7|07820||1e2|1m2|o
+Es Retiro|h||||||1ez|1ke|o
+Es Vedrá|h||||||1e3|1k0|o
+Ferrer|h||||||1e2|1ku|o
+Florencio|h||||||1ey|1k1|o
+Flores|h||||||1ej|1kl|o
+Gran Sol|h|3||Carrer de la Soletat 49|07820||1f4|1is|o
+Hostal Anibal|ah|||Carrer de Miquel Angel 4|07820||1be|1mr|o
+Hostal Ca'n Juray|ah||||||1bf|1mu|o
+Hostal Roca|mh|||Carrer de Sant Mateu 9|07820||1e5|1kh|o
+Hotel Galfi|h|2|||||1bs|1mg|o
+Hotel Mar Amantis II|h|||Carrer Cala De Bou|||1ad|1j2|o
+Hotel Portmany|h||||||1dy|1kf|o
+Hotel Ses Savines|h||||||1c1|1lr|o
+Hoteles apartamentos Ses Savines, Arenal|ch||||||1bw|1lm|o
+Ibiza Rocks Hotel|h|||Carrer de Cervantes 27|07820||1et|1jj|o
+Jovial|h||||||1ez|1jf|o
+La Torre|h|||Capi Negret|07820||1j2|1fl|o
+M|h||||||1f8|1kh|o
+Manolita|h||||||1f9|1kn|o
+Marfil|h||||||1er|1kw|o
+Marian|h||||||1fd|1k0|o
+Marino|h||||||1fa|1kf|o
+Micaló|h||||||1f7|1kl|o
+Montaña|h||||||1fe|1ku|o
+Nicolau|h||||||1f5|1k1|o
+Norte|h||||||1f6|1js|o
+Orosol|h||||||1eq|1kx|o
+Orosol 2|h||||||1ey|1kx|o
+Orvay|h||||||1f1|1jl|o
+Osiris|h||||||1bb|1l4|o
+Pacífic|h||||||1e5|1lw|o
+Palmyra|h|||Avinguda del Doctor Fleming 18|07820||1cj|1lx|o
+Partit|h||||||1fa|1kz|o
+Pikes Hotel|h|||Camí de sa Vorera 30|07820||1h2|1p5|o
+Pino Verde|h||||||1f9|1ky|o
+Puchet|h|||Avinguda del Doctor Fleming 51|07820||1b7|1mh|o
+Puet|h||||||1ez|1jk|o
+Ricar|h||||||1eg|1jx|o
+Royal|h||||||1ee|1kl|o
+Sala Torres|mh||||||1f3|1kk|o
+Salada Maimo|mh||||||1eu|1ka|o
+San Francisco|h||||||1f0|1jn|o
+Stic|h||||||1e2|1js|o
+THB Ocean Beach|h|4|||||1bm|1l3|o
+Tarba|h|||Carrer de Ramón y Cajal 20|07820||1ee|1l0|o
+The White Apartments|h|||Avinguda del Doctor Fleming 3|07820||1dx|1ld|o
+Torres|h||||||1ev|1k8|o
+Tramuntana|h||||||1e7|1kt|o
+Tropical|h||||||1es|1k6|o
+Valencia|h||||||1fk|1kb|o
+Vibra Central City Aparthotel|ap|||Carrer de Sant Antoni 29|07820||1dz|1j9|o
+Vibra District Hotel|h|||Avinguda de Portmany 1|07820||1e2|1lg|o
+Vibra Marco Polo I|h|||Avinguda de Portmany 8|07820||1dw|1lp|o
+Vibra Marco Polo II|h|3||Avinguda de Portmany 10|07820||1dv|1ly|o
+Vibra Sanan Aparthotel|h|||Carrer del General Balanzat 13|07820||1dv|1j8|o
+Vibra Yamm Sunset Hotel|h||||||1e2|1il|o
+Vibra Yamm Urban Hotel|h|||Carrer de Lepant 4|07820||1e4|1iq|o
+Wi Ki Woo|h||||||1fq|1ig|o
+Mar i Vent|ap||50||||1e0|1it|mo
+Apartamentos Vibra Caleta|ap|||Carrer de Santa Rosalia 29|07820||1fe|1j5|mo
+Campanilla|ch|||Camí de Cala Salada 10|07820||1jw|1ks|mo
+El Paso|ch|||Camí de Cala Salada 12|07820||1jz|1ko|mo
+Excelsior|ap|||Carrer de Cristòfol Colom 10|07820||1e6|1k3|mo
+Hôtel (nom non renseigné)|h|||Avinguda del Doctor Fleming 35|07820||1cc|1m7|mo
+Hôtel (nom non renseigné)|h|||Avinguda del Doctor Fleming 55|07820||1b0|1mj|mo
+Hôtel (nom non renseigné)|h|||Carrer des Vedranell 6|07820||1be|1m3|mo
+Vibra Calima Apartments|ap|||Carrer de Santa Rosalia 33|07820||1fe|1iz|mo
+Vibra Monterrey|ap||||||198|1i4|mo

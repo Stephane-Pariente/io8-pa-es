@@ -1,0 +1,6 @@
+@es_onda|0|0|es|Onda
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hotel Plana Onda|h|3|61|Avenida Castilla La Mancha, 5|12200|||||4
+Shhh|h|4|39|Avenida Mediterraneo Pol. Ind. Sis Quarts, S/n|12200|||||4
+Gran Hotel Toledo|h|3|25|Calle Argelita, 20|12200|||||4
+M&a Hostal|h||12|Polígono Apeadero De Betxi, 21|12200|||||4

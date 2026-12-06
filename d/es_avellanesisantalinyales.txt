@@ -1,0 +1,4 @@
+@es_avellanesisantalinyales|0|0|es|Avellanes i Santa Linya, les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Sant Jordi|h||5|Carrer SANT JORDI S/N|25612|||||3
+Cal Ribero|h|1|2|Carrer Santa Anna (Accés per C/Nou s/n) 5|25612|||||3

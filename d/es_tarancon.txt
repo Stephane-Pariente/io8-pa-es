@@ -1,0 +1,8 @@
+@es_tarancon|39.8|-3.2|es|Tarancón
+Ansares|h|4|||||1l6|1ec|o
+Finca La Cervalera|h|2|||||1qb|1ap|o
+Finca la Estacada|h||||||1q7|1x6|o
+Hostal La Estación|h|1|||||1lw|1hd|o
+Hostal-Bar residencia Elizabeth|mh||||||1w5|11x|o
+Hotel San Isidro|h||||||18d|23s|o
+Sur|h||||||1ki|1i8|o

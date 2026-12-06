@@ -1,0 +1,4 @@
+@es_villamena|0|0|es|Villamena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hacienda Señorio De Nevada|h|4|25|Ctra. De Conchar, S/n|18659|||||1
+Albercas De Conchar|h|1|11|Cl Huertecilla, S/n|18659|||||1

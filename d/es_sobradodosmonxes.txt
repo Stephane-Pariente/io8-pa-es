@@ -1,0 +1,5 @@
+@es_sobradodosmonxes|42.9|-8.2|es|Sobrado dos Monxes
+Pensión Vía Sacra|mh||12|Praza do Portal 17|15813||12y|1d3|o
+Albergue Lecer|ah||1|Calle Casiñas 12|||13e|1dh|o
+Albergue de Peregrinos de Sobrado|ah||||||12l|1d4|o
+Auberge de jeunesse (nom non renseigné)|ah||||||13e|1di|mo

@@ -1,0 +1,358 @@
+@es_granada|36.5|-8.0|es|Granada
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gran Hotel Luna De Granada|h|4|367|Pl Manuel Cano 2|18003||57y|xuu||1
+Abades Nevada Palace|h|4|258|Calle De La Sultana Nº 3|18008||515|y0n||1
+Barcelo Carmen Granada|h|4|251|Calle Acera Del Darro Nº 62|18005||569|xyp||1
+Barceló Granada Congress|h|5|246|C/ Maestro Montero, 12|18004||559|xw5||1
+Saray|h|4|243|Cl Profesor Tierno Galvan, 4|18006|||||1
+Hotel Melia Granada|h|4|232|Calle Cl Angel Ganivet 7|18009||570|xyp||1
+Bravo Granada|h|2|226|Calle Nuestra Señora De La Salud Nº 5|18014||5bn|xun||1
+Hmo Molina Olea Martina|h|4|205|Av Avda. De La Constitucion 18|18012|||||1
+Porcel Alixares|h|4|196|Av Alixares Del Generalife S\ 0|18009|||||1
+Macia Real De La Alhambra|h|4|185|Cl Mirador Del Genil, 2|18008||54a|y6d||1
+Hotel Eurostars San Anton|h|4|173|Calle San Anton Nº 74|18005||55g|xyi||1
+Granada Center|h|4|169|Av Fuentenueva S/ 0|18002||58o|xw1||1
+Catalonia Granada|h|4|153|Av Madrid 10|18012||5ab|xx3||1
+Occidental Granada|h|4|141|Cl Alhamar, 46-48|18004||55v|xx5||1
+Hotel Turia Granada|h|4|136|Avenida Constitución, 21|18002||5aa|xw9||1
+Los Ángeles|h|4|128|Cuesta Escoriaza Nº 17|18008|||||1
+Allegro Granada|h|4|122|Avenida de Pulianas 10|||5bi|xxa|o
+Hotel Granada By Pierre Vacances|h|4|122|Avda. De Pulianas, 10-14|18012|||||1
+Hotel Porcel Sabica|h|4|121|Calle Pedro Antonio De Alarcon Nº 8|18005||561|xx7||1
+Andalucia Center|h|4|115|Avda. America, S/n|18006||53s|xy6||1
+Living Experience Granada|h|2|115|Avenida Del Conocimiento Nº 68|18006|||||1
+Alhambra Palace|h|5|108|Plaza Arquitecto Garcia De Paredes, 1|18009||578|y0z||1
+Checkin Camino De Granada|h|4|107|CARRETERA ANTIGUA DE MÁLAGA Km 29|18015||5c5|xn0||1
+Vincci Albayzin|h|4|104|Carrera De La Virgen, 48|18009||561|xz5||1
+Macia Condor|h|4|103|Av De La Constitucion 6|18012||5a1|xx6||1
+Urban Dream Granada|h|4|103|Cl Camino De Ronda 107|18003||57t|xvi||1
+Macia Monasterio De Los Basilios|h|3|95|Cl Paseo De Los Basilios 2|18008|||||1
+Hotel Aurea Catedral|h|4|94|Calle Carcel Baja Nº 11-13|18001||581|xye||1
+Senator Granada Spa|h|4|85|Paseo Del Violon, S/n|18006||54y|xy2||1
+B&b Granada Estación|h|4|81|Avenida Juan Pablo Ii Nº 35|18014||5ep|xu5||1
+Atenas|h|2|80|Cl Gran Via 38|18010||58w|xyb||1
+Don Juan|h|3|80|Cl Martinez De La Rosa 9|18002||584|xw1||1
+Ac Palacio Santa Paula|h|5|75|Gran Via, 33|18001|||||1
+Hotel Macia Granada Five Senses Rooms & Suites|h|3|75|Calle Postigo De Velutti Nº 2|18001|||||1
+Hotel Palacio de Santa Paula|h|5|75|Calle Gran Vía de Colón 31|||58p|xy7|o
+Gran Hotel Claridge Granada|h|5|70|PLAZA Villamena Nº 1|18001||584|xyg||1
+Nh Collection Victoria|h|4|70|Puerta Real De España, 1|18000|||||1
+Sercotel Palacio De Los Gamboa|h|4|70|Plaza Gamboa, S/n|18009|||||1
+Hotel Luna Arabial|h|3|69|Calle Arabial 83|||580|xuz|o
+Hesperia Granada Centro|h|4|68|Plaza de Gamboa|||57c|xyv|o
+Casablanca|h|3|67|Cl Frailes 5|18005|||||1
+Room Mate Leo|h|4|67|Calle Campo Verde Nº 1|18001||57a|xy5||1
+Aurea Washington Irving|h|5|60|Calle Paseo Del Generalife Nº 10|18009||57a|y1y||1
+Hotel YIT Casablanca|h|3|60|Calle Frailes 5|||56r|xy2|o
+Princesa Ana|h|4|59|Av De La Constitucion 37|18012||5an|xvj||1
+Eurostars Puerta Real|h|4|58|Cl Acera Del Darro 24|18005||56q|xyd||1
+Reina Cristina|h|3|56|Calle Tablas Nº 4|18002||57u|xxi||1
+Universal|h|3|56|Cl Recogidas 16|18002|||||1
+Comfort Dauro 2|h|3|52|Cl Navas 5|18009|||||1
+Anacapri|h|3|50|Cl Joaquin Costa 7|18010||57x|xyy||1
+Bibo Hotel Recogidas|h|4|50|Cl Recogidas, 7|18005|||||1
+Exe Triunfo Granada|h|4|46|Plaza del Triunfo 19|18010||59h|xy7|o
+Hotel Monasterio Granada|h|2|46|Calle Gran Capitan Nº 3|18002||58k|xx8||1
+Boutique Hotel Luna Triunfo Granada|h|4|44|Pl Del Triunfo 19|18010|||||1
+Macia Plaza|h|2|44|Pl Nueva 4|18010||582|xzb||1
+Porcel Navas|h|3|44|Cl Navas 24|18009|||||1
+Crisol Guadalupe|h|3|42|Paseo De La Sabica Nº 30|18009||571|y2n||1
+Saylu|h|4|42|Calle Almaciles, Ctra. De Huetor Vega - Enlace Ronda Sur Nº 19|18008|||||1
+Casual Ilbira Granada|h|4|41|Calle Fortuny Nº 7|18009|||||1
+Eurosol|pe||40|CL CAMINO DE RONDA 166 Plta/Piso 1º Pta/Letra A|18003|||||1
+Hospes Palacio De Los Patos|h|5|40|Calle Solarillo De Gracia Nº 1|18002||56o|xxd||1
+Parador De Turismo De Granada|h|4|40|Cl Real De La Alhambra S\ 0|18009|||||1
+San Joaquin|pe||40|CL MANO DE HIERRO, 14 y 16|18001|||||1
+Palacio Gran Vía|h|5|38|Calle Gran Vía Nº 14|18010||584|xyr||1
+Eurostars Gran Via|h|5|37|Cl Gran Via De Colon, 20|18010||58b|xyn||1
+Reino De Granada|h|3|37|Cl Recogidas, 53|18002||56a|xww||1
+Don Quijote|pe||36|Cardenal Mendoza, 5|18001|||||1
+Hotel Dauro|h|3|36|Calle Acera del Darro 19|18005||55z|xz1|o
+Hotel Dauro Premier|h|3|36|Cl Acera Del Darro 19|18005|||||1
+Inglaterra|h|3|36|Cl Cetti Meriem 4|18010|||||1
+La Casa De La Trinidad|h|4|36|Cl Capuchinas, 2 (esquina Plaza Trinidad)|18001|||||1
+Puerta De Las Granadas|h|3|36|Cuesta De Gomerez, 15|18009||57u|xzk||1
+Palacio De Santa Ines|h|3|35|Cl Cuesta Santa Ines 9|18010||58f|xzx||1
+Arc House Granada|pe||34|Calle Sol Nº 27|18003||57v|xvp||1
+Boutique Hotel Luna Granada Centro|h|4|34|CALLE ACERA DEL DARRO Nº 44-46 Compl.Dom. ENTRADA A PARKING POR CALLE SAN ISIDRO Nº3|18005||56i|xyj||1
+Carlos V|h|1|33|Pl De Los Campos 4|18009|||||1
+Granada Centro Navarrete|h|2|32|Cl Navarrete, 7|18001||597|xxz||1
+Monjas Del Carmen|h|4|32|Plaza De Cuchilleros|18003||57s|xz9||1
+U-sense Granada Centro|h|3|32|Pl Bibrrambla 4|18001||57h|xy8||1
+Hotel Los Girasoles|h|2|31|Cl Cardenal Mendoza 20|18001|||||1
+La Perla Granada Suites|pe||31|Plaza De La Universidad, 1|18001|||||1
+Sacromonte|h|3|31|Pl Lino 1|18002||57c|xxw||1
+Soho Boutique Granada|h|4|31|Plaza Isabel La Catolica Nº 5|18009||57n|xz0||1
+Villa Oniria|h|4|31|Cl San Anton, Esquina Nueva De San Anton|18001||56f|xy9||1
+Ana Maria|h|3|30|Cl Camino De Ronda 101|18003||57j|xvn||1
+El Pilar|pe||30|Cl Madre Riquelme, 2|18002|||||1
+Honest Granada Hotel|h|3|30|Cl Alhondiga 8|18001|||||1
+Hotel Las Nieves|h|3|30|Calle Alhóndiga 8|18001||578|xy0|o
+Presidente|h|2|30|Cl Recogidas 11|18005||56s|xxt||1
+Hotel Castelo|h|2|27|CALLE tablas Nº 8|18002||1d67|10y||1
+Plaza Nueva|h|3|25|Calleja Imprenta Nº 2|18010||582|xza||1
+Veronica|h|2|25|Cl Angel 17|18002|||||1
+Casa 1800 Granada|h|3|24|Cl Benalua, 11|18010|||||1
+Hotel Booutique Las Almenas|h|3|24|CALLE AVENIDA ANDALUCES Nº 10 Calif.Nº A Plta/Piso 2º|18014|||||1
+Sonia|h|1|24|Cl Gran Via 38|18010|||||1
+Nest Style Granada|pe||23|Plaza Del Carmen, 29|18009||576|xyk||1
+Casa Jazmin|pe||22|Cl Pedro Antonio De Alarcon 85|18003|||||1
+Salvador|h|2|22|Cl Duende 6|18005|||||1
+Cañaveral|pe||21|Cl Cañaveral 5|18003|||||1
+Duquesa Bed And Breakfast|pe||21|Cl Duquesa 10|18001||582|xxp||1
+Amc Granada|h|1|20|Cl Cuesta Gomerez 1|18009||57y|xzf||1
+Elena Maria|h|2|20|Av De La Constitucion 35|18012||5ak|xvn||1
+Parraga Siete|h|2|20|Cl Parraga 7|18002|||||1
+Seda Club Hotel|h|5|20|Calle Buensuceso Nº 2|18002||57q|xxn||1
+Hostal Verónica Centro|ah||19|Calle Ángel 17|||56w|xxn|o
+Olala Granada Suites|h|1|19|CALLE SAN ANTÓN Nº 34 Plta/Piso 1|18005|||||1
+Palacio De Los Navas|h|3|19|Cl Navas 1|18009||56z|xz2||1
+Casa Del Capitel Nazari|h|3|18|Cuesta De Aceituneros, 6|18001||58b|xzq||1
+Cedran|h|2|18|Cl Cedran, 5|18010|||||1
+Nevot|h|1|18|Cl Obispo Hurtado 24|18004|||||1
+Albero|h|1|17|Avda. Santa Maria De La Alhambra, Bl.4-1º-c|18008||54e|y67||1
+Alcazaba|pe||17|Cl San Juan De Dios 38|18001|||||1
+America|h|1|17|Cl Real De La Alhambra 53|18009||57s|y1g||1
+Antares Hotel Granada|mh||17|Calle Cetti Meriem 10|||585|xyz|o
+Landazuri|pe||17|Cl Cuesta De Gomerez 24|18009||57s|xzr||1
+Abadia|h|2|16|Cl Triana Baja, 7|18001|||||1
+Hotel Casa Palacete Tablas|h|3|16|CALLE TABLAS Nº 7 Compl.Dom. EDIFICIO COMPLETO|18002|||||1
+Hotel Suites Alixares|h|2|16|Paseo De La Sabica Nº 34|18009|||||1
+Meridiano|pe||16|Cl Angulo 9|18002||57z|xxf||1
+Princesa|pe||16|Cl San Matias 2|18009|||||1
+Ziri|pe||16|Cl Cardenal Mendoza 4|18001|||||1
+Angelica|pe||15|Cl Cristo De La Yedra 38|18012||1yn|xuv||1
+Futurotel Granada Dreams|h|2|15|Cl Almona Vieja Del Picon 10|18002||586|xww||1
+Gar Anat Hotel Boutique|h|3|15|Placeta De Los Peregrinos, 1|18009||57c|xz4||1
+Posada Del Toro|h|3|15|Cl Elvira, 25|18010||587|xyw||1
+Reina Mora|h|2|15|Cl Nueva De La Virgen, 40|18005|||||1
+Verona|h|2|15|Cl Recogidas 9|18002|||||1
+Vista Nevada|pe||15|CL DOCTOR GUIRAO GEA Nº 6 Plta/Piso 1|18012|||||1
+Antares|pe||14|Cl Cetti Meriem 10|18010||m6g|2eng||1
+Arriola|h|2|14|Calle Arriola Nº 14|18002||58y|xxk||1
+Casa Federico|h|1|14|Cl Horno De Marina 13|18001|||||1
+Casa Morisca|h|3|14|Cl Cuesta De La Victoria, 9|18010||58s|y18||1
+Pension Recogidas|pe||14|CALLE CL RECOGIDAS 6 Plta/Piso 4 Pta/Letra C|18002||56z|xy2||1
+Posada Jose Bocanegra|pe||14|Cl Cuesta Escoriaza 1|18009|||||1
+Zurita|pe||14|Pl De La Trinidad 7|18002||57v|xxm||1
+Ana Belen|pe||13|Calle Horno De Cerezo Nº 12|18002||u7x|x5r||1
+Aparthotel Palacio Almagra|ap||13|Calle Mirasol 18|||56g|xz6|o
+Casa De Los Mosaicos|h|3|13|Cl Cardenal Mendoza 15|18001|||||1
+Costa Azul|h|2|13|Cl Rosario 5|18009|||||1
+Montes, Los|pe||13|Cl Arteaga 3|18010|||||1
+Arabeluj|h|1|12|Cno Nuevo Del Cementerio, 46|18009||561|y24||1
+Arteaga|h|1|12|Cl Arteaga 3|18010||58t|xyg||1
+Gran Capitan|pe||12|Pl Gran Capitan 4|18002||585|xwf||1
+Hospedaje Almohada|pe||12|Cl Postigo De Zarate, 4|18001|||||1
+Hotel Casa Palacio Pilar Del Toro|h|3|12|Calle Hospital De Santa Ana, 12|18009||581|xzm||1
+Posada Castañeda|h|3|12|CALLE Bodegoncillos Nº 4|18010|||||1
+Rosa D`oro|h|3|12|Cl Carrera Del Darro, 23|18010||58d|y01||1
+Suecia|pe||12|Cl Molinos (huerta Los Angeles) 8|18009||y0|r15||1
+Zacatin|pe||12|Cl Ermita Nº 11|18001|||||1
+Arrayanes, Los|h|2|11|Cl San Diego 9|18005|||||1
+Barbieri Granada Hostel|pe||11|Cl Fabrica Vieja 6|18002|||||1
+Mesones|pe||11|Cl Mesones 44|18001||57n|xxz||1
+Ninfa, La|h|1|11|Cl Cocheras San Cecilio 9|18009|||||1
+Santa Isabel La Real|h|3|11|Cl Santa Isabel La Real, 17-19|18010||593|xzf||1
+Shine Albaycin|h|3|11|Cl Carrera Del Darro, 25|18010||58e|y03||1
+Veracruz|pe||11|Calle San Anton Nº 39|18005|||||1
+Alicante|pe||10|Cl Angel Barrios 1|18004|||||1
+Austria|pe||10|Cl Cuesta Gomerez 4|18009|||||1
+Casa Palacio Tauvin|h|1|10|Calle Mirasol Nº 20|18009|||||1
+El Zaguan|h|2|10|Nueva Santisimo, 4|18002|||||1
+Hostal El Olivo|h|1|10|Cl Navas, 14|18009|||||1
+Olimpia|pe||10|CL ALVARO BAZAN Plta/Piso 1|18010|||||1
+Paris|pe||10|Cl San Anton 3|18005|||||1
+Pension Ab|pe||10|Marques Don Gonzalo, 15|18004|||||1
+Pension Cleopatra|pe||10|Cl Mano De Hierro 18|18001||144w|2bp5||1
+Rodri|h|1|10|Cl Laurel De Las Tablas 9|18002||57z|xxl||1
+San Jose De La Montaña|pe||10|Cl San Jose Baja 19|18005|||||1
+roomsVITA&BAR|pe||10|CALLE Ecce Homo Nº 11|18009|||||1
+9 Secrets|pe||9|Carretera Malaga-bobadilla Nº S/n|18015|||||1
+El Hidalgo|pe||9|Cl Horno Del Espadero 8|18005|||||1
+La Redonda|pe||9|Camino De Ronda, 84|18004|||||1
+Mirador Del Jazmín|h|3|9|Cl Placeta De Porras 7|18010||58g|xzo||1
+Molinos|h|1|9|Cl Molinos 12|18009||571|y03||1
+Pensión Navarro Ramos Gomérez|pe||9|Cl Cuesta De Gomerez 21|18009|||||1
+Sueños De Lorca Guest House|pe||9|Cl Fabrica Vieja 18|18002|||||1
+Castil|pe||8|Cl Darrillo De La Magdalena 1|18002|||||1
+Hostal Casa De Reyes|h|2|8|Cl Laurel De Las Tablas 17|18002|||||1
+Hostal Casa Reyes 2|h|2|8|Cl Laurel De Las Tablas, 13|18002|||||1
+Hotel Boutique Escudo del Carmen|h|2|8|Calle Escudo Del Carmen Nº 4|18009|||||1
+Londres|pe||8|Cl Gran Via De Colon 29|18001||6vl|ffo||1
+Pension Veracruz 2|pe||8|Calle San Isidro Nº 8|18005|||||1
+Portugos|pe||8|Cl Lucena 10|18001|||||1
+Venecia Gomerez|pe||8|Cl Cuesta De Gomerez, 2, 2º|18009||57y|xze||1
+Carmen De La Alcubilla Del Caracol|h|3|7|Cl Aire Alta, 12|18009|||||1
+Gala Placida 1923|pe||7|AVENIDA Cervantes Nº 13 Pta/Letra 13|18008||54q|y1d||1
+Gomerez Gallegos|pe||7|CL CUESTA DE GOMEREZ 2 Plta/Piso 3|18009|||||1
+Khu Hotel|h|3|7|Plaza Bib-rambla, 22|18001||57i|xyf||1
+Las Amiras Homes Collection|h|1|7|Calle Puente De Cabrera Nº 2|18009|||||1
+Moni Albayzin|pe||7|Plaza San Bartolome, 5|18010|||||1
+Al Fin Landazuri 31|pe||6|Cl Cuesta De Gomerez, 31|18009|||||1
+Los Carmines|pe||6|Av Doctor Oloriz 12|18012|||||1
+Candil Suite Realejo|h|1|5|CALLE CUESTA DEL REALEJO Nº 22 Compl.Dom. CANDIL REALEJO|18009|||||1
+Carmen De Los Chapiteles|h|3|5|Cl Camino Del Avellano S/ 0|18010||58j|y1q||1
+Itinere Rooms|pe||5|Cl Natalio Rivas 1 - 3º Dcha|18001|||||1
+Palacio De Mariana Pineda|h|4|5|Cl Carrera Del Darro, 9|18010||58a|xzr||1
+Casa Po|h|1|4|Calle Serrano Nº 23|18010|||||1
+Suite Comares|pe||4|Calle Valenzuela Nº 5|18010|||||1
+casa bombo|pe||4|CALLE aljibe de trillo Nº 22|18010|||||1
+Alhambra Dreams Granada|h||3||||59a|y1g|o
+Carmen de La Media Luna|ah||3|Cuesta de San Gregorio|18010||58t|xzn|o
+Casa Del Aljarife|pe||3|Cl Placeta Cruz Verde 2|18010||58m|xzk||1
+La Posada De Quijada|pe||3|Calle Quijada Nº 8|18010||58o|xze||1
+Viena|pe||3|Cl Hospital De Santa Ana 4|18009|||||1
+Las Tres Terrazas|pe||2|CUESTA DE LAS TOMASAS Nº 10 Compl.Dom. ALBAICIN|18010||592|y0h||1
+Abades|h|4||Calle Recogidas 11|18005||56t|xxv|o
+Albaicín Gloria Dreams|mh|||Calle Gloria 8|18010||58m|y0n|o
+Albergue Inturjoven Granada|ah|||Calle Ramón y Cajal 2|18003||59w|xu1|o
+Albergue Universitario|ah|||Carretera de Granada a Sierra Nevada|18196||4lg|zlg|o
+Alfin|ah||||||57u|xzv|o
+Aljibe del Albayzin|ah|||Calle Aljibe de la Vieja 16|||59v|y0r|o
+Alojamiento con Encanto la Luna en el Alba|mh|||Calle Guatimocín 2|18010||59o|y0u|o
+Apartamento Elvira Premium|mh|||Calle Elvira 32|18010||58c|xyv|o
+Apartamentos Abulaci|mh|||Calle Panaderos 2|18010||59m|y0e|o
+Best Western Hotel Dauro II|h||||||56z|xz0|o
+Bibo Suites San Agustín|h||||||586|xyb|o
+Bibo hotel|h|||Calle Recogidas 7|18005||56u|xxy|o
+Black Swan Hostel|ah|||Calle Darro del Boquerón 4|18001||595|xxw|o
+CH Elvira Luxury Apartment|mh|||Calle Cárcel Baja 14|18010||589|xyv|o
+Camino Real|mh|||Calle Rauda 2|18008||54g|y63|o
+Cardenal Cisneros (residencia estudiantil religiosa)|h||||||55z|xwc|o
+Carlota Braun|ah|||Calle Molinos 5|||572|y04|o
+Cueva El Duende|mh||||||59e|y1x|o
+Finca La Marquesa|h|3|||||4xm|y0y|o
+Flophouse|ah||||||59a|y00|o
+Granada Inn|ah||||||56o|xy5|o
+H&H Suite El Santisimo|mh|||Calle San Juan de Dios 50|18001||59e|xxk|o
+Hostal Moni|ah|||Plaza de San Bartolomé 5|||59w|xzr|o
+Hotel Alixares|h|4||Paseo de la Sabica 40|||56u|y2w|o
+Hotel Arte Vida Suites & Spa|h|||Calle Laurel de San Matías 8|||579|xyy|o
+Hotel Boutique Párraga Siete|h|2||Calle Párraga 7|18002||572|xy1|o
+Hotel El Ladrón del Agua|h|||Calle Carrera del Darro 13|||58c|xzv|o
+Hotel Granada Five Senses Rooms & Suites|h|4||Calle Gran Vía de Colón 25|||58j|xyf|o
+Hotel Los Tilos|h|3|||||57g|xy9|o
+Hotel Monasterio de los Basilios|h|3|||||55l|xzl|o
+Hotel Shine Alcaicería|h|||Calle Zacatín 5|18001||57k|xyi|o
+Hotel Victoria|h|4|||||571|xy9|o
+Hotelito Boutique Suecia|mh|||Calle Huerta de los Ángeles 8|||568|y15|o
+Makuto Guesthouse|ah|||Calle Tiña 18|18010||58w|xzg|o
+Miguel Saenz|mh||||||5dv|xyo|o
+Novotel|h|||Calle Tablas 8|||57t|xxg|o
+Nuevo hotel boutique Constitución|h||||||5ak|xvl|o
+OYO Pensión Austria|mh|||Cuesta de Gomérez 4|||57x|xzg|o
+Oasis Backpackers Hostel|ah|||Placeta del Correo Viejo 3|||58e|xz1|o
+Oripando Hostel|h|||Calle Quijada 4|||58n|xza|o
+Parador de San Francisco|h||||||57r|y1t|o
+Pensión Boutique Gomérez Gallegos|mh|||Cuesta de Gomérez 2|||57y|xze|o
+Pensión La Milagrosa|mh|||Calle Santa Teresa 15|||57m|xxb|o
+Pensión Matilde|mh|||Calle Puentezuelas 46|18071||57n|xx9|o
+Pensión Navarro Ramos|mh|||Cuesta de Gomérez 21|||57t|xzp|o
+Pensión Olympia|ah||||||58g|xyp|o
+Pensión San José|ah||||||56i|xxy|o
+Rafa Apartoment|h||||||57u|xze|o
+Residencia Venecia|ah|||Calle Carril del Picón 20|||57w|xwx|o
+Residencia el Realejo|ah||||||571|xzh|o
+Rooms Vita & Bar|ah||||||577|y07|o
+San Miguel B&B|mh||||||5an|y1v|o
+Seda Residences|h|5|||||57w|xxw|o
+Sercotel HMO Martina|h|4||Avenida de la Constitución 18|||5ab|xwt|o
+Smart Suites Albaicín|ah|||Calle San José 7|18010||58o|xz6|o
+Suites Gran Vía 44|h|||Calle Gran Vía de Colón 44|||591|xy8|o
+Sweet Albayzin|mh|||Calle Horno del Oro 21|18010||58t|y11|o
+TOC Hostel|ah|||Placeta de Castillejos 1|18001||585|xy6|o
+U sense for you hostel|ah|||Calle Bailén 15|||6vk|ffq|o
+Students Xd|x||69|Calle Obispo Hurtado Nº 12|18002||||m|1
+The Central House Granada|x||49|Calle Profesor Emilio Orozco Nº 4|18010||||m|1
+Toc Granada Albergue|x||41|Calle Placeta De Castillejos Nº 1|18001||||m|1
+ECO Hostel|x||22|Calle Gran Via De Colon Nº 53|18001||||m|1
+White Nest Hostel|x||20|Cl Santisimo De San Pedro, 4|18009||58m|y0r|m|1
+Black Swan Hostel Granada|x||16|Calle Darro De Boqueron Nº 4|18001||||m|1
+Broz Hostel|x||14|Calle Azhuma Nº 30|18005||||m|1
+Mercader De Sedas|x||14|Calle Escudo Del Carmen Nº 16|18009||57d|xyv|m|1
+4u Hostel|x||12|Calle Coches De San Matias Nº 15|18009||||m|1
+Granada Garden Stay|x||12|Placeta Correo Viejo Nº 3|18010||||m|1
+El Granado Hostel|x||11|Calle Calle Conde De Tendillas Nº 7|18002||58e|xxb|m|1
+Carlos Braun|x||9|Calle Molinos Nº 5|18009||||m|1
+Hostel Nut|x||9|Calle San Jose Baja Nº 6|18005||||m|1
+Apartamentos Turísticos Carmen Terrazas de la Alhambra|ap||8|Cuesta del Chapiz 54|||59g|y1a|mo
+Oh! My Hostel|x||8|CALLE San Pedro Mártir Nº 34|18009||||m|1
+Oripandó Hostel Sc|x||7|Calle Quijada Nº 4|18010||||m|1
+Granada Old Town|x||6|C/ Angel, 8|18002||||m|1
+Urban Cube Granada|x||6|CALLE PIEDRA SANTA Nº 10 Plta/Piso BAJO Pta/Letra LOCAL 2 Compl.Dom. LOCAL BAJO|18009||||m|1
+Hostel Cascabel|x||5|Calle Honda San Andres Nº 2|18010||||m|1
+La Luna En El Alba|x||2|Calle Guatimocín Nº 2|18010||||m|1
+Abadia Suites|ap|||Calle Real de Cartuja 8|||5ae|xy8|mo
+Albayzin Centro|ap||||||59m|y0g|mo
+Alejandra Homes|ap|3||Calle Lavadero De Zafra Nº 11-13|18001||||m|1
+Apartamentos Abililla|ap|||Calle Plegadero Bajo 8|||575|y0l|mo
+Apartamentos Campo del Príncipe|ap|||Calle Escutia 4|||56q|y0b|mo
+Apartamentos Casa Miravalle Catedral|ap|||Plaza de Villamena 5|||585|xyj|mo
+Apartamentos El Trillo|ap|||Calle Aljibe de Trillo|||58s|xzs|mo
+Apartamentos Golondrinas de la Alhambra|ap||||||576|y0l|mo
+Apartamentos Gumiel|ap|||Calle Gumiel de San Pedro 4|||58p|y15|mo
+Apartamentos Las Nieves|ap|||Calle Cruz 32|||570|xxg|mo
+Apartamentos Mauror|ap|||Cuesta de Gomérez 42|||57s|y00|mo
+Apartamentos Mirador Alhambra|ap|||Calle Horno del Vidrio 7|||58n|y0s|mo
+Apartamentos Montes Claros|ap|||Calle Montes Claros 2|||599|y1n|mo
+Apartamentos Muralla Zirí|ap|||Calle San Juan de los Reyes 7|||58d|xzk|mo
+Apartamentos Real Suites Realejo|ap||||||56f|y07|mo
+Apartamentos Santa Ana|ap|||Calle San Juan de los Reyes 31|||58k|xzw|mo
+Apartamentos Taifas|ap|||Calle Santa Ana 24|||589|xzy|mo
+Apartamentos Turísticos Alhambra|ap|2||Placeta de las Escuelas 2|18010||58v|y0e|mo
+Apartamentos Turísticos Carmen de Ramilla|ap|||Cuesta del Chapiz 66|||59k|y0v|mo
+Apartamentos Turísticos Casa Palacete 1822|ap|||Calle San Isidro 16|||56b|xyh|mo
+Apartamentos Turísticos El Balcón del Albaicín|ap|||Placeta de Fátima 10|||59s|y09|mo
+Apartamentos Turísticos Elvira Suites|ap|||Calle Elvira 63|||58k|xyn|mo
+Apartamentos Turísticos Granada Inside|ap|||Calle Molinos 18|18009||56z|y05|mo
+Apartamentos Turísticos Quality Homes|ap|||Plaza de Cuchilleros 12|||57u|xza|mo
+Apartamentos Turísticos San Matías|ap|||Plaza Ábside de San Matías 1|18009||573|xz5|mo
+Appartement touristique (nom non renseigné)|ap||||||59b|y1d|mo
+Appartement touristique (nom non renseigné)|ap||||||591|xy5|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||5ac|xy9|mo
+Be Suites Centro|ap|||Calle Reyes Católicos 27|||57j|xym|mo
+Casa Entrópiqa|ap|||Cuesta de San Gregorio 11|||58i|xzj|mo
+Casa Girasol|ch|||Calle de los Almendros 2340|||1yk|xuz|mo
+Casa Ruan Albaicín|ap|||Calle Carrera del Darro 6|18010||58j|y0r|mo
+Casa-Mirador La Alhacena|ap|||Calle Clavel de San Pedro 8|18010||58l|xzw|mo
+Chalet (nom non renseigné)|ch|||Calle el Hinojo 2382|||1yq|xur|mo
+Clacel|ap|||Calle Ventanilla 12|18001||59b|xxa|mo
+Cortijo el Mirador Órgiva|ch||||18418||32e|z56|mo
+Cueva Lindaraja|ap|||Barranco de los Naranjos 15|||59f|y2i|mo
+Edificio cathedral|ap||||||580|xyd|mo
+Finca La Maná|ch||||||20k|xxc|mo
+Finca Monte Mare|ch|||Calle el Ciprés 2391|||1yu|xui|mo
+Genteel Homes Apartments La Paz II|ap|||Calle Paz 1|||57j|xxo|mo
+Genteel Homes Apartments Loft La Paz I|ap|||Calle Paz 1|||57k|xxo|mo
+Good Game Corral Del Carbón Elegant Apartament|ap|1||Calle Puente Del Carbón Nº 1|18009||||m|1
+Horno de Marina|ap||||||587|xxy|mo
+La Nuestra CaRo|ch|||Calle de los Almendros 2404|||1z6|xup|mo
+Los Negros|ap|||Calle de los Negros 19|||58r|xyw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||58u|y0m|mo
+Marquis Portago|ap|||Calle San Matías 20|||579|xz5|mo
+Marquis Urban|ap|||Plaza de Fortuny 6|||576|xzp|mo
+MesonHomes|ap|||Calle Mesones 10|18001||57a|xy7|mo
+Palacio Cabrera Lillo|ap|||Calle Puente Castañeda 4|||56i|xyh|mo
+Rbnb|ap||||||56r|y0p|mo
+Reyes Católicos|ap||||||57s|xz8|mo
+Rosarioseis Alhambra|ap|||Calle Virgen del Rosario 6|||56x|xz5|mo
+Sercotel Granada Suites|ap|||Calle Párraga 25|18002||57c|xxu|mo
+Siloé Plaza|ap|||Calle Cárcel Baja 4|||584|xyl|mo
+Sueño de Elvira|ap|||Calle Elvira 138|||59b|xyh|mo
+Urban Suites Granada|ap|||Cuesta de Gomérez 23|||57t|xzr|mo
+Villa Alta|ch|||Calle el Ciprés 2389|||1yq|xuj|mo
+Villa Amani|ch|||Calle el Orégano 2422|||1yw|xvc|mo
+Villa Andante|ch|||Calle el Roble 2297|||1ym|xva|mo
+Villa Aura|ch|||Calle el Roble 2430|||1yp|xvd|mo
+Villa Bellona|ch|||Calle de los Almendros 2350|||1z2|xv2|mo
+Villa El Pino|ch|||Calle de los Almendros 2312|||1yk|xuq|mo
+Villa Las Brisas|ch|||Calle de los Almendros 2360|||1yr|xux|mo
+Villa Malaika|ch|||Calle de los Almendros 2344|||1yr|xv2|mo
+Villa Mogador|ch|||Calle el Orégano 2423|||1yv|xve|mo
+Villa Nobra|ch|||Calle de los Almendros 2352|||1z3|xv7|mo
+Villa Oliva|ch|||Calle de los Almendros 2351|||1z3|xv4|mo
+Villa Oro|ch|||Calle el Roble 2310|||1yp|xv3|mo
+Villa Renna|ch|||Calle de los Almendros 2335|||1z0|xuv|mo
+Villa Rollanda|ch|||Calle el Hinojo 2379|||1yt|xuu|mo
+Villa Venezia|ch|||Calle de los Almendros 2358|||1yt|xuy|mo

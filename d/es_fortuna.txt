@@ -1,0 +1,14 @@
+@es_fortuna|38.1|-1.4|es|Fortuna
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Albergue Cabezo de Turra|ah||||||1cw|1pg|o
+Alojamientos Turísticos El Saladar|ah|||Baños de Fortuna|30620||tr|29c|o
+Balneario|h|||Balneario de Fortuna|30630|||||12
+Costas|h|||de Abanilla|30620|||||12
+España|h|||Balneario de Fortuna|30630|||||12
+Hostal La Canada|h||||||2bo|2ro|o
+La Fuente|h|||de la Bocamina|30620|||||12
+Los Periquitos|h|||de Fortuna, km 9|30620|||||12
+Los Periquitos Spa|h|||Fortuna|30628|||||12
+Victoria|h|||Balneario de Fortuna|30630|||||12
+Casa Rural Las Dos Torres|ch||||||1ti|32t|mo
+Hôtel (nom non renseigné)|h||||||um|1et|mo

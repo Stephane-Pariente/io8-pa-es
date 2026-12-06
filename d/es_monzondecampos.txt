@@ -1,0 +1,7 @@
+@es_monzondecampos|42.0|-4.7|es|Monzón de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural La Concordia|h|4|12|Plaza LA CONCORDIA 12|34410||w4|1kz|o
+Hostería De Monzón|h|2||Barrio DE LA AZUCARERA 63|34410|||||8
+Hotel La Sinagoga|h||||||1bz|1rv|o
+La Casa de Piedra|ch||9|Carretera de Husillos 1|||sf|1iw|mo
+Casa rural Cuarto Carro|ch|||Calle Castillo 4|||16b|1eq|mo

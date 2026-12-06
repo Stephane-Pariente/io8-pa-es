@@ -1,0 +1,18 @@
+@es_burunchel|37.8|-3.2|es|Burunchel
+Casa María Amalia|mh||||||1k3|1aj|o
+Hotel Rural La Calerilla|h|2|||||15q|1yl|o
+Hotel Rural San Julian|h|2|||||12v|1vm|o
+La Risca|mh||||||1k3|1ay|o
+Los Ranchales|h|3|||||122|1st|o
+Alojamiento Los Álamos|ch||||||15b|1xx|mo
+Alojamiento Macarena|ch||||||14l|1vb|mo
+Alojamiento Rural Marina|ch||||||14d|1vu|mo
+Alojamientos Rurales Pilar|ch||||||14n|1w2|mo
+Cabañas El Cerrillo|ch||||||14r|1w2|mo
+Casa Laguna del Maiz|ch||||||13z|1vd|mo
+Casa Rural Casa Polluelo|ch||||||15r|1xq|mo
+Chalet (nom non renseigné)|ch||||||14d|1vz|mo
+Hostal-Restaurante EL Control|ch||||||15e|1y0|mo
+Posada El Porvenir|ch||||||15c|1xz|mo
+Vivienda Rural|ch||||||14b|1vv|mo
+Vivienda Turística Vilar|ch||||||15a|1xu|mo

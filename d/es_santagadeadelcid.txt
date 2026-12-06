@@ -1,0 +1,4 @@
+@es_santagadeadelcid|0|0|es|Santa Gadea del Cid
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Monasterio Del Espino|pe|||Carretera VIEJA BILBAO BURGOS KM 8,5|09219|||||8
+Venta Del Término|h|3||Calle Cantarranas, 4|09219|||||8

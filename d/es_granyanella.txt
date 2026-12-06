@@ -1,0 +1,4 @@
+@es_granyanella|41.5|1.0|es|Granyanella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sommelier Hostelera Sl ( Lo Raco De L'olivera)|h|3|31|Carretera Autovia A-II LLEIDA- BARCELONA, KM 512 s/n|25218|||||3
+Hotel Sommelier Hostelera|h|||Autovia del Nord-est|25218||18u|1in|o

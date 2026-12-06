@@ -1,0 +1,4 @@
+@es_friasdealbarracin|0|0|es|Frias De Albarracin
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Frias|h||12|C/ Egido, 31|44126|||||7
+El Mirador|h||8|C/ Alta, 5|44126|||||7

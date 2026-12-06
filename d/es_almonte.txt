@@ -1,0 +1,38 @@
+@es_almonte|36.8|-6.7|es|Almonte
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+On City Resort All Inclusive Prime|h|4|564|Urbanizacion Sector Garza Imperial Nº 2|21760|||||1
+Gran Hotel Del Coto|h|4|466|Urb. Matalascañas, Sector - D 2ª Fase|21760||1fg|1bn||1
+Carabela Beach & Golf|h|4|292|Sector Laguna Del Sopetón Nº 59-62|21760|||||1
+Onhotels Ocean Front|h|4|249|Malvasia Nº 120-130|21760|||||1
+Moon Dreams El Cortijo|h|4|127|PARCELA 15, SECTOR E Compl.Dom. URB. PLAYA DE MATALASCAÑAS|21760||1ll|14t||1
+On The Residence|h|1|57|Urbanizacion Sector Laguna Del Sopeton 121-122-123 Nº 121|21760|||||1
+El Cortijo De Los Mimbrales|h|2|44|CARRETERA A-483. CTRA. ALMONTE-MATALASCAÑAS Km 30|21750||2by|1g8||1
+Hotel Matalascañas|h|3|36|Urbanizacion Sector B Nº 77|21760|||||1
+Toruño|h|2|29|Plzª. Del Acebuchal, Nº 22 - 23|21750||2j9|1oa||1
+El Rocio, Alojamiento Rural|pe||25|Calle Los Varales Nº 33-35|21750|||||1
+Cristina|pe||24|C/real, Nº 32|21750|||||1
+El Duque|pe||23|C/rafael Pinto, Nº 1|21760|||||1
+Pequeño Rocio|h|2|22|Avdª. De La Canaliega, S/n - El Rocio|21750||2lt|1ma||1
+Hospederia Puente Del Rey|h|2|21|Avda De La Canaliega S/n|21750|||||1
+La Fonda|h|2|20|Calle Sacrifio Nº 34|21750|||||1
+La Malvasia Ii|h|4|19|Calle San Lucar Nº 44|21750|||||1
+On Pink Motel|h|2|19|Urbanizacion Sector Ostrero Nº 80|21760|||||1
+Hostal Rural Palacio Doñana|h|2|18|Calle Bayuncos Nº 1,2,3|21750|||||1
+Hotel Victoria|h|2|18|Calle Sector - Ostrero - Parcela, Nº 18|21760|||||1
+Isidro|pe||17|Avdª. De Los Ansares, Nº 59|21750||15ag|1l1g||1
+Rocio & Tete|h|1|17|AVENIDA DE LA CANALIEGA Nº 4 Compl.Dom. EDIFICIO PUENTE DEL REY|21750|||||1
+Hotel Doñana Blues- Doñana Blues, S.l.|h|2|16|Sector I, Nº. 129|21760|||||1
+La Malvasia|h|4|16|Calle Sanlucar Nº 38|21750|||||1
+Santa|h|2|14|Calle Santaolalla Nº 212|21750|||||1
+Los Tamarindos|h|1|9|Avdª De Las Adelfas, Sector - A - Nº 31|21760|||||1
+Casa Miguel|h|1|8|Carretera Matalascañas - El Rocio, S/n|21760|||||1
+Frasquita|pe||8|C/sector - H - Parcela, Nº 44|21760|||||1
+On Village|h|1|4|Urbanizacion Sector Dehesa De Las Marismillas Nº 9|21760|||||1
+Hostal Los Tamarinos|mh||||||1lg|11m|o
+Hostal-Restaurante Escarlá|h||||||162w|1lce|o
+Hotel Doñana Blus|h|||Sector El Inglesillo 129|||1lo|12k|o
+Ohtels Carabela Beach & Golf|h|4|||||1kq|14y|o
+Doñana Tour|x||20|C/el Real, Nº. 31|21750||||m|1
+Camino Del Mar|ap|1||Avdª. De Los Cabezudos, Nº. 6|21730||||m|1
+El Flamero|ap|3||C/ronda Maestro Alonso, S/n|21760||||m|1
+Las Bordas de Miquelet|ap||||||1544|1kg3|mo

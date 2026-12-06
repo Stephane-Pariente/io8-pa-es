@@ -1,0 +1,4 @@
+@es_fillobal|42.6|-7.4|es|Fillobal
+Casa Quiroga|mh||9||27632||13s|1pm|o
+Albergue Fillobal|ah||2|Fillobal 2|||142|1i8|o
+Casa Rural Xata|ah||||||142|1pm|o

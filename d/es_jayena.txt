@@ -1,0 +1,3 @@
+@es_jayena|0|0|es|Jayena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia La Almijara|pe||4|Av. Mediterraneo, 37|18127|||||1

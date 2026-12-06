@@ -1,0 +1,13 @@
+@es_esplugadefrancolil|41.2|0.9|es|Espluga de Francolí, l'
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal del Senglar|h|2|38|Plaça Montserrat Canals 1|43440||1hy|1ix||3
+Monestir|h|3|28|Carretera Les Masies s/n|43440|||||3
+Fonda l'Ocell Francolí|h|1|14|Passeig Canyelles 2|43440|||||3
+Masia del Cadet|h|3|12|Carrer Les Masies s/n|43440||1do|1he||3
+Villa Engràcia|h|1|11|Carrer Les Masies de Poblet s/n|43440||1dm|1h7||3
+Fonda Les Disset Fonts|h||9|Carrer Font 19|43440|||||3
+Masia font de l'oca|mh||5||||1ds|1jd|o
+Hostal Les Disset Fonts|mh|2|||||1ix|1l0|o
+Hotel rural Masí Font de L'Oca|h||||||1ds|1jd|o
+L'Espluga de Francolí Xanascat|ah||||||1dt|1h2|o
+L'Ocell Francolí|h||||||1if|1ks|o

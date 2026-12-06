@@ -1,0 +1,6 @@
+@es_regules|43.0|-3.7|es|Regules
+Akla La Casa del Puente|h||||||1k3|1ip|o
+Casona Valle de Soba|mh||||||1kb|1il|o
+Hotel Río Asón|h||||||1yu|1tp|o
+El Paraiso del Yayo|ch||||||1rm|1op|mo
+La Cabaña de Maraí|ch||||||19l|1tf|mo

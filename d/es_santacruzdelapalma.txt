@@ -1,0 +1,14 @@
+@es_santacruzdelapalma|28.5|-17.9|es|Santa Cruz De La Palma
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Marítimo|h|3|69|Marítima, 80|38700|||||2
+Castillete|h|3|39|Avda. Marítima, 75|38700|||||2
+Avenida|h|3|27|Castillete, 14-16|38700||32xq|2078||2
+El Galeón|h|3|25|Carretera Del Galeón, 10|38700||1dk|zq||2
+Holiday Time|h||16|Álvarez De Abreu, 13|38700|||||2
+El L'Otelito 27|pe|2|14|Adolfo Cabrera Pinto, 27|38700||1f3|11d||2
+Banana Garden La Palma|h|1|9|Calle Garachico|_U|||||2
+San Telmo|h|2|8|San Telmo , 5|38700|||||2
+Arrocha|pe|1|7|Pérez De Brito, 77|38700|||||2
+La Cubana|pe|1|6|O'Daly, 24|38700|||||2
+Casa d'Ouro|h||||||32xq|207c|o
+HosteLit Capsule|ah|||Avenida del Puente 19|38700||1f6|11k|o

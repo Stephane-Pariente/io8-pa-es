@@ -1,0 +1,27 @@
+@es_bielsa|42.5|-0.1|es|Bielsa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Bielsa|h|3|66|Ctra. Francia-bielsa, S/n|22350|||||7
+Valle De Pineta|h|2|26|C/ Baja, S/n|22350|||||7
+Hostal Pirineos Méliz|mh||25||||112|2g9|o
+Pirineos|h||25|C/ Francisco Méliz, S/n|22350|||||7
+Monte Perdido|h|3|19|Plaza Mayor, 6|22350||113|2gh||7
+Complejo Turistico Camping Bielsa|h|2|17|Afueras, Paraje Viñas (polig.1|22350|||||7
+Los Valles|h||16|Carretera Parzán, S/n|22350|||||7
+Matazueras|pe||14|Plaza Mayor, S/n|22350|||||7
+Marbore|h||12|Avd. Pineta S/n|22350||118|2gf||7
+Pañart|h||12|Ctra. Francia, S/n|22350|||||7
+Vidaller|h||12|C/ Calvario, 4|22350||113|2gg||7
+Casa Raspa|pe||7|Avda. Pineta, S/n|22350|||||7
+Eco Hotel Terra Bonansa|h||4|Valle De Pineta, S/n|22350|||||7
+Complejo Turistico Camping Bielsa|h|2||C/. Afueras, Paraje Viñas (pol|22350|||||7
+Hotel Camping Bielsa|h||||||zt|2iz|o
+Hotel Snö Bielsa|h|3|||22350||10k|2h5|o
+La Casa de Pineta|ah||||||11o|28c|o
+Parador Nacional de Bielsa|h|3||Valle de Pineta|22350||1dt|1fd|o
+Apartamento Marbore|ap||||||11n|2f9|mo
+Apartamentos Solans|ap||||||11m|2g8|mo
+Casa Agustín|ap||||||113|2gl|mo
+Casa Pochetas|ap|||Calle del Medio 3|||117|2gl|mo
+Casa Roda|ap||||||116|2gf|mo
+Casa Sorripas|ap||||||11c|2gu|mo
+El Molino de Pochas|ap||||||10n|2gz|mo

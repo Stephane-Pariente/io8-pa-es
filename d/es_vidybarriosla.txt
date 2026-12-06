@@ -1,0 +1,6 @@
+@es_vidybarriosla|0|0|es|Vid y Barrios (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Lagar De Isilla|h|4||Calle CL/CAMINO REAL, 1|09471|||||8
+Hospedería Monasterio De La Vid|h|3||Calle Camino Real, 3|09471|||||8
+La Fonda Leal|h|2||Calle Aranda de Duero 50|09491|||||8
+Las Vegas De Castilla|h|1||Carretera CTRA. ZARAGOZA-VALLADOLID, KM. 249|09491|||||8

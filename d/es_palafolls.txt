@@ -1,0 +1,4 @@
+@es_palafolls|41.5|2.6|es|Palafolls
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Solfina|h||94|Carretera Trencall Costa Brava s/n|08389|||||3
+Holiday Home Urb Mas Reixac|mh|||Carrer de la Roureda 12|08389||1fn|x4|o

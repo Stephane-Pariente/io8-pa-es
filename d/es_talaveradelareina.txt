@@ -1,0 +1,8 @@
+@es_talaveradelareina|39.8|-5.0|es|Talavera de la Reina
+Hotel Roma|h|3|44|Calle de Roma 1|45600||19y|1gb|o
+Blue Windows House|h|||Calle de la Corredera del Cristo 18|45600||18k|1aj|o
+Centro Residencial Talavera|h|3||Calle del Prado 18|||18w|1bw|o
+Hostal la Playa|mh||||||18a|1c7|o
+Hotel Be Live City|h|4||Avenida de Toledo|45600||198|1cf|o
+Residencia Universitaria Carmen Villar|mh||||||16r|17x|o
+Residencia Alba|ap||||||17n|128|mo

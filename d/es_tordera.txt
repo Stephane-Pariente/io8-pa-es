@@ -1,0 +1,7 @@
+@es_tordera|41.5|2.4|es|Tordera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ca La Maria|h||36|Barri Sant Daniel 99|08490|||||3
+Hostal Sant Llop|h||6|Carrer d' Hortsavinyà 21|08490||1er|1pp||3
+Can Mas|mh||||||16z|1vx|o
+Can Pica|mh||||||1ay|1q1|o
+Can Preses|mh||||||1b1|1cb|o

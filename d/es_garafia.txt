@@ -1,0 +1,9 @@
+@es_garafia|28.7|-18.1|es|Garafía
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Roque Faro|pe|1|6|Roque Faro,|38787||s9|1pf||2
+Casa Campana|mh||||||xz|14b|o
+Casa Calvario|ch||||||y9|14o|mo
+Casa Las Lanas|ch||||||v0|19k|mo
+Casa Mona|ch|||Carretera a Llano Negro|38788||xk|17d|mo
+Casa Rural Lomo de la Cruz|ch||||||yh|19e|mo
+Casa Rural Los Barranquitos|ch|||Santo Domingo|38788||10l|1a9|mo

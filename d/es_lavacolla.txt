@@ -1,0 +1,4 @@
+@es_lavacolla|42.7|-8.6|es|Lavacolla
+Casa de Amancio|h||8|Vilamaior 9|15820||1h8|15h|o
+Albergue O Fervello|ah||||||1h8|15y|o
+O Casal das Árbores|mh|||Neiro 7|15820||1gm|13n|o

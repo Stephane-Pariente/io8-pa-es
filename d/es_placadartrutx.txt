@@ -1,0 +1,15 @@
+@es_placadartrutx|39.8|3.7|es|Plaça d'Artrutx
+3a Ease of Living|h|||Avinguda de Jaume I El Conqueridor 84|07760||1jj|12u|o
+Cheap & Chic|h||||||1ju|127|o
+El Claustre de Ciutadella|h||||||1jv|12s|o
+Hostal Oasis Menorca|h||||||1ji|12m|o
+Hotel Smoix|h||||||1ju|134|o
+Llonga's Ciutadella|h||||||1jn|12t|o
+Marosi Boutique Hotel|h|||Carrer de la Puríssima 27|07760||1jj|128|o
+Maïa Hotel|h||||||1js|128|o
+Nao Catedral Boutique Hotel|h|||Carrer de Josep Maria Quadrado 29|07760||1k3|12f|o
+Ses 5 Claus|h|||Avinguda de Capità Negrete 53|07760||1j9|127|o
+SetBlaus Boutique Hotel|h||||||1jd|12b|o
+Sodium Hotel Boutique|h|||Avinguda de Jaume I El Conqueridor 82|||1jj|12v|o
+Tres Tocs|h||||||1k2|12v|o
+Waki Conscious Hotel|h||||||1j7|11x|o

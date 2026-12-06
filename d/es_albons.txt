@@ -1,0 +1,4 @@
+@es_albons|42.0|2.9|es|Albons
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Albons Hotel - Country Boutique Hotel|h|5|33|Carretera de la Bisbal a Figueres|17136||uy|1b8|o
+Hotel Albons|h|5|33|Carretera La Bisbal a Figueres KM 18|17136|||||3

@@ -1,0 +1,15 @@
+@es_portdelaselvael|42.2|3.1|es|Port de la Selva, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Porto Cristo|h|4|50|Carrer Major 59|17489||11t|sx||3
+Hostal l'Arola|h||20|Disseminat l'Arola s/n|17489|||||3
+Germán|h||16|Avinguda Poeta Sagarra 11|17489|||||3
+Hostal Sol i Sombra|h||14|Carrer Nou 8-10|17489|||||3
+La Tina|h||14|Carrer Sant Baldiri 15|17489|||||3
+Mar d'Amunt|h|4|10|Carrer Mar 2|17489|||||3
+Cal Mariner|h|1|9|Carrer Cadaqués 2|17489|||||3
+La Tina I|h||8|Carrer Font 45|17489|||||3
+Agora|h|2|7|Carrer Major 54|17489|||||3
+Cap de Creus|ap|3|20|Carrer Illa 10|17489||12c|st|m|3
+Confraria de Pescadors|ch||||||12d|sn|mo
+Hôtel (nom non renseigné)|h||||||12c|st|mo
+Llotja de Peix|ch||||||12d|sm|mo

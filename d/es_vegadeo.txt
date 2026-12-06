@@ -1,0 +1,6 @@
+@es_vegadeo|43.3|-7.2|es|Vegadeo
+Albergue Mar y Montaña|ah||||||18y|155|o
+Bar Curtia|mh||||||1aa|15r|o
+Hotel La Bilbaína|h|||Plaza del Ayuntamiento|33770||19p|15s|o
+Hotel Villaparaíso|h||||||13k|s1|o
+San Roque|mh||||||19k|16g|o

@@ -1,0 +1,5 @@
+@es_torredelcompte|40.8|0.0|es|Torre Del Compte
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Parada Del Compte|h|4|11|Antigua Estac. Ferrocarril,s/n|44597|||||7
+Raco Dels Torrats|h||7|Avda. Dr. Leopoldo Monserrat,|44597||11h|uc||7
+Hotel Torre del Compte|h||||||164|tq|o

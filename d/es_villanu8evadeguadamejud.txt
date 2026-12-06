@@ -1,0 +1,10 @@
+@es_villanu8evadeguadamejud|40.0|-2.8|es|Villanu8eva de Guadamejud
+Hotel restaurante del Borbotón|h|2|14||||zn|t6|o
+Albergue Peñarrubias|ah||||||136|1si|o
+Albergue Serranilla|ah|||camino de Villarejo 11|16532||1r2|29v|o
+Casa Palacio Conde de Garcinarro|mh|||Calle de Juan Carlos I 19|||14e|ud|o
+Casa Sole|mh||||||137|1si|o
+La Casa del Canónigo|h||||||136|1sl|o
+Chalet (nom non renseigné)|ch||||||1ty|1ww|mo
+Complejo turistico El Moral|ch||||||1sh|3ll|mo
+La Casa del Tío Venancio|ch||||||132|1s9|mo

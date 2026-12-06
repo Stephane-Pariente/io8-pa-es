@@ -1,0 +1,5 @@
+@es_horcajodelosmontes|39.0|-4.8|es|Horcajo de los Montes
+Casa del Tío Dionisio|mh|||Calle Real 32|13110||2iw|162|o
+Hostal-Restaurante "Sal-Pri"|h||||||1zp|2hu|o
+Hotel Parque Cabañeros|h|||Calle Real 3|13110||2j2|16s|o
+Las Arripas|h||||||ze|2yv|o

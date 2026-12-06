@@ -1,0 +1,4 @@
+@es_forcall|0|0|es|Forcall
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Palau Dels Osset|h|3|16|Plaza Mayor, 16|12310|||||4
+Aguilar|h|2|15|Avenida Iii Centenario, 1|12310|||||4

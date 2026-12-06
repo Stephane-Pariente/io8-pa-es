@@ -1,0 +1,5 @@
+@es_navasdelmarqueslas|0|0|es|Navas del Marqués (Las)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Jardin El Colmenar|pe|||Calle COLMENAR 32|05230|||||8
+El Jardín De Bea|pe|||Urbanización COLONIA GARCÍA 14|05239|||||8
+Maximus|h|3||Calle ANICETO MARINAS 24|05230|||||8

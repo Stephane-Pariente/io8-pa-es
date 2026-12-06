@@ -1,0 +1,5 @@
+@es_anna|42.4|-6.7|es|Anna
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Gallego|h|1|12|Calle Mayor, 183|46820|||||4
+El Palacio|pe||5|Calle Artista Sanz, 2|46820||12a|1ea||4
+Fuente De Marzo|ap|1|4|Carretera Cv-590- Km 51,900, S/n|46820||||m|4

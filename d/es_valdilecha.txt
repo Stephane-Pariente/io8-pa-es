@@ -1,0 +1,5 @@
+@es_valdilecha|0|0|es|Valdilecha
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Palacete De La Ochava|h|3||CALLE Alcalá 65|28511|||||9
+Nuria|pe|||CALLE del Almendro 5|28511|||||9
+Nuria|pe|||CALLE del Espejo 25|28511|||||9

@@ -1,0 +1,6 @@
+@es_muriasdeparedes|42.1|-5.1|es|Murias de Paredes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos|ah||||||173|11g|o
+El Holandés Errante|h|1||Calle ESTREMADORIO 6|24130|||||8
+El Señorio|h||||||15w|10r|o
+La Carcel|h|1||Calle EL CASTRO 3|24130||15v|10s||8

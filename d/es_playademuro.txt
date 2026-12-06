@@ -1,0 +1,6 @@
+@es_playademuro|39.7|3.0|es|Playa de Muro
+Iberostar Waves Alcudia Park|h|4|366|Avinguda de s'Albufera 30|07458||v2|wb|o
+EIX Lagotel Holiday Resort|h|4|340|Carrer Circuit del Llac|07458||uu|th|o
+Universal Aparthotel Elisa|h|4|71|circuit del Llac 1|07458||vf|ux|o
+Alcudia Suites|h||||||ul|w0|o
+Sun Village Alcúdia|h||||||uz|ux|o

@@ -1,0 +1,4 @@
+@es_friol|42.9|-8.0|es|Friol
+Casa Benigno|mh|||Calle Ramón y Cajal 13 y 15|27220||10d|1l9|o
+Hotel Rural BiTerra|h|||2|27229||15m|10q|o
+Maison d'hôtes (nom non renseigné)|mh||||||10c|1l8|mo

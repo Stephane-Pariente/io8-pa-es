@@ -1,0 +1,4 @@
+@es_obanos|42.5|-1.9|es|Obanos
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue Usda|ah||3|Calle San Lorenzo 6|31151||1dy|vs|o
+Mamerto|h|||San Lorenzo 13 B|31151|||||10

@@ -1,0 +1,25 @@
+@es_posadadevaldeon|36.2|-6.2|es|Posada de Valdeón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Tombo|pe||14|Calle RAMON CRESPO 17|24915||1hri|9zz|o
+Albergue El Diablo de la Peña|ah||||||1i49|a00|o
+Albergue Villalba de Losa|ah||||||1fz3|o0k|o
+Begoña|pe|||Calle LA PLAZA 9|24915||1g1e|nif||8
+Café bar residencia Campo|mh||||||1hmy|9wc|o
+Campo|h|2||Carretera CORDIÑANES S/N|24915|||||8
+Casa Abascal|h|2||El Salvador, S/n|24915||1hn1|9vs||8
+Casa Cuevas|pe|||Calle TRAVESÍA DEL CARES|24915||1jge|g4o||8
+Casa Rural Ezkurra|h||||24915||1hmy|9w4|o
+Corona|h|2||Calle REBANAL, 4|24915|||||8
+Eigón|h|3||Calle TRAVESÍA A PRADA 10|24915|||||8
+El Pilo|pe|||Travesía EL PILO 1 3|24914|||||8
+Hostal Casa Tino|h|1||Travesía DEL CARES 1|24915|||||8
+Hostal La Ruta|h|1||Travesía CARES 15|24915|||||8
+Hotel Cumbres de Valdeón|h|||Carretera Soto km 14|24915||1hms|9vp|o
+Hotel Rural Picos de Europa|h|3||Camino a Soro|24915||1hmt|9uv|o
+La Casa Vieja|h|1||Calle Cueto Lera 2|24914|||||8
+La Casona De Palmira|h|1||Calle TRAVESIA DEL CARES 3|24915||1i49|9zw||8
+Las Cumbres|h|1||Calle CTRA. A SOTO DE VALDEON, KM. 14 14|24915||11b|ud||8
+Pensión restaurante Begoña|mh||||||1hmy|9w9|o
+Picos De Europa|h|2||Camino A SOTO S/N|24915|||||8
+Rojo|pe|||Calle SANTIAGO 8|24915|||||8
+Casa Rural Florencia|ch|2|||||1hlm|9sl|mo

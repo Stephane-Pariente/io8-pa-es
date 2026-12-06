@@ -1,0 +1,104 @@
+@es_ronda|36.5|-5.5|es|Ronda
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Catalonia Reina Victoria|h|4|95|Cl Jerez 25|29400|||||1
+Hotel Reina Victoria|h|4|95||||1wk|2jr|o
+Catalonia Ronda|h|4|80|Avenida Virgen De La Paz Nº 16|29400||1vf|2kn||1
+Parador De Turismo De Ronda|h|4|78|Pl España 0|29400||1uy|2kn||1
+Maestranza|h|4|70|Cl Virgen De La Paz 24|29400|||||1
+Don Miguel|h|4|61|PLAZA ESPAÑA Nº - Calif.Nº 4|29400|||||1
+El Tajo|h|3|54|Calle Cruz Verde 7|29400||1vu|2lj||1
+Virgen De Los Reyes|h|2|52|Cl Lorenzo Borrego 13|29400|||||1
+Polo|h|3|36|Cl Mariano Souviron 8|29400|||||1
+El Cortijo|h|3|34|Ctra.ronda-campillos.ptdo.chaparral|29400|||||1
+Hotel Royal|h|2|29|Cl Virgen De La Paz 42|29400||1vr|2kg||1
+Cortijo Salinas|h|4|28|CARRETERA campillos 3|29400||2em|1ds||1
+Berlanga|h|1|27|CALLE GENAL 16 Compl.Dom. POL. IND. EL FUERTE|29400||1xz|2mv||1
+San Francisco|h|2|27|Cl Maria Cabrera 18|29400|||||1
+Sevilla|h|4|27|Avda.victoria Esquina C/ Sevilla|29400||1wr|2kc||1
+El Horcajo|h|3|26|Cl Ctra.ronda Zahara Km.95,5 0|29400||284|1hq||1
+Ronda Valley|h|4|22|CARRETERA A-374 Km 26|29400|||||1
+Suites San Cayetano|h|1|22|Sevilla, 16|29400|||||1
+Sierra Hidalga|h|3|21|Ctra-san Pedro, Km.1.5|29400|||||1
+Soho Boutique Palacio San Gabriel|h|4|21|Marques De Moctezuma 19|29400|||||1
+Arunda Ii|h|2|20|Cl Jose Maria Castello Madrid 10|29400|||||1
+Amaranta Hotel Boutique|h|3|18|Cl Sevilla 51 0|29400|||||1
+Finca Los Pilares De Ronda|h|2|18|CARRETERA ALGECIRAS Km 4|29400|||||1
+Molino|h|3|17|Molino, 31|29400||1w3|2kh||1
+Macias|h|1|16|CARRETERA RONDA-CAMPILLOS Km 4 Compl.Dom. AR CAMPING EL CORTIJO. Polígono 47 Parcela 100 HAZAS TROY|29400|||||1
+Molino Del Arco|h|4|16|Paraje Los Frontones|29400|||||1
+Plaza De Toros|h|3|16|Cl Jose Aparicio 3|29400||1v5|2kl||1
+Don Javier|h|4|15|Cl Jose Aparicio 6|29400||1cqt|syf||1
+Hotel Doña Carmen I|h|1|15|Calle Naranja Nº 28|29400|||||1
+Montelirio|h|4|15|Tenorio, 8|29400|||||1
+Rondasol|pe||15|Almendra, 11|29400|||||1
+Virgen Del Rocio|h|1|15|Cl Nueva,18 0|29400|||||1
+Azinipo|h|4|14|Cl Jose Aparicio 7|29400|||||1
+Ronda Moments|h|2|14|Huerta De San Miguel|29400||250|2py||1
+Doña Carmen|pe||13|Cl Naranja 28|29400|||||1
+Serranía De Ronda|pe||13|Calle Fernando De Los Ríos Nº 2|29400|||||1
+Andalucía|h|2|12|Av Martinez Astein 19|29400|||||1
+Arunda I|h|1|12|Cl Tabares 2|29400|||||1
+Hotel Palacio De Hemingway|h|4|12|Calle Tenorio Nº 01|29400||1ul|2kv||1
+Alavera De Los Baños|h|1|11|Hoyo San Miguel, S/n|29400|||||1
+Cortijo De Las Piletas|h|1|11|Ctra. Malaga Montejaque Ma.505.km.0,5|29400||25d|1xj||1
+Hotel Boutique Palacio Del Moral|h|4|11|Ctra. Del Burgo. Km.1,5|29400|||||1
+La Fuente De La Higuera|h|4|11|Cl Partido De Los Frontones 0|29400||27k|2kp||1
+Canaan Boutique Hotel Ronda|h|3|10|CL REAL Nº - Calif.Nº 42|29400|||||1
+Colon|h|1|10|Cl Pozo 1|29400|||||1
+Gonzalez|pe||10|Cl San Vicente De Paul 3|29400|||||1
+Casa Palacio Villazambra|h|4|9|Calle Tenorio Nº 10|29400|||||1
+Hotel Boutique Palacio De La Duquesa|h|3|9|Calle Espiritu Santo Nº 13|29400|||||1
+La Casona De La Ciudad|h|4|9|Cl Marques De Salvatierra Nº 5|29400|||||1
+Molino Del Puente|h|3|9|Paraje Fuente De La Higuera,s/n|29400|||||1
+Hacienda Puerto Las Muelas|h|3|8|Pto. Las Muelas, 24|29400|||||1
+El Atico|pe||7|Cl Cañada Real 12|29400|||||1
+Los Molinos|pe||6|Carretera Los Molinos Del Tajo S/n|29400|||||1
+Ronda|h|1|6|Calle Ruedo Doña Elvira|29400|||||1
+Arriadh|h|1|5|Camino De Laura, S/n|29400||28i|2u9||1
+Suites Ronda|h|1|5|Avenida De Andalucia 30|29400|||||1
+Boabdil Guest House|pe||4|C/ Espiritu Santo, 35|29400|||||1
+Aire De Ronda|h|4|3|Real, 25|29400|||||1
+Ronda Nuevo|h|4|3|Calle Ruedo Doña Elvira Nº 6|29400|||||1
+Venta La Vega|h|1|3|Ctra. Ronda-jerez, Km. 19|29400|||||1
+Bela Horizonte|h||2|Calle Clavel 6|29400||1vr|2ms|o
+Loft´N´Love|h||2||||1vq|2mu|o
+Albergue Los Molinos|ah|||Calle San Francisco de Asís 21|29400||1un|2jx|o
+Almocabar|mh||||||1tb|2la|o
+Amalur Etxea|h|||Calle del Calvario 5|||1ck9|slt|o
+Arundo II|h||||||1wc|2l4|o
+Buena Vista Ronda Club|h|||Calle Clavel 6|29400||1vt|2mq|o
+Casa Duende del Tajo|h|||Calle Virgen de los Remedios 32|||1v0|2l5|o
+Casa Rural Los Pastores|ah||||||1km|2gy|o
+Casa Sofia|mh|||Dona Elvira 11|||1uk|2l3|o
+El Montecillo|mh||||||287|2if|o
+El Sur|ah||||||1pf|2j6|o
+El pensamiento|mh||||||1to|2l8|o
+Enfrente Arte|h||||||1us|2lt|o
+Finca Los Molinos del Tajo|mh||||||1vn|2j5|o
+Finca Naranja|mh||||||2df|2ai|o
+Holiday Home Finca Retama|mh|||Camino Fuente de la Higuera|29400||22z|2he|o
+Hostal Rural Venta La Vega|h|||Carretera Ronda-Jerez|29400||262|1xd|o
+Hostal San Cayetano|h|||Calle Sevilla 16|29400||1vp|2l5|o
+Hotel La Mirada de Ronda|h||||||1wi|2fz|o
+Hotel Rural Molino del Puente|h||||||21h|2f7|o
+Hotel San Gabriel|h||||||1ua|2kw|o
+Hotel-Restaurante Hermanos Macías|h|||Pedro Romero 3|29400||1vf|2ko|o
+Olivar El Lobo|mh||||||21i|2ax|o
+Palacio del Moral|h|4|||||1yv|2u6|o
+Paradise Island House|h|||Calle Clavel 26|29400||1vx|2mv|o
+Penthouse Appartment|mh||||||1ut|2lm|o
+Polo Ronda|h|||Calle Padre Mariano Soubiron 8|29400||1vp|2ko|o
+Alojamientos|ap|||Calle Jerez 48|||1wl|2k1|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Granada 29|||1w0|2md|mo
+Ayuntamiento sueños de Ronda|ap||||||1wl|2k1|mo
+Bestetxea|ch|||Santa Eulalia kalea 8|||1ck1|slw|mo
+Casa Leiza|ap|||Plaza Mayor 10|||1ck6|sm8|mo
+Casa Rural El Pinsapo|ap|||Calle Pila Doña Gaspara 9|||1r7|2jv|mo
+Casita Maria|ap|||Calle de los Vicentes 18b|||1v8|2li|mo
+Center Apartments Tenorio|ap|||Calle Tenorio 11|29400||1uj|2kr|mo
+Cortijo de los Quejigales|ch||||||1go|3i1|mo
+El Noque|ap||||||25a|2po|mo
+Finca las Encinas|ap|||Ma-7402 61|29400||294|2ah|mo
+Hôtel (nom non renseigné)|h||||||1vw|2kh|mo
+La Ciudad|ap|3||Sor Angela De La Cruz Guerrero, 8|29400||||m|1
+La Ermita Apartementos|ap|||Calle Ermita 25|29400||1va|2le|mo

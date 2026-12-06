@@ -1,0 +1,5 @@
+@es_santacilia|42.4|-0.9|es|Santa Cilia
+Albergue Municipal de Santa Cilia|ah||2|Calle del Sol 8|22791||18l|1fr|o
+Casa Vicente de Palacio|mh||2|Calle Mayor 4|22791||18j|1fm|o
+Hotel Aragón|h|2|||||171|1pb|o
+Casa Rural Martin|ap|||C. Baja 12|||14s|1k2|mo

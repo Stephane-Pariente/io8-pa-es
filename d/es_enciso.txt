@@ -1,0 +1,10 @@
+@es_enciso|42.0|-2.4|es|Enciso
+Posada Santa Rita|mh||11|Carretera de Soria 7|26586||15j|10r|o
+Apartamentos La Casa del Reloj|mh|||Plaza Mayor 5|26586||158|10i|o
+Balneario Arnedillo|h||||||1le|180|o
+Casa Rural La Tahona|mh|||Carretera de Soria 4|||155|10k|o
+Hotel Marrodán|h||||||1lj|17w|o
+Hotel Parras|h||||||1lm|17z|o
+La Fuente|mh||||||1mu|19q|o
+Casa Rural La Casa de la Hiedra|ch||||||xs|1bl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1n7|19o|mo

@@ -1,0 +1,3 @@
+@es_lamesa|43.1|-7.0|es|La Mesa
+Albergue de Peregrinos de La Mesa|mh||1||33887||wu|1if|o
+Albergue Miguelín|mh||||||ww|1ij|o

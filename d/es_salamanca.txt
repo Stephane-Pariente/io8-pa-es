@@ -1,0 +1,174 @@
+@es_salamanca|36.4|-6.4|es|Salamanca
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Bardo Recoletos Coco|h|4|82|Avenida AGUSTINOS RECOLETOS 44|37005||zcq|5oo|o
+Hotel Vincci Ciudad de Salamanca|h|4|81|Avenida de Lasalle 16-20|37008||z5d|5ki|o
+Colegio Arzobispo Fonseca|h||69|Calle Fonseca 4|37007||z85|5mq|o
+Hotel Residencia Gran Vía|h|1|47|Calle Rosa 4,8|37001||z8m|5pl|o
+Soho Boutique Ítaca|h|4|43|Calle del Grillo 18|37001||z7i|5pr|o
+Amefa|h|2|33|Calle POZO AMARILLO, 18-20|37001||z89|5p0|o
+Gabriel Y Galan|h|1|25|Plaza GABRIEL Y GALAN 3-5|37005||z9i|5oz|o
+Hotel Residencia Castellano I|h|1|22|Avenida de Portugal 29|37003||z9n|5qn|o
+Hotel Don Gregorio|h|5|17|Calle San Pablo 80-82|37001||z6r|5ob|o
+Hosteria Sara|mh|2|15|Calle MELENDEZ,11|37002||z7p|5o1|o
+Hostería Santamaría|mh||12|Calle Pedro Cojos 16|37001||z7d|5pl|o
+Microtel Placentinos|h|2|9|Calle Placentinos 9|37008||z7c|5n6|o
+Hostal Navasfrías|h|1|7|Calle Mozárbez 2|37007||z97|5li|o
+Abaca Isabel|pe|||Plaza BARCELONA 24-25 6-5|37004|||||8
+Abba Fonseca|h|4||Plaza SAN BLAS 2|37007||z7x|5mr||8
+Alameda Palace Salamanca|h|5||Paseo PASEO DE LA ESTACION,1-3|37004|||||8
+Albergue Juvenil|ah|||Calle Escoto 13-15|37008||z6k|5pd|o
+Alevia|pe|||Calle RUA MAYOR 20 1º Izq.|37002||z7l|5o4||8
+Apartahotel Hall88|h|4||Calle Peña de Francia|37007||z9l|5kz|o
+Apartamentos Toro 33|mh|||Calle Toro 33|37001||z8m|5ox|o
+Aragon|h|1||Calle C/ PINZONES, 2|37004|||||8
+Azz Salamanca Montalvo|h|4||Calle HOCES DEL DURATON 1|37008|||||8
+B&B HOTEL Salamanca Centro Artheus|h|4||Calle RONDA DEL CORPUS 2|37002|||||8
+Barcelona|h|2||Paseo DE SAN VICENTE 24 1|37007||z8e|5mn||8
+Batuecas, Hostal Residencia|h|2||C/ Richard Twiss, 5|37007||z7k|5hz||8
+Canalejas|h|2||C/ Padilla, 1-5|37003||10e|to||8
+Canalejas|pe|||Pº. Canalejas, Nº 100|37001||10e|to||8
+Casa de la Calera, Albergue de Peregrinos|ah|||Calle del Arcediano 16|37008||z6j|5nz|o
+Castellano|h|1||Avda. Portugal, 29|37004|||||8
+Castillejos I|pe|||Paseo Canalejas, 100, 2ºa|37001|||||8
+Castillejos Ii|pe|||Paseo Canalejas, 100, 2ºb|37001|||||8
+Catalonia Plaza Mayor Salamanca|h|4||Calle ESPOZ Y MINA, 23-25|37002||z87|5o6||8
+Catedral|h|1||La Rua, 46, 1º|37008||z77|5nu||8
+Centro Atilano Coco|h|1||Paseo De Los Olivos, 40-42|37005|||||8
+Champagnat|pe|||Avenida CHAMPAGNAT, 16-2º A|37007|||||8
+Chill Room Hostel|pe|||Calle CRISTO DE LOS MILAGROS 6 3º|37001|||||8
+Ciudad De Salamanca|h|4||Avenida AVD DE LA SALLE, 16-20|37008|||||8
+Concejo|h|2||Plz. De La Libertad,1|37002||z8a|5oa||8
+Condal|h|2||Plaza PZA. SANTA EULALIA, 3-5|37002|||||8
+Conde David|h|2||Avenida AVDA. ITALIA, 60-62|37006||za4|5nc||8
+Cuzco|h|2||Calle OBISPO BARBADO VIEJO, 2-4|37001||z6t|5pn||8
+El Rincon De Sito Sl|h|1||Calle BERMEJEROS 29 BAJO|37001|||||8
+El Rincón de Sito|mh|||Calle Bermejeros 29|37001||z8o|5pi|o
+El Toboso|h|||Calle Clavel 7|37001||z83|5ow|o
+Emperatriz|h|3||Calle COMPAÑIA, 44|37002|||||8
+Emperatriz Ii|h|2||Calle RUA MAYOR 18|37002||z7m|5o4||8
+Erasmus Hostel|ah|||Calle Jesús 18|||z7b|5o6|o
+Escala Luna|h|1||Calle MELÉNDEZ 13 1º|37002|||||8
+Estefania|pe|||Jesus, 3-5|37002||z7e|5o4||8
+Estudios Beatriz|h|||Calle Pedro Mendoza 11-13|37004||z9r|5r3|o
+Eunice Hotel Gastronómico|h|4||Plaza MONTERREY 3|37002|||||8
+Europa|pe|||Eras, 3-1º Izda.|37005|||||8
+Eurostars Las Claras|h|4||C/ Marquesa De Almarza, S/n|37001||z6z|5pa||8
+Exe Salamanca|h|4||Alava, 8-14|37001||z7h|5q6||8
+Goya Suites|h|2||Paseo PASEO CARMELITAS, 58, 1º|37007|||||8
+Gran Hotel Castellano Centro|h|3||Calle SAN FRANCISCO JAVIER 2-4|37003|||||8
+Gran Hotel Corona Sol|h|4||Calle C/ VICTOR GARCIA DE LA CONCHA, S/N|37007||z96|5mp||8
+Granada|h|2||Calle FRAY LUIS DE GRANADA 12|37007||z9c|5nl||8
+Grand Hotel Don Gregorio|h|5||San Pablo, 80-82|37008|||||8
+Gud Salamanca|h|2||Paseo CANALEJAS,10-12-1º|37001||z8s|5q0||8
+Hispanico|h|2||Avenida AVDA. ITALIA, 21|37007|||||8
+Hispanico Ii|h|2||Calle COLOMBIA, 2, 1º|37003||z92|5t8||8
+Hospederia Dehon|h|1||Calle MAESTRO TÁRREGA 6|37008|||||8
+Hospes Palacio De San Esteban|h|5||Calle ARROYO DE SANTO DOMINGO 3|37001||z6n|5oo||8
+Hostal Albero|h|2||Plaza CARMELITAS 13 1 1º B|37007||z95|5nh||8
+Hostal Carmen|mh||||||z98|5pf|o
+Hostal Gonzala|mh|||Calle Sol Oriente 15|37002||z91|5or|o
+Hostal Gonzala By Gaiarooms|h|2||Calle SOL ORIENTE 15 (11) 3º A|37002|||||8
+Hostal Goya|mh||||||z92|5nk|o
+Hostal Hispánico I|mh|||Avenida de Italia 21|||z9o|5o7|o
+Hostal Los Infantes|mh|2||Paseo de la Estación 125|37004||za7|5sr|o
+Hostal Lucía|mh||||||z9f|5po|o
+Hostal Mirat|h|1||Avenida DE MIRAT 15 1º|37002|||||8
+Hostal Plaza Mayor|h|2||Plaza DEL CORRILLO 19-20 1º|37002|||||8
+Hostal Pollo Martin|h|1||Calle POLLO MARTÍN 12 ENTREPLANT|37005|||||8
+Hostal Salamanca Home|mh||||||z9t|5nw|o
+Hostal Santisima Trinidad|h|1||Paseo CARMELITAS 46|37007|||||8
+Hostel Alda Centro|ah|||Paseo de Canalejas 14|37001||z8q|5q1|o
+Hosteria Casa Vallejo|h|2||San Juan De La Cruz, Nº 3|37001||z7s|5oo||8
+Hosteria Santamaria, Sl|h|1||Calle PEDRO COJOS 16 BAJO|37001|||||8
+Hotel Alameda Palace|h|5||Paseo de la Estación 1,3|37004||z97|5q5|o
+Hotel Alfonso X|h||||||z8q|5p6|o
+Hotel Casino Del Tormes|h|4||Calle LA PESCA 5|37008||z65|5ng||8
+Hotel Castellano Centro|h|2||Calle PEDRO MENDOZA 36 BAJO|37004|||||8
+Hotel EuroWest|h|3|||||z4g|5m1|o
+Hotel Gran Via By Gaiarooms|h|1||Calle LA ROSA 4|37001|||||8
+Hotel Itaca Salamanca|h|||Calle del Grillo 18|||z7i|5pr|o
+Hotel Matilde|h|2||Calle Quintana 6|37002||z7s|5od|o
+Hotel Matilde By Gaiarooms|h|2||Calle QUINTANA 6|37002|||||8
+Hotel Mercado|h|3||Calle SAN JUAN DE LA CRUZ 7|37001||z7r|5op||8
+Hotel Monterrey|h|||Calle Azafranal 21,23|37001||z8p|5p7|o
+Hotel Nobis|h|2||Calle del Teso de la Feria 31|37008||z4h|5lz|o
+Hotel Nuevo Lorenzo|h|2||Calle SAAVEDRA Y FAJARDO 96|37008||z32|5mq||8
+Hotel Puente Romano|h||||||z5e|5m1|o
+Hotel R. Condal|h|||Plaza de Santa Eulalia 3,5|37001||z8l|5pb|o
+Hotel Residencia Castellano II|h|2||Calle Pedro Mendoza 36|||z9x|5r7|o
+Hotel Salamanca Montalvo|h|4||Calle Hoces del Duratón 1|37008||z1a|5nc|o
+Hotel Sercotel Artheus Carmelitas|h|4||Paseo de Carmelitas 67|37002||z8x|5nk|o
+Hotel Silken Rona Dalba|h|3||Plaza SAN JUAN BAUTISTA 12|37002||z8r|5nu||8
+Hotel Soho Boutique|h|4||Plaza del Ángel 5-7|||z7t|5op|o
+I Dream Salamanca|h|1||Paseo CANALEJAS 14 1|37001|||||8
+Ibis|h|||Calle la Marina 15,19|37001||z7t|5q9|o
+Ibis Salamanca Centro|h|2||Calle LA MARINA 15-19|37001|||||8
+Ikonik Plaza Mercado|h|3||Plaza DEL MERCADO 16|37001||z7v|5ou||8
+Italia|h|2||Avda. Italia,11|37007||o8k|1vs2||8
+La Clerecia|pe|||Rua Antigua,9|37002|||||8
+La Liebre|pe|||Calle PERDON, 5|37008||z5a|5lw||8
+La Rad|h||||||yyj|4k6|o
+Le Petit Hotel Girardi|h|1||Ronda De Sancti-spiritus, 39|37001|||||8
+Letras Del Tormes|pe|||Calle MOZARBEZ 2|37007|||||8
+Los Angeles Plaza|pe|2||Plaza MAYOR 10 2º-3º|37002||z80|5ok||8
+Melibea|h|4||Calle BALMES 3-5|37008||z70|5n1||8
+Mindanao|h|2||Paseo DE SAN VICENTE 2|37007||z8k|5mx||8
+NH Salamanca Palacio de Castellanos|h|4|||||z6z|5oa|o
+Nh Palacio De Castellanos|h|4||San Pablo, 58-64|37008|||||8
+Nobis Salamanca|h|2||C/ Teso De La Feria, 31|37008|||||8
+Parador De Salamanca|h|4||Calle TESO DE LA FERIA, 2|37008|||||8
+Parador de Turismo|h|4||Calle del Teso de la Feria 2|37008||z4t|5m6|o
+Pension Muñoz Torrero 1|pe|||Calle MUÑOZ TORRERO 1 EN 6|37007|||||8
+Pension Muñoz Torrero 1 Bis|pe|||Calle MUÑOZ TORRERO 1 EN 8|37007|||||8
+Pensión Doña Lola|mh||||||zbq|5oy|o
+Pensión Isabel|mh|||Plaza de Barcelona 24,25|37004||zae|5s6|o
+Peña De Francia|h|1||Calle SAN PABLO, 96|37008||z6k|5ob||8
+Placentinos Microtel|h|2||Calle PLACENTINOS 9|37008|||||8
+Plaza De España|h|1||Calle MARÍA AUXILIADORA 13 Entreplant|37002|||||8
+Puente Romano De Salamanca|h|4||Plaza Chica, Nº 10|37008|||||8
+Rector|h|5||Paseo RECTOR ESPERABÉ 10|37008||z6b|5ny||8
+Residencia Universitaria Aldaba Alameda|h||||||z8g|5qg|o
+Residencia Universitaria Canalejas|mh||||||z8d|5qa|o
+Residencia Universitaria El Carmen|mh|||Calle Azafranal 13|37002||z8j|5p0|o
+Residencia Universitaria Sabi|mh|||Calle Pozo Amarillo 36|37001||z8e|5p5|o
+Residencia universitaria Santa Rafaela María|mh|||Calle Azafranal 2|37002||z8g|5ox|o
+Revolutum Hostel|ah||||||z7p|5od|o
+Reyes Catolicos|h|1||Paseo PASEO DE LA ESTACION, 32-38|37004||z9b|5qy||8
+Robles|pe|||Plaza MAYOR, 20- 2º|37002|||||8
+Roomin|ah|||Calle Cristo de los Milagros 6|37001||z8x|5pr|o
+Rua|h|4||Calle SANCHEZ BARBERO 11|37002||z7q|5ob||8
+Sabi|pe|||C/ Pozo Amarillo, 36, 2º|37001|||||8
+Salamanca|pe|||Calle MELENDEZ 1 2º|37002||z7r|5o4||8
+Salamanca Luxury Plaza|pe|||Plaza MAYOR 8 1º A|37002|||||8
+Salamanca Rio|h|1||Calle PICO DEL NARANCO 2|37008|||||8
+San Polo|h|3||Calle ARROYO DE SANTO DOMINGO, 2-4|37008||z6f|5oe||8
+Santel San Marcos|h|2||Plaza San Marcos, 7|37002||z99|5od||8
+Sercotel Las Torres|h|3||Calle CONCEJO 4|37002||z88|5oe||8
+Soho Boutique Canalejas|h|4||Calle EL GRILLO 18|37001|||||8
+Soho Boutique Salamanca|h|4||Plaza PLAZA DEL ANGEL 5-7|37001|||||8
+Spirit Hotel Puerta de la Catedral|h|4||Plaza Juan XXIII 5|37008|||||8
+Sweet Home Salamanca|pe|||Calle JESÚS 24 BJ|37002||z7a|5o8||8
+Tormes|h|1||Calle RUA MAYOR 20 1º D|37002||z7l|5o4||8
+Torre Del Clavero|h|3||Consuelo,21|37001|||||8
+Uria|h|2||C/ Garcia Moreno, 1, 1º|37006||z9t|5o1||8
+Veronica|pe|||Nueva De San Bernardo, 9-3º Izda.|37007|||||8
+Virginia|pe|||Paseo DE LA ESTACION 109-115 D 1 IZDA|37004||za4|5si||8
+Zenit Aparthotel Hall88****|ap|4||Calle PEÑA DE FRANCIA 48|37007|||||8
+Apartamentos Arriba|ap||||||z8o|5nd|mo
+Apartamentos Be Salamanca|ap|||Calle Vázquez Coronado 9-11|37002||z8w|5oq|mo
+Apartamentos Celestina|ap|||Calle Meléndez 14|||z7q|5o0|mo
+Apartamentos ELE San Justo Plaza|ap||||||z7l|5ov|mo
+Apartamentos Garden|ap|||Calle Sierpes 11|37002||z7n|5n5|mo
+Apartamentos Prior|ap|||Calle Prior 19|37002||z82|5nv|mo
+Apartamentos Vega|ap||||||z90|5pd|mo
+Apartments Dream|ap|||Calle Caleros 3, 1° Floor|37001||z8a|5p4|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Rúa Mayor 19|37002||z7j|5o5|mo
+ELE Apartamentos Duplex La Ermita|ap||||||z7u|5pl|mo
+Ermita de Nuestra Señora de la Misericordia|ap||||||z7u|5pl|mo
+Estudios Bordadores|ap|||Calle Bordadores 2|37002||z87|5ns|mo
+Inés Luna Suites|ap|||Calle Ramón y Cajal 15,17|37002||z86|5n6|mo
+Luxor Torre del Clavero|ap|3||Calle Consuelo 21|37001||z7g|5oq|mo
+Moneo Heritage|ap|||Calle San Pablo 54,56|37008||z73|5oc|mo
+Prisma Suites|ap|||Calle Condes de Crespo Rascón 15,17|37002||z8p|5ny|mo
+Residencial La Habana|ap||||||zb0|5jk|mo
+Suites Libertad|ap|||Plaza de la Libertad 3|37002||z8a|5o8|mo

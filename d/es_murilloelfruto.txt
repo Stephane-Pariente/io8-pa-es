@@ -1,0 +1,4 @@
+@es_murilloelfruto|42.2|-1.6|es|Murillo el Fruto
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Hostal Rural Txapi Txuri|h|||Calle Santa Ursula 63|31313||1gt|13q|o
+Txapi-Txuri|h|||Santa Ursula 63 Bajo|31313|||||10

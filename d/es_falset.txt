@@ -1,0 +1,10 @@
+@es_falset|41.0|0.7|es|Falset
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Restaurant-Hostal Sport|h|4|28|Carrer Miquel Barcelo 4-6|43730|||||3
+Hotel Secrets Priorat|h|3|6|Plaça DE LA QUARTERA 23|43730|||||3
+Priorat Aparthotel|ap|3|6|Carrer de Baix 25|43730||14d|x5||3
+Hotel Sport|h||||||146|xh|o
+Mas Ardèvol|mh||||||1a0|173|o
+Mas Figures|ah||||||105|u3|o
+Lotus Priorat|ap|3|9|Carrer Baix 33|43730||14e|x3|m|3
+Auberge de jeunesse (nom non renseigné)|ah||||||z8|s2|mo

@@ -1,0 +1,3 @@
+@es_porcuna|0|0|es|Porcuna
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ana Pilar|pe||9|Cl Teniente Fermin Vallejos S/n|23790|||||1

@@ -1,0 +1,5 @@
+@es_balboa|42.5|-7.1|es|Balboa
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Municipal|ah|||Plaza del Ayuntamiento|24525||1lg|1cs|o
+Ancares|h|3||Carretera CTRA. BALBOA-QUINTELA, KM. 05|24525||1io|1br||8
+La Pousada|pe|||Calle CAMPO DE LA FERIA 2|24525|||||8

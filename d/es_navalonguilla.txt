@@ -1,0 +1,7 @@
+@es_navalonguilla|40.1|-5.7|es|Navalonguilla
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Remanso De Gredos|h|4||Calle HONDONERA 48|05697|||||8
+Hostal rural «Los Alisos»|h||||05697||1bc|1gp|o
+Los Alisos|h|2||Ctra. Navalguijo|05697|||||8
+Casa rural La Plazuela|ch|||Calle del Chorrillo 86|05697||1dj|1jl|mo
+Casa rural Tía Marina|ch|||Calle de la Plaza 92|05697||1dq|1ji|mo

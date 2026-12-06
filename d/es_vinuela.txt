@@ -1,0 +1,11 @@
+@es_vinuela|36.7|-4.3|es|Viñuela
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Viñuela|h|4|37|Cr Velez A Alhama 0|29712|||||1
+Las Orquideas|h|2|7|Carretera De Los Romanes 81|29712|||||1
+Espacio Ecocultural Conviven|pe||6|Urbanizacion Villas Del Lago Nº 65|29712|||||1
+Alojamientos Huétor|mh|||Paraje La Rotura|29712||1ef|vt|o
+Cortijo Angela|mh||||||1a1|yx|o
+Hotel Restaurant Casa Garmen|h||||||11a|sv|o
+Las Mayorales|h||||||1ln|xk|o
+Finza Zayas - Casa Rural|ap||||||1lq|x6|mo
+Hôtel (nom non renseigné)|h||||||1at|sx|mo

@@ -1,0 +1,4 @@
+@es_cortes|41.8|-1.6|es|Cortes
+Albergue Municipal de Peregrinos|ah|||Calle Paradero 3|50550||sb|1dv|o
+Alojamiento Rural Rincon del Bu|h|||Calle Doña Blanca De Navarra 6|31530||xa|1e1|o
+Casa rural El Talon del Rey|h|||Calle Azucarera 3|31530||x6|1dr|o

@@ -1,0 +1,4 @@
+@es_legazpi|42.9|-2.5|es|Legazpi
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Mauleon|h|2||Nafarroa, 16|20230||166|1an||11
+Pastain|h|||Telleriarte Gunea 3|20220||10d|18h|o

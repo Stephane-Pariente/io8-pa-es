@@ -1,0 +1,4 @@
+@es_corrubedo|42.4|-9.2|es|Corrubedo
+Sursum corda|mo||7|Rúa Chaprado 19|15969||1cn|zm|o
+Dos Casqueiros|mh|||Rúa do Porto 47|15969||1ce|zn|o
+Restaurante-Pensión As Furnas|h||||||1vc|195|o

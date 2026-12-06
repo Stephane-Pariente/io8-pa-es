@@ -1,0 +1,24 @@
+@es_cazalladelasierra|37.7|-5.9|es|Cazalla de la Sierra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada El Moro|h|2|15|Ps Del Moro, S/n 0|41370|||||1
+Vega De Cazalla|h|2|14|C/ Durillo, 6|41370||1pk|10y||1
+Trasierra|h||12||||1mt|zw|o
+Alojamiento Rural La Plazuela|mh||9|Calle Caridad 4|41370||1sf|130|o
+Albergue Juvenil de Constantina|ah||||||199|26h|o
+Casa Adriano|h||||||2lm|1fa|o
+Casa rural Molino del Corcho|mh|||Carretera de Cazalla de la Sierra A Constantina, Km 8|41370||1rw|1gj|o
+Casas Rurales El Lagar de Viña Vieja|h||||||1x0|13e|o
+Finca Esencia de la Vega|mh|||Carretera de los Morales|41370||1qg|11e|o
+La posada del moro|h||||||1qv|12a|o
+Palacio de San Benito|h|4|||||1r9|12j|o
+las Navezuelas|h||||||1l7|12u|o
+El Remolino|x||17|CARRETERA CARRETERA DE CAZALLA CONSTANTINA Nº S/N Compl.Dom. FINCA LA GARGANTA|41370||||m|1
+Pórtico del Azahín|x||6|Calle Parras Nº 2|41370||1rr|13e|m|1
+Casa Rural Cortijo Viejo|ch||||||1kd|196|mo
+Casa Rural Lagar del Marraqueo|ch||||||1zv|th|mo
+Casa Rural Los Bogantes|ch||||||1jv|19i|mo
+Casa Rural Los Manantiales|ch||||||1ul|125|mo
+Chalet (nom non renseigné)|ch||||||1ko|123|mo
+Hôtel (nom non renseigné)|h||||||1qr|126|mo
+La Escribana|ch||||||1e5|235|mo
+Maison d'hôtes (nom non renseigné)|mh||||||23q|1t9|mo

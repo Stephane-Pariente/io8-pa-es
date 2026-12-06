@@ -1,0 +1,9 @@
+@es_boadilladelcamino|42.1|-4.5|es|Boadilla del Camino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural "En El Camino"|h|3|16|Calle Rosario 8|34468||17z|16k|o
+Albergue En El Camino|ah||8|Calle Rosario 1|34468||181|16m|o
+Albergue Putzu|ah||5|Calle Bodegas 9|34468||18r|176|o
+Albergue Municipal Boadilla del Camino|ah||1|Calle Escuelas|34468||18e|16r|o
+En El Camino|h|3||Calle DEL ROSARIO 1|34468|||||8
+Juntos Albergue de peregrinos|ah|||Calle Mayor 7|34468||18k|164|o
+Ni cuatro gatos|ch||1|Calle Baltazar González 6|||1lv|17t|mo

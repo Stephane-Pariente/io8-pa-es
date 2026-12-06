@@ -1,0 +1,4 @@
+@es_plazapioxii|36.6|-4.6|es|Plaza Pío XII
+Albergue Juvenil de Málaga|ah|||6|29007||wu|17o|o
+Hotel Goarquín|h|2||Calle Gerona 32|29006||vj|18o|o
+Malaga City Pool & Park|mh||||||xo|18z|o

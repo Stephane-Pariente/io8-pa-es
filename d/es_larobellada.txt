@@ -1,0 +1,6 @@
+@es_larobellada|43.2|-5.1|es|La Robellada
+El Molín|mh||4||||134|1bw|o
+El Balcón de Onís|mh||||||13o|1cu|o
+Apartamentos Aurora|ap||||||130|1cy|mo
+Casa Geli|ap||||||12o|1cf|mo
+La Llomba|ap||||||13f|1co|mo

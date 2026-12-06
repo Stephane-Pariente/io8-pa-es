@@ -1,0 +1,4 @@
+@es_elgranado|37.3|-7.6|es|El Granado
+Casa Rural El Colibrí|mh|||Calle Danzadores 2|||1c3|10u|o
+Posada Rural Los Pedregales|h|||Calle Grupos Escolares|21594||1pt|1f1|o
+Lá Tijanita|ap|||Calle Virgen de la Rabida 8A|||1bt|10t|mo

@@ -1,0 +1,5 @@
+@es_capellades|41.4|1.5|es|Capellades
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Carol|h||7|Carrer Font de la Reina 5|08786||10z|1go||3
+El Tall de Conill|h|||Plaça Àngel Guimerà|08786||zq|1fx|o
+Finca La Pedrera|ap||10|Carretera C-244|08786||xf|1ec|mo

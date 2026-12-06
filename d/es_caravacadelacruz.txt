@@ -1,0 +1,10 @@
+@es_caravacadelacruz|37.9|-2.1|es|Caravaca de la Cruz
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+El Zorro|h||12|La Loma de Barranda|30412||16x|122|o
+Central|h|||Gran Vía, 18|30400|||||12
+El Llano|h|||Dolores López Martínez|30400|||||12
+Hospedería Rural El Molino Del Río Argos|h|||Camino Viejo de Archivel/Benablón, s/n|30410|||||12
+Hostal El Álamo|h||||||120|ss|o
+Malena|h|||Granada, Pol. Ind. Cavila|30400|||||12
+Molino del Río|ah||||||1bl|16a|o
+Torreón Las Fuentes|h|||de las Fuentes|30400|||||12

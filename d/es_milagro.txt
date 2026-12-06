@@ -1,0 +1,4 @@
+@es_milagro|28.8|-13.9|es|Milagro
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Burgalés|h|||Navarra 2|31320|||||10
+La Casa del Hilario|pe|1||Dos de agosto 1|31320||17m|12m||10

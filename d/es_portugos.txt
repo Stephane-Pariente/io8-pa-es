@@ -1,0 +1,6 @@
+@es_portugos|36.8|-3.5|es|Portugos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Nuevo Malagueño "|h|2|30|Cr Carretera Orgiva-trevelez S/ 0|18415||131|1gk||1
+" Mirador De Portugos "|pe||23|Pl Nueva 5|18415|||||1
+Casa Sonia|mh||6|Calle San Francisco 5|||120|1ky|o
+La Placeta Guesthouse|ch|||Plaza San Sebastián 1|18415||138|1gn|mo

@@ -1,0 +1,8 @@
+@es_puertollano|38.5|-4.3|es|Puertollano
+Casa del Valle|h||||||vg|172|o
+Hostal Los Arcos|h|||Calle Luis Dorado 35|13500||1ey|1li|o
+Hotel Cabañas|h|||Avenida de Ciudad Real 2|13500||1id|1h6|o
+Hotel La Mina|h|||Carretera de Almodóvar 9|13500||1id|1gr|o
+Hotel Puertollano|h|||Calle Lope de Vega 3|13500||1fp|1ih|o
+Hotel Verona|h|||Carretera de Argamasilla 15|13500||1l1|1jk|o
+Santa Eulalia|h|4||Paseo de San Gregorio|||1g7|1hs|o

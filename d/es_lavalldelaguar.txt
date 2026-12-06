@@ -1,0 +1,8 @@
+@es_lavalldelaguar|38.6|-0.3|es|la Vall de Laguar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Alahuar|h|4|20|Partida Tossalet, El Tossal, Benimaurell, S/n|03791||1cs|1bd||4
+Casa Rural Ca La Clara|mh||||||1e6|1j5|o
+Casa Rural Ca Lluis|mh||||||1e3|1j1|o
+Casa Rural El Cantó|mh||||||1ds|1ij|o
+Casa Rural La Casota|mh||||||1dr|1hs|o
+Casa Rural Terranova|h|||Terranova 6|03791||1dj|1h8|o

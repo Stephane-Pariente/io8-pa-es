@@ -1,0 +1,14 @@
+@es_carrena|43.2|-5.0|es|Carreña
+Albergue Cabrales|ah||32||||xd|16r|o
+Pensión Casa Ramón|mh|2|10||||w6|16f|o
+Casas rurales la Bolera|mh||6||||wh|16s|o
+Casa de aldea las Calas|mh||4||||xm|16q|o
+La Bolera|mh||3||||wk|16w|o
+El Cuelebre del Bau|mh||2||||wu|16v|o
+La Llosa|mh||2||||xo|16r|o
+Hostal Cabrales|ah||||||w4|16m|o
+Apartamentos Puente la Molina|ap||||||x1|16o|mo
+Apartamentos la Corona|ap||||||w8|15h|mo
+Apartamentos las Cuevas|ap||||||wn|16o|mo
+Apartamentos rurales el Cuera|ap||||||x6|16r|mo
+Los Pisos de Pin|ap||||||wl|173|mo

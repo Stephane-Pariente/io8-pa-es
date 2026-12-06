@@ -1,0 +1,8 @@
+@es_castalla|38.4|-0.9|es|Castalla
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Don José|h|3|27|Avenida Ibi, 50|03420|||||4
+Artmonia|h|3|17|Partida El Clot Charrell, S/n|03420|||||4
+Alberg juvenil Biar|ah||14|c/ de les Llomes de la Mare de Déu 6|||1r6|15e|o
+Caseta Nova|h|2|12|Camino Ibi-castalla, Km 4,400|03420||1k7|23w||4
+Casa de la Espartosa|ch||||||15b|1r9|mo
+La Petita|ch||||||113|2id|mo

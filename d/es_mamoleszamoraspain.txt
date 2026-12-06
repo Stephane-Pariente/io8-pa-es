@@ -1,0 +1,6 @@
+@es_mamoleszamoraspain|41.2|-6.5|es|Mámoles, Zamora, Spain
+Hacienda Zorita|h||||||v1|16s|o
+La Alquería de Mámoles|mh|||Calle Arriba 29|49213||1kg|1hp|o
+Posada Doña Urraca|ch|4|19||||x5|us|mo
+Maison d'hôtes (nom non renseigné)|mh||8||||x5|s3|mo
+Casas rurales Arribes Durii|ch||||||y8|1ep|mo

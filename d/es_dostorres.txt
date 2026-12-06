@@ -1,0 +1,10 @@
+@es_dostorres|38.2|-5.1|es|Dos Torres
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Usias|h|3|12|Plaza De La Villa Nº 2|14460|||||1
+Albergue de Peregrinos Municipal|ah||||||1fl|zk|o
+Albergue de peregrinos|ah||||||1i5|s7|o
+Casa Rural Abuela Teo|h||||||1vh|1ki|o
+Casa Rural Casa Balsera|h||||||1vl|1jx|o
+El Vasar|mh||||||1n1|1ko|o
+Hotel Rural Los Usías|h|||Plaza de la Villa 2|14460||1w5|1l0|o
+La cruz de San Pedro|mh||||||1me|1k3|o

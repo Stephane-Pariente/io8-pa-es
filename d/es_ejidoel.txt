@@ -1,0 +1,20 @@
+@es_ejidoel|36.6|-3.1|es|Ejido, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Ar Golf Almerimar|h|4|278|Almerimar, Parcela H.1|04711|||||1
+Hotel Ar Golf Almerimar|h|5|112|Urb. Almerimar|04711|||||1
+Gran Hotel Victoria|h|4|86|Carretera De Malaga, 400|04700|||||1
+Ejidohotel|h|3|82|Av Oasis|04700||1cm|2b8||1
+El Eden|h|2|43|Ctra. Malaga, Km. 86,2|04700|||||1
+Mediterraneo|pe||40|Av Oasis, 163|04700|||||1
+La Costa|h|2|23|Ctra Malaga Nº 48|04700|||||1
+Hostal Centro Ejido|h|1|22|Cl Hermanos Acien, 14|04700|||||1
+Santo Domingo|h|2|22|Av. Oasis, 51|04700|||||1
+Carlos Iii|pe||18|Av Del Oasis, 164|04700|||||1
+Truck Stop Del Poniente|h|1|16|Cr. Nacional 340, Km.413,350 (sta. Mª Aguila)|04710|||||1
+Sala 112|h|1|15|Calle Ciavieja Nº 2|04700|||||1
+Truck Stop El Ejido|pe||15|Ctra. La Mojonera, Km. 0300 (sta.mª.del Aguila)|04710|||||1
+Ejido Oeste|pe||12|Cl. La Parra, S/n|04700|||||1
+Trevelez|h|1|9|Avda. Del Oasis, 152|04700||1am|2au||1
+Cabo de hornos|mo||||||1u4|1mo|o
+Hostal La Curva|mo|||Calle Carretera la Curva 5|04770||17z|wx|o
+Hotel Restaurante Rivera y Brao|mo|||Carretera del Mediterráneo 50|04779||185|13v|o

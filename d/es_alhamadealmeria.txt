@@ -1,0 +1,7 @@
+@es_alhamadealmeria|36.8|-2.7|es|Alhama De Almeria
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Balneario San Nicolas|h|3|85|Calle Baños Nº 2|04400||18h|zg||1
+Chiquito|pe||4|Calle Pablo Picasso Nº 7|04400|||||1
+Albergue de Peregrinos "El Mozarabe"|ah||||||14l|1ub|o
+Casa Cueva|ch||||||1f8|ss|mo
+Chalet (nom non renseigné)|ch||||||1ff|w0|mo

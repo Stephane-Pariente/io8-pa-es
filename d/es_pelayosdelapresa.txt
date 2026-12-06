@@ -1,0 +1,8 @@
+@es_pelayosdelapresa|40.2|-4.5|es|Pelayos de la Presa
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hotel Rural Las Conchas|h||||||19d|t6|o
+La Calle 42|h|||CMNO de Valdeyernos 22|28696||17l|1bp||9
+Las Dos Erres|h|||AVDA de Marcial Llorente 23|28696|||||9
+Casa Rural la Goleta|ap||||||1jo|ve|mo
+Hacienda La Coracera|ap|||Calle del Pilar 11|||196|s1|mo
+Hôtel (nom non renseigné)|h||||||yd|2a5|mo

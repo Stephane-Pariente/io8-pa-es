@@ -1,0 +1,3 @@
+@es_taberno|0|0|es|Taberno
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Taberno|pe||12|Av De Murcia, 12|04692|||||1

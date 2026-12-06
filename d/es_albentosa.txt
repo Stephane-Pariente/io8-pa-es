@@ -1,0 +1,5 @@
+@es_albentosa|40.0|-0.9|es|Albentosa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Los Maños|h||38|Venta Del Aire, S/n|44477||vs|18d||7
+Peiro|h||4|Estacion De Mora, S/n|44477|||||7
+La Casa de la Estacion|ah||||||wm|z0|o

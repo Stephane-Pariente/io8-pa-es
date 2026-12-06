@@ -1,0 +1,36 @@
+@es_hondarribia|41.3|-8.7|es|Hondarribia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Onyarbi|h|1|11|Axular Kalea, 1|20280||fxw|1har|o
+Arotzenea|mh|||Jaitzubia auzoa 13|20280||fvu|1h3s|o
+Arrobigain|mh|||Arkolla auzoa 60|20280||fvw|1h62|o
+Artizarra|mh||||||fxn|1h4x|o
+Artzu|mh|||Gornutz-Montaña auzoa 25|20280||g1n|1h3z|o
+Bedcelona Gràcia Hostel|ah|||Carrer de la Legalitat 17-19|||ty|2bsl|o
+Bista Eder|mh|||Domingotxoenea kalea 32|20280||fze|1h7x|o
+Bistaeder|h|1||Domingotxoenea 32|20280|||||11
+Convento de Capuchinos|ah|||Amute auzoa 14|20280||fu7|1h94|o
+Higeralde|mh||||||g1m|1h7d|o
+Iketxe|mh|||Arkolla auzoa 61|20280||fwf|1h5r|o
+Jaizkibel|h|4||Baserritar Etorbidea 1|20280||fxz|1h75||11
+Jam|ah||||||t3|2bsm|o
+Maidanea|mh|||Arkolla auzoa 48|20280||fu5|1h72|o
+Obispo|h|3||Apezpiku Plaza 1|20280||fws|1hb6||11
+Palacete|h|1||Gipuzkoa Plaza 5|20280||tw|2bsk||11
+Palacete hotela|h||||||fxb|1hap|o
+Palacio Pampinot|pe|||Kale Nagusia, 5|20280|||||11
+Parador De Turismo El Emperador|h|||Arma plaza 14|20280||fx8|1hb6|o
+Parador El Emperador|h|4||Arma Plaza, 14|20280|||||11
+Pensión Zaragoza Ostatua|mh|||Jabier Ugarte kalea 1|20280||fxc|1hb6|o
+Postigu|mh||||||fxt|1h4b|o
+Residences Erasmus Gracia|h||||||t7|2br3|o
+Rio Bidasoa|h|4||Nafarroa-Behera 1|20280||fww|1hbv||11
+San Nicolas|h|2||Arma Plaza, 6|20280||c5m|18o||11
+San Nikolas hotela|h||||||fx5|1haz|o
+Sant Jordi Gracia|ah|||Carrer de Terol 35|||sp|2bs7|o
+Txenduneabe Azpi|mh||||||fwc|1h7c|o
+Txoko-goxoa|mh|||Murrua kalea 22|20280||fww|1han|o
+Villa Magalean Hotel & Spa|h|4||Nafarroa-Behera, 2|20280|||||11
+Zaragoza|pe|||Jabier Ugarte, 1|20280|||||11
+casa de Chiara|h||||||u7|2bru|o
+Chalet (nom non renseigné)|ch||||||g1x|1h40|mo
+Jauregui|ap|3||Zuloaga, 5|20280||fyg|1haf|m|11

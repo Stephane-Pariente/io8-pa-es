@@ -1,0 +1,7 @@
+@es_puertolumbreras|37.4|-2.0|es|Puerto Lumbreras
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Albergue Juvenil Cabezo de La Jara|ah||||||188|z6|o
+Del Sol|pe|||Juan Carlos I|30890|||||14
+Parador De Puerto Lumbreras|h|||Avenida Juan Carlos, 77|30890|||||12
+Riscal|h|||A7 -Salida 649|30890||1cw|1j2||12

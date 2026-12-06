@@ -1,0 +1,3 @@
+@es_villamayordelrio|42.3|-3.3|es|Villamayor del Río
+Albergue San Luis de Francia|ah||9|Carretera de Quintanilla|09259||10d|1a4|o
+La rural la Aldea Encantada|h||||||12a|1al|o

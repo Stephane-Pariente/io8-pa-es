@@ -1,0 +1,12 @@
+@es_tolosa|38.9|-2.2|es|Tolosa
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Albergue|ah||||||1ib|6hx|o
+Alojamiento Rural Avenjucar|h|||Carretera de Alcalá del Júcar a la Central Eléctrica|02211||2av|6d1|o
+Bidebide|h|||Euskal Herria plaza 1|20400||wpa|ys|o
+Hotel Bidebide Tolosa|h|2||Euskal Herria Plaza, 1|20400|||||11
+Karmentxu|pe|||Korreo, 24|20400||wp9|zb||11
+Karmentxu Ii|pe|||Errementari 5|20400|||||11
+Kondeko|h||||||wn3|y4|o
+Korteta|h|||San Esteban auzoa 70|20400||wne|tw|o
+Oria|h|1||Oria, 2|20400||wo6|y4||11
+Oyarbide|pe|||Felipe Gorriti Plaza, 1|20400|||||11

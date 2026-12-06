@@ -1,0 +1,5 @@
+@es_laroles|36.9|-3.2|es|Laroles
+El Paraje del Chef|h|||Carretera de Torvizcón a Laroles|18494||ua|1c8|o
+Hotel Rural Real de Laroles Nevada|h|||Calle Real 46|18494||ts|1g9|o
+Casa Rural Cortijo Buena Vista|ch||||||v8|1d7|mo
+Las Chimeneas|ch||||||so|176|mo

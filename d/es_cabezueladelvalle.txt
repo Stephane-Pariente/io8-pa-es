@@ -1,0 +1,15 @@
+@es_cabezueladelvalle|40.0|-6.0|es|cabezuela del valle
+Casa rural"Las Llanadas"|mh||3||10610||1ju|1oy|o
+Aura del Jerte|h|||Calle del General Golfín 59|10612||1pa|1wo|o
+Casa rural la fuente del Jerte|mh|||Avenida de Extremadura 73|10613||1db|1b7|o
+El Cerezal de los Sotos|h|4|||||1nu|1w5|o
+Hospederia Valle Del Jerte|mh||||||1q3|1y6|o
+Hostal Cabezuela|h||||||1gw|1hl|o
+La Vega de Jerte|mh||||||1mm|1ub|o
+Los Arenales|h||||||1m8|1qj|o
+Los Chozos del Jerte - Apartamentos Rurales|ah||||||1mc|1qm|o
+Apartamento La Pina|ap||3|Calle Herrerilla 4|||1h2|1hw|mo
+Ap. Vacacional Abuelo Teófilo|ap|||Real de Arriba 119|10611||1z6|2fi|mo
+Appartement touristique (nom non renseigné)|ap||||||1mh|1qn|mo
+Casa Rural Las Nogaledas|ch|||Avenida de la Virgen del Pilar 37|||1er|1ch|mo
+Chalet (nom non renseigné)|ch||||||1lo|1s4|mo

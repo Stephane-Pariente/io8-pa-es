@@ -1,0 +1,3 @@
+@es_seron|0|0|es|Seron
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cuadrado|pe||9|Ctra. Huercal-baza|04890|||||1

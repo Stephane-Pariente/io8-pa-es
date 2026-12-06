@@ -1,0 +1,5 @@
+@es_gosol|42.1|1.5|es|Gósol
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Francisco|h||24|Carretera Berga s/n|25716||11a|19e||3
+Cal Triuet|h||9|Plaça Major 4|25716|||||3
+Cal Tinent|mh||||||11v|18g|o

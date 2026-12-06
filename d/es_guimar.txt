@@ -1,0 +1,14 @@
+@es_guimar|28.1|-16.6|es|Güímar
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Finca Salamanca|h||20|Ctra. Guimar - El Puertito, Km.1,5,|38500|||||2
+La Raya 1866|h||6|C/. La Raya, 25 (Barrio De La Hoya) ,|38500|||||2
+Villa Ariadna|h||6|Lomo Del Fuego, 90|38500|||||2
+Buen Retiro|h||4|C/ Chacaica, 9, 9|38500|||||2
+Casa Rural Tato|h||||||1ou|1j6|o
+Casa de la piscina|mh|||Calle Toninas 129|||18j|1ln|o
+Casona Santo Domingo|h||||||1ng|1gb|o
+Hotel Rural XQ Finca Salamanca|h|3||Carretera del Puerto 2|38500||1mt|1j4|o
+Mira D'or De Marsil|h||||38500||1hx|1it|o
+Finca Angeles|ch||||||1jc|1cx|mo
+Finca La Raya|ch||||||1o7|1dr|mo
+Hôtel (nom non renseigné)|h||||||1o7|1a3|mo

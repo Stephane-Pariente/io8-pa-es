@@ -1,0 +1,11 @@
+@es_valdemoro|40.0|-3.8|es|Valdemoro
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Castilla|pe|||CALLE Tenerías 2|28342|||||9
+Cervantes|h|||CALLE Luis Planelles 10|28341||1gf|xx||9
+De La Rosa|pe|||CALLE Cristo de la Salud 23|28342|||||9
+Infantas|h|1||CALLE Infantas 4|28341|||||9
+Plaza|h|||PLAZA de la Constitución 2|28341|||||9
+Reston Valdemoro|h|3||GTA del Universo 12|28341|||||9
+Ruiseñor|h|2||Ctra Andalucia 25|28343|||||9
+Valdemoro|h|2||CALLE General Martitegui 21|28342||1h8|wy||9
+Victoria|h|2||CALLE Ruiz de Alda 6|28342||1h4|xa||9

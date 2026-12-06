@@ -1,0 +1,38 @@
+@es_lleida|39.7|-4.2|es|Lleida
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sansi Park|h|3|107|Carrer Alcalde Porqueres 4|25008|||||3
+Condes de Urgel|h|4|105|Avinguda Barcelona 87|25001|||||3
+Reina Isabel|h|1|101|Carretera N-II-Pda Rufea s/n|25005|||||3
+NH Pirineos|h|4|92|Passeig Ronda 63|25006||esi|114z||3
+Hotel Nastasi|h|4|86|Avinguda Rovira Roure 214|25198||ew9|110e||3
+Ibis Budget Lleida|h|1|79|Carrer Maria de Montesori 6|25001||epq|11al||3
+Ibis Lleida|h|2|76|Carrer Maria de Montesori 6|25001||epr|11an||3
+B&b Hotel Ciudad De Lleida|h|4|75|Carrer Carrer de la Unió 8|25002||eqx|115y||3
+Zenit Lleida|h|4|69|Carrer General Britos 21-23|25007|||||3
+Real|h|3|55|Carrer Blondel 22|25002||ern|118i||3
+Parador de Lleida-Convent del Roser|h|4|53|Carrer Cavallers 15|25002||erq|117y||3
+Ramon Berenguer IV|h|2|52|Plaça Ramon Berenguer IV 2|25007||etg|11a4||3
+Àlex|h||51|Carrer Tallada,33 33|25002|||||3
+Principal|h|2|50|Plaça Paeria 7|25007||s9g|16o||3
+Nadal|h|1|49|Carrer Segon Pg Ronda 23|25004||eui|118x||3
+B&B HOTEL Lleida|h|3|45|Avinguda Alcalde Rovira Roure 87|25198||eut|1147||3
+Finca Prats Hotel Golf & Spa|h|5|40|Carretera N-240 KM 102,5|25198||f40|10jg||3
+Mundial|h||39|Plaça Sant Joan 4|25007||5gb|3wm||3
+L'Hostalet|h||24|Carrer Cristòfol de Boleda 14|25006||17o|1jtf||3
+Goya|h|1|18|Carrer Alcalde Costa 9|25002||eqv|1170||3
+Cal Niño|h|1|17|Polígon Els Frares-Illa 30-carrer C 59|25190||er7|11lt||3
+Mode Lleida|h||14|Carrer Lluís Companys 38|25003|||||3
+Gualda|h||10|Carretera Vielha KM 3|25006|||||3
+El Jardí De L'avet|h||2|Carrer d' Alfred Pereña 22|25008|||||3
+Alberg Lleida Xanascat|ah|||Rambla d'Aragó 11|||erb|116o|o
+Hostal Jerico|ah|||Carrer de la Tallada 33|25002||es0|117i|o
+Hostal La Estación Terrazas|h|||Ronda de Atocha 7a|28012||5gf|3wg|o
+Hostal Noche y Día|h||||28045||5g9|3wk|o
+Hotel Sansi|h|3||Avinguda de l'Alcalde Porqueres 4|25008||eto|117p|o
+Hotel Zenit|h|4||Carrer del General Brito 21|25007||esr|11al|o
+La Troupe Prado|ah||||||5gd|3wv|o
+Pensió Mode|mo|||Carrer de Lluís Companys 38|25003||er4|115h|o
+Restaurant Hotel Reina Isabel|h|1||N-ii|25197||emq|1100|o
+Camparan|ap|4|47|Carrer Alcalde Porqueres 6|25008||||m|3
+Apartamentos Real Lleida|ap|||Carrer del Princep de Viana 37|25004||etx|119c|mo
+Apartaments Peronel·la|ap|||Carrer del Cardenal Remolins 6|25007||et4|119x|mo

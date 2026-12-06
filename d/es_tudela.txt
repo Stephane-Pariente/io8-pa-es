@@ -1,0 +1,23 @@
+@es_tudela|41.9|-1.8|es|Tudela
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Tudela Bardenas|h|3|47|Zaragoza 60|31500||175|1k1|o
+La Parrilla|mh|3|22|Carlos III el Noble 6|31500||16y|1kg|o
+AC Ciudad de Tudela|h|4||Misericordia, s/n 0|31500||18n|1hh||10
+Aire de Bardenas|h|4||Ejea, Km 1,5 0|31500||1dk|1t8||10
+Albergue Municipal de Tudela|ah|||Camino Caritat 17|31500||17h|1ko|o
+Albergue Sancho El Fuerte|ah|||Calle Subida al Monumento 8|31500||1ad|1h7|o
+Albillo 1|pe|2||Albillo 2 1º|31500|||||10
+Bed4U Tudela|h|3||Mañeru (PG. La Barrena) 0|31500|||||10
+Carmen Alta|pe|2||Carmen Alta 6|31500|||||10
+Delta|h|3||Zaragoza 29|31500||18h|1j7||10
+Ene Maitia|mh|||Camino de las Planas Urzante|31520||xh|140|o
+Horno de la Higuera|pe|||Horno de la Higuera 3|31500|||||10
+La Posada de San Marcial|pe|1||San Marcial 13|31500|||||10
+Las Hojas|pe|1||Pamplona 2 3º B|31500|||||10
+Pichorradicas|h|||Cortadores 11|31500|||||10
+Remigio|h|3||Gaztanbide 4|31500||18v|1i3||10
+RuralSuite Hotel-Apartamentos|h|4|||||vh|12r|o
+Santa Ana Tudela|h|4||Rua 27|31500|||||10
+Santamaría|h|3||San Marcial 14|31500||18v|1j7||10
+Torre Monreal|h|||Cuesta de Loreto 8|31500||187|1hd||10
+Tueh Tudela Balcón de Bardenas|h|||Juan Antonio Fernández 41 1ºA|31500|||||10

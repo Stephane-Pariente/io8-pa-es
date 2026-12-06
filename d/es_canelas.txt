@@ -1,0 +1,10 @@
+@es_canelas|42.2|-9.0|es|Canelas
+Ardora Hotel Restaurante|h||40||||1m7|146|o
+Aparthotel Cabicastro|h|3||18|36970||1hl|1a3|o
+Canelas|h||||||1gr|1b9|o
+Hotel Acquamaris|h||||||1mx|16a|o
+Hotel Spa Galatea|h||||||1hi|186|o
+Luz de Luna|h||||||1hf|17m|o
+Punta Seame|h||||||1gs|1be|o
+Royal Nayef|h||||||1h7|1bb|o
+Mirador de Ons|ap||||||1lm|158|mo

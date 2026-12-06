@@ -1,0 +1,4 @@
+@es_agramunt|0|0|es|Agramunt
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Kipps|h|2|25|Carretera Ponts-Salou s/n|25310|||||3
+Blanc i Negre 2|h|1|14|Carretera Cervera s/n|25310|||||3

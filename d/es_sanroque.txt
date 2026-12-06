@@ -1,0 +1,42 @@
+@es_sanroque|36.1|-5.6|es|San Roque
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fairmont La Hacienda Costa Del Sol|h|5|311|CALLE Faro Punta Mala Nº 2|11310|||||1
+So/sotogrande|h|5|152|Av Almenara, Sn (sotogrande) 0|11310||1co|1wv||1
+Inmood San Roque|h|4|150|CALLE MESILLA DEL DIENTE Nº 1 Compl.Dom. URB SAN ROQUE CLUB|11360|||||1
+Encinar De Sotogrande|h|4|106|AUTOPISTA AUTOVÍA DEL MEDITERRÁNEO Km 1094|11310||1g3|27o||1
+AZZ Castellar Hacienda el Alcornocal|h|4|74|Calle La Fuente|||1dz|1d8|o
+San Roque|h|3|58|Avda. Mesas Del Diente, S/n. Urb. San Roque Club|11310|||||1
+Casa Bernardo|h|1|50|Crtra. Nacional 340, Km.117|11360|||||1
+Mim Sotogrande|h|4|45|Urb. Puerto Deportivo Sotogrande, S/n|11310||1gw|2je||1
+Camelias (las)|h|1|39|Cl Ctra. N. 340 Km. 136 0|11360|||||1
+Hotel Patricia|h|2|30|Avenida Del Sur Nº 80|11312|||||1
+Admiral Casino|h|4|26|CARRETERA NAL 340A Km 124 Compl.Dom. CASINO SAN ROQUE|11360|||||1
+Redonda (la)|h|1|24|Cl Los Lecheros, S/n|11360|||||1
+Sotel Valle Guadiaro|h|1|23|CALLE SAN JUAN,6 Nº 6 Compl.Dom. ACCESO TAMBIEN POR PLAZA MAYOR S/N|11311|||||1
+Rio Grande|pe||22|Cr Nacional 340, Km.116 0|11360||sq|1d6||1
+Pelayo|pe||18|Cl Bda Guadarranque-redes 0|11360|||||1
+Drago (el)|h|1|15|Pl Italica 4|11311|||||1
+Ismael|h|1|14|Real, Sn|11360|||||1
+Atrium|pe||12|Cl Coronel Moscoso, 3|11360||dqf|6cv||1
+Timbales (los)|pe||10|Avenida Guadarranque, S/n|11368|||||1
+Elena|pe||9|Cl Real, 32 (campamento) 0|11360|||||1
+Hospederia Montilla|pe||9|Cl Ctra.n. 340 Km.134 0|11312|||||1
+Rocio|pe||8|Avenida Guadarranque Nº 58|11368|||||1
+Milla De Plata|h|2|7|Cr Cn 340 K.136 Torreguadiaro 0|11312|||||1
+Manolo|pe||4|Av San Enrique, 38|11312|||||1
+Hostal Casa Bernardo Macias|mo|1||Autovía A-7 Km.116|11369||u3|1h9|o
+Hostal Drago|h||||||1hf|2af|o
+Hotel Aldiana Club Costa del Sol|h|4|||||110|268|o
+Hotel Castillo de Castellar|h|3|||||1ow|14u|o
+Hotel La Posada XVI|h||||||1ot|14w|o
+Hotel Vista Real|h|3|||||137|27g|o
+Las Camelias|h|2|||||1ii|2ie|o
+Sotogrande Boarding House|h||||||19l|21t|o
+Sotogrande Marina Club|h|||Avenida de La Marina|11310||1gl|2gg|o
+The Atrium at San Roque|mh|||Coronel Moscoso 3|||v0|1o3|o
+Alcaidesa (la)|x|4|8|Finca La Alcaidesa|11310||11l|26o|m|1
+Chalet (nom non renseigné)|ch|3|6||||13a|27c|mo
+Ribera del Marlin|ap||||||1hc|2ie|mo
+Ribera del Marlin 1-8|ap||||||1gw|2hz|mo
+Ribera del Marlin 12-17|ap||||||1ha|2i7|mo
+Ribera del Marlin 9-11|ap||||||1h2|2i1|mo

@@ -1,0 +1,8 @@
+@es_villarluengo|40.5|-0.7|es|Villarluengo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hostal La Trucha|h|4|66|Paraje Las Fábricas, S/n|44459||1ae|163||7
+Villarluengo|pe||6|Pza. Castel, 1|44459|||||7
+Josefina|pe||5|C/ Alta, 1|44559|||||7
+Torre Monte Santo|h||5|Partida Monte Santo, S/n|44559|||||7
+Bar Fonda Villarluengo|mh|||Calle Carlos Castel 1|||15a|1b6|o
+Fonda Josefina|mh|||Calle Alta 1|||15a|1aw|o

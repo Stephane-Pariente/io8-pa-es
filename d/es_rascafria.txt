@@ -1,0 +1,22 @@
+@es_rascafria|40.7|-8.5|es|Rascafría
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue Juvenil Los Batanes|ah||44||28740||1fy|zmq|o
+Refugio Juvenil Puerto de la Morcuera|ah||3|Carretera de Miraflores de la Sierra a Rascafría|28740||11w|zzp|o
+Barondillo|h|||CALLE de la Cuesta del Chorro 4|28740|||||9
+Cabañas de Canide|h|||Rúa Gaza 13|15177||kmi|196|o
+Casa Granero|h|||CALLE Artiñuelo 4|28740|||||9
+El Rincon De Rascafria|h|||PLAZA del Dos de Mayo 4|28740|||||9
+El Valle|h|||AVDA del Valle 39|28740|||||9
+Hospedería del Monasetrio|h||||||1gg|zlb|o
+Hotel Rural El Valle|h||||||1ld|zo6|o
+Hotel Rural Los Manzanos|h||||||1l6|zo2|o
+La Abuela|h|||CALLE de la Rivera del Artiñuelo 4|28740|||||9
+Los Calizos|h|2||AVDA de Miraflores 30|28740|||||9
+Los Espinares|h|||AVDA de Cascajales 52-54|28740|||||9
+Los Manzanos|h|||AVDA del Valle 50|28740||kfn|19e||9
+Marcos|h|||AVDA del Paular 34|28740|||||9
+Posada De Isar|pe|||CALLE Real 19|28749|||||9
+Posada El Campanario|pe|||CALLE de la Amargura 11|28740|||||9
+Restaurante Hotel Rural Marcos|h||||||1jo|znf|o
+Casa Juanito|x|||AVDA del Paular 29|28740||||m|9
+El Caseron De Trastamara|x|||PLAZA de Trastamara 11|28740||||m|9

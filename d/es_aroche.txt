@@ -1,0 +1,4 @@
+@es_aroche|0|0|es|Aroche
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Casa Palacio Conde Del Álamo|h|3|19|Calle Santa Clara Nº 2|21240|||||1
+Puerto Peñas - C.t.r.|ap|3||Ctrª. De Los Rasos, S/n|21240||||m|1

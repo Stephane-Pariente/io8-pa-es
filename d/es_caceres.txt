@@ -1,0 +1,35 @@
+@es_caceres|39.3|-6.6|es|Cáceres
+Gran Hotel Don Manuel|h|4|127|Calle San Justo 15|10003||1d8|1rf|o
+Palacio de Godoy Caceres, Curio Collection by Hilton|h|5|73|Calle Godoy 1|10003||1cw|1rw|o
+Petit Palace La Casa de Don Fernando|h|3|38|Plaza Mayor 30|10003||1cp|1rd|o
+Hotel Albarragena|h|3|6|Calle Pizarro 12|10003||1bp|1r2|o
+Ahc|h||||||1dx|1w0|o
+Alameda Palacete|h|||Calle General Margallo 45|10003||1dc|1r0|o
+Albergue Municipal|ah||||||1e9|1sm|o
+Albergue Turistico Ruta de la Plata Casar|ah||||||1yr|1fb|o
+Albergue Turístico Las Veletas|ah||||||1d8|1r8|o
+Albergue de peregrinos de Casar de Cáceres|ah||||||20m|1er|o
+Apartamento Turístico "Montesol"|h|||Calle Los Riberos 20|10004||1gi|1rj|o
+Apartamento turístico “La Ribera del Marco”|ah|||Calle La Roche Sur Yon 25|10005||18p|1sg|o
+Atrio|h|5||Plaza de San Mateo 1|10003||1c3|1ri|o
+Exe Ágora Cáceres|h|4||Calle Parras 25|10004||1cd|1qt|o
+Hostal Al-Qazeres|h||||||1bm|1qu|o
+Hostal Argentina|h||||||1aj|1ol|o
+Hostal Hernán Cortés|h|2|||||1c9|1pp|o
+Hostal Neptuno|h||||||1a1|1ou|o
+Hotel Alcántara|h|3||Avenida Virgen de Guadalupe 12|10001||1bt|1p4|o
+Hotel Ara|h||||||1ap|1oe|o
+Hotel Barceló V Centenario|h|||Calle Manuel Pacheco 4|10005||1c8|1k1|o
+Hotel Extremadura|h|4||Avenida Virgen de Guadalupe 28|10005||1b2|1nu|o
+Hotel Hospes Palacio de Arenales|h|5||Carretera de Trujillo a Portugal por Valencia de Alcántara|10005||190|1aj|o
+Hotel Los Naranjos|h||||||1cd|1q8|o
+Hotel Soho Boutique Casa Don Fernando|h|3||Plaza Mayor 30|10003||1cp|1re|o
+NH Palacio de Oquendo|h|4||Plaza de San Juan 11|10003||1c7|1r5|o
+Parador de Cáceres|h|4||Calle Ancha 6|||1bx|1re|o
+Pasarón|h|2|||||16t|1nz|o
+Pedro Gaspar|h||||||1dt|1qy|o
+Pensión El Cesar|ah||||||1dg|1qx|o
+Casa de las Chicuelas|ap||||||1bz|1q7|mo
+La Casa Pintada|ap|||Plaza de las Canterías 7|10003||1de|1rr|mo
+La Machacona Paneras|ap||||||1ck|1r6|mo
+Soho Boutique Plaza Mayor|ap||||||1ck|1r8|mo

@@ -1,0 +1,4 @@
+@es_fuencemillan|40.7|-3.3|es|Fuencemillán
+Caserío de Cerezo|ah||||||1cm|1c9|o
+La Casa Grande de Fuencemillán|h|||Real 21|19237||1pr|1jl|o
+La Muela de Alarilla|ap||||||15n|1i7|mo

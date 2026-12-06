@@ -1,0 +1,7 @@
+@es_playadelasamericas|27.9|-16.9|es|Playa de las Américas
+Alexandre Gala|h|4|308|Av. Arquitecto Gómez Cuesta 3|38650||1ac|1b3|o
+Vanilla Garden Boutique Hotel|h|4|106|Av. Arquitecto Gómez Cuesta, 5|38650||1aa|1be|o
+Apartamentos Yomely|h|3|||||1a1|1b9|o
+Aptos. Paraíso del Sol/Paradero|h||||||1an|1bl|o
+Playa Flor|h||||||1a3|1av|o
+Playazul II|ap||||||19z|1bp|mo

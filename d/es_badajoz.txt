@@ -1,0 +1,18 @@
+@es_badajoz|38.5|-7.2|es|Badajoz
+Hotel ILUNION Golf Badajoz|h|4|120|Urbanización Golf Guadiana 161|06009||2ye|2fd|o
+Albergue Juvenil Municipal|ah||||||2xg|1ty|o
+Chalet Fermin|mh||||||2dn|1fr|o
+Hostal Restaurante Astigi|mo||||||w3|2y1|o
+Hotel AC Badajoz|h||||||2yc|1la|o
+Hotel Badajoz Center|h||||||2to|1r8|o
+Hotel Cervantes|h|||Calle Trinidad 2|06002||2ww|1su|o
+Hotel Condedu|h|2|||||2xd|1r7|o
+Hotel Gran Casino Extremadura|h|5|||||2yk|1o3|o
+Hotel Las Bóvedas 4 Estrellas|h||||||30f|1ff|o
+Hotel Lisboa|h||||||2zu|1o5|o
+Hotel Niza|h|||Calle Arco Agüero 34|06002||2wo|1s3|o
+Hotel Río|h||||||2yl|1nv|o
+Hotel Zurbarán|h|||Calle Parque de Castelar 1|06001||2xc|1q1|o
+Hotel-Spa "El Convento"|h||||||we|34h|o
+Turia Badajoz|h|||Avenida Augusto Vázquez 2|06006||2yw|1nu|o
+Casa La Piedra Badajoz|ch|||Calle de Hades 178|06009||2l3|2hc|mo

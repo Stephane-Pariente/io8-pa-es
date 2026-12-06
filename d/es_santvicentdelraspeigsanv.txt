@@ -1,0 +1,7 @@
+@es_santvicentdelraspeigsanv|40.3|-3.9|es|Sant Vicent Del Raspeig/san Vicente Del Raspeig
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Universa Hotel|h|3|63|Avenida Vicente Savall Pascual, 33|03690|||||4
+Casa Antonio|h|2|28|Calle Lillo Juan, 3|03690|||||4
+Bella Residence|pe||17|Calle Poeta García Lorca, 7|03690|||||4
+Village|h||16|Calle Pizarro, 2|03690||ya|1hj||4
+Lavinia Naturist Resort|ap|3|7|Camino Lo Ramos, 8|03690||||m|4

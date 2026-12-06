@@ -1,0 +1,4 @@
+@es_aldaia|0|0|es|Aldaia
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ibis Valencia Bonaire|h|2|106|Autovia A3, Km 345-buzon 165|46960|||||4
+Express By Holiday Inn Bonaire|h|3|105|Departamento 2 C.cial Bonaire|46960|||||4

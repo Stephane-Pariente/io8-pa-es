@@ -1,0 +1,38 @@
+@es_lugo|42.7|-7.8|es|Lugo
+Eurostars Gran Hotel Lugo|h|4|156|Avenida de Ramón Ferreiro 21|27002||2cq|1w9|o
+Hotel Los Olmos|h|2|70|Rúa Camiño de Liñares 15|27003||2kh|1qn|o
+Hotel Méndez Núñez|h|3|70|Rúa da Raíña 1|27001||2e9|1vp|o
+Hotel Balneario de Lugo|h|3|64|Rúa Camiño do Balneario|27004||2bv|1ue|o
+Hotel y Pensión Darío|h|1|50||||2ib|1t2|o
+Hotel Ciudad de Lugo|h|3|39|Carril das Hortas 29|27002||2eh|1x9|o
+Hotel Puerta de San Pedro|h|3|36|Rúa Río Neira 29|27002||2do|1wt|o
+Hotel Bríos|h||32|Rúa Laxeiro 6|27002||2c8|1xs|o
+Hotel Metropol|h|1|25|Rúa de Miguel de Cervantes 58|27003||2fg|1wf|o
+Pension San Roque|mh||25|Praza Mártires de Carral 11|27002||2e0|1wo|o
+Hostal Mar de Plata|h|2|13|Ronda da Muralla 5-6|27001||2dw|1wd|o
+Hotel Monumento Pazo de Orbán e Sangro|h|4|12|Travesía do Miño 6|27001||2e6|1ul|o
+Albergue Casa da Chanca|ah||3|Rúa da Chanca 51|||2fc|1ye|o
+Albergue de pelegrins Municipal de Lugo|ah||3|Rúa das Nóreas 1|27001||2eb|1wd|o
+Hostel Portón|ah||1|Rúa Falcón 5|||2e0|1us|o
+Albergue Nazaret|ah||||||2dp|1uq|o
+Casa Rural A Fervenza|h||||||1gc|25c|o
+Casa de Pardo|h||||||22j|1np|o
+Fisterra|mo||||||2he|1tg|o
+Four Rooms Hostel|ah|||Rúa de Caiñós 42|||2ev|1xd|o
+Hostal Illán|mo||||||2s8|1jn|o
+Hotel Ceao|h|1||Avenida de Benigno Rivera|27004||2py|1tm|o
+Hotel EsteOeste Sercotel|h|||Praza de Santo Domingo 1|27001||2em|1vs|o
+Hotel Forum Ceao|h|3||Rúa dos Canteiros 58|27003||2o2|1rz|o
+La Finca|h|||Rúa San Cibrao 1|27004||2h2|20y|o
+Motel Bambú|mo||||||1zn|1jj|o
+Motel Montecarlo|mo|2|||||230|1kk|o
+O Forno de Catuxa|h|||8|27210||1xg|1lf|o
+Pensión 511|mh|1|||||2ek|1wl|o
+Pensión Alba|mh||||||2e3|1wb|o
+Pensión González|mo||||||2s9|1jd|o
+Porta Santiago|mh||||||2dn|1uz|o
+Shiku|ah||||||2e9|1wf|o
+Torre de Nuñez|h||||||250|26e|o
+apartment|mh|||Rúa de Miguel de Cervantes 10, 5E|||2fa|1wz|o
+Casa de Baixo|ch||||||1vv|1on|mo
+Santa Eulalia|ch||||||24u|20y|mo

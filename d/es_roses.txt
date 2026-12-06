@@ -1,0 +1,70 @@
+@es_roses|36.6|-3.7|es|Roses
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Prestige Goya Park|h|3|246|Avinguda Port del Reig 25|17480||17pu|1gwc||3
+Hotel Prestige Sant Marc|h|4|240|Avinguda de la Bocana 38|17480||17p8|1guz||3
+Univers|h|3|237|Avinguda Rhode 281|17480||17nc|1h3q||3
+Prestige Victòria|h|3|208|Avinguda Gola Estany s/n|17480||17oj|1gv0||3
+CV Cala Montjoi|h|1|206|Carretera La Roca s/n|17480|||||3
+Mediterráneo Park|h|4|201|Carrer Quevedo s/n|17480||17q7|1gxm||3
+Prestige Coral Platja|h|3|167|Avinguda DE RHODE 28|17480||17pr|1gzg||3
+Hotel Maritim|h|4|145|Carrer de Jacinto Benavente 2|17480||17pm|1gy0||3
+Marian Platja|h|3|145|Lloc Salatar s/n|17480|||||3
+Hotel Montecarlo|h|4|126|Avinguda de la Platja 2|17480||17ot|1gvr||3
+Bakour Costa Brava|h|4|110|Carrer SOLSONÈS 19-21|17480|||||3
+Hotel Spa Terraza|h|4|106|Avinguda de Rhode 34|17480||17pq|1gzo||3
+Canyelles Platja|h|4|99|Lloc Canyelles s/n|17480||17ku|1h7j||3
+Hostal Novel Risech|h||83|Avinguda Rhode 183-185|17480|||||3
+Risech|h|2|78|Carrer Sant Elm|17480||17oh|1h2f|o
+Nautilus|h|3|70|Carrer Berganti s/n|17480|||||3
+Almadraba Park|h|4|64|Avinguda Diaz Pacheco 70|17480||17j7|1h9s||3
+Grecs|h|2|61||||17p6|1h4w|o
+Panoramics Grecs|h|2|61|Carrer Homer 12-14|17480|||||3
+Hostal Rom|h|2|60|Carrer Trinitat 35|17480||17pi|1h1o||3
+Marina|h|3|60|Avinguda Rhode 81-83|17480||17pk|1h12||3
+Bay Hotel|h|2|56|Carrer de la Punta Prima 1|17480|||||3
+Hotel Ciutadella|h|2|54|Carrer Tarragona 7|17480||17py|1h1e||3
+Parc|h|2|51|Avinguda Rhode 85|17480||17pk|1h15||3
+Ramblamar|h|3|50|Avinguda Rhode 153|17480||17on|1h21||3
+Costa Brava|h|3|46|Carrer La Llotja 15|17480|||||3
+Mediterraneo|h|3|44|Carrer Quevedo s/n|17480|||||3
+Gallet|h||42|Avinguda Miquel Oliva i Prat s/n|17480|||||3
+Hotel Vela|h|2|39|Plaça CATALUNYA 2|17480|||||3
+Marbella|h|1|39|Carrer Roca Negra 11|17480|||||3
+Hotel Prestige Marysol|h|3|37|Plaça de Catalunya 20|17480|||||3
+Prestige Hotel Mar y Sol|h||37|Plaça Catalunya 20|17480||17oz|1h1r|o
+Montana|h|1|32|Carrer Jacinto Benavente 22-24|17480||17pz|1gxy||3
+Cala Joncols|h|2|31|Carrer Cala Joncols s/n|17480||17mj|1hni||3
+Vistabella|h|5|31|Avinguda Diaz Pacheco 26|17480||17jx|1h86||3
+Carmen|h|2|30|Carrer Trinitat 41|17480||17pg|1h1q||3
+Sense especificar|h|3|30|Carrer del Doctor Jaume Ferran 7|17480|||||3
+Petit Marbella|h||29|Urbanització Santa Margarida-Roca Negre 11|17480|||||3
+Casa del Mar|h|1|28|Carrer Canigó 23-25|17480||17q5|1gz3||3
+Del Sol|h||24|Avinguda Rhode 42|17480|||||3
+Glòria|h||22|Carrer Mairó 28|17480|||||3
+Hotel Restaurant Mas Palou|h|3|19|Carretera DE LES ARENES 1|17480|||||3
+La Cala|h|1|14|Carrer Sant Sebastià 59|17480|||||3
+Hostal Colonia|h||12|Carrer Sant Pere Alt 19|17480||14a|1eg||3
+Hotel 1935|h|4|10|Avinguda del Salatar 16|17480|||||3
+Thalassa Sport|h||8|Carrer Jacinto Benavente 9|17480||17pp|1gxu|o
+Hostal Bella Mar|h||6|Plaça de Llevant 1|17480||o07|1j8o||3
+Hotel Monterrey Roses by Pierre et Vacances|h|4|6|Passeig Passeig Maritim 72|17480|||||3
+Marítima|h||6|Lloc Salatar s/n|17480|||||3
+1935 Hotel & Appartments|ap||||||17pt|1gxe|o
+Aparthotel Els Molins|h|||Avinguda de Rhode 22|17480||17px|1gz5|o
+Bella Vista|ah|||Carrer Joan Timoneda 52|17480||17lj|1h6z|o
+Cala Montjoi|h||||||17lv|1hgd|o
+Golf I|h||||||17po|1gwn|o
+Golf II|h||||||17pn|1gwj|o
+Hotel Marian|h|3|||||17pe|1gxd|o
+Hotel Monterey Roses|h|4||Passeig Marítim 72|17480||17oy|1gw2|o
+MaryVista bas Roses|h|||Carrer Aribau 3|17480||17mu|1h3y|o
+Mas Palou|h|3||Carretera de les Arenes|17480||17vm|1h3j|o
+Mont-Mar|h|3||Carretera del Mas Oliva 14|17480||17pz|1h27|o
+Monterrey|h||||||17p4|1gw4|o
+Roses Mar|h|||Carretera de Canyelles 4|17480||17kb|1h49|o
+Casa Albera|ch||||||183u|1gqm|mo
+Chalet (nom non renseigné)|ch||||||17pz|1gyb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer Joan Timoneda 96|17480||17lt|1h6u|mo
+Roses Apartment|ap||||||17pj|1h1b|mo
+Roses Holiday Center|ap||||||17oo|1gvc|mo
+Santallúcia|ap||||||17j8|1ha6|mo

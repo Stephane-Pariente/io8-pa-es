@@ -1,0 +1,13 @@
+@es_navaleno|41.6|-3.2|es|Navaleno
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Nido De Pinares|h|5|8|Avenida DEL PINAR 13|42149||1ve|1il|o
+Camino Micologico|h|2||Calle DEL MEDIO 12|42149|||||8
+Casa Rural "La abuela Eugenia"|mh|||Calle Alta 41|42149||1u8|1ie|o
+La Casa De Mis Abuelos|h|4||Calle DEL MEDIO 37|42149|||||8
+La Casona De Navaleno|h|3||Calle CAÑADA REAL S/N|42149||1ty|1hl||8
+La Casona Del Herrero|h|4||Calle ROSAS, S/N|42149|||||8
+La Tablada|h|1||Calle REAL 11|42149||1tx|1i0||8
+Casa Rural El Cerro Y El Frontón|ch||||||1h5|1h1|mo
+Casa Rural El Mirador de Campumedra|ch||||||1gy|1hm|mo
+Hôtel (nom non renseigné)|h||||||1tx|1hd|mo
+La Cabaña del Cañón|ch||||||1h6|1h0|mo

@@ -1,0 +1,8 @@
+@es_eloteruvillanuevadepria|43.3|-5.1|es|El Oteru, Villanueva de Pría
+Casa Belen|ah||2||||14t|v0|o
+Albergue Casa Rectoral de Pria|ah||||||145|107|o
+Albergue La Llosa de Cosme|ah||||||137|12x|o
+Hotel Palacio de Garaña|h||||||16k|10z|o
+Villalen|h||||||152|un|o
+El rincón del Oteru|ap||3|El Oteru, Villanueva de Pría|33591||16u|12x|mo
+El Navariegu|ch||||||16z|132|mo

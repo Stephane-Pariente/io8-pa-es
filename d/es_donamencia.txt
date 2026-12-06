@@ -1,0 +1,4 @@
+@es_donamencia|0|0|es|Doña Mencia
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mencia Subbetica|h|3|18|Avda. Doctor Fleming, Nº S/n|14860|||||1
+Casa Morejon|pe||5|Obispo Cubero, Nº 3|14860|||||1

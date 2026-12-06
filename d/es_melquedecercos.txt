@@ -1,0 +1,4 @@
+@es_melquedecercos|40.9|-4.6|es|Melque de Cercos
+Palacio de Hoyuelos Casa Rural|h||||||t4|10j|o
+La Florentina Casa Rural|ch||5|Calle Nieva 2|40136||15t|19k|mo
+Casa Rural La Gurriata|ch||4|Calle Hoyuelos 3|40444||15x|10f|mo

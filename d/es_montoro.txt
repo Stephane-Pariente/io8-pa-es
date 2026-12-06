@@ -1,0 +1,8 @@
+@es_montoro|37.8|-4.5|es|Montoro
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirador De Montoro|h|3|38|Cerro De La Muela|14600|||||1
+Montoro|h|1|35|Ctra. Madrid-cadiz, Km. 358|14600|||||1
+Molina Plaza|h|2|7|Cta. Nac. 420, Km. 56.4|14600|||||1
+Hostal Restaurante Montoro|h|||Autovía del Sur - Km 358|14600||1m1|wg|o
+Hostal del Sol|ah||||||1fe|1jk|o
+Hotel Molino La Nava|h|||Camino La Nava 6|14600||1u4|1d5|o

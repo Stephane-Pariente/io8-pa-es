@@ -1,0 +1,7 @@
+@es_villadangosdelparamo|42.4|-5.9|es|Villadangos del Páramo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Avenida Iii|h|2|65|Carretera CTRA. LEON-ASTORGA, KM. 17|24392||zp|15k|o
+Albergue Municipal de Villadangos del Páramo|ah|||Calle Padre Ángel Martínez Fuertes 6|24392||x8|11f|o
+Alto Paramo|h|2||Carretera LEON-ASTORGA, KM. 18|24392|||||8
+Avenida Ii|h|1||Carretera CTRA. LEON-ASTORGA, KM. 17|24392|||||8
+Hostal Libertad|h|2||Calle PADRE ANGEL MARTINEZ FUERTES 25|24392||wi|114||8

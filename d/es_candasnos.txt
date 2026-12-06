@@ -1,0 +1,5 @@
+@es_candasnos|0|0|es|Candasnos
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Cruzanzana|h||23|Ctra. N-ii, Km. 412|22591|||||7
+El Pilar|pe||14|C/ Zaragoza, 15|22591|||||7
+La Colina|pe||11|Carretera S/n|22591|||||7

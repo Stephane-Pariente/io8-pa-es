@@ -1,0 +1,3 @@
+@es_arroyomolinosdeleon|0|0|es|Arroyomolinos De Leon
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal De 1 Estrella "virgen De Los Remedios"|h|1|4|CALLE JUAN RAMÓN JIMÉNEZ Nº 8 Plta/Piso 1 Pta/Letra A|21280|||||1

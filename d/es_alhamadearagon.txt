@@ -1,0 +1,13 @@
+@es_alhamadearagon|41.1|-2.2|es|Alhama De Aragon
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Balneario Alhama De Aragon|h|4|121|San Roque, 1|50230||1i2|2c9||7
+Balneario Parque|h|3|91|Constitucion, 20|50230|||||7
+Balneario Termas|h|4|54|Constitución, 20|50230|||||7
+Balneario Gran Hotel Cascada|h|4|25|Constitucion, 20|50230|||||7
+Villa Pachita|h||9|Avda. Constitucion, 26|50230|||||7
+Gran Hotel Cascada|h||||||1hz|2bw|o
+Hostal Avenida|h|||Avenida de Aragón 14|||1ij|2d1|o
+Hostal Restaurante El Bodegón|mo||||||1ru|34x|o
+Hotel Restaurante El Aral|h||||||1n9|1iu|o
+Hotel Restaurante La Cadiera|h|||Autovía del Nordeste Km. 197.2|50220||1mm|1j0|o
+Tito|h||||||1i6|2cm|o

@@ -1,0 +1,8 @@
+@es_cubelles|0|0|es|Cubelles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sant Jordi|h|1|21|Carrer Doctor Fleming 16|08880|||||3
+Mar Blava 2 Apart-Hotel|ap|2|15|Avinguda Jaume I 189-191|08880|||||3
+Mar Blava Apart-Hotel|ap|2|15|Avinguda Jaume I 201-203|08880|||||3
+Masia Mas Trader|h|1|12|Carrer Dalia 26|08880|||||3
+Hostal Cubelles Barcelona|h||10|Avinguda Països Catalans 6|08880|||||3
+Luxury Cubelles Aparthotel|ap|3|8|Carrer Josep Andre (Charlie Rivel) 52|08880|||||3

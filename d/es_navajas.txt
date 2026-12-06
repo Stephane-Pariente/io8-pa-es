@@ -1,0 +1,4 @@
+@es_navajas|0|0|es|Navajas
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Jardí De L'estornell|h|2|10|Calle Valencia, 1|12470|||||4
+1893 Hotel Boutique|h|2|9|Calle Esperanza, 2|12470|||||4

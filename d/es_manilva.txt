@@ -1,0 +1,19 @@
+@es_manilva|36.2|-5.4|es|Manilva
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Doña Luisa|h|3|29|Cl Duquesa De Arcos 53|29692|||||1
+Casa Club La Duquesa|h|4|25|Carretera Nacional N-340 Nº 143|29692|||||1
+Don Agustin|h|2|18|Duqueses De Arcos 57|29691||1a1|1cc||1
+Park Hotel Villa Erina|h|3|18|Urb. P.kristina. Aveda. Suecia, 70. Los Altos De Princesa.|29691|||||1
+La Mecedora|h|1|10|Ctra Nacional 340 Km 143|29691|||||1
+Casa Recio|pe||9|Duquesa De Arcos, 38|29691|||||1
+Sibajas|pe||8|Pl Iglesia (sabinillas) 0|29692|||||1
+Ocaña|pe||6|Mar, 12|29691|||||1
+Castimar|pe||5|Pescadores 10|29691|||||1
+Apartamentos Royal Manilva|mh||||||1cn|16j|o
+Hotel Boutique Milla de Plata|h||||||te|12a|o
+Pierre et Vacances Terrazas Costa del Sol|h|||Avenida Sierra Morena 2|29692||wx|15e|o
+Suite Hotel Apartamentos El Goleto|h|||Camino de Pedraza|29691||164|16x|o
+Apartamentos Manilva Green|ap||||||1bh|17q|mo
+Appartement touristique (nom non renseigné)|ap||||||1av|1cn|mo
+Manilva Sun|ap|3||Urb. Cdu-6|29691||||m|1
+Sierra De Casares|ap|2||Ctra.manilva Gaucin.p.k.|29691||||m|1

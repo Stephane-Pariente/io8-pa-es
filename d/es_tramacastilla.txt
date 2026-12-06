@@ -1,0 +1,7 @@
+@es_tramacastilla|40.2|-1.7|es|Tramacastilla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Batan|h|2|10|Ctra. Comarcal 1512, Km. 43|44112||elt|ad5||7
+La Posada De Santa Ana|h|2|7|C/ Era El Rubio, 1|44112||1s8|yk||7
+Albergue de Peregrinos|ah||||||edy|b3u|o
+Hospedería Batán|h||||||1qz|12t|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1bz|yk|mo

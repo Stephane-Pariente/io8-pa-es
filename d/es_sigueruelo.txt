@@ -1,0 +1,10 @@
+@es_sigueruelo|41.0|-3.8|es|Sigueruelo
+Balconada de la Molinera|mh||4||||12z|v2|o
+Casa Rural del Acebo|mh||4||||12r|uy|o
+Majada de Sigueruelo|h||4|Plaza Mayor 6|40590||1cc|19f|o
+Luces y Sombras de la Sierra de Guadarrama|mh||2||||12s|uw|o
+Casa Rural Sierra de Prádena|mh||||||12i|v3|o
+Casa Rural de Las Praderas|mh||||||139|v8|o
+El Pajar de los Sueños|mh||||||133|v6|o
+Hotel Puerto de Somosierra|h||||||11e|1oq|o
+La Cerca de Candi|mh||||||118|uw|o

@@ -1,0 +1,3 @@
+@es_concadedalt|42.1|0.8|es|Conca de Dalt
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Casa Boumort|h|1|9|Carrer del sol sn|25518||yi|1h5||3

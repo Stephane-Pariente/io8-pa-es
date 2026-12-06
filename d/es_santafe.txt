@@ -1,0 +1,8 @@
+@es_santafe|36.7|-3.9|es|Santa Fe
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Bs Capitulaciones|h|4|89|CARRETERA MALAGA 443 Km 443|18320||3sz|1db||1
+Casa Del Trigo|h|4|48|Avda. Hispanidad, 14|18320||3s6|1fc||1
+Santa Fe|h|2|30|Av Palos De La Frontera 17|18320||3su|1gv||1
+Rosada|pe||12|Av Palos De La Frontera 3|18320||153|ecw||1
+Reina Isabel|pe||8|CALLE Arrecife Nº 4|18320|||||1
+Apolo 13|ah|||Calle Legazpi 25|18320||3su|1ge|o

@@ -1,0 +1,4 @@
+@es_azagra|0|0|es|Azagra
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Leyre|h|||Industrial, C/ D 2|31560|||||10
+Venecia|h|||Diputación 70|31560|||||10

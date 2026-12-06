@@ -1,0 +1,8 @@
+@es_sasamon|42.2|-4.2|es|Sasamón
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural La Ermita|mh|||Calle Ermita de San Isidro 1|09123||1ot|18q|o
+Casa rural la Calcita|mh||||||1of|188|o
+El Castillo|pe|||Carretera CTRA. LOGROÑO-VIGO, KM. 143|09123|||||8
+El Castillo|h|1||Carretera Burgos-León, s/n|09123|||||8
+Santa Coloma Del Camino|h|3||Carretera a Villandiego, km. 1|09123||1gw|1a2||8
+Señorio De Olmillos|h|4||Camino Santa Lucía, s/n|09123||1ir|19i||8

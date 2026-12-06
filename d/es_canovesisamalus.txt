@@ -1,0 +1,4 @@
+@es_canovesisamalus|41.6|2.2|es|Cànoves i Samalús
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Cuch Hotel****s|h|4|11|Edifici Can Cuch de Muntanya 35|08445|||||3
+Can Cuch|h|||Can Cuch de Muntanya 35|08445||yp|15b|o

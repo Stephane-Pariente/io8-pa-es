@@ -1,0 +1,7 @@
+@es_macanetdecabrenys|42.2|2.6|es|Maçanet de Cabrenys
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Pirineus|h|3|24|Carrer BURRIANA 10|17720|||||3
+La Central|h|1|21|Carretera Antiga Darnius-Maçanet s/n|17720|||||3
+Hotel Els Caçadors|h|3|18|Urbanització Casa Nova s/n|17720||1f5|173||3
+La Quadra|h|3|13|Carrer Rectoria 11|17720||1fx|157||3
+Can Mach|h|2|6|Carretera Barri Tapis s/n|17720||1e0|s5||3

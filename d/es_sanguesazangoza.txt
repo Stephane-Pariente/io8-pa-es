@@ -1,0 +1,12 @@
+@es_sanguesazangoza|42.4|-1.6|es|Sangüesa/Zangoza
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Hotel Restaurante Yamaguchi|h||40||||1cv|2i9|o
+Albergue de Peregrinos de Sangüesa|ah|||Henrike Albret karrika 38|31400||1c8|2fu|o
+El Peregrino|pe|2||Llano del Real 8|31400|||||10
+Estudios La Galería|ah||||||1d5|2fw|o
+Heredad Beragu|h||||||y6|1gt|o
+Hostal JP|ah|||Aita Raimundo Lumbier etorbidea 3|31400||1da|2ew|o
+J.p.|h|||Padre Raimundo Lumbier 3|31400|||||10
+LaTorre Complejo Turístico Deportivo|h||||||1nc|2hn|o
+Yamaguchi|h|2||Javier 0 S/N|31400|||||10
+Casa Rural Zulotxo|ch||||||yi|1gs|mo

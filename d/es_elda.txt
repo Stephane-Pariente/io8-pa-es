@@ -1,0 +1,8 @@
+@es_elda|38.3|-1.0|es|Elda
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ac Hotel Elda|h|4|89|Avenida Chapí, 38 Plaza De La Ficia|03600||1c1|1l5||4
+Santa Ana|h|1|35|Calle Iglesia, 4|03600|||||4
+Carrizo|h|1|10|Calle Pedrito Rico, 65|03600|||||4
+Carrizo Ii|pe||6|Calle Pedrito Rico, 54 2º A|03600|||||4
+Carrizo 3|pe||5|Calle Principe De Asturias, 2-5ºa|03600|||||4
+Finca Buenavista|ch||||||wo|17k|mo

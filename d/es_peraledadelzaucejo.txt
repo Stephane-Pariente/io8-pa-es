@@ -1,0 +1,7 @@
+@es_peraledadelzaucejo|38.3|-5.7|es|Peraleda del Zaucejo
+Albergue Municipal Monterrubio|ah|||Calle Nueva 34|||285|1xr|o
+Casa Rural Gabriel|h||||||1c2|114|o
+Casa Rural Tamburejo|mh||||||2md|1aa|o
+Coto de la Serena|h||||||27s|1yb|o
+Hostal Vaticano|h||||||27z|1yh|o
+Hotel Restaurante Faica|h||||||1c1|115|o

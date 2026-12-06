@@ -1,0 +1,4 @@
+@es_elechas|43.3|-3.9|es|Elechas
+Hotel Rural Sur de la Bahía|h|||Barrio Reventún|39130||zz|zb|o
+Hôtel (nom non renseigné)|h||||||zz|zb|mo
+Posada de Pedreña|ch||||||134|10g|mo

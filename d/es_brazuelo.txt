@@ -1,0 +1,6 @@
+@es_brazuelo|43.3|-3.7|es|Brazuelo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Gabino|pe|||Calle REAL-EL GANSO 56|24718||1i3|162||8
+Hostal La Flor de Quejo|h|||Avenida Juan Hormaechea 66|39195||1i7|160|o
+Monterrey|h|2||Carretera N-VI, KM. 333 . (Ver Observaciones).|24714|||||8
+Temple Pradorrey|mo|3||Carretera CTRA. MADRID-CORUÑA, KM. 329|24714|||||8

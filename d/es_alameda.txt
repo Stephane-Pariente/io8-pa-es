@@ -1,0 +1,4 @@
+@es_alameda|38.7|-0.1|es|Alameda
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Palmeras|h|1|7|Plaza De España, 12|29530||12i|y3||1
+Pensió L'Alcoià|h|||Avinguda d'Alacant 1|||13r|ty|o

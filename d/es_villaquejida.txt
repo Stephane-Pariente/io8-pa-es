@@ -1,0 +1,4 @@
+@es_villaquejida|42.0|-5.8|es|Villaquejida
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Regenta Pension|pe|||Plaza San Pedro , S/n|24235|||||8
+San Agustin|h|1||Ctra. Leon-benavente, Km. 52|24235||129|1jd||8

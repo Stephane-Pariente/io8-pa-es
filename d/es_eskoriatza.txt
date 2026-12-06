@@ -1,0 +1,6 @@
+@es_eskoriatza|42.8|-2.7|es|Eskoriatza
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Areano|mh|||Mendiola elizatea 8|20540||1nt|1hq|o
+Aterbe|h||||||1f2|zv|o
+Sukha|h|4||Torrebaso, 10, B|20540||1qa|1g5||11
+Gorosarri landetxea|ap||||||1i5|121|mo

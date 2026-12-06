@@ -1,0 +1,7 @@
+@es_oliana|41.9|1.1|es|Oliana
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Resturant Cal Petit|h|2|27|Carretera C-14 KM 140,500 s/n|25790|||||3
+Víctor|h||14|Carrer Major 71|25790|||||3
+Cal Petit|h|||Eix Salou - Andorra C-14|25790||18b|1my|o
+Hotel Can Boix|h||||||1bi|1cv|o
+Restaurant Hostal Victor|h|||Avinguda de l'Alt Urgell 4|25790||1ac|1nf|o

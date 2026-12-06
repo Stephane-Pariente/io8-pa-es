@@ -1,0 +1,8 @@
+@es_santamarialarealdenieva|40.7|-4.6|es|Santa María la Real de Nieva
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de peregrinos Fuente Santa|ah||1|Calle Fuente Santa 6|40440||2ut|1h5|o
+Avanto|h|2||Carretera SEGOVIA-AREVALO, KM, 25,800|40440||2rp|1lv||8
+Palacio De Paradinas|h|5||Calle PALACIO 1|40123||2ek|1mj||8
+Solaz del Moros|h||||||28s|28u|o
+Casa rural La Alameda|ap|||Calle Alameda|||24x|1tj|mo
+Chalet (nom non renseigné)|ch||||||1is|1nw|mo

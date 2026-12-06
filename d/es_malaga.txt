@@ -1,0 +1,348 @@
+@es_malaga|27.9|-15.8|es|Málaga
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Nodis Malaga Mare Nostrum|h|1|360|Avenida De Molière Nº 47|29004|||||1
+Livensa Living Malaga Feria|h|1|317|Calle Juan Gris Nº 9|29006|||||1
+Nh Malaga|h|4|245|Calle San Jacinto Nº 2|29007||1w1i|2frc||1
+Barcelo Malaga|h|4|221|Heroes De Sostoa, S/n|29002||1vzm|2fps||1
+Ac Malaga Palacio|h|4|214|Cl Cortina Del Muelle 1|29015||1w1s|2ft9||1
+Hampton by Hilton Malaga Martiricos|h|3|209|PASEO Martiricos Nº 38|29009||1w55|2frc||1
+Hotel Sol Málaga Guadalmar|h|4|197|Moby Dick 2|29004|||||1
+Gran Hotel Miramar|h|5|190|Paseo Reding Nº 22-24|29016||1w22|2fwl||1
+Ilunion Málaga|h|4|180|Paseo Antonio Machado|29002||1vze|2fr3||1
+Residencia Campus Confort San Carlos|h|2|158|Corregidor Nicolas Isidro, 14|29007|||||1
+Hilton Garden Inn Málaga|h|4|155|Avenida Velázquez Nº 126|29004||1vti|2fi1||1
+Hotel Eurostars Málaga|h|4|154|Calle Heroes De Sostoa Nº 17|29002||1vz6|2fpq||1
+Sercotel Rosaleda Málaga|h|4|150|Avenida Luis Buñuel Nº 14|29011||1w5x|2fph||1
+Easyhotel Málaga City Centre|h|1|146|AVENIDA INGENIERO JOSE MARÍA GARNICA Nº 6 Compl.Dom. CON VUELTA A LA CALLE LEBRIJA|29002|||||1
+Hotel Aurea Palacio De La Tinta|h|5|141|Paseo De Reding Nº 20|29016||1w25|2fwa||1
+Ibis Budget|h|2|139|Calle Horacio Quiroga 33|29004||1vty|2fhu|o
+Ibis Budget Málaga Aeropuerto Av. De Velázquez|h|2|139|Horacio Quiroga, S/n|29004|||||1
+H10 Croma Malaga|h|4|138|CALLE PRIM Calif.Nº 4|29005||1w1g|2frn||1
+Hotel Malaga Alameda Centro Affiliated By Melia|h|4|136|Avenida De La Aurora 31|29002|||||1
+Me Malaga|h|5|128|Calle Victoria Nº 6|29012||1w2u|2fu1||1
+Hotel Ibis Budget Málaga Centro|h|1|125|Calvo 4|29007||1w1l|2fqy||1
+Holiday Inn Express Malaga Airport|h|3|122|Avda Velazquez 290|29601|||||1
+Don Curro|h|3|118|Cl Sancha De Lara 7|29015||1w1q|2fsw||1
+Palacio Solecio|h|4|116|Calle Granada Nº 57-59-61|29015||1w2n|2ftp||1
+Travelodge Málaga Aeropuerto|h|3|114|Avenida Velázquez Nº 212|29004|||||1
+Malaga Centro|h|4|113|Marmoles, 6|29007|||||1
+Soho Boutique Las Vegas|h|3|112|Ps De Sancha 22|29016|||||1
+Petit Palace Las Vegas|h|3|107|Paseo de Sancha 22|29016||1w2b|2fxy|o
+Hotel Catalonia Málaga|h|4|105|Calle Pacifico Nº 44|29004|||||1
+Vincci Selección Posada Del Patio|h|5|104|Pasillo Santa Isabel,7,8,9|29005||1w23|2frt||1
+Hotel Catalonia Molina Lario|h|4|103|Molina Lario, 22|29015|||||1
+Malaga Vibes|h|3|100|Calle Gregorio Allegri Nº 1|29004||1vtm|2fhs||1
+Serenay Málaga Hotel|h|4|95|CALLE Plaza de toros vieja Nº 11|29002|||||1
+Hotel MS Maestranza|h|4|94|Avenida Cánovas del Castillo 1|29016||1w1y|2fvh|o
+Petit Palace La Equitativa|h|4|93|Alameda Principal 3|29001||1w1c|2fsr|o
+Romerito|h|2|93|Espacio, 50|29006|||||1
+Hotel Ms Maestranza Málaga Centro|h|4|92|Av. Canovas Del Castillo, 1|29016|||||1
+Posadas De España|h|3|92|Parcela Ce.2a.parque Tec.andalucia|29590||22z8|36ji||1
+Novotel Suites Malaga Centro|h|4|90|San Jacinto, 7|29007||1w1o|2fr3||1
+Residencia Universitaria Alfil|pe||90|Doctor Miguel Diaz Recio 37|29010|||||1
+Only You Malaga|h|5|88|ALAMEDA ALAMEDA PRINCIPAL Nº 1 Compl.Dom. C/V PLAZA DE LA MARINA,10|29001||1w1d|2fsu||1
+Parador De Turismo De Malaga Golf|h|4|88|Cr Cn 340 K 236 0|29080|||||1
+Atarazanas|h|3|81|Atarazanas Nº 19|29005||1w1e|2fru||1
+Guadalmedina|h|4|77|Pasillo Del Matadero, 16|29002||1w0m|2frb||1
+B&b Hotel Malaga Centro|h|3|76|AVENIDA de Fátima Nº 7|29009|||||1
+ICON MALABAR By Petit Palace|h|4|76|Calle Tomas Heredia Nº 13-15|29012|||||1
+Vincci Larios Diez|h|4|76|Calle Marques De Larios Nº 11|29005||1w1r|2fsm||1
+Eliseos|h|3|75|Paseo De Reding|29016||1w2d|2fvl||1
+Hotel Catalonia Puerta Del Mar|h|4|74|Calle Puerta Del Mar Nº 3-5|29005||1w1n|2fsd||1
+Malaga Nostrum|h|3|73|Herman Hesse 17|29004|||||1
+Plaza Del Castillo|h|4|73|Calle Albania 3|29196||1vxn|2f3a||1
+Soho Boutique Equitativa|h|4|72|Alameda Principal Nº 3|29001|||||1
+Petit Palace Plaza|h|4|66|C/ Nicasio.esq. Moreno Monroy|29015|||||1
+Hotel Zenit San Telmo C.b.|h|4|62|CALLE CARRERA CAPUCHINOS Nº 14 Compl.Dom. CARRERA CAPUCHINOS|29013|||||1
+Zenit Malaga|h|3|62|Cl Cuba 1|29013||1w5o|2fug||1
+Room Mate Valeria|h|4|61|Calle Vendeja Nº 2|29001||1w18|2fsu||1
+Vas Malaga Ciudad|pe||61|Av Carlos Haya Nº 75|29010|||||1
+Eurostar Astoria|h|3|57|Cl Comandante Benitez 5|29001|||||1
+Sur|h|2|55|Cl Trinidad Grund 13|29001|||||1
+Hotel Doho|h|3|50|Cl Alameda Principal 9|29001|||||1
+Mariposa|h|4|50|C/ Casas De Campos, 17|29001||1w0v|2fs5||1
+Petit Palace La Hermosa|h|4|50|Alameda de Colón 5|29001||1w0y|2frs|o
+Soho Boutique Colon|h|4|50|Alameda Colon Nº 5|29001|||||1
+Hotel Well & Come Málaga|h|4|49|CALLE Madre de Dios Nº 19|29012|||||1
+Sercotel Tribuna Malaga|h|3|48|Carreteria,6-10|29008|||||1
+Casual Del Mar Málaga|h|3|46|AVENIDA de la Aurora Nº 9 Pta/Letra Bajo|29002|||||1
+Hotel Bro|h|3|46|Calle Victoria Nº 22|29001|||||1
+Bahía Málaga|h|4|44|Cl Somera 8|29001|||||1
+Exe Málaga Museos|h|3|44|Calle Fajardo Nº 3|29005||1w2d|2frz||1
+Soho Boutique Urban|h|3|42|Calle Casas De Campos Nº 8|29001||1w10|2fsf||1
+Hotel Málaga Larios|h|4|41|Marqués De Larios 2|29005|||||1
+Carlos V|h|2|40|Cl Cister 10|29015|||||1
+Castilla Guerrero|h|3|40|Cl Cordoba 7|29001||1w11|2fsk||1
+Jose Carlos|pe||40|Junta De Caminos 34|29190||2p5b|263w||1
+Soho Boutique Los Naranjos|h|3|40|Ps De Sancha 35|29016|||||1
+Parador De Turismo De Malaga Gibralfaro|h|4|38|Cl Monte Gibralfaro 0|29016|||||1
+Parador de Málaga Gibralfaro|h|4|38|Camino de Gibralfaro 11|29016||1w2v|2fvw|o
+Balcon Del Romeral|pe||36|Margarita Xirgu 1|29010|||||1
+La Hispanidad|h|2|35|Cl Explanada Estacion 5|29002||2h4n|28tb||1
+Zeus|h|2|34|Cl Canales 6|29002|||||1
+Don Paco|h|3|32|Cl Salitre 53|29002|||||1
+Casa Diocesana De Espiritualidad De Málaga|pe||29|Cl Camino De Los Almendrales 0|29013|||||1
+Cortijo La Reina|h|4|29|Ctra.malaga Colmenar.km.548-549|29013||1wn9|2g5j||1
+Malaga Premium|h|3|29|Calle San Juan Nº 11|29005||1w22|2fs8||1
+California|h|2|28|Ps Sancha 17|29016|||||1
+Soho Boutique Málaga|h|3|28|Calle Córdoba Nº 5|29012||1w16|2fsj||1
+Hotel Cristine Bedfor Malaga|h|4|27|Calle Mendez Nuñez Nº 1|29008|||||1
+Lopezgo|pe||27|Cl Diderot 2|29004|||||1
+Avenida|pe||25|Cl Alameda Principal 5|29001|||||1
+Residencia Universitaria Santa Paula|pe||23|Especerias, 5|29005|||||1
+Alcazaba Premium Hostel|h|2|22|Calle Alcazabilla Nº 12|29015|||||1
+Guerrero|h|1|22|Cl Cordoba 7|29001||21uz|2fni||1
+Soho Boutique Castillo|h|5|22|Calle Ramos Carrion Nº 38|29016|||||1
+Los Rosales|h|2|21|Avenida Ricardo Gross Nº 8|29140|||||1
+Acapulco|pe||20|Cl Explanada Estacion 3|29002|||||1
+Feel Hostels Citycenter|pe||20|Calle Concejal Agustin Moreno Nº 1|29015|||||1
+Terminal|pe||20|Pasaje Noblejas Nº 4|29002||1w0a|2fqy||1
+Arena Suites Malaga|h|1|19|CALLE Casares Nº 9|29004|||||1
+Casa Beatas|pe||19|Calle Beatas Nº 30|29008|||||1
+El Romerito|h|1|19|CALLE PROA Nº 5 Compl.Dom. URB. LOS PRADOS|29006|||||1
+Feel Hostels Málaga Ii|pe||19|Calle Vendeja Nº 25|29001|||||1
+Goartin|h|2|19|Gerona 32|29006|||||1
+Olimpia|pe||19|Cl Salitre 35|29002|||||1
+Residencia Universitaria San Jose|pe||19|San Jose 3|29015||1w2i|2ftg||1
+Las Americas|h|1|18|Cl Cuarteles 62|29002||1vzv|2fqb||1
+Trebol|h|1|18|Moreno Carbonero, 3|29005|||||1
+Del Pintor|h|3|17|Alamos, 27|29012||3cur|22i4||1
+El Nogal Predegalejo|h|2|17|Cl Juan S.elcano 62|29017|||||1
+Jarauto|pe||17|Av Jacinto Benavente 0|29006|||||1
+Málaga Budget|pe||17|Cl Jeronimo Bobadilla 3|29012|||||1
+Palacete De Álamos|h|4|17|Calle Alamos Nº 20|29012||1w2k|2frz||1
+Alameda|h|2|16|Casas De Campos 3|29001|||||1
+Malaga Picasso|h|3|16|Acacias De Guadalmar 153|29004|||||1
+Pineda|pe||16|Cl Eugenio Gross 50|29009|||||1
+Anahita|h|4|15|Calle Álamos Nº 41|29012|||||1
+Domus|h|1|15|Valera, 20|29017||1w2x|2g4o||1
+Hostel Plaza Merced 22|pe||15|Plaza De La Merced Nº 22|29012|||||1
+Miraflores Del Palo|h|1|15|Cl Valparaiso 2|29017|||||1
+Pensión Montesol|pe||15|CARRETERA LAS PEDRIZAS N-331 KM 169 0 (a45)|29000|||||1
+Humaina|h|3|14|Cr Colmenar 0|29013||1wr7|2g2s||1
+La Moderna Suites SL|h|1|14|AVENIDA Juan Sebastián Elcano Nº 97|29017|||||1
+Victoria|h|2|14|Cl Sancha De Lara 3|29015|||||1
+Hostal Real Maqueda|h|1|13|Calle Travesia De Maqueda Nº 16|29591|||||1
+Teatro Romano|h|2|13|Calle Alcazabilla Nº 2|29015||1w2j|2ftw||1
+Tilos|h|1|13|Cl Grillo 3|29006|||||1
+Alux Boutique Hotel|h||12|Calle Beatas 36|29008||1w2o|2ftg|o
+Doña Manuela|h|2|12|CALLE MARIANELA Nº 1-3 Compl.Dom. CAMPANILLAS|29590|||||1
+Elcano|h|2|12|Av Juan Sebastian Elcano 103|29017||1w2q|2g6z||1
+Juanita|pe||12|Cl Alarcon Lujan 8|29005|||||1
+Likehome Boutique Hostel|h|2|12|CALLE BARCENILLAS Nº 8 Plta/Piso 1|29012|||||1
+Madeinterranea Suites|h|2|12|CALLE ANDRES PEREZ Nº 5 Compl.Dom. ESQUINA CALLE POZOS DULDES|29008|||||1
+Nómadas Centro|h|1|12|Calle Guerrero Nº 3|29012|||||1
+Vidamia|h|1|12|CALLE CISNEROS Nº 7 Plta/Piso 3 Pta/Letra IZQ|29005||1w27|2frz||1
+Larios|h|1|11|Cl Marques De Larios 9|29015||1w1m|2fsr||1
+Rosa|pe||11|Cl Martinez 10 0|29005|||||1
+Villa Guadalupe|h|3|11|Bandaneira, 6. Urb. El Atabal|29190|||||1
+Ayala|pe||10|Ayala, 5|29002|||||1
+Barlovento|pe||10|Calle Barlovento Nº 3|29006||21u|c6o||1
+Capri|h|2|10|Av De Pries 8|29001||1w29|2fws||1
+Hostal Moscatel|h|2|10|Cl Conde De Las Navas 9|29017||1w2v|2g7z||1
+Isbel|pe||10|Mastil 33|29006|||||1
+Las Tres Rosas|pe||10|Cl Heroes De Sostoa 168 0|29003|||||1
+Lights Out Hostel|pe||10|Calle Torregorda Nº 3|29005|||||1
+Madrid|pe||10|Cl Marin Garcia 4|29005|||||1
+Magaña|h|1|10|Cl Rio 11|29002|||||1
+Calle Garcerán 40|pe||9|CALLE Garcerán Nº 40 Compl.Dom. Casa completa individual|29002|||||1
+Casa Vazquez|h|2|9|Ctra. Colmenar, 82|29013||1w6j|2fv0||1
+El Mantenio|h|2|9|Calle Álamos Nº 13|29012|||||1
+Estela|pe||9|Cl Pasaje Campos 4|29012|||||1
+Hostal Playa Del Palo|h|1|9|Calle Reino De Leon Nº 8|29018|||||1
+La Chancla|h|3|9|Cenacheros, 54|29017||1w28|2g6a||1
+La Moraga De Poniente-málaga Hostel|pe||9|Conde De Las Navas, Nº. 1|29017|||||1
+Picnic Dreams|pe||9|Calle San Juan De Letrán Nº 9|29012|||||1
+Solymar|h|2|9|Ferraz, 36|29002|||||1
+Viena|pe||9|Cl Strachan 3 0|29015|||||1
+Villa Alicia Guest House|pe||9|Calle Conde De Ureña 12|29001||1w4j|2fvk||1
+Alamos 14|pe||8|C/ Alamos, 14|29012|||||1
+Buenos Aires|pe||8|Cl Bolsa 12 0|29001|||||1
+El Manantial|h|1|8|CALLE CENIT Nº 2 Compl.Dom. BDA. EL PUERTO DE LA TORRE|29190||1w80|2fbt||1
+Malaga Hostel Boutique|h|2|8|Calle Cañuelo De San Bernardo Nº 4|29008|||||1
+Malaga Top Hostel|pe||8|Plaza Nuestra Señora De La Soledad Nº 1|29009|||||1
+Monte Victoria|h|2|8|Conde De Ureña, 58|29012||1w4b|2fvs||1
+El Riad Andaluz|pe||7|Hinestrosa 24|29012||1w3f|2fti||1
+Hostal De Una Estrela "mv"|h|1|7|AVENIDA JOSE ORTEGA Y GASSET Nº 497 Compl.Dom. ZONA DEL TARAJAL 29004 MALAGA|29004|||||1
+Hostal Huelin Suites|h|2|7|Calle Heroe De Sostoa Nº 86|29002|||||1
+La Casa Mata|pe||7|Molinillo Del Aceite, 8|29008|||||1
+Lagunillas Station|pe||7|Calle Lagunillas Nº 34|29012|||||1
+Las Acacias|h|1|7|Ps Acacias 5|29017|||||1
+Ramos|pe||7|Cl Martinez 8|29005|||||1
+Rg Duque De Aveiro|h|1|7|Autopista General Duque De Aveiro Nº 7|29140|||||1
+Sayonara|pe||7|Av Duque De Aveiro 7|29140|||||1
+The Lights Garden|pe||7|Molinillo Del Aceite, 5|29008|||||1
+Villa Lorena|h|2|7|República Argentina, 16-a|29026||1g1|yq||1
+Barbatuke Bed & Bike|pe||6|Pedro De Quejana,|29012||1w4a|2fvi||1
+Casa Miraflores|h|1|6|Calle Jose Denis Belgrano Nº 3|29015|||||1
+Chinitas Boutique Bellavista|h|2|6|Avenida Del Pintor Joaquin Sorolla Nº 30|29016||1w2z|2g08||1
+Dulces Dreams|pe||6|Plaza De Los Mártires Ciriaco Y Paula Nº 6|29005|||||1
+Las Rosas|pe||6|Calle Sancti Espíritu Nº 25|29006|||||1
+Penelope|pe||6|Cl M. Bueno De Lara 10 5§ 0|29013|||||1
+Pensión de Mari Castaña|pe||6|CALLE Callejón de la Fuerza Nº 4 Compl.Dom. esquina con Calle Salcedo y Paseo de Reding|29016|||||1
+Pink House|pe||6|Carreteria, 2|29008|||||1
+Santa Maria|pe||6|Cl Santa Maria 6|29001|||||1
+Yna Holiday Express|pe||6|Calle González Anaya Nº 26j|29009|||||1
+Chinitas Boutique Playa|pe||5|Avenida Pintor Joaquín Sorolla Nº 30|29016|||||1
+Julia|pe||5|Cr Coin Km.0,5 0|29140|||||1
+La Francesa Suites|h|1|5|Calle Pintor Grarite, 4, C/ España, 22|29017|||||1
+La Minilla|h|2|5|Cr.colmenar Finca La Minilla|29013||1w9t|2fwk||1
+La Siesta Málaga|h|1|5|Calle Cobertizo Del Conde Nº 8|29013|||||1
+Pries Homes|h|2|5|Avenida De Pries Nº 20|29016|||||1
+Torres|pe||5|Cl Sevilla,40 0|29009|||||1
+El Sueño de Noctiluca|mh||4|Calle Santa María 6|29015||1w2c|2fsr|o
+Fan Suites Duquesa|pe||4|CALLE DUQUESA DE PARCENT Nº 3 Plta/Piso 1 Pta/Letra DERECHA|29002|||||1
+Malagaroom Juan Sebastian Elcano|pe||4|Av Juan Sebastian Elcano 81-2º|29017|||||1
+Grec-1|pe||3|CALLE OLLERÍAS Nº 53 Plta/Piso 2 Pta/Letra D|29008|||||1
+Gálvez|pe||3|AVENIDA DOCTOR GÁLVEZ GINACHERO Nº 7 Plta/Piso 1 Pta/Letra G|29009|||||1
+Malaga Center Backpackers Hostel|pe||3|CALLE Panaderos Nº 12 Plta/Piso 1|29005|||||1
+Málaga Centro Hostel|pe||3|Arquitecto Gonzalez Edo 3|29009|||||1
+Welcome Hostel|pe||1|Calle Peñuelas Nº 24|29140||2o8j|2ltc||1
+Apartamenos el Cenachero|h|||Calle Antofagasta 20|29018||1w2i|2gaa|o
+Apartamento Mercedes|h|||Calle Hinestrosa 23|||1w3g|2ftg|o
+Apartamento Nonos|h||||||1w0w|2fs8|o
+Apartamentos Aroncés|h||||||3cs2|22ll|o
+Arena Malaga Suites|h|||Calle Casares 9|29002||1vrt|2fgx|o
+Blue Castle|mh|||Calle Juan Such 3|29012||1w4u|2fvr|o
+COEO Pod Hostel|ah||||||1w2v|2ft6|o
+Casa Al Sur terrazza|ah|||Calle Mármoles 28|29007||1w2h|2fqv|o
+Casa Prendes|h||||||3cur|22hq|o
+Casual Málaga del Mar|h|||Avenida de la Aurora 9|29002||1w0t|2fqs|o
+Dulces Dreams Boutique Hostel|ah|||6|29008||1w2o|2fsd|o
+El Patio de la Luna|mh|||Avenida Juan Sebastián Elcano 56|||1w2m|2g5b|o
+Eurostars Astoria|h|3||Avenida Comandante Benítez 5|29001||1w0p|2frm|o
+Fana|h||||||1w2l|2ftq|o
+Feel Hostel City Center|ah|||Calle Concejal Agustín Moreno 1|29015||1w2k|2ft0|o
+Feel Málaga Hostel Siente Turismo|h|||Calle Vendeja 25|29001||1w0x|2fry|o
+Four Points Flex by Sheraton Malaga Centre|h|||Avenida Ingeniero José María Garnica 6|29002||1vzd|2fqq|o
+Hernán Ruiz Hostel|ah|||Calle Hernán Ruiz 2-4-6|29008||1w2u|2fsn|o
+Hjem|mh|||Calle Alderete 12|29013||1w4a|2fs7|o
+Holiday Inn Express|h|||Avenida de Velázquez 294|29004||1vp0|2fcv|o
+Hostal Ciudad Jardín|h|||Camino Casabermeja 16|29014||1waj|2fsf|o
+Hostal El Nogal|ah|||Avenida Juan Sebastián Elcano 62|29017||1w2n|2g5e|o
+Hostal Flamenco Camerón|mh|||Calle Barcenillas 8|29012||1w3r|2fva|o
+Hostal La Casa de Enfrente|ah|||Avenida Carlos de Haya 79|29010||1w2n|2fks|o
+Hostal Lagunillas St.|mh|||Calle Lagunillas 34|29012||1w3j|2fu8|o
+Hotel & Restaurant Fuente del Sol|h|4|||||1xpn|2ed2|o
+Hotel Alameda Málaga|h|1||Calle Córdoba 15|29001||1w0w|2fsn|o
+Hotel Castlla Guerrero|h|||Calle Córdoba|||1w14|2fsj|o
+Hotel Molina Lario|h|4||Calle Molina Lario 22|29015||1w1r|2ft2|o
+Hotel Picasso|h|3||Calle Acacias de Guadalmar 153|29004||1vn3|2fh3|o
+Hotel Rural Las Longueras|h||||||1gt|wk|o
+Hotel Sallés Málaga Centro|h|4||Calle Mármoles 6|||1w2j|2fra|o
+La Casa Azul B&B|mh|||Avenida de Príes 20|29016||1w2b|2fwx|o
+La Casa de la Abuela Rosy|mh|||Calle Barcenillas 8|||1w3r|2fva|o
+La Moderna Suites|h|||Avenida Juan Sebastián Elcano 97|29017||1w2q|2g6r|o
+La Siesta de Picasso|mh|||Calle Cobertizo del Conde 8|||1w3c|2ftx|o
+La casona de Pío|h||||||3cur|22hy|o
+MN Hotel|h|||Calle Herman Hesse 17|29004||1vu3|2fg1|o
+Malabar by Petit Palace|h|4||Calle Tomás Heredia 13|29001||1w0x|2fsb|o
+Merced Centro Rooms|ah||||||1w38|2ftj|o
+Málaga Alameda Centro|h|4||Avenida de la Aurora 25|29006||1w0x|2fps|o
+Málaga Hostel - La Moraga de Poniente|mh|||Calle Conde de las Navas 1|29017||1w2p|2g7z|o
+Málaga Lodge|mh|||Calle Hospital Militar 14|29012||1w4q|2fuy|o
+Málaga Stop Hostel|ah|||Calle Don Juan de Austria 2|29009||1w2z|2fqo|o
+Ocean Drive Málaga|h||||||1w1v|2ftf|o
+Oásis Backpackers Hostel|ah|||Calle San Telmo 14|29008||1w2i|2fsf|o
+Parador Málaga del Golf|h|4||Carretera Campo de Golf 171|29004||1vj0|2fe6|o
+Patio19|ah|||Calle Mariblanca 19|29012||1w3c|2ft4|o
+Pensión Mástil|h|3|||||1vvy|2feb|o
+Petit Palace Plaza Málaga|h|4||Calle Moreno Monroy 3|29015||1w25|2fss|o
+Picnic Dreams Boutique Hostel|ah|||Calle San Juan de Letrán 9|29012||1w34|2ftl|o
+Posadas de España Málaga|h|3||Calle Graham Bell 4|||1w53|2et7|o
+Serenay|h||||||1vzv|2fqx|o
+Soho Boutique Castillo de Santa Catalina|h|||Calle Ramos Carrión 38|29016||1w3f|2g0c|o
+Soho Los Naranjos|h|||Paseo de Sancha 35|||1w2l|2fya|o
+Sol Guadalmar|h|||Calle Moby Dick 2|||1vm5|2fi9|o
+Staybridge Suites|h||||||1w54|2frb|o
+The Lights Hostel|ah||||||1w1f|2fs1|o
+Travelodge Málaga Airport|h|3||Avenida de Velázquez 212|29004||1vrl|2ffk|o
+Tribuna|h|3||Calle Carretería 6|29008||1w2h|2frr|o
+Velvet Hostels Madrid|ah||||||2ocm|2ls2|o
+Villa Aguila Club|mh|||Calle Almendros 22|29018||1w5u|2g93|o
+Villa Lorena Charming Stay|h|3||Calle República Argentina 16A|29016||1w45|2fyz|o
+Vincci Málaga|h|4||Calle Pacífico 44|29004||1vua|2fmy|o
+Wostel|ah||||||1vyl|2fov|o
+Yna Holiday|mh|||Calle González Anaya 38|||1w2s|2fov|o
+Superlativo Hostel Trinidad|x||67|AVENIDA DOCTOR GALGEZ GINACHERO Nº 11 Plta/Piso BAJA|29009||||m|1
+Toc Málaga|x||43|Calle Comedias Nº 18-20|29008||1w2t|2fss|m|1
+Coeo Hostel Hernan Ruiz|x||22|Calle Hernan Ruiz Nº 4|29008||||m|1
+Coeo Hostel Hernán Ruíz|x||22|CALLE HERNAN RUÍZ Nº 6 Compl.Dom. CALLE HERNAN RUIZ 2,4,6|29008||||m|1
+Literal|x||12|Calle Alemania Nº 7|29001||1w0h|2fro|m|1
+Funker Hostel|x||8|Calle Zamorano Nº 66|29009||||m|1
+Living Barcelo|x||8|Calle Virgen De Gracia Nº 2|29014||||m|1
+Coeo Pods Hostel Beatas|x||7|Calle Beatas Nº 20|29008||||m|1
+The Urban Jungle Hostel|x||7|CALLE Niño de Guevara Nº 8|29008||1w2p|2fta|m|1
+Hostel Sorolla Playa|x||6|AVENIDA Pintor Sorolla Nº 25 Plta/Piso 0|29016||1w31|2g01|m|1
+Las Golondrinas Vacation Holiday Home|ch||6|Carril Ermita de Verdiales 2|29014||1wnu|2fjh|mo
+Lemon Tree Hostel|x||6|Calle Gonzalez Anaya Nº 16|29009||||m|1
+Futurotel Malagueta|x||5|Calle Maestranza Nº 20|29610||1w1w|2fwa|m|1
+Terraza del Limonar|x||4|PASEO Salvador Rueda Nº 9|29016||1w2z|2fyq|m|1
+Holidays2Malaga Biedmas Terraza en Casco Histórico|ap||3|Calle Biedmas 4|29008||1w2w|2frz|mo
+Casa rural El Naranjo|ch||2||||1xle|2eir|mo
+Good Vibes Only|x||2|Pasaje Cuartel De Caballeria Nº 3|29013||||m|1
+Wostel Malaga|x||2|Calle Heroes De Sostoa Nº 57|29002||||m|1
+AT Casa Carmen Ático|ap|||Calle Banda del Mar 67|29017||1w1j|2gb2|mo
+Apartamento Barrio Picasso|ap||||||1w3l|2ft0|mo
+Apartamentos Coronado|ap|3|||||1w2m|2fsb|mo
+Apartamentos El Conde|ap|||Calle Huerto del Conde 19|||1w3c|2fu6|mo
+Apartamentos Fernando el Católico|ap|||Calle Fernando el Católico 33|29013||1w51|2fuo|mo
+Apartamentos Márquez de la Merced|ap|||Calle Madre de Dios 7|29012||1w31|2ftj|mo
+Apartamentos Nereo|ap|||Calle Chuita|29017||1w2c|2g4r|mo
+Apartamentos Romero Luna|ap|||Calle Lazcano 5|29008||1w2p|2fsr|mo
+Apartamentos Suites Oficentro|ap|||Calle Tomás Heredia 8|||1w11|2fs6|mo
+Appartement touristique (nom non renseigné)|ap||||||1w0z|2fru|mo
+Appartement touristique (nom non renseigné)|ap||||||1w3f|2fsw|mo
+Appartement touristique (nom non renseigné)|ap||||||1w37|2fsd|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Hoyo de Esparteros 7|||1w1k|2frq|mo
+Appartement touristique (nom non renseigné)|ap|||Paseo de Sancha 16|29016||1w2e|2fxn|mo
+Appartement touristique (nom non renseigné)|ap|||Calle San Andrés 13A|29002||1w01|2fr2|mo
+Appartement touristique (nom non renseigné)|ap||||||1w3w|2fnw|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Cruz Verde 6|||1w3l|2ftk|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Calle Cuartelejo 9|29002||1w0e|2fqk|mo
+Bubu Apartementos|ap||||||1w0i|2fra|mo
+Carreteria 5 Apartament|ap|||Calle Carretería 5|29008||1w2k|2frq|mo
+Casa Rural La Mareta|ch||||||1h0|wx|mo
+Casa rural Finca los Huertos|ch||||||1xlo|2ej3|mo
+Cervantes Suites|ap|||Calle Cobertizo del Conde 36|||1w3j|2fto|mo
+Chalet (nom non renseigné)|ch||||||1xpr|2ebr|mo
+Coeo Peña|ap|||Calle Peña 10|29012||1w3f|2fta|mo
+Conde 7|ap|||Calle Huerto del Conde 7|||1w3a|2fu0|mo
+Dobo El Ejido|ap|||Calle San Millán 17|||1w4e|2ft3|mo
+El Montecillo|ap|||Calle Ferrándiz 49|29012||1w41|2fw3|mo
+Fan Rooms Duquesa|ap|||Calle Duquesa de Parcent 3|||1w0q|2fsf|mo
+Finca Chimeneas Accommodation|ch||||||1xej|2eis|mo
+Finca El Sueño Andaluz|ch|||Diseminado Poligono 162|29230||1xhy|2end|mo
+Finca Las Campanas Accommodation|ch||||||1xfa|2eif|mo
+Finca Paso de Cabras Accommodation|ch||||||1xfk|2ej2|mo
+Finca del Rio La Higuera|ch||||||1xm2|2ej5|mo
+Gran Alameda|ap|||Alameda Principal 13|||1w1b|2fsk|mo
+Green Cross Apartments|ap|||Calle Cruz Verde 24|||1w3r|2fu2|mo
+Ground Suites Gallery|ap|||Calle Trinidad Grund 10|||1w18|2fsl|mo
+Halcyon Days|ap||||||1w1i|2fse|mo
+Holidays2Malaga Flamenco Apartments|ap|||Calle Ramón Franquelo|29008||1w2u|2ftb|mo
+Homeart Apartments Soho|ap||||||1w0w|2fs2|mo
+Huertanueva|ap|||Camino del Orozco|||1w82|2fbx|mo
+Hôtel (nom non renseigné)|h|3|||||1w0n|2fs3|mo
+Hôtel (nom non renseigné)|h|1|||||1w1u|2fs1|mo
+Hôtel (nom non renseigné)|h|4|||||1w26|2fsk|mo
+Hôtel (nom non renseigné)|h|5|||||1w28|2frr|mo
+Hôtel (nom non renseigné)|h|3||Paseo de Reding 21|29016||1w2c|2fvp|mo
+Hôtel (nom non renseigné)|h|3|||||1w30|2fte|mo
+Hôtel (nom non renseigné)|h||||||1w2v|2fss|mo
+Jardines Sofía|ch||||29014||1wsf|2fmp|mo
+La Sede|ap|||Calle Ernesto 7|29012||1w4a|2fv2|mo
+Little Lotus|ap|||Avenida de Príes 26|||1w2b|2fx0|mo
+Lodging Málaga|ap||||||1w28|2fsi|mo
+Líbere Apartments|ap|||Calle Ventura Rodríguez 41|||1w3g|2fqc|mo
+MZ Flat|ap|||Calle Pizarro 19|29009||1w2x|2fqj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d9|zp|mo
+Mi Andalusia|ap|3||Calle Carreteria Nº 65|29008||||m|1
+Mínimas Rooms|ap|||Calle El Chiclanero 3|||1w33|2ftz|mo
+Ole Málaga|ap|||Avenida de la Rosaleda 4|29007||1w2n|2fro|mo
+Soho Boutique Museo|ap||||||1w2b|2ftp|mo
+Staybridge Suites Malaga|ap|3||PASEO Martiricos Nº 36|29009||||m|1
+Suite Homes Anna Valentin|ap|||Pasaje Don Valentín Martínez 3|29013||1w3c|2ftz|mo
+Suitehomes Tribuna de los Pobres|ap|||Calle Trinidad 8|29009||1w2u|2fra|mo
+Suites La Merced|ap|||Calle Cobertizo del Conde 3|||1w3a|2ftx|mo
+Tandem Soho Suites|ap|||Calle Barroso 2|29001||1w0w|2fsi|mo

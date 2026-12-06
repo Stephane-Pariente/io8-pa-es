@@ -1,0 +1,3 @@
+@es_sieste|42.3|-0.1|es|Sieste
+Casa Rural Piquero|mh||6|Calle San Juan 2|22349||107|1b5|o
+L'Abadía de Sieste|h|1|5|Plaza de Sieste|||103|1b9|o

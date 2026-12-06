@@ -1,0 +1,5 @@
+@es_alcaudete|0|0|es|Alcaudete
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Esparrueda|pe||37|Avda. De Andalucia, 47|23660|||||1
+Hidalgo|pe||18|Cr Cordoba 11|23660|||||1
+Hospederia Castillo De Alcaudete|h|2|9|Calle General Baena Nº 15|23660|||||1

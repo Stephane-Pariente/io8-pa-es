@@ -1,0 +1,3 @@
+@es_gualba|0|0|es|Gualba
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Masferrer|h|4|11|Carrer Hotel Masferrer s/n|08474|||||3

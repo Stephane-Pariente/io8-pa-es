@@ -1,0 +1,8 @@
+@es_saus|42.0|2.8|es|Saus
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Avi Pep|h||18|Avinguda Saus 15|17465||z0|1ak||3
+Can Borrellet|mh||||||1bq|1hm|o
+Can Rost|ch||5||||13x|16o|mo
+Espai Valldevià|ch|||carrer de Sant Mori 5.5|17466||z0|1jf|mo
+Hôtel (nom non renseigné)|h||||||uo|1dc|mo
+Mas Llorenç|ch||||||184|1da|mo

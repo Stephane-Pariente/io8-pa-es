@@ -1,0 +1,5 @@
+@es_pinilladelosbarruecos|39.3|-6.7|es|Pinilla de los Barruecos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural Chanín|mh||||||k7i|q7f|o
+Hotel rural los Barruecos|h|||Calle Peñacastillo 3|09612||k7d|q7d|o
+Los Barruecos|h|2||Calle Peñacastillo, 3|09612||15v|1iq||8

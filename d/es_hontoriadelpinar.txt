@@ -1,0 +1,9 @@
+@es_hontoriadelpinar|41.7|-3.3|es|Hontoria del Pinar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Estación del Río Lobos|ah||||||14u|13k|o
+El Chato|h|2||C/ Oriente, Nº 9|09660|||||8
+Casa Rural Entrada Río Lobos|ch|3|4||||14a|11e|mo
+Casa Rural Costalago|ch|||Calle Carretas 21|09660||15p|112|mo
+Casa Rural Eras de la Cabizuela|ch|||Calle Norte 30|09660||15n|12k|mo
+Casa Rural del Médico|ch|||Calle Alta|09660||15a|130|mo
+Casa Rural la Estación del Río Lobos|ch||||||14u|13g|mo

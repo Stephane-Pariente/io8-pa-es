@@ -1,0 +1,6 @@
+@es_maro|36.6|-4.0|es|Maro
+Al Andalusia|h|3|||||18p|15z|o
+Playamaro|h|3||Calle San Miguel 28|29787||189|17u|o
+Acantilados de Maro|ap||||||185|17i|mo
+Balcón de Maro|ap||||||17q|17p|mo
+Maro|ap||||||17p|17e|mo

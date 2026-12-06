@@ -1,0 +1,19 @@
+@es_elcampello|38.3|-0.6|es|El Campello
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+La Familia Gallo Rojo|h|4|99|Calle Benissa, 9|03560||yj|1lm||4
+San Juan|h|2|66|Avenida Jaime I, 110|03560|||||4
+Jorge I|h|3|50|Calle San Francisco, 25-27|03560||zw|1m9||4
+Jova Hotel Boutique|h|4|21|Calle Sant Pere, 39-41|03560|||||4
+La Familia Playa|h|3|16|Calle San Pedro, 147|03560|||||4
+Numero Doce|h||7|Avenida Dels Furs, 12-loc4|03560|||||4
+Arosa|h|1|6|Calle Velázquez, 3|03560|||||4
+Mediterraneo|pe||5|Calle Juan Sebastian El Cano, 36 Pb|03560|||||4
+El Campello Beach|h||3|Avenida Carrer La Mar, 12|03560|||||4
+Hakuna Matata Hostel|ah||||||w1|1k0|o
+Hotel Bonalba Alicante|h||||||146|1b3|o
+Hotel Nuria|h|1|||||zu|1ma|o
+Jova|h|||Carrer de Sant Pere 39|03560||zp|1mj|o
+Occidental Pueblo Acantilado|ap|4|100|Plaza Ciudad Del Alguer, 10|03560||||m|4
+Mar Azul|ap|2|17|Calle Sant Pere, 128|03560||||m|4
+Villas Fase II|ap||||||141|1pb|mo
+Villas Fase dos (27)|ap||||||141|1pb|mo

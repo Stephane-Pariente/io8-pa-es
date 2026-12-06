@@ -1,0 +1,12 @@
+@es_montemayor|36.6|-5.5|es|Montemayor
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Castillo De Montemayor|h|2|52|Ctra. Madrid-malaga, Km. 435|14530||82e|657||1
+El Artista|h|1|25|Ctra. Madrid-malaga, Km. 435|14530||188|10o||1
+El Algarrobo|pe||16|Ctra. Cordoba-malaga, Km. 435|14530|||||1
+El Cary|pe||14|Ctra. Cordoba-malaga, Km.436|14530||82e|65g||1
+La Mejorana|h||9|Calle Santa Clara 6|||18a|10j|o
+Albergue|ah||||||81m|67r|o
+Hostal El Quini|h||||||88p|5y6|o
+Hostal Restaurante Casa José|h||||||8qn|6nx|o
+Hostal Restaurante La Fuente|h||||||7mc|5ui|o
+Pensión El Rafa|h||||||88a|5z3|o

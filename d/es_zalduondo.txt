@@ -1,0 +1,5 @@
+@es_zalduondo|42.7|-2.5|es|Zalduondo
+Agroturismo Ekoalde|mh|||Arbinatea kalea 8|01208||1fc|16e|o
+Arkauz Etxea|mh|||Errotalde kalea 5|01208||1fp|161|o
+Zalduondoko erromesen aterpetxea|ah||||||1fg|15l|o
+Kukuma Etxea|ap|||Erdiko auzoa 7|||1iv|12b|mo

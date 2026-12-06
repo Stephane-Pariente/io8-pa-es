@@ -1,0 +1,43 @@
+@es_arcosdelafrontera|36.5|-6.9|es|Arcos De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Peña De Arcos|h|3|44|Calle Muñoz Vazquez Nº 42|11630||1xp|8d3||1
+Parador De Turismo De Arcos De La Frontera|h|4|24|Pl Del Cabildo, S/n|11630|||||1
+Bungalows La Molinera|pe||20|Av Sombrero De Tres Picos, S/n|11630|||||1
+Cortijo Barranco|h|1|20|Cr.arcos El Bosque, Km 5,700|11630|||||1
+Voy-voy (el)|h|2|20|Avenida Ponce De Leon Nº 9|11630|||||1
+Hotel Los Olivos|h|3|19|Calle Paseo De Los Boliches Nº 30|11630|||||1
+Posada De Las Cuevas|h|1|19|CALLE ALTA Nº - Calif.Nº 1|11630|||||1
+Meson De La Molinera|h|3|18|Urb.el Santiscal, S/n|11638||206|8ks||1
+Andalucia|h|1|16|Poligono El Retiro, S/n|11630|||||1
+Faisan (el)|h|1|15|Crtra. Jerez-arcos, Km. 16|11620|||||1
+Fonda Del Califa (la)|h|1|15|Calle Corredera Nº 83|11630|||||1
+Arcos|h|2|14|Cr Jerez-arcos, Km.24 0|11630|||||1
+Malaga|h|1|14|Cl Luis Cernuda, 1|11630|||||1
+Convento (el)|h|2|13|Calle Maldonado Nº 2|11630|||||1
+Hacienda El Santiscal|h|1|11|Av. El Santiscal, 173|11630|||||1
+Marques De Torresoto|h|1|11|Cl Marques De Torresoto, 4|11630|||||1
+Calderon|h|1|10|Fuente Del Rio, S/n|11630|||||1
+Hotel Cortijo Fain|h|4|10|CARRETERA ARCOS-ALGAR Km 4|11630|||||1
+Lago (el)|h|2|10|Crtra Jerez-cartagena, Km. 31.5|11630|||||1
+Plata (la)|h|2|8|Ctra. El Santiscal|11630|||||1
+Casa Grande (la)|h|2|7|Maldonado, 10|11630|||||1
+Merino|h|1|6|Calle San Isidro Labrador Nº 66|11620|||||1
+Montero|pe||5|Calle Ancha Nº 1|11620||vvn|1j6||1
+Tesorillo Ii (el)|h|2|5|CARRETERA ARCOS-LEBRIJIA Km 2|11630|||||1
+Cuesta De Belen|h|1|4|Corredera, 2|11630|||||1
+San Marcos|pe||4|Cl Marques De Torresoto 6|11630|||||1
+Casa Campana|mh|||Calle Núñez del Prado 4|11630||1wr|8gb|o
+El Convento|mh||||||1wr|8g1|o
+El Fogón del Duende|h|||Cañada del Duende|||1vc|8p2|o
+Hacienda Las Mesas|h||||||21t|7be|o
+Hacienda la Divertida|h|||A-384, km15,5, 11649 Coto de Bornos|||2nq|9cp|o
+Hostal Rural La Plata|ah|2|||||1yh|8mg|o
+Hostal-Restaurante "El Mirador del Valle"|h||||||vf|8ga|o
+Hotel La Estacion|h||||||2vf|9mo|o
+Meson La Fonda|h||||||1xo|8e9|o
+Parador Arcos de la Frontera|h||||||1wv|8ft|o
+Pensión-Bar "Bartolo"|h||||||tf|8ha|o
+Buenavista|x||17|Junta De Los Rios, S/n|11620||||m|1
+Casa de Amor de Thays e Manu dez|ch||||||1wf|95r|mo
+Hôtel (nom non renseigné)|h||||||2vf|9mp|mo
+Mesa De La Plata|ap|3||Crtra.arcos-el Bosque, Km.4,5|11630||||m|1

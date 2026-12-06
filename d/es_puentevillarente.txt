@@ -1,0 +1,4 @@
+@es_puentevillarente|42.4|-5.6|es|Puente Villarente
+Albergue El Delfín Verde|ah||3|Carretera Madrid a León por Valladolid 15|24226||144|14d|o
+Albergue San Pelayo|ah|||Calle del Romero 9|24226||14e|13r|o
+Hospederia Filosofia (Hostal Casa Blanca)|ah|||Ctra.Adanero-Gijón km 314|24226||13e|15p|o

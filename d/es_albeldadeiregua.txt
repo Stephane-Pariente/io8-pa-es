@@ -1,0 +1,4 @@
+@es_albeldadeiregua|42.2|-2.7|es|Albelda de Iregua
+Hostal Valle del Iregua|h||||26120||17z|1qg|o
+Hotel Finca Los Arandinos|h||||||1de|1df|o
+La casa del Cofrade|h||||||16q|1qb|o

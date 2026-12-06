@@ -1,0 +1,4 @@
+@es_alcaladelvalle|0|0|es|Alcala Del Valle
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Errizas (las)|h|1|20|Crtra.la Atalaya, Km.0,5|11693|||||1
+Esperanza (la)|h|1|6|Calle La Huerta Nº 4|11693|||||1

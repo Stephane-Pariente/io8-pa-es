@@ -1,0 +1,5 @@
+@es_celanova|42.0|-8.2|es|Celanova
+Hotel Celanova|h|2|20|Rúa Celso Emilio Ferreiro 7|32800||16l|1vn|o
+Hotel Acouga|h||12|Rúa de Emilia Pardo Bazán 6|32800||16g|1vd|o
+Casa Rural Ramirás|h||||||1jb|171|o
+Auberge de jeunesse (nom non renseigné)|ah||||||187|1x1|mo

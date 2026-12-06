@@ -1,0 +1,6 @@
+@es_huetortajar|37.0|-4.2|es|Huétor Tájar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Vesci Faventia Slu|h|3|11|Calle Cortijo Pozo Villa Nº 37|18360|||||1
+Hotel Cortijo de Tájar|h|2|||||1gh|1b2|o
+Vesci Faventia|h|||Transversal Pozo Villa 37|18360||1ie|17t|o
+Villa las Marías|ch||||||1oz|zo|mo

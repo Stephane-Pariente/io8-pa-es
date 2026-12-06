@@ -1,0 +1,6 @@
+@es_puentegenil|40.3|-3.9|es|Puente Genil
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Carmen|h|3|30|AVDA. DE LA ESTACION, S/N Nº - Calif.Nº 72|14500|||||1
+Las Acacias|h|2|20|Polg. Industrial Las Acacias, Parcela 38 A 40|14500|||||1
+Nuevo Mezquita|h|1|8|Ctra. Comarcal 338, Pkm 37,300|14500|||||1
+Hostal El Pasaje|h|2|6|Calle Gravina Nº 12|14500||wb|1j7||1

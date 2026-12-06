@@ -1,0 +1,24 @@
+@es_moguer|28.6|-18.1|es|Moguer
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Carabela Santa Maria|h|3|76|Avenida Conquistadores, S/n|21130||1tvz|2eyr||1
+Parador De Turismo De Mazagon|h|4|63|Playa Del Parador, S/n|21130|||||1
+Doñana Host|pe||58|Calle Ancla Nº 22|21130|||||1
+Albaida|h|3|33|CTRª.. HUELVA - MATALASCAÑAS, Km. 18|21130||1tvr|2f0s||1
+Plaza Escribano|h|2|20|C/ Lora Tamayo, Nº. 5|21800||1uxk|2ex6||1
+Hilaria|pe||19|C/hilaria, Nº 20|21130||1tvq|2ez3||1
+Platero|pe||19|C/aceñas, Nº 2 - 4|21800||1k3|yy||1
+Mazagonia Surf|h|4|18|Parcela Nº. 2 - 6m1 Del P.p.faro Ii|21130|||||1
+Restaurante Virgen De Montemayor, S.l|h|1|13|Poligono Los Arroyos Nº S/n|21800|||||1
+Acuario|pe||12|Avdª. Fuentepiña, Nº 29|21130||2ets|4ruu||1
+Santa Clara|pe||9|C/juan Ramon Jimenez, Nº 20|21800|||||1
+Hostal Niza|mh|||Plaza de la Soleá 1|||1v89|2evd|o
+Hostal y Restaurante El Remo|ah||||||1tsy|2f2l|o
+Hotel Martin Alonso Pinzon|h||||||1tuq|2eyz|o
+Hotel Mazagonia|h||||||1ttr|2f1t|o
+Hotel Ohtels Mazagón|h||||||1ts7|2f6s|o
+Hotel Restaurante Nazaret de Moguer|h||||||1usy|2eyn|o
+Parador Nacional de Mazagón|h||||||1ton|2ff7|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1v8u|2evo|mo
+Casa Maria Presentación|ch||||||1hw|14h|mo
+Nazaret Ctr|ap|3||Polig. Catastral 14, Parc. 169|21800||||m|1
+Oh!tels Mazagon|ap|4||Cuesta De La Barca, S/n|21130||||m|1

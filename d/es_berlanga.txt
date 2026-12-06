@@ -1,0 +1,4 @@
+@es_berlanga|38.1|-6.0|es|Berlanga
+Albergue juvenil|ah||||06930||1co|1ep|o
+Hostal Rufino|mo||||||1db|1c5|o
+Apartamentos rurales Los Chozos|ap||||06930||1d2|1ex|mo

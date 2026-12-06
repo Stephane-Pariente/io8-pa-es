@@ -1,0 +1,7 @@
+@es_pradodelrey|0|0|es|Prado Del Rey
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Huerta Dorotea|h|1|22|Cr Villamartin-el Bosque, Km.12 0|11660|||||1
+Puerta Del Parque|h|2|14|Cr Arcos-el Bosque, Km.32 0|11660|||||1
+Del Carmen|h|2|11|Av Del Nacimiento, S/n|11660|||||1
+Caico's|h|2|10|Cl Doctor Martin Aguilar 1,3,4|11660|||||1
+Nuevo Prado|h|1|6|Crtra.villamartin-ubrique, Km.12|11660|||||1

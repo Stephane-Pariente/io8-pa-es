@@ -1,0 +1,29 @@
+@es_getaria|43.1|-2.4|es|Getaria
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Itxas Gain|h|1|16|San Roke 1|20808||1kg|1i7|o
+Getariano|pe|2|15|Herrerieta, 3|20808||1kc|1i6|o
+San Prudentzio|h|2|10|San Prudentzio Auzoa, 4|20808||1kt|1e7|o
+Agote Aundi|mh||6|Askizu auzoa 12|20808||1ka|1b5|o
+Aristondo|pe||6|Nagusi, 37|20808||1kr|1ij|o
+Iribar|pe|2|4|Aldamar 23|20808||1kp|1il|o
+Albergue Akarregi|ah||2|San Prudentzio auzoa 28|20808||1kd|1gs|o
+A. Berri Landetxea|mh|||Meaga auzoa 26|20808||1g0|1g5|o
+Agote Haundi|ah|||Askizu auzoa 12|20808||1k9|1b3|o
+Askizu udal aterpetxea|ah|||Askizu auzoa 9|20808||1kg|1b3|o
+Azkue|h|1||Meaga Auzoa, 2|20808||1ef|1gx||11
+Casa Rural Abeta Zaharra|mh|||Meaga auzoa 27|20808||1fz|1g9|o
+Casa Rural Usotegi|mh|||San Prudentzio auzoa 32|20808||1j7|1gc|o
+Caserio Pikamendi|h|1||Barrio San Prudentzio, 14|20808|||||11
+Gaintza|h|2||San Prudentzio Auzoa,26|20808|||||11
+Gure ametsa|mh|||Askizu auzoa 35|20808||1k0|197|o
+Iturregi|h|4||Askizu Auzoa, 29|20808||1ja|1cg||11
+Katrapona|pe|||Katrapona Plaza, 4|20808||1kt|1ip||11
+Pikamendi|mh|||San Prudentzio auzoa 14|20808||1iq|1ei|o
+Saiaz Getaria|h|2||San Roke, 25|20808||1kp|1ic||11
+Txalupa Hostel - Hostel Getaria|ah|||Herrerieta kalea 1|20808||1kd|1i8|o
+Xabin Etxea|mh|||San Prudentzio auzoa 2|20808||1ku|1dx|o
+ATeRiAN - Pelaio etxea|ap|||Elkano kalea 1|20808||1kg|1ib|mo
+Casa Rural Epotx Etxea|ch|||Eitzaga auzoa 2|20808||1i8|1i0|mo
+Golindogoikoa|ch|||Eitzaga auzoa 4|20808||1i5|1hv|mo
+Villa Embil|ch|||Malkorbe kalea 3|20808||1jl|1j6|mo
+Villa Unceta|ch|||Malkorbe kalea 6|20808||1jn|1ix|mo

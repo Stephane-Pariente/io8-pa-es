@@ -1,0 +1,7 @@
+@es_vilarinodeconso|42.0|-7.3|es|Vilariño de Conso
+Albergue Turístico de Viana|ah||||||1d6|1fz|o
+Albergue Vilariño de Conso|ah|||Rúa do Souto|||18w|x4|o
+Hotel A Nosa Casa|h||||||1e7|1g3|o
+Mirador da Ribeira|h||||||1ec|1fc|o
+O Retorno|h||||||1e3|1fv|o
+Vila de Viana|h||||||1e6|1fy|o

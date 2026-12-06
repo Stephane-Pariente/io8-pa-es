@@ -1,0 +1,10 @@
+@es_carlotala|36.4|-4.8|es|Carlota, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Pilar|h|3|84|Ctra. Madrid-cadiz, Km. 434|14100|||||1
+Carmen|h|3|39|Avda. Carlos Iii Nº 137|14100|||||1
+Fuente Redonda|pe||39|7º Departamento|14100||cfz|b1p||1
+Hostal Montserrat|h|1|30|CARRETERA N-IV Km 430|14100|||||1
+Carlos Iii|h|1|24|Ctra. Madrid-cadiz, Km. 424|14191|||||1
+Victoria|pe||24|Avda. Carlos Iii, Nº 109|14100|||||1
+Miranda|pe||12|Ctra. Madrid-cadiz Km.424|14191|||||1
+Laredo|h|1|7|C/ Julio Verne, 45|14100||14b|1el||1

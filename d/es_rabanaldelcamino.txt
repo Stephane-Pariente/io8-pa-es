@@ -1,0 +1,7 @@
+@es_rabanaldelcamino|42.3|-6.4|es|Rabanal del Camino
+Albergue La Senda|ah||4|Calle Real|24722||1ed|x3|o
+Albergue Nuestra Señora del Pilar|ah||4|Plaza de Jerónimo Morán Alonso|24722||1e5|w2|o
+Posada el Tesin|mh||4|Calle Real|24722||1ec|x4|o
+Albergue Municipal de Rabanal del Camino|ah|||Plaza de Jerónimo Morán Alonso|24722||1e7|w7|o
+Albergue Refugio Gaucelmo|ah|||Calle del Calvario 4|24722||1el|w0|o
+Casona Rabanal Oca|ah|||15|||1e7|w0|o

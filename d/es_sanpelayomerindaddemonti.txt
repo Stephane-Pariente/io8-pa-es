@@ -1,0 +1,6 @@
+@es_sanpelayomerindaddemonti|42.9|-3.6|es|San Pelayo, Merindad de Montija
+Hotel Rural Casa Zalama|h||6|Calle la Fuente 13|09569||1ld|19z|o
+Albergue Villasante|ah|||Calle los Rosales 2|09569||19q|yn|o
+Hotel rural Valtarranz|h|||Calle el Rebollar 10|||1i6|wu|o
+La Cabaña|ch|||Carretera San Pelayo 6|||1jq|158|mo
+La Casita de Zalama|ch||||||1la|19x|mo

@@ -1,0 +1,4 @@
+@es_senegue|42.4|-0.5|es|Senegüé
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casbas|h|3|12|C/ Única|22666|||||7
+Hotel Restaurante Casbas|h|3||Carretera N-260a|22666||15d|16n|o

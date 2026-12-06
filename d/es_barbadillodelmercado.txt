@@ -1,0 +1,5 @@
+@es_barbadillodelmercado|41.9|-3.5|es|Barbadillo del Mercado
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Costana de Barbadillo|mo||2|Calle la Fuente 21|09613||12e|13f|o
+Doña Lambra|h|2||Calle Las Eras, s/n|09613||12u|13x||8
+La Choza|ch||||||us|13h|mo

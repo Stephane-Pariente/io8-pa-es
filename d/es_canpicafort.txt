@@ -1,0 +1,16 @@
+@es_canpicafort|39.6|3.0|es|Can Picafort
+Picafort Park|h|4|234|Avinguda de Son Bauló 2|07458||18m|19l|o
+EIX Platja Daurada Hotel & Spa|h|4|210|Passeig Colón|07458||1bx|143|o
+Stil Bonsai|h|3|29|Carrer Isaac Peral 112|07458||18e|1ar|o
+Apartamentos Ses Roquetes|h|||Carrer Hernán Cortés 2|07458||1aa|16x|o
+Es Bauló|h|4||Carretera de Santa Margalida 28|07458||18c|185|o
+Llaüt|h|||Carrer de la Residència 1|||19o|18i|o
+Markus Park|h|||Via Suïssa 66|07458||19m|15t|o
+Miramar|h|3||Carrer Magallanes 1|07458||1a5|178|o
+The Sea|h|||Passeig Colón 132|07458||1bg|152|o
+Mar y paz|ap||30|Carrer Isabel Garau 2|07458||19b|199|mo
+3-room apartment|ap|||Carrer l'Auba 2|07458||1ap|15j|mo
+Ca'n Picafort|ch|||Carrer Magallanes 5|07458||1a0|172|mo
+Can Bennasar|ch|||Avinguda del Golf 11C|||199|178|mo
+Casa Natura|ch|||Avinguda del Golf 11B|||199|178|mo
+Chalet (nom non renseigné)|ch|||Avinguda del Golf 11|||19a|179|mo

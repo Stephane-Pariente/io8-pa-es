@@ -1,0 +1,3 @@
+@es_lomodelossantos|27.8|-15.8|es|Lomo de Los Santos
+Casa Rural Juan y Juana Canino|mh|||Calle Lomo de los Santos 12|35360||1jh|1ff|o
+Casita Roque Nublo|ch||||||1jc|1fb|mo

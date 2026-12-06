@@ -1,0 +1,17 @@
+@es_vinaros|40.3|0.3|es|Vinaròs
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Rh Vinaros Playa|h|4|160|Avenida Castellón, S/n|12500||19w|1al||4
+Rh Vinaros Aura|h|4|45|Calle Del Mar, 2|12500||19s|1ad||4
+Roca|h|2|36|Carretera Nacional 340 Km. 1049|12500|||||4
+Teruel|h|2|36|Avenida Madrid, 11-13|12500||1ay|1ax||4
+La Bolera|h|2|28|Avenida Castellón, 18|12500|||||4
+Nou Casablanca|h|2|16|Calle Santa Ana, 30|12500|||||4
+Duc De Vendôme|h|2|12|Carretera Valencia-barcelona, N340a. Km 1053, S/n|12500||1fo|1dg||4
+Vinalux Resort|pe||11|Calle Remei, 11|12500|||||4
+Castellverd|h||9|Carretera Valencia - Barcelona, 132|12500|||||4
+Vinaroz|pe||7|Calle Pintor Puig Roda, 8|12500|||||4
+Art Experience B&b Boutique|pe||5|Calle Sant Francesc, 39|12500|||||4
+Ah Rental Suites|pe||4|Avenida Pais Valencia, 1b Es1 Ent|12500|||||4
+Cala Josep|mh||||||1k6|1k2|o
+cala montero|mh|||Avinguda de Francisco José Balada 112|||1h5|1hp|o
+Crystal-park|ap|3|30|Carretera Nacional 340a Km 1048,2|12500||14x|15m|m|4

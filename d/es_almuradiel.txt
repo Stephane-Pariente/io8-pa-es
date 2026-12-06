@@ -1,0 +1,5 @@
+@es_almuradiel|38.3|-3.6|es|Almuradiel
+Venta Tomas|h||13||||1ls|t1|o
+Casa Marcos|h||||||1me|sa|o
+Casa Rural "La Cimbarra"|h||||||tp|1rk|o
+Hotel El Coto|h|||Autovía del Sur|13760||1m8|sr|o

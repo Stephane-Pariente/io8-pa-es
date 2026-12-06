@@ -1,0 +1,8 @@
+@es_robledodechavela|40.4|-4.4|es|Robledo de Chavela
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Apartamentos Almenara|mh||||||u3|16e|o
+Los Cinco Enebros|h|4||CALLE Almenara 33|28294||ur|13k||9
+Rincon De Traspalacio Hospederia|h|2||CALLE Traspalacio 24|28294|||||9
+Casa Zúrich|ch|4|3|Calle Zurich 37|28294||v7|16w|mo
+Casa Rural Deo Gratias|ch||||||xq|13j|mo
+Hôtel (nom non renseigné)|h||||||uq|13e|mo

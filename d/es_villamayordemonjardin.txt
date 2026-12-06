@@ -1,0 +1,7 @@
+@es_villamayordemonjardin|42.5|-2.3|es|Villamayor de Monjardín
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Oasis Trails|ah||6|Calle la Plaza 4|31242||100|1ig|o
+Montedeio|mh||3|Calle Mayor 17|31242||100|1hz|o
+Villamayor de Monjardín|ah||3|Calle Mayor 1|31242||zt|1if|o
+Albergue CASA TIAGO|ah||||||v6|1k4|o
+Mirador de Deyo|h|4||Santa María 1|31242|||||10

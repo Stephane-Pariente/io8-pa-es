@@ -1,0 +1,12 @@
+@es_elizondo|43.0|-1.7|es|Elizondo
+Urruska|mh||5|Beartzun auzoa|31700||x7|200|o
+Elizondo Hostala|h|2||Maria Azpilkueta karrika 10|31700||143|1eq|o
+Gamioa|mh||||||10p|1sc|o
+Kortarixar|ah|||Datualde Industrialdea 81|31700||12h|1cc|o
+Pension Txokoto|mh|||Braulio Iriarte karrika 4|31700||14n|1e5|o
+Trinkete Antxitonea|h|||Braulio Iriarte karrika 16|31700||14g|1e7|o
+Chalet (nom non renseigné)|ch||||||17o|18q|mo
+Martingo borda|ch||||||1d1|15v|mo
+Martiñeneko borda|ch||||||1cl|16l|mo
+Ortiberroko borda|ch||||||1d9|162|mo
+Txarrenea|ap|||Braulio Iriarte karrika 38|31700||144|1e1|mo

@@ -1,0 +1,4 @@
+@es_cantagallo|40.2|-6.0|es|Cantagallo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Café & Albergue Puente de la Malena|mh|||Cañada Real de la Plata|37720||1as|16p|o
+El Tirol|h|2||Carretera GENERAL 21|37716||1bw|1e1||8

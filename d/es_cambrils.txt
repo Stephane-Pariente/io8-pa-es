@@ -1,0 +1,42 @@
+@es_cambrils|40.9|0.9|es|Cambrils
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Best Marítim|h|4|468|Avinguda Diputació 172-174|43850||1c4|1mu||3
+Best Cambrils|h|4|400|Avinguda Diputació 141|43850||1bn|1jv||3
+Estival Eldorado Resort|h|4|346|Carrer Doppler (Urb. Eldorado Playa) 1|43850|||||3
+Augustus I|h|4|320|Avinguda Diputació 190|43850|||||3
+Cambrils Playa|h|4|265|Avinguda Diputació 77|43850||1ar|1h4||3
+Estival Centurión Playa|h|4|257|Avinguda Diputació 70|43850|||||3
+Cesar Augustus|h|3|160|Avinguda Diputació 195|43850||1ce|1nq||3
+Hotel Sol Port Cambrils|h|4|156|Rambla REGUERAL 11|43850||1b0|19y||3
+Daurada Park|h|3|110|Carretera N-340-Urb. La Dorada KM 1141|43850|||||3
+Mónica Hotel|h|4|104|Carrer Galceran Marquet 1|43850|||||3
+Port Eugeni|h|4|100|Carrer Av. Jaume I, 49 49|43850||1ak|191||3
+The Element|h|4|72|Avinguda Diputació 153|43850||1bt|1kz||3
+Hotel Marina Cambrils|h|4|67|Carrer de Pau Casals 18|43850|||||3
+Rovira|h|3|58|Avinguda Diputació 6|43850|||||3
+L'Hotelet|h|2|56|Carretera A7, km 1148 s/n|43850|||||3
+El Camí|h|1|44|Carrer Jacint Verdaguer 17|43850|||||3
+Mas Gallau|h|4|40|Avinguda Vilafortuny 134|43850||1gg|1ha||3
+Diego's|h|3|27|Carrer Roca i Cornet 20|43850|||||3
+Hotel Can Sole|h|2|26|Carrer de Ramon Llull 19|43850|||||3
+Vilamar|h|2|24|Carrer País Basc 10|43850|||||3
+Instants Boutique Hotel|h|4|20|Carrer GALCERAN MARQUET 5|43850|||||3
+Hostal Can Joanet|h||18|Carrer Lepant 5|43850|||||3
+Marinada Cambrils|h|2|14|Carrer de Tarragona 2|43850|||||3
+Fonda Montserrat|h||12|Carrer Barcelona 1|43850|||||3
+Platja|h||11|Carrer Roger de Llúria 16|43850|||||3
+Masia Valenciana|h||4|Carrer M. Josepa Massanés 4|43850|||||3
+Casa de colònies "Masia Dorada"|ah||||||1et|1n9|o
+Haus am Meer|h||||||19t|1fp|o
+Ona Internacional|h|||Avinguda de la Diputació 166|43850||1bx|1mc|o
+Reus Mediterrani|h||||||1b0|1hs|o
+Cambrils Park Resort|ap|4|500|Avinguda Mas Clariana s/n|43850||||m|3
+Apartamentos Voramar|ap|||Avinguda de la Diputació 67|43850||1ah|1gk|mo
+Chalet (nom non renseigné)|ch||||||1de|1n7|mo
+Chalet (nom non renseigné)|ch||||||1ds|1na|mo
+Chalet (nom non renseigné)|ch||||||1di|1np|mo
+Chalet (nom non renseigné)|ch||||||1dk|1mq|mo
+Chalet (nom non renseigné)|ch||||||1dw|1mh|mo
+Chalet (nom non renseigné)|ch||||||1e0|1ly|mo
+Chalet (nom non renseigné)|ch||||||1e2|1mx|mo
+Pins Platja|ap||||||1bt|1kj|mo

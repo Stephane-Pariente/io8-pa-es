@@ -1,0 +1,5 @@
+@es_orcera|38.2|-2.8|es|Orcera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Monteria|h|2|24|Av Andalucia Nº 39|23370|||||1
+Hostal Rural La Montería|mh|||Avenida de Andalucía 30A|23370||ww|11l|o
+Albergue Rural David Broncano|x||8|CALLE MAYOR Nº S/n Plta/Piso BAJA|23370||wl|126|m|1

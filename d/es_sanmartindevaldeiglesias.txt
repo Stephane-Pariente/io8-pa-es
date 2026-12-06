@@ -1,0 +1,8 @@
+@es_sanmartindevaldeiglesias|42.3|-0.2|es|San Martín de Valdeiglesias
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Castelo Hotel Boutique|h|||CALLE de la Corredera Baja 10|28680|||||9
+Hotel Labranza|h|2||CALLE del Arco 3|28680|||||9
+La Corredera|h|3||CALLE de la Corredera Alta 28|28680|||||9
+Las Conchas|h|||CALLE Ancha 7|28680|||||9
+Plaza Del Pilar|pe|||PLAZA del Pilar 1|28680|||||9
+San Martin|h|||PLAZA de Anchuelas 5|28680||1gt|1gs||9

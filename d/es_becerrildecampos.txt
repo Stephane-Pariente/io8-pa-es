@@ -1,0 +1,6 @@
+@es_becerrildecampos|42.0|-4.8|es|Becerril de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Antonio|ah||1|Calle Orillas del Río 8|34310||tr|17b|o
+Gran Hotel Papa Leon Xiv|h|2||Carretera De Villada 1|34310|||||8
+Sanmartina Hotel|h|3||Calle DEL MEDIO 14|34310|||||8
+Casa del Corro A|ch||3|Calle Corro San Pedro 10|||u0|17h|mo

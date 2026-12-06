@@ -1,0 +1,5 @@
+@es_ibi|38.5|-0.7|es|Ibi
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Plata|h|2|30|Calle San Roque, 1|03440|||||4
+Ibi|h|3|29|Avenida De La Industria, S/n|03440|||||4
+Hotel Del Juguete|h|4|21|Calle L' Escoleta, 4|03440||z4|za||4

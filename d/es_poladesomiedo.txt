@@ -1,0 +1,10 @@
+@es_poladesomiedo|42.9|-6.4|es|Pola de Somiedo
+Castillo del Alba|h|3|17||||1hi|14c|o
+Hotel Casa Miño|h|2|15||||1hc|13w|o
+El Meirel|h||6|Calle Fernando Álvarez|33840||1hk|13q|o
+Casona de Lolo|mh||||||1ad|13q|o
+Hotel Flórez Estrada|h||||33840||1in|13z|o
+Hotel L'Ablana|h||||||1ja|139|o
+Mirador del Parque|h||||||1e6|131|o
+Apartamentos Rurales Buenamadre|ap||3|La Llera, El Coto|||1eq|19c|mo
+Auriz|ch|||Calle Álvaro Florez Estrada 8|33840||1i3|147|mo

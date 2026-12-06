@@ -1,0 +1,7 @@
+@es_bisbaldempordala|41.8|2.9|es|Bisbal d'Empordà, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Castell D'empordà|h|4|57|Barri CASTELL D'EMPORDÀ S/N|17100||1di|142||3
+Adarnius|h||21|Avinguda Voltes 7|17100|||||3
+Fonda Pilar|h||7|Carrer Coll i Vehí 28|17100|||||3
+Mar de Tasmania|h|2|6|Plaça Francesc Macià 1|17100||18u|124||3
+Can Benet|ch|||Carrer de Carme Carles 33|17111||17m|151|mo

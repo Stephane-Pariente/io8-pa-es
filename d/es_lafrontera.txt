@@ -1,0 +1,5 @@
+@es_lafrontera|27.6|-18.2|es|La Frontera
+Casa Nela|h|||Calle Los Guzmines 3|||1gr|1lt|o
+Casa Salmor|ah|||Calle Agua Nueva 6|38911||1ew|1ko|o
+Finca del Momento|mh||||||1fq|1is|o
+Chalet (nom non renseigné)|ch|||Calle Agua Nueva 5|38911||1ck|1j9|mo

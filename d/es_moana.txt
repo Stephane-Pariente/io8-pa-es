@@ -1,0 +1,4 @@
+@es_moana|42.1|-8.9|es|Moaña
+Benestar Moaña|h|4||Calle Donato Bernárdez Sotelo 2|36959||1gp|19e|o
+Hostal A Camelia|mh|||Rúa Alcalde Fandiño 8|36950||1gl|1a1|o
+Prado Viejo|h|||Rúa Ramón Cabanillas 18|36950||1fl|1a0|o

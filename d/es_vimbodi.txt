@@ -1,0 +1,4 @@
+@es_vimbodi|0|0|es|Vimbodí
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Monestir de Poblet|h|2|42|Plaça Corona d'Aragó 11|43448|||||3
+Hostal Fonoll|h|2|8|Plaça Ramon Berenguer IV 2|43448|||||3

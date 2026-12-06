@@ -1,0 +1,3 @@
+@es_portonovo|42.2|-9.0|es|Portonovo
+Hotel Baixamar|h|1||Praia de Areas 15|36960||1i7|1qj|o
+Hotel Novo Cachalote|h|||Avenida da Mariña 12|36970||1hu|1co|o

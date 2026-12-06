@@ -1,0 +1,6 @@
+@es_yegen|36.8|-3.3|es|Yegen
+Alojamientos Rurales Benarum|mh|||Avenida José Antonio Bravo 60|||1f2|14h|o
+Los Macabes|h||||||1e4|14c|o
+Alojamiento Las Eras|ap|||Calle Las Eras|18460||1fl|1eg|mo
+El Rincón de Muñoz|ap|||Calle Las Eras|18460||1fn|1ej|mo
+La Almunia de la Alpujarra|ap|||Carretera de Torvizcón a Laroles 24|18460||1ey|1ea|mo

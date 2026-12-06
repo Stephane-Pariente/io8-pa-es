@@ -1,0 +1,9 @@
+@es_ingenio|27.8|-15.7|es|Ingenio
+Aloja cerca del aeropuerto|ah|||Calle Periodista Jorde 27|||u4|2el|o
+Apartamentos La Fonda|h|||Calle Antonio Benítez Galindo 6|35250||x1|20k|o
+Casas Rurales de Guayadeque|mh|||Montaña Las Tierras 21|35250||11j|1gm|o
+Hotel Rural La Manigua|ap||||||14q|27q|o
+Cuevas Las Nubes|ap|||Hoya Perra 3, 35250 Ingenio, Spain|||159|1ds|mo
+Finca Carlos|ch|||Calle Amapola 6540124|35118||sg|29c|mo
+Hôtel (nom non renseigné)|h||||||11l|1gd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sendero Montaña Las Tierras 28 / B 4|||11i|1gn|mo

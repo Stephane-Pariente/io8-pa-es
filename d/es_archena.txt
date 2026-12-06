@@ -1,0 +1,10 @@
+@es_archena|0|0|es|Archena
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Hyltor|h|||del Balneario|30600|||||12
+La Parra|h|||del Balneario|30600|||||12
+Levante|h|||Balneario de Archena|30600|||||12
+León|h|||Balneario de Archena|30600|||||12
+Marisan|pe|||Balneario|30600|||||14
+Mediterráneo|pe|||Carril|30600|||||14
+Termas|h|2||Balneario de Archena|30600|||||12

@@ -1,0 +1,6 @@
+@es_fuensaldana|41.5|-4.9|es|Fuensaldaña
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Chema|h|2||Crta. Burgos-portugal, Km.119|47194||1iw|1fn||8
+Hostal Restaurante Paco|mo||||||1mw|1j3|o
+Hotel Rural El Cuento|h||||||1tz|10w|o
+Casa Rural La Leyenda|ch||||||1u1|10x|mo

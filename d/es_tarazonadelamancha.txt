@@ -1,0 +1,6 @@
+@es_tarazonadelamancha|39.0|-2.1|es|Tarazona de la Mancha
+Hostal La Mancha|h||14|Calle de la Pedrera 44|||20t|1g4|o
+Casa Orejas|h||||||1e6|xd|o
+Hostal Isabel|h|||Avenida de La Roda|||202|1f0|o
+Pension El Cruce|h||||||207|1gq|o
+Casa Rural Tarazona de la Mancha|ch||||||21e|1hd|mo

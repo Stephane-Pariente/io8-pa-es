@@ -1,0 +1,3 @@
+@es_santperederiudebitlles|0|0|es|Sant Pere de Riudebitlles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Sant Pere 70|h||5|Carrer de la Carretera 25|08776|||||3

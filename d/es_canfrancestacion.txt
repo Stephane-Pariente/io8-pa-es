@@ -1,0 +1,10 @@
+@es_canfrancestacion|42.6|-8.5|es|Canfranc-estacion
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Canfranc Estacion A Royal Hideaway Hotel|h|5|104|C/. Fernando El Católico, 2|22880|||||7
+Hotel & Spa Real Villa Anayet|h|4|70|Plaza Aragon, 8|22880|||||7
+Santa Cristina|h|3|55|Ctra, De Francia, S/n|22880||5p2|xp||7
+Villa De Canfranc|h|3|52|Avda. Fernando El Católico, 17|22880||16j|1pm2||7
+Albergue Río Aragón|ah|||Avenida de los Arañones 26|22880||15d|1ply|o
+Albuergue Juvenil de Canfranc|ah||||||14t|1plm|o
+Hotel Faranda Rías Altas|h|3||Avenida das Américas 57|15172||5pc|xa|o
+Hotel Spa Villa de Anayet|h|||Plaza de Aragón 8|22880||16u|1pma|o

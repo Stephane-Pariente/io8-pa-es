@@ -1,0 +1,23 @@
+@es_frontera|27.6|-18.3|es|Frontera
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Balneario Pozo La Salud|h|3|22|Pozo De La Salud, S/N Próx. A Sabinosa|38912||17d|1i8||2
+Atlántico|pe|1|20|Tigaday, 11|38911|||||2
+Hotelito Ida Inés|h|2|13||||16w|2a2|o
+Ida-Inés|h|2|11|Belgara Alta, 2|38911|||||2
+El Guanche|pe|1|7|Panadería, 1 Cruz Alta|38911||16d|26t||2
+El Sitio|pe|1|6|La Carrera, 26|38911|||||2
+Caribe|pe|1|4|Punta Grande, S/N Las Puntas|38911|||||2
+Punta Grande|h|2|4|Punta Grande, 1 Las Puntas|38911|||||2
+Hotel Geko|h||||||169|20t|o
+Apartamentos El Valle|ap||||||16b|272|mo
+Apartamentos Frontera|ap||||||16b|270|mo
+Apartamentos Jucar|ap||||||16e|273|mo
+Apartamentos Los Verodes|ap|1||Calle Belgara Alta 19|38911||16z|291|mo
+Apartamentos la Palmera|ap||||||16g|25v|mo
+CasArte|ch|||Calle Pata la Yegua 10|||166|210|mo
+Casa Abuela Amparo|ch||||||15x|1z3|mo
+Edalmar|ap||||||177|28m|mo
+Estudio Rural de Piedra|ap|||Calle Malnombre 7|||15t|27b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16z|291|mo
+Wiljis|ch||||||15e|277|mo
+Zayara|ap||||||18x|29l|mo

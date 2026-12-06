@@ -1,0 +1,13 @@
+@es_bosqueel|36.6|-5.7|es|Bosque, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Truchas|h|3|26|Avenida Diputacion Nº S/n|11670|||||1
+Enrique Calvillo|h|1|19|Avenida Diputacion Nº 5|11670||17u|1h5||1
+La Sierra|h|1|14|Avda.diputacion, 11|11670|||||1
+Tabanco (el)|h|1|13|La Fuente, S/n|11670|||||1
+Julian|pe||6|Avda.diputacion, 11|11670||9md|wzz||1
+Casa Rural Posada San Antonio|h|1|||||184|1ig|o
+Executive Sport Totana|h|3|||||92f|wrj|o
+Hostal Rural El Bosque de Lola|h|1|||||17t|1he|o
+Hotel Olimpia|h||||||92p|wqt|o
+Venta Julián|h||||||17t|1hg|o
+Casa Rural Cortijo Barrera|ch||||||17b|12n|mo

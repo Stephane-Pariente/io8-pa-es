@@ -1,0 +1,6 @@
+@es_binefar|0|0|es|Binefar
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Ciudad De Binefar|h|4|63|Avenida Aragon, 30|22500|||||7
+Cantábrico|h||30|C/ Zaragoza, 1|22500|||||7
+Apartahotel Ciudad De Binefar|h|4|21|Avda. Aragon, 30|22500|||||7
+Pensión De L´arcada|pe||5|C/ Industria, Nº 9|22500|||||7

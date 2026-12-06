@@ -1,0 +1,7 @@
+@es_triquivijate|28.2|-14.3|es|Triquivijate
+Casa La Molina|h|||Horno de Cal 9|||1rf|2jc|o
+Casa Las Tinajas|h|||Horno de Cal 7|||1rg|2jf|o
+Era de La Corte|h||||||1mp|280|o
+Casa Isaítas|ch||||||15x|1h6|mo
+Finca Casa Piedra|ap|||El Alto 21|35639||1s2|2i7|mo
+Hombase neu|ch||||||1w7|24g|mo

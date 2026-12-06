@@ -1,0 +1,9 @@
+@es_puertomingalvo|40.1|-0.6|es|Puertomingalvo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mas De Cebrian|h|2|12|Carretera A-1701, Pk-34,3|44411||1q3|um||7
+El Pairon|h||8|Ctra. Villahermosa, S/n|44411||19j|11v||7
+Andevilla|h|1|7|C/ Mayor, 45|44411|||||7
+Entreportales|h||6|C/ Baja, 74|44411|||||7
+La Posada de Mosqueruela|h|||Calle Mayor 16|44410||20m|164|o
+El Rincón de Lázaro|ap|||Calle Baja 57|||19p|13o|mo
+Mas de Cotanda|ch||||||1f3|1k0|mo

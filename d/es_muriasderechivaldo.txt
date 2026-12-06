@@ -1,0 +1,9 @@
+@es_muriasderechivaldo|42.3|-6.3|es|Murias de Rechivaldo
+Casa La Veleta|mh||5|Plaza Mayor 1|24714||18k|1i4|o
+Casa Rural Las Águedas|mh||5|Calle Camino de Santiago 52|24718||189|1hh|o
+Albergue Hosteria Casa Flor|ah||3|Carretera Santa Colomba 54|24718||18n|1hj|o
+Albergue Las Águedas|ah||3|Calle Camino de Santiago 52|24718||188|1hf|o
+Albergue Municipal de Murias de Rechivaldo|ah|||Carretera Santa Colomba|24718||18k|1hk|o
+Hotel Pradorrey|h||||||1fc|1hn|o
+Hotel Restaurante La Lechería|h||||||wg|1ef|o
+Hôtel (nom non renseigné)|h||||||1fc|1hn|mo

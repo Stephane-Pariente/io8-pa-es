@@ -1,0 +1,4 @@
+@es_fuentedepiedra|0|0|es|Fuente De Piedra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Tropical|h|1|13|Cr Sevilla K 136,5 0|29520|||||1
+La Laguna|pe||9|Cr Sevilla Malaga K 135 0|29520|||||1

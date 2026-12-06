@@ -1,0 +1,4 @@
+@es_rafales|0|0|es|Rafales
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Moli De L'hereu|h|2|11|C/ Rabanella, S/n|44589|||||7
+La Alqueria|h|1|7|Pza. Mayor, 9|44589|||||7

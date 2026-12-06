@@ -1,0 +1,3 @@
+@es_sanroquederiomiera|43.1|-3.9|es|San Roque de Riomiera
+Albergue Alto Miera|ah|||Barrio del Ahorcado|39728||wt|1gd|o
+Posada La Vieja Escuela|h|||Barrio La Concha 7|39728||u9|1iv|o

@@ -1,0 +1,13 @@
+@es_caletadefamara|29.0|-13.7|es|Caleta de Famara
+Apartamentos Esmeralda|h||||||xf|10n|o
+Apartamentos Las Calas|h|||Gavia 8|||w4|11r|o
+Apartamentos Las Gaviotas|h|||Brea 11A|||x8|10p|o
+Apartments in Famara|h|||Montaña Clara 36|||ww|11q|o
+Duplex Famara|h|||Rociega 35|||x1|112|o
+Famara Cottage|h|||Doradillas 10|||w2|15a|o
+Hostal Clandestino Surf Adventure|h|||Leito 4|||wu|10u|o
+Villas Famara|h|||Corona de la Reina 14|||vf|16v|o
+Volcano Kite & Surf Camp|h|||Roque del Oeste 8|||x6|10w|o
+Yokomo|ah|||Calle Pleamar 7|||x8|10y|o
+Yokomosurf Camp|ah|||Calle Baliza|||wm|11h|o
+Fincas Famara|ap|||Las Bajas, Avenida 1|||wh|11t|mo

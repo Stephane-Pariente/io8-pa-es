@@ -1,0 +1,32 @@
+@es_oviedouvieu|43.2|-6.0|es|Oviedo / Uviéu
+Hotel de la Reconquista|h|5|142|Calle Gil de Jaz|33004||19h|14h|o
+Gran Hotel Regente|h||126|Calle Jovellanos 31|33003||19i|17m|o
+Hotel Ibis|h||110|Calle Ernesto Winter Blanco 6|33012||1ca|15m|o
+Aparthotel Campus|h|3|65|Calle Fernando Vela 13|33001||1aa|184|o
+Exe Hotel El Magistral|h|3|52|Calle Jovellanos 3|33003||19d|16w|o
+Hotel Soho Boutique Oviedo|h|3|36|Calle Mendizábal 1|33003||194|16q|o
+Hotel Alda Centro Oviedo|h||22|Calle Joaquina Bobela 3|33011||1aq|171|o
+Hotel Santa Clara|h||14|Calle de Santa Clara 1|33001||19m|16f|o
+Albergue La Peregrina|ah|||Calle Gascona|||19s|16z|o
+Alojamientos Dohve|mh||||||17g|15k|o
+Auditorio Rooms Boutique|h||||||17q|15k|o
+B48 Oviedo Ópera|h||||||19l|166|o
+Casa de Espiritualidad Esclavas del Sagrado Corazón de Jesús|mh||||||134|x4|o
+El Vasco Rooms|mh||||||19r|170|o
+Hostal Foncalada|ah|||Calle Foncalada 24|33002||1a0|16r|o
+Hotel Alda Estación Oviedo|h|||Jesús Sáenz de Miera|||1bl|167|o
+Hotel Astures|h|||Calle Campo de los Patos|33010||19h|18m|o
+Hotel Carreño|h|2||Calle Monte Gamonal 4|33012||1ap|14j|o
+Hotel Casa Camila|h||||||1f7|17k|o
+Hotel Ciudad de Oviedo|h|4||Calle Gascona / Cai La Gascona|33001||19t|16v|o
+Hotel Clarín|h|||Calle Caveda 23|33002||19v|15x|o
+Hotel Fruela|h|||Calle Fruela 3|33007||18o|16l|o
+Hotel Ramiro I|h|||Calle Leopoldo Calvo Sotelo|||17r|14v|o
+Hotel Santa Cruz|h|||Calle Marqués de Santa Cruz 6|33007||18k|15x|o
+Hotel Vetusta|h|3||Calle Covadonga 2|33002||19k|16f|o
+NUVÓ Hotel Boutique|h||||33010||19u|181|o
+Pension Oviedo|mh|||Calle Uría 43|33003||1a2|14g|o
+Pensión Cabezas|mh||||||19i|14t|o
+Pensión Romero|mh|||Calle Uría / Cai Uría 38|33003||19k|15f|o
+Residencia Juvenil Ramón Menéndez Pidal|ah|||Calle Julián Clavería 14|33006||16u|10d|o
+Zalle Oviedo Suites|ap|||Calle Rosal 1|33009||18m|16r|mo

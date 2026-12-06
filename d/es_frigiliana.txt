@@ -1,0 +1,26 @@
+@es_frigiliana|36.6|-5.8|es|Frigiliana
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Beneste Frigiliana Hotel|h|3|35|Paseo De Las Tres Culturas S/n|29788|||||1
+Almazara|h|3|21|Carretera Los Tablazos|29788||rg0|149||1
+Posada Morisca|h|3|12|Loma De La Cruz|29788||1ip|el9||1
+Hospederia Caravansar|h|1|9|San Sebastian, 75|29788|||||1
+Las Chinas|h|1|9|Pl Capitan Cortes 14|29788||1g5|ep3||1
+Aldealix|h||||||rfd|12h|o
+Casa Rural La Abuela|h|||63|||rfe|14c|o
+Casa Rural Miller’s of Frigiliana|mh|||Calle Real 74|||1hg|eoc|o
+Casita de don Manuel|mh|||Calle de la Molineta 1c|||1dz|eot|o
+Hotel Los Caracoles|h||||||1j2|eex|o
+Hotel Rural Robles|h|||Avenida de Soledad Vega Ortiz 104|||r9m|124|o
+La rosa y el pastor|h||||||rdz|143|o
+Mirador de la Portilla|h|4|||||raf|10i|o
+Villa Frigiliana|h|||Calle San Sebastián 1|29788||1gw|ep4|o
+Villa Las Palmeras|mh||||||1ck|ekx|o
+Apartamentos Rosmarina|ap||||||1fr|eox|mo
+Apartamentos turísticos La Relojera|ap||||||r7c|13t|mo
+Appartement touristique (nom non renseigné)|ap||||||1fm|ep0|mo
+Casa Andrea|ch||||||1od|egx|mo
+Casa Antonio|ch||||||1oe|egy|mo
+Cortijo Fernando|ch||||||1m2|eho|mo
+La casita Azul|ap||||||1ho|eoc|mo
+Las Molina|ch||||||1m6|ehh|mo
+Villa Meneguina|ch||||||1de|eou|mo

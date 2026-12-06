@@ -1,0 +1,4 @@
+@es_vilches|0|0|es|Vilches
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal-restaurante Casa Marchena|h|1|13|Calle La Molera Nº 12|23220|||||1
+Baesucci|pe||10|Avenida De Almeria Nº 6|23220|||||1

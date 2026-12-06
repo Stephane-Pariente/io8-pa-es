@@ -1,0 +1,13 @@
+@es_haro|42.4|-3.0|es|Haro
+Hotel Ciudad de Haro|h|3|66||01330||1a1|18w|o
+Los Agustinos|h|4|62||26200||1cy|15n|o
+Albergue de Haro|ah||||||1c2|15o|o
+Alda Malvasía|h|||Calle Camilo José Cela 1|||1bn|16k|o
+ETH Rioja|h|3|||26200||19l|198|o
+Eurostars Los Agustinos|h|||Calle San Augustin 2|26200||1cz|15q|o
+Hotel Arrope|h|||Calle Virgen de la Vega 31|||1d3|15u|o
+Hotel Santa María Briones|h|4|||||145|1nf|o
+Apartamento Plaza de la Paz|ap|||Plaza de la Paz 10|26200||1d9|16g|mo
+Apartamentos Señorío de Haro|ap|||Calle Martínez Lacuesta 11|26200||1ct|15v|mo
+Apartamentos turisticos Beethoven|ap||||||1dg|16v|mo
+Limehome Haro|ap|||Calle Virgen de la Vega 2|26200||1d6|16b|mo

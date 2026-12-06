@@ -1,0 +1,9 @@
+@es_sax|38.4|-1.0|es|Sax
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Fuente El Cura|h|3|23|Calle Regino Soler, 6|03630||12y|1fc||4
+El Almendros|pe||6|Paraje Las Suertes, 99|03630||11q|1fw||4
+Alojamiento Rural La Puerta del Agua|h||||||10v|1ui|o
+Casa Rural La Esperanza|h||||||103|1ul|o
+La casa de Félix|mh|||Calle Rulda 9|03400||1rr|132|o
+Rural Castillo de Biar|h|3|||||1ub|1s7|o
+Hôtel (nom non renseigné)|h||||||12y|1fc|mo

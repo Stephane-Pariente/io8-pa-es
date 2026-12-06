@@ -1,0 +1,117 @@
+@es_capdepera|27.9|-16.9|es|Capdepera
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Bella Playa & Spa|h|4|259|Avinguda CALA AGULLA, 121. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j6t|4d2w||5
+Lux De Mar|h|4|236|CALA AGULLA, 120. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+AluaSoul Carolina|h|4|216|Avinguda PROVENÇALS,FONT DE SA CALA, S/N. 07590 Font De La Cala, CAPDEPERA, Mallorca|07590||2iwn|4d14||5
+S´entrador Playa|h|4|212|Avinguda CALA AGULLA, 123. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j6z|4d2k||5
+Na Forana|h|4|210|Avinguda ARQUITECTE ALOMAR, 5. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j36|4d29||5
+Na Taconera Sport & Relax|h|4|210|Avinguda CANYAMEL, S/N. 07589 Font De La Cala, CAPDEPERA, Mallorca|07589|||||5
+Cala Lliteras|h|4|208|CALA LLITERAS, 9. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Iberostar Waves Pinos Park|h|4|202|Avinguda CALA PROVENÇALS, S/N. 07589 Font De La Cala, CAPDEPERA, Mallorca|07589||2ix8|4d1f||5
+Aguait|h|4|192|DELS PINS, 61. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j0d|4d21||5
+Viva Suites & Spa Hotel Adults Only 16+|h|4|189|Avinguda MARINA, S/N. 07580 Cala Mesquida, CAPDEPERA, Mallorca|07580|||||5
+O7 Alondra|h|3|160|Carrer D´ES FARALLO, 5. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Diamant|h|4|153|Carrer LOS ROMEROS, 10. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j6o|4d46||5
+Serrano Palace|h|5|152|PLATJA DE SON MOLL, S/N, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j3o|4d2g||5
+Park Hyatt Mallorca|h|5|142|VIAL A NÚM. 12 URBANITZACIÓ ATALAYA DE CANYAMEL, S/N. 07589 Canyamel, CAPDEPERA, Mallorca|07589|||||5
+Canyamel Classic|h|4|135|VIA MELESIGENI, S/N, S/N. 07589 Canyamel, CAPDEPERA, Mallorca|07589||2ipf|4cxo||5
+Capricho|h|4|135|Carrer SERRETA, 5. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Clumba|h|3|133|Carrer NEREIDES, 2. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j3l|4d2u||5
+Canyamel Park|h|4|132|Via MELESIGENI, S/N. 07590 Canyamel, CAPDEPERA, Mallorca|07590|||||5
+Regana|h|4|127|Cala Agulla, S/n||||||5
+Son Moll|h|4|127|TRITON,25-PLAÇA DE SON MOLL, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Castell Royal|h|4|126|Costa I Llobera, 1||||||5
+Universal Hotel Castell Royal|h|4|126|Via de Costa i Llobera 1|07589||2iq2|4cyc|o
+BQ Cala Ratjada|h|4|119|Carrer FLOREAL, 30. Cala Rajada, CAPDEPERA, Mallorca||||||5
+Laguna|h|4|118|Carrer COSTA I LLOBERA, S/N. 07589 Canyamel, CAPDEPERA, Mallorca|07589|||||5
+Villa Mandi Golf Resort|h|4|116||||18t|1f6|o
+Bella Mar|h|3|107|MENDEZ NUÑEZ, 11. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j4v|4d3c||5
+Triton Beach|h|4|104|Carrer MAGALLANES, 9. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Hotel Illot Suites|h|4|102|Carrer HERNAN CORTES, 41. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Universal Hotel Laguna|h|4|100|Via de Costa i Llobera 5|07589||2ipw|4cy6|o
+Chevy|h|3|99|Carrer REIS CATOLICOS, 11. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Lago Playa|h|4|97|TRITO S/N, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Dos Playas|h|3|90|MISTRAL, 2. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j47|4d2g||5
+Lago Garden|h|5|82|Avinguda BON PASSEIG, S/N, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j4b|4d20||5
+Amoros|h|3|80|Carrer SES LLEGITIMES, 37. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j4n|4d34||5
+Bellavista|h|3|77|Carrer MIQUEL GARAU, 30. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Mar Azul|h|4|76|REGANA, 5. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Gami|h|1|72|Carrer BUSTAMANTE,, 19. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Alzina|h|1|63|Avinguda CALA AGULLA, 86. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Canyamel Sun Suites Hotel|h|4|62|Carrer VIA DE LA LIRA, 1. 07589 Canyamel, CAPDEPERA, Mallorca|07589|||||5
+Singular Cala Ratjada|h|1|60|MENDEZ NUÑEZ, 61. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Baviera|h|4|56|Carrer XUCLAMEL, 22. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Cas Bombu|h|2|50|ELIONOR SERVERA, 86. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Cala Gat|h|4|47|D´ES FAR, 5. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j5s|4d65||5
+Onmood Cala Ratjada By Portblue|h|4|45|Carrer CASTELLET, 12. Cala Rajada, CAPDEPERA, Mallorca||||||5
+Vista Sol|h|1|41|MESTRE VICENS NADAL, 65. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Montesol|h|2|39|MONTURIOL, 71. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Lliteras|h|1|35|REIS CATOLICS, 26. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j5u|4d4t||5
+The Sky|h|4|35|Carrer BUSTAMANTE, 40. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Hotel Canyamel Park Selection Club|h|4|32|Via DES ARQUERS, S/N. 07590 Canyamel, CAPDEPERA, Mallorca|07590|||||5
+Marina|h|1|32|Carrer ELIONOR SERVERA, 94. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Melbeach|h|4|32|VIA COSTA Y LLOBERA S/N, S/N. 07589 Canyamel, CAPDEPERA, Mallorca|07589||2ipg|4cxx||5
+Cala Ratjada|h|1|30|LLEVAMANS, 2. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Creu De Tau|h|4|27|Carrer Dones de la LLata, 7. 07580 CAPDEPERA, Mallorca|07580||2j1z|4cvj||5
+Encarna Lliteras|h|1|27|Carrer REYES CATÓLICOS, 21. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Mayurca|h|4|27|Carrer FORNERS, 23. 07589 Canyamel, CAPDEPERA, Mallorca|07589|||||5
+The Place|h|4|27|Carrer MONGES, 44. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Marbel|h|1|26|MAGALLANES, 43. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Bell Port|h|3|25|CALA AGULLA, 83. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Petit Garden Hotel By Flacalco|h|3|24|Carrer SAN ANDRES, 70. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Petit Hotel Ses Rotges|h|3|24|Carrer RAFAEL BLANES, 21. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Son Jaumell|h|4|24|Polígon 5, PARCEL·LA 68 - 70. 07580 CAPDEPERA, Mallorca|07580|||||5
+Universal Apartamentos Canyamel Garden|h|3|24|Via de Costa i Llobera 60|07589||2ipd|4cxc|o
+El Golea|h|2|23|Plaça MARINES S/N, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Hostal Port Corona|h|2|23|Passeig COLON S/N, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j4p|4d45||5
+Casa Esteva|h|1|20|D´es Llevamans, 25. -, -|||2j5c|4d4b||5
+Mamboo|h|2|20|JUAN MOLL,12, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Can Simoneta|h|5|18|Carretera ARTÀ-CANYAMEL KM 8, S/N. 07589 Canyamel, CAPDEPERA, Mallorca|07589||2iog|4cxe||5
+The Sea Club|h|4|17|Avinguda D´AMÈRICA, 29. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2i7p|4cih||5
+Zhimbad B&b By The Sea|h|1|17|Avinguda ARQUITECTE ALOMAR, 2. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+C´an Gallu|h|1|12|JUAN SEBASTIAN ELCANO,63, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Lliteras I|h|1|12|REIS CATOLICS, 28. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Miraia Boutique Hotel Canyamel|h|3|12|Plaça PINS DE SES VEGUES, 1. 07589 Canyamel, CAPDEPERA, Mallorca|07589|||||5
+Margarita|h|1|11|Carrer MIGUEL GARAU, 4. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Can Cruia|h|5|9|COSTA I LLOBERA, 39. Canyamel, CAPDEPERA, Mallorca||||||5
+Agulla Park|h||||||2j6t|4d38|o
+Canyamar Beach Hotel|ap|1||Carrer COSTA I LLOBERA, 106. 07589 Canyamel, CAPDEPERA, Mallorca|07589|||||5
+Cap Vermell Grand Hotel|h|5|||||2it4|4cxs|o
+Don Quijote|h||||||2j6y|4d33|o
+Flacalco Hotel & Apartments|ap|4||Carrer BUSTAMANTE, 39. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j57|4d33||5
+Golf Resort|h||||||18g|1eo|o
+Gran Oasis Resort|h||||||19d|1ft|o
+Granada Park|h||||||198|1fy|o
+Inn|h||||||2hl8|45yn|o
+Katmandu|h||||||2hl5|45yb|o
+Las Madrigueras|h||||||191|1fl|o
+Parque Nereida Suites Hotel|ap|4||CALA LLITERAS, 4. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590|||||5
+Pleta de Mar|h||||||2int|4cwc|o
+Simbad|mh||||||2j34|4d20|o
+Sol Radiante|h||||||2ipp|4cxa|o
+ses Terrasses|mh||||||2j2k|4cx7|o
+Protur Turo Pins|ap|4|136|Carrer BOSQUE ESQ.CALA LLITERAS, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j6x|4d4o|mo
+Las Palmeras|x||36|GATOVA, S/N. 07589 Font De La Cala, CAPDEPERA, Mallorca|07589||||m|5
+Alfonso|ap|2||Carrer ALMIRALL CERVERA, 28. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||||m|5
+Chalet (nom non renseigné)|ch||||||2iwh|4d1u|mo
+Coconut|ap|||carrer Punta Balena 7|||2hkz|45z6|mo
+Diamant Ii|ap|4||LOS ROMEROS, 22. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||||m|5
+FERGUS Club Font de Sa Cala Beach|ap|4||Avinguda CANYAMEL, 48. 07589 Font De La Cala, CAPDEPERA, Mallorca|07589||2ix5|4d0v|m|5
+Finca Ribot|ch|||Camí son Talent|||2iw7|4cqt|mo
+Green Garden|ap|4||Carrer CASTELLET, 59. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||19j|1e0|m|5
+Guya Playa|ap|4||DE LA CALA, SN. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||||m|5
+Guya Wave|ap|3||Avinguda CALA AGULLA, 65. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j5y|4d3g|m|5
+Hôtel (nom non renseigné)|h|5|||||2j5e|4cup|mo
+Hôtel (nom non renseigné)|h||||||2j4c|4cyy|mo
+Hôtel (nom non renseigné)|h|||Via de Costa i Llobera AP1 8|||2ipc|4cxu|mo
+La Pineda|ap|4||Carrer CASTELLET, 72. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||||m|5
+Lago Garden Apartaments|ap|5||BON PASSEIG, 22. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||||m|5
+Lago Playa Park|ap|4||TRITON, S/N. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j3i|4d29|m|5
+L´illot Park|ap|4||MONTURIOL, 45. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2j6e|4d4i|m|5
+Minigolf|ap|1||MELESIGENI, SN. 07589 Canyamel, CAPDEPERA, Mallorca|07589||||m|5
+O7 Club Cala Ratjada|ap|3||Carrer VERGE DE LA ESPERANÇA, 18. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||||m|5
+Sinfony Suites|ap|4||Via Foner, 7. 07589 Canyamel, CAPDEPERA, Mallorca|07589||||m|5
+S´olivera I,ii|ap|4||Via MELESIGENI, S/N. 07589 Canyamel, CAPDEPERA, Mallorca|07589||||m|5
+Vistasol|ap|1||Carrer MESTRE VICENS NADAL, 63. 07590 Cala Rajada, CAPDEPERA, Mallorca|07590||2hl6|45z4|m|5
+Viva Cala Mesquida|ap|4||URBANITZACIO CALA MESQUIDA, S/N. 07580 Cala Mesquida, CAPDEPERA, Mallorca|07580||2je9|4cvh|m|5
+Zafiro Cala Mesquida Park Ii|ap|4||Via SILVANA S/N, S/N. 07589 Cala Mesquida, CAPDEPERA, Mallorca|07589||||m|5

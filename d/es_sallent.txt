@@ -1,0 +1,6 @@
+@es_sallent|41.6|1.7|es|Sallent
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas de la Sala|h|4|26|Carretera C-16 KM 59|08650||1gh|1j2||3
+Ca La Gràcia|h||4|Plaça la Plaça 5|08650|||||3
+Mas Martorell|mh||||||1i2|1e4|o
+Sellarés Rural|mh||||||1v2|1pc|o

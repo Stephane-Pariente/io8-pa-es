@@ -1,0 +1,10 @@
+@es_huescar|37.6|-2.7|es|Huescar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Maño Andalucia|h|2|22|Cl Morote, 11|18830|||||1
+Ruta Del Sur|h|1|20|Av Avda. Granada 71|18830||1ju|177||1
+Patri|h|1|16|Avda. Granada, 18|18830|||||1
+El Maño Ii|h|1|10|Poligono La Encantada, 147|18830|||||1
+Casa Rural "Cuevas la Atalaya"|mh||||||1ke|1bk|o
+El Maño|h||||||1m1|185|o
+Molino del Paso|mh||||||1hl|1cj|o
+Santa Adela|h||||||1lm|17o|o

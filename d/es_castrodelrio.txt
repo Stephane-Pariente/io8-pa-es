@@ -1,0 +1,8 @@
+@es_castrodelrio|37.5|-4.7|es|Castro Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+A Ka La Sole|h|1|14|C/ Alamo, 13|14840||1i1|1ne||1
+Hostal Municipal El Carmen|h|2|14|Plaza Llano Convento Nº S/n|14840|||||1
+Casa Antonio|pe||7|El Olivo, 8|14840|||||1
+Albergue de peregrinos|ah||||||1h0|1ok|o
+Albergue de peregrinos|ah||||||1dl|152|o
+Casa Rural "La Villa"|h||||||1gu|1oj|o

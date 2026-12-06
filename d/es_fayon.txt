@@ -1,0 +1,4 @@
+@es_fayon|0|0|es|Fayon
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Roca|pe||6|Ronda Del Amanecer, 25|50795|||||7
+Matarraña|pe||4|Búho, 9|50795|||||7

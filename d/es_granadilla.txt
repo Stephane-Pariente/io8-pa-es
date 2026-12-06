@@ -1,0 +1,4 @@
+@es_granadilla|28.0|-16.7|es|Granadilla
+B&B Hotel|h||3|Calle Buen Viaje 30|38616||11m|tw|o
+Hotel Rural Senderos de Abona|h||||||z0|y5|o
+Casa Rural El Traspatio|ap||||||y9|yb|mo

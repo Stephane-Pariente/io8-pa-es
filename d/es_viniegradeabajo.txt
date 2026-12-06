@@ -1,0 +1,7 @@
+@es_viniegradeabajo|42.0|-3.0|es|Viniegra de Abajo
+Albergue Urbión|ah||3|Calle Domingo Sangrador 50|26329||158|uc|o
+Albergue Las Escuelas|ah||||||17k|158|o
+Casa Rural La Tía Quica|ah||||||162|v1|o
+Casa Rural Somera|ah|||Calle Somera 17|26329||15w|uv|o
+Monasterio de Valvanera|ah|2|||||1s2|zr|o
+Venta de Goyo|h||||||1c9|vq|o

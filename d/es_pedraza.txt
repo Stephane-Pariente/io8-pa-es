@@ -1,0 +1,17 @@
+@es_pedraza|41.0|-4.0|es|Pedraza
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Posada De Don Mariano|h|2|18|Calle MAYOR, 14|40172||10i|1g4|o
+Puentes del Cega|mh||7||||13h|1bx|o
+Casa Taberna|h|3||Plaza MAYOR 3|40172||10f|1ge||8
+El Hotel de La Villa|h||||||10m|1gj|o
+El Mirador Del Vadillo|h|3||Calle REAL 2|40173|||||8
+Hospedería de Santo Domingo|h|||Calle Calzada|||10k|1gs|o
+Hosteria Del Arco|h|2||C/ Cordovilla, 1|40172|||||8
+Hotel De La Villa|h|3||C/ Calzada, 5|40172|||||8
+Merche|pe|||Calle ANGOSTA 1 2|40172|||||8
+Mirador Del Vadillo|h|1||Calle CANTARRANAS 11|40173|||||8
+Casa Rural El Bulín de Pedraza|ch||||||10f|1gq|mo
+Casa Rural Los Maestros|ch||||||19e|1ou|mo
+Casas Rurales Los Pizarros y El Portillo|ch||||||19g|1on|mo
+La Casa de la Sierra|ch||||||199|1px|mo
+Pedraza Suite|ch||||40172||10f|1gh|mo

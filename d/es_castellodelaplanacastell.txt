@@ -1,0 +1,31 @@
+@es_castellodelaplanacastell|39.7|-0.2|es|Castelló De La Plana/castellón De La Plana
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hotel Luz|h|4|142|Calle Pintor Oliet, 3|12006|||||4
+Eurohotel|h|4|129|Calle Pintor Oliet, 9|12006||1gg|yhs||4
+Rh Silene Hotel & Spa|h|4|127|Avenida Del Golf, 2|12100||294|1qj||4
+Intelier Rosa|h|4|114|Calle Herrero, 20|12002|||||4
+Mindoro|h|4|101|Calle Moyano, 4|12002|||||4
+Jaime I|h|4|89|Calle Ronda Mijares, 67|12002||26r|17k||4
+Bag|h|3|87|Avenida Hermanos Bou, 154|12100|||||4
+B&b Hotel Castellon|h|3|81|Calle Carcagente, 3|12005||268|19x||4
+Castellon Center|h|4|77|Ronda Mijares, 86|12002|||||4
+Hotel Silken Turcosa|h|3|70|Avenida Treballadors De La Mar, 1|12100||23d|1n7||4
+Doña Lola|h|3|44|Calle Lucena, 3|12002|||||4
+Herreros|h|1|40|Avenida Del Puerto, 28|12100||23q|1ma||4
+Real|h|2|36|Plaza Del Real, 2|12001|||||4
+Hotel Dl Port|h|2|30|Calle Serrano Lloberas, 1|12100|||||4
+Rostits|h|2|28|Avenida Alcora, 73|12006|||||4
+Hotel Dl Urban Castellón|h|2|27|Calle Historiador Viciana, 6|12006|||||4
+Marti|pe||14|Carretera Grao-almazora, Km. 1,5, S/n|12100|||||4
+La Ola|pe||11|Calle Mar Adriático, S/n|12100|||||4
+Costa Azahar Hoteles|h|2|10|Paseo Maritimo,, S/n|12100|||||4
+Dina|pe||8|Calle Historiador Viciana, 16|12002|||||4
+Residencial Art Brut|pe||5|Calle Cervantes, 20 Bajo|12001|||||4
+La Corte|pe||4|Calle Trinidad, 21|12002|||||4
+Hotel Costa Azahar|h||||||29a|1qz|o
+Hotel Port Mahon|h|4|||||1gc|yiu|o
+Bieti Castellon|ap|2|23|Calle Jover, 3|12002||||m|4
+Cool Lofts|ap|2|6|Calle Ronda Mijares,, 99|12002||||m|4
+Apartamentos Ayca|ap||||||26m|1pb|mo
+Complejo Turístico Ximo Boix|ap||||||2ef|1sr|mo
+Royal Life|ap||||||1fy|yie|mo

@@ -1,0 +1,6 @@
+@es_guemes|43.3|-3.8|es|Güemes
+Albergue La Cabaña del Abuelo Peuto|ah|||Calle del Albergue 323|39191||153|16y|o
+Hotel Rural|mh||||||17c|19y|o
+Posada Rural Valle de Guemes|h|||Barrio La Iglesia|39191||177|19l|o
+Posada Camino del Norte|ch|||Calle La Bárcena 305|39191||17u|195|mo
+Posada La Herradura|ch||||||114|17b|mo

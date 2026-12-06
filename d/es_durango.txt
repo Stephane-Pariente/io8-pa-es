@@ -1,0 +1,10 @@
+@es_durango|43.0|-2.8|es|Durango
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Errota|pe|||Intxaurrondo, 54|48200|||||11
+Errota Estatua|h||||||18r|1b3|o
+Gran Hotel Durango|h|4||Gasteiz Errepidea, 2|48200|||||11
+Juego De Bolos|pe|2||Sanagustinalde 2|48200||1ar|1aj||11
+Ocamiño|h|1||Olleria 8|48200|||||11
+Olajauregi|h|3||Kurutziaga 52|48200|||||11
+Olajauregi hotela|h||||||1an|1c4|o
+Silken Gran Hotel Durango|h|4|||||19m|1ae|o

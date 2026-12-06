@@ -1,0 +1,4 @@
+@es_ubiarco|43.3|-4.3|es|Ubiarco
+Posada Mar de Santillana|h|||Barrio Urdiales|||x1|1k4|o
+Posada Punta Ballota|h||||||ys|1qa|o
+posada mediavia|ap||||||vt|1j9|mo

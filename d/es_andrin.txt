@@ -1,0 +1,9 @@
+@es_andrin|43.2|-4.9|es|Andrín
+El Balcón de la Cuesta|h||||||1lf|1dm|o
+El rincón de Yaxu|h||||||1in|1nq|o
+Hotel La Torre|h||||||1j5|1n9|o
+Hotel Rural Andrín|h||||33500||1lg|1fn|o
+La Boriza|h||||||1lj|1fg|o
+Apartamentos Las Rosas|ap||||||1n7|1b7|mo
+La Villas de Cue|ap||||||1n9|1b3|mo
+Vivienda Vacacional Hoyu l'agua|ap||||||1is|1m2|mo

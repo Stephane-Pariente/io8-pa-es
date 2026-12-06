@@ -1,0 +1,68 @@
+@es_santiagopontones|36.6|-4.0|es|Santiago-pontones
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirasierra|h|2|30|Ctra. A-319, Km. 51|23290|||||1
+La Hortizuela Hotel Montaña|h|2|23|CTRA. DEL TRANCO, KM. 18.5 Km 50|23478|||||1
+San Fernando|h|3|16|Ctra. Del Tranco, Km. 51|23291||1gxr|1e7||1
+San Francisco|h|2|16|Av Andalucia 25|23290|||||1
+Hospederia Rio Zumeta|h|3|14|Cortijo Juanillo, Ctra. De Las Juntas, S/n|23290||cft|bxk||1
+Hotel Escobar|h|1|12|La Matea||||||1
+Hotel Paraiso De Bujaraiza S.l.|h|3|12|Cr Del Tranco, Km. 59|23478|||||1
+Baños|pe|3|10|La Matea, S/nº|23290|||||1
+Golondrina, La|h|2|8|Cr Del Tranco, Km. 22 0|23290||16h|301||1
+Avenidaii|pe||4|Av. De Andalucía, Nº 39|23290|||||1
+Casa Inocente|h||||||c7l|b3x|o
+Casa Rural Zumeta Valle|h||||||c5j|bwc|o
+Casas Rurales Bahia del Segura|mh||||||cy3|c2y|o
+Hotel Restaurante Escobar|h||||||bg4|aw0|o
+Albergue La Posada Del Perchel|x||6|C/ Acacias, Nº 13|23291||||m|1
+Apartamentos Naranja Limón|ch|||Calle de los Almendros 1082|||156|304|mo
+Casa Antonio|ch|||Calle el Álamo 2066|||15j|308|mo
+Casa Basia|ch|||Calle La Algarrobina 1020|||14z|30a|mo
+Casa El Monte|ch|||Calle el Naranjo 1011|||157|316|mo
+Casa Kifi|ch|||Calle el Espino 2520|||16d|30h|mo
+Casa La Bodega|ch|||Calle de los Almendros 1015|||153|304|mo
+Casa Salz|ch|||Calle el Jazmín 2058|||15t|2zt|mo
+Chalet (nom non renseigné)|ch|||Calle el Roble 2263|||16i|2zr|mo
+La Casita Nueva|ch|||Calle de los Almendros 1055|||15a|304|mo
+La Molata|ap||||||c72|b41|mo
+Pachamama|ch||||||15k|31x|mo
+Villa Almendra Blanca|ch|||Calle de los Almendros 2077|||15f|303|mo
+Villa Bosque Mar|ch|||Calle el Eucalipto 2477|||165|302|mo
+Villa Buena Vista|ch|||Calle el Eucalipto 2479|||167|305|mo
+Villa Celeste|ch|||Calle el Jazmín 2131|||15s|2zq|mo
+Villa Comeback|ch|||Calle el Rosal 2038|||15t|30t|mo
+Villa El Olivarón|ch|||Calle el Espino 2523|||16i|30l|mo
+Villa El Refugio|ch|||Calle de los Almendros 2070|||15f|2zz|mo
+Villa El Sueño Blanco|ch|||Calle el Espino 2519|||16b|30e|mo
+Villa Ensueño|ch|||Calle El Avellano 2012|||15i|311|mo
+Villa Estrella|ch|||Calle el Eucalipto 2506|||166|2zz|mo
+Villa Estrella del Mar|ch|||Calle el Roble 2264|||16i|2zv|mo
+Villa Favorita|ch|||Calle El Moral 1030|||15b|30d|mo
+Villa Frema Nv|ch|||Calle el Eucalipto 2478|||166|304|mo
+Villa Helijo|ch|||Calle el Roble 2296|||16r|305|mo
+Villa Kabila|ch|||Calle el Naranjo 1069B|||152|318|mo
+Villa Kullevik|ch|||Calle de los Almendros 2144|||165|2zk|mo
+Villa La Cañada|ch|||Calle el Cedro 2481|||162|30b|mo
+Villa La Colina|ch|||Calle El Avellano 2011|||15g|30y|mo
+Villa La Grande Bleue|ch|||Calle el Enebro 2284|||16e|2zz|mo
+Villa La Palmera|ch|||Calle el Roble 2315|||16o|300|mo
+Villa La Piedra Blanca|ch|||Calle de los Almendros 2063|||15m|300|mo
+Villa Las Arenas|ch|||Calle el Naranjo 1069|||155|316|mo
+Villa Maguana|ch|||Calle el Castaño 2543|||16l|30t|mo
+Villa Mexicana|ch|||Calle el Aguacate 2583|||15p|311|mo
+Villa Milo|ch|||Calle el Sauce 2252|||16h|30d|mo
+Villa Oasis|ch|||Calle de los Almendros 1067D|||15d|30g|mo
+Villa Pamukkale|ch|||Calle el Enebro 2283|||16c|2zw|mo
+Villa Paraíso|ch|||Calle el Aguacate 1049|||15s|30x|mo
+Villa Pradomar|ch|||Calle el Aguacate 1042|||15m|316|mo
+Villa Roqueta|ch|||Calle La Algarrobina 1018|||14s|30b|mo
+Villa Royal|ch|||Calle el Espino 2521|||16f|30i|mo
+Villa Sol de la Molina|ch|||Calle de los Almendros 1023A|||15i|30e|mo
+Villa Sur|ch|||Calle el Cedro 2483|||162|30e|mo
+Villa Séneca|ch|||Calle el Eucalipto 2480|||168|307|mo
+Villa Terrazas del Mar|ch|||Calle el Palmito 2512|||16f|304|mo
+Villa Torrecilla|ch|||Calle el Naranjo 2444|||14v|318|mo
+Villa Tropical|ch|||Calle de los Almendros 1067|||15b|308|mo
+Villa Verde|ch|||Calle de los Almendros 2146|||168|2zi|mo
+Villa Vista|ch|||Calle el Espino 2527|||16p|30g|mo
+Villa Águila|ch|||Calle el Chirimoyo 2253|||16f|309|mo

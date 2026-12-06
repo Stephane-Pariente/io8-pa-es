@@ -1,0 +1,6 @@
+@es_regencos|41.8|3.0|es|Regencós
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Del Teatre|h|4|7|Plaça Major s/n|17214|||||3
+Can Lango|h|4|4|Carrer Puigcalent 7|17214|||||3
+Can Casi|h|4||Veinat de Puigcalent 7|17214||14g|1bk|o
+La Rectoria De Regencos|ap|1|4|Plaça Catalunya 3|17214||||m|3

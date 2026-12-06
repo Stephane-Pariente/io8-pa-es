@@ -1,0 +1,18 @@
+@es_alcaladexivertalcossebre|40.1|-0.5|es|Alcalà De Xivert / Alcossebre
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Gran Hotel Las Fuentes|h|4|206|Avenida Las Fuentes, 26|12579||16x|630||4
+Hotel Servigroup Romana|ap|3|159|Playa Romana, S/n|12579||11x|5yh||4
+Hotel Alcossebre|h|3|120|Calle Dels Murs, S/n|12579|||||4
+Sancho Iii|h|3|113|Camino Ribamar, S/n|12579||179|63s||4
+Hotel Alcocebre Suites|h|3|44|Camino L'atall, 64|12570|||||4
+Olimpic|pe||18|Carretera Nacional 340, Km. 1013|12570||io2|129||4
+Hostal Neus|h||8|Calle Paseo Heroes De Marruecos, 74|12570||1k7|5lo||4
+Rosaleda|h|1|7|Plaza Juan Vilanova, 23|12570|||||4
+Serra D'irta|h|1|6|Carretera Las Fuentes, S/n|12570||15z|5ym||4
+El Maset de Pulpis|ah||5|Camí de Santa Magdalena de Polpis a la Salzadella|||22m|5zo|o
+Pensión Rench|pe||5|Calle Rench, 73|12579|||||4
+Apartamentos Dora|h||||||13s|5ze|o
+Apartamentos Marcomar|mh||||||18s|649|o
+Aparthotel Eurhostal|h||||||162|629|o
+Hotel Alcoceber|h||||||14z|61l|o
+Alcossebre Sea Experience|ap|4|90|Calle Els Camps, 3|12579||||m|4

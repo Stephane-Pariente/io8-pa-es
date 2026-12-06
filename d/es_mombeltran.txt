@@ -1,0 +1,10 @@
+@es_mombeltran|40.1|-5.2|es|Mombeltrán
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Riata|h|||Calle de los Deportes 1|05410||19y|1fb|o
+Casa Rural El Barranco|h||||||19d|1ff|o
+Casa Rural Los Olivos|h||||||18x|1fs|o
+Hostal Del Duque|h|2||Calle PARQUE SOLEDAD, S/N|05410|||||8
+Hostal Prados Abiertos|h|1||Carretera Ctra. N-502, Km 72, 72|05410|||||8
+Marji|h|2||Calle CALVO SOTELO 64|05410|||||8
+Villa El Colmenar|h|2||Calle DOCTORA PALOMA JARA 2|05410|||||8
+Casa Rural Miragredos|ch|||Calle de la Higuerilla 13 B|05413||18t|1f2|mo

@@ -1,0 +1,14 @@
+@es_alzira|39.0|-0.7|es|Alzira
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+La Masia|h|2|30|Avenida De Los Deportes, S/n|46600|||||4
+Avenida Plaza|h|3|19|Avenida Santos Patronos, 36|46600||16k|20y||4
+La Lluna|h|1|14|Avenida Dret D'associacio (pol. Industrial Tisnere), 47|46600|||||4
+Casa Blava|h|2|6|Avenida Adrián Campos Súñer (tulell), S/n|46600|||||4
+San Fernando|h|3|||||105|1y4|o
+Chalet (nom non renseigné)|ch||||||116|25v|mo
+Chalet (nom non renseigné)|ch||||||10x|267|mo
+Chalet (nom non renseigné)|ch||||||115|26s|mo
+Chalet (nom non renseigné)|ch||||||10c|26w|mo
+Chalet (nom non renseigné)|ch||||||117|23x|mo
+Chalet (nom non renseigné)|ch||||||10k|203|mo
+Hôtel (nom non renseigné)|h||||||wj|1ea|mo

@@ -1,0 +1,4 @@
+@es_mosqueruela|0|0|es|Mosqueruela
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Montenieve|h|2|9|Ctra. Venta Del Aire, S/n|44410|||||7
+El Molino|h|1|8|Venta Del Aire, S/n|44410|||||7

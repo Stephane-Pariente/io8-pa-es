@@ -1,0 +1,3 @@
+@es_deifontes|0|0|es|Deifontes
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Nacimiento|h|2|17|Avda. El Nacimiento, S/n|18570|||||1

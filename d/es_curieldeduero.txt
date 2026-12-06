@@ -1,0 +1,7 @@
+@es_curieldeduero|41.5|-4.3|es|Curiel de Duero
+Residencia Real Castillo De Curiel|h|4|23|Camino CASTILLO DE CURIEL S/N|47316||136|1j5|o
+Casa Rural El Lagar|ch||||||13g|1jj|mo
+Casa Rural La Alameda|ch||||||131|1jx|mo
+Casa Rural La Casa del Medio|ch||||||13h|1js|mo
+Casa Rural Las tercias de Curiel|ch||||||13e|1jn|mo
+Casa Rural Marina|ch||||||138|1jx|mo

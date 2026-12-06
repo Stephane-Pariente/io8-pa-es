@@ -1,0 +1,9 @@
+@es_porqueres|42.0|2.5|es|Porqueres
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Masía del Lago|h||13|Carretera Circumval.lació de l'Estany s/n|17834|||||3
+Mas Rovira|h|1|8|Lloc MAS ROVIRA SN|17834|||||3
+Mas Llandrich|h||5|Carretera de Mieres 25,5|17834||xx|1mu||3
+Hotel De Pas|h|1|3|Carrer de Sant Andreu 19|17846|||||3
+Casa Rural Ca l'Antón|mh||||||10k|1ge|o
+Casa de colònies el Clar del Bosc|ah||||||s5|1mq|o
+Auberge de jeunesse (nom non renseigné)|ah||||||rw|1mr|mo

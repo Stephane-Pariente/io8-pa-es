@@ -1,0 +1,5 @@
+@es_granjaderocamora|38.2|-0.6|es|Granja De Rocamora
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Costa Blanca|h|2|24|Avenida Juan Carlos I, S/n|03348|||||4
+Versalles|h|3|20|Avenida Juan Carlos I, 105|03348||14m|xd||4
+Josefina Bed & Breakfast|pe||11|Calle Río Ebro, 1|03348|||||4

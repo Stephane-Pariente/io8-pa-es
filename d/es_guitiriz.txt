@@ -1,0 +1,3 @@
+@es_guitiriz|43.0|-8.0|es|Guitiriz
+Mesón da Cabra|h|1|16||27305||1du|1bh|o
+Iberik Gran Balneario de Guitiriz|h|||Estrada do Balneario|27300||1cl|ws|o

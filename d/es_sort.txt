@@ -1,0 +1,20 @@
+@es_sort|42.3|1.0|es|Sort
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Pessets|h|4|69|Avinguda Diputacio 3|25560||uk|101||3
+Flòrido|h|2|17|Plaça Joan Carles Dolcet s/n|25560||ts|10j||3
+Can Josep|h||16|Carretera Seu d'Urgell 12|25560||u1|10z||3
+Les Collades|h||14|Carrer Major 5|25560||v0|105||3
+Can Trilla|h||10|Carrer Únic s/n|25567|||||3
+Roch|h|1|10|Carrer Font 4|25567|||||3
+Andreva|h||9|Carrer Únic s/n|25567|||||3
+Cal Pastisser|h||9|Carretera Llessui KM 6,5|25560|||||3
+Les Brases|h|3|9|Avinguda Generalitat 26|25560||vx|10r||3
+L'alcova|h|2|8|Carrer Ribera de Montardit 13|25560|||||3
+Alberg Les Estades|ah||||||108|108|o
+Alberg Sort|ah||||||te|zx|o
+Hostal Vall d'Assua|h|2|||||15i|t1|o
+Marvel Condes Del Pallars|h||||||13a|119|o
+la Borda de Ritort|ah||||||s6|117|o
+Pey Resort|ap|2|47|Avinguda Montserrat 10|25560||uq|10b|m|3
+Casa Jan|ch||6||||15c|19a|mo
+Era de Sansa|ch||||||15p|sw|mo

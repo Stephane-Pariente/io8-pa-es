@@ -1,0 +1,20 @@
+@es_vendrellel|41.0|1.4|es|Vendrell, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Nubahotel Comarruga|h|4|236|Avinguda Brisamar 44-50|43880|||||3
+Natura Park|h|4|225|Carrer Vilafranca 10-14|43880||1el|z6||3
+San Salvador|h|3|155|Carrer Llobregat 11|43880|||||3
+Gran Hotel Europe|h|4|149|Avinguda Palfuriana 125-127|43880||1er|117||3
+Le Meridien Ra Beach HotelSpa|h||144|Avinguda Sanatori 1|43880|||||3
+Hotel Balneari Platja De Comarruga|h|4|119|Avinguda Balneario 4-6|43880|||||3
+Brisamar|h|3|102|Avinguda Generalitat 2|43880|||||3
+Comarruga Platja|h|3|75|Avinguda Palfuriana 115|43880||1ev|11f||3
+Hotel Ramblas Vendrell|h|4|43|Avinguda RIERA DE LA BISBAL 46-50|43700||1oi|116||3
+Hotel Platja Mar|h|3|18|Carrer de la Costa Daurada 9|43880||1g2|1a3||3
+Rovior|h||13|Carrer Carrerada d'en Ralet 9-11|43700|||||3
+Iren-Mar|h||11|Carrer Víctor Català-Ed. Vistamar 3-5|43380||1eo|ya||3
+Alberg Coma-ruga Xanascat|ah||||||1f1|104|o
+Balneari TermaEuropa|h||||||1ei|yj|o
+Brisamar Suites|h|3|||||1e8|ya|o
+Gran Hotel Europa|h||||43700||1ep|110|o
+Le Meridien - Ra|h||||||1ft|198|o
+Nuba Hotel|h||||||1du|wb|o

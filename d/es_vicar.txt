@@ -1,0 +1,4 @@
+@es_vicar|0|0|es|Vicar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Envía Almería Spa & Golf|h|5|121|Avenida De La Envía Nº 45|04727|||||1
+HOTEL B&B Hotel Almería Vícar|h|2|100|AUTOPISTA A7 Nº 800 Compl.Dom. CENTRO COMERCIAL VIA PARK|04738|||||1

@@ -1,0 +1,3 @@
+@es_pulianas|37.1|-3.8|es|Pulianas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+B&b Hotel Granada|h|1|102|Cl Luis Buñuel, S/n|18197||v4|1eb||1

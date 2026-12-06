@@ -1,0 +1,5 @@
+@es_fene|43.3|-8.3|es|Fene
+A Cepa|mh|||Rúa Hortela 16|15500||1bz|ys|o
+O Albergue de Fene|ah||||||1cl|10u|o
+O Allegue|h|2||Estrada do Peirao 4|15500||1bl|xm|o
+Pazo da Merced|h||||||1hk|122|o

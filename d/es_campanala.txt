@@ -1,0 +1,6 @@
+@es_campanala|37.4|-5.7|es|Campana, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Potros|pe||29|Cr Madrid-cadiz, Km 487|41420|||||1
+Apolo Xv|h|1|17|Autovia A-4 Km. 482|41400||to|2h9||1
+Bar El Volante|mh||||||yn|3g4|o
+Hotel El Álamo|h||||||1u4|19a|o

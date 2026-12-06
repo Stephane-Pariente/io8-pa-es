@@ -1,0 +1,5 @@
+@es_haria|29.0|-13.6|es|Haria
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Delmas|h|||C/El Palmeral|_U|||||2
+La Casa De Los Naranjos|h|||C/Rincón De Aganada|_U|||||2
+Casa Rural Lola y Juan|ap|||Calle Fajardo 16|||152|sb|mo

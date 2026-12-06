@@ -1,0 +1,10 @@
+@es_ayerbe|42.1|-0.8|es|Ayerbe
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Villa De Ayerbe|h|3|23|C/ Duque De Bivona, 15|22800||1dm|ud||7
+O Callejon De Belchite|h|2|8|Plaza Aragon, 8|22800|||||7
+Albergue de Peregrinos|ah||||||18a|1vj|o
+Albergue de Peregrinos (ex Bar San Nicolas)|ah||||||1ml|10c|o
+Casa Rufino|mh||||||18d|1wl|o
+Casa Solatillo|mh||||||1an|u9|o
+Hospederia de Loarre|h|3|||||1nl|1cg|o
+Casa Bernués|ch||||||1kh|1p2|mo

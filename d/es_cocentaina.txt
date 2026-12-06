@@ -1,0 +1,5 @@
+@es_cocentaina|0|0|es|Cocentaina
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Odón|h|3|59|Avenida País Valenciano, 145|03820|||||4
+Anna|h|2|26|Calle Xàtiva, 4|03820|||||4
+El Pic Negre|pe||6|Calle Mayor, 36|03820|||||4

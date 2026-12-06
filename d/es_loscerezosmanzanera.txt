@@ -1,0 +1,6 @@
+@es_loscerezosmanzanera|39.9|-1.1|es|Los Cerezos - Manzanera
+Hotel de Alta Montaña Los Cerezos|h||15|Carretera de Torrijas 3|44422||146|1tu|o
+Bar/Albergue|ah||||||198|249|o
+Hotel Balneario El Paraiso (Spa)|h||||||12q|1sh|o
+Hotel-Restaurante Duque de Calabria|h||||||17m|22c|o
+Motel (nom non renseigné)|mo||||||xu|13n|mo

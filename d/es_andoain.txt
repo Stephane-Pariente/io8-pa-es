@@ -1,0 +1,15 @@
+@es_andoain|42.8|-2.2|es|Andoain
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Albergue del Peregrino de Andoain - Andoaingo Plazaolako Aterpetxea|ah||20|Gabriel Aresti kalea 15|20140||38q|1et|o
+Altzibar Berri|mh||||||3bh|1nr|o
+Alustiza landetxea|mh||||||2vl|17i|o
+Andoain|pe|||Arantzibia 1|20140|||||11
+Apartahotel la estación|h||||||395|1fa|o
+Hotel HK10|h|4|||||3e6|1kt|o
+Hotel MCL|h||||||3db|1ka|o
+Martzaenea|mh||||||126|2hy|o
+Pensión - Ostatua Andoain|h||||||396|1fd|o
+Pensión Plazaola|pe|||Arantzibia, 3|20140||x3|2uc||11
+Txertota|ah|||Goiburu auzoa 333|20140||33c|1dr|o
+Zubiarena|mh||||||up|2f2|o
+Hôtel (nom non renseigné)|h||||||396|1fb|mo

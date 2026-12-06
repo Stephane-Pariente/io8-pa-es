@@ -1,0 +1,5 @@
+@es_franquesesdelvallesles|0|0|es|Franqueses del Vallès, les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+BB Hotel Barcelona Granollers|h|2|96|Carrer Valldoriolf 1|08520|||||3
+Verti|ap|2|17|Carretera Ribes 5|08520||||m|3
+Masia Can Calet|ap|1|2|Carrer Can Calet s/n|08520||||m|3

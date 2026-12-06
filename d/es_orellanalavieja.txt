@@ -1,0 +1,10 @@
+@es_orellanalavieja|38.8|-5.7|es|Orellana la Vieja
+Hotel GilMar|h|4|17|Calle Real 37|06740||1lk|1a9|o
+El Acueducto La Gran Ruta|mo||||||24z|ym|o
+Casa Rural Isla del Zújar|ch||||||w1|25m|mo
+Casa Rural de las Aves|ch||||||v3|23g|mo
+Casa Rural de las Regatas|ch||||||u8|23e|mo
+Chalet (nom non renseigné)|ch||||||uj|23d|mo
+Chalet (nom non renseigné)|ch||||||wo|241|mo
+Habitaciones Regata Isla del Zújar|ch||||||u9|23c|mo
+Hôtel (nom non renseigné)|h||||||1i9|1bw|mo

@@ -1,0 +1,6 @@
+@es_torreperogil|37.9|-3.5|es|Torreperogil
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Casablanca Torreperogil|pe||16|Cl Sevilla,(ctra.circunvalacion 0|23320||11n|1l1||1
+Hidalgo|h|2|15|CR CORDOBA-VALENCIA, Km.153 0|23320|||||1
+Hotel Rural Hidalgo|h|2||Carretera Córdoba-Valencia|23320||10r|1fl|o
+Hôtel (nom non renseigné)|h|||Carretera Córdoba-Valencia|23320||10q|1fi|mo

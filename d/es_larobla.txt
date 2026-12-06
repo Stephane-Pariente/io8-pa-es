@@ -1,0 +1,8 @@
+@es_larobla|42.6|-5.8|es|La Robla
+Hostal Ordóñez de Celis|ah||20|Calle Ramón y Cajal 3C|24640||1k9|1br|o
+El Valle|h|2|11||||1mt|1tg|o
+Albergue de Peregrinos La Robla|ah||1|Calle Mayor 69B|24640||1ls|1bn|o
+Albergue de Peregrinos|ah||||||zs|1b1|o
+El Henar del Rey|ch||||||1li|1nh|mo
+El Rincón de la Rosa|ch||||||1lf|1nb|mo
+Tierras Vueltas|ch||||||1l0|1n8|mo

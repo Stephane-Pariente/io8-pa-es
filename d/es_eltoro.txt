@@ -1,0 +1,4 @@
+@es_eltoro|39.7|-1.0|es|El Toro
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hotel Los Abriles|h|1|8|Calle Cabañal, 5|12429||25p|1ym||4
+Casa Rural La Muralla|mh||||||11p|1fs|o

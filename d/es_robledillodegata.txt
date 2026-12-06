@@ -1,0 +1,6 @@
+@es_robledillodegata|40.1|-6.6|es|Robledillo de Gata
+Castúo|h||18|Paseo Charco Morisco 4|10630||1jl|21t|o
+El Puente|h||||||1jk|21x|o
+Casa Manadero|ap|||Manaderos 2|10867||1pz|101|mo
+Casa Rural El Chorritero|ch||||||1mn|18u|mo
+Refugio de pescadores|ch||||||1ge|1f5|mo

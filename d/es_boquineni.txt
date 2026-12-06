@@ -1,0 +1,3 @@
+@es_boquineni|41.7|-1.4|es|Boquiñeni
+Casa Rural Hospital del Temple|ch||2|Calle Joaquín Costa 58|50641||14y|15m|mo
+Agroturismo Calvario 13|ch|||Calle Fernando El Católico|50641||15n|13f|mo

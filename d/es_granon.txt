@@ -1,0 +1,9 @@
+@es_granon|42.3|-3.2|es|Grañón
+Albergue Nuestra Señora de Carrasquedo|ah||8|Ermita 45|26259||127|1d7|o
+Ermita El Carrasquedo|h||7|Carretera Garñón-Corporales 120|26259||127|1d6|o
+Albergue Casa de las Sonrisas|ah||6|Calle Mayor 16|26259||15p|1bu|o
+Albergue parroquial San Juan Bautista|ah||2|Iglesia San Juan Bautista|26259||15r|1c2|o
+Albergue Ave de Paso|ah||||||15w|1ch|o
+Casa Grande Hotel y Restaurante|ap||||||15n|1c7|o
+El Vergel|mh|||Calle Mayor 27|||1k9|16k|o
+Appartement touristique (nom non renseigné)|ap||||||14v|1bx|mo

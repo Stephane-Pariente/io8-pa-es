@@ -1,0 +1,3 @@
+@es_valdeviejas|42.3|-6.2|es|Valdeviejas
+Albergue Municipal Ecce Homo|ah|||Calle Ecce Homo|24718||18l|x5|o
+Hostal Defín|h||||||19n|z9|o

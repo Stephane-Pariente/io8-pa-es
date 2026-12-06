@@ -1,0 +1,8 @@
+@es_rialp|39.7|1.1|es|Rialp
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Comtes del Pallars|h|3|171|Avinguda Flora Cadena 2|25594|||||3
+Port Ainé 2000|h|3|76|Carrer Estació d'Esquí Cota 2000 s/n|25594||l1v|v3||3
+Hotel Víctor|h|1|33|Avinguda Flora Cadena, 35-37 35-37|25594|||||3
+Xia Hotel Boutique|h|2|9|Carrer PL01 PT01 POLÍGON 3, PARCEL.LA 49 VINYES SURP Nº 3 3|25594|||||3
+L'Hostalet|h||4|Carretera C-13 KM 130|25594||17o|ex7||3
+Les Nous Del Riu -l' Hostalet-|h|1|4|Carrer C-13 s/n|25594|||||3

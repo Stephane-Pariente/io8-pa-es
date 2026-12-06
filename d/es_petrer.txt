@@ -1,0 +1,5 @@
+@es_petrer|38.3|-0.9|es|Petrer
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Sant Bonifaci|h|3|30|Avenida De Madrid, 12|03610||1dk|w6||4
+Albergue de Peregrinos|ah||||||1fc|109|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1dz|12j|mo

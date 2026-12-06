@@ -1,0 +1,5 @@
+@es_nevada|36.9|-3.2|es|Nevada
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Refugio De Nevada|h|2|12|Cr De Mairena S/ 0|18493||u9|1g5||1
+Real De Laroles|h|2|7|Cl Real, 46|18494|||||1
+El Sitio|x||3|Paraje De Las Almagreras, S/n|18494||||m|1

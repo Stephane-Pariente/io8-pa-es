@@ -1,0 +1,7 @@
+@es_sagra|38.6|-0.2|es|Sagra
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+B&b Metavolante|pe||6|Calle Calvari, 4|03795|||||4
+B&B Meta Volante en Bar|mh||5|Carrer del Calvari 4|03795||1mf|10w|o
+El Botanico De Sagra|ap|2|7|Calle Tormos, 15|03795||||m|4
+Casa 18|ch||||||1he|1ah|mo
+Chalet (nom non renseigné)|ch||||||1kc|197|mo

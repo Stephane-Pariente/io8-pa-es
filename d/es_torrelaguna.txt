@@ -1,0 +1,15 @@
+@es_torrelaguna|40.7|-3.7|es|Torrelaguna
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue El Atazar II|ah||||||1lh|1rj|o
+Alojamientos Rurales El Baile|h||||||1aa|1lp|o
+Alojamientos Rurales Las Escuelas|mh||||||1aa|1lf|o
+Casa Rural El Ensueño|mh||||||1a8|1lh|o
+Casa Rural El Soportal|ah||||||13h|1tc|o
+Hospederia Casa Palacio Vera Y Mendoza|h|||CALLE Mayor 9|28180|||||9
+Hotel Rural El Tiempo Perdido|h||||||1a4|1lh|o
+Hotel Rural La Fuente|h||||||1a5|1ld|o
+Parador Rural El Saúco|ah||||||13l|1t8|o
+Posada Del Camino Real|h|||CALLE de San Francisco 6|28180||z0|18q||9
+Restaurante Veracruz|ah||||||13n|1u5|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1lz|1sa|mo
+Hôtel (nom non renseigné)|h||||||ze|18z|mo

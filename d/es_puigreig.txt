@@ -1,0 +1,4 @@
+@es_puigreig|0|0|es|Puig-reig
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Sant Martí|h||10|Carrer Sant Jordi 14|08692|||||3
+Cal Marçal Apart-hotel|ap|3|9|Carretera Berga 8-9|08692|||||3

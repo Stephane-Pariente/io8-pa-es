@@ -1,0 +1,6 @@
+@es_brenaalta|28.5|-17.9|es|Breña Alta
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Las Breñas|pe|1|10|General Franco, 68|38710|||||2
+Finca Del Ingeniero|h||3|Camino El Reventón , 122|38710|||||2
+Apartamentos Miranda|ap|||Carretera General El Zumacal 83|38712||17o|yg|mo
+Casitas Armary|ch|||Camino la Cueva 7|38710||14f|t2|mo

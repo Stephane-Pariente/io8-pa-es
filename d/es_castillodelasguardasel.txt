@@ -1,0 +1,9 @@
+@es_castillodelasguardasel|37.5|-6.5|es|Castillo De Las Guardas, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fort West Barranco|h|2|50|Finca Herrerias Bajas, S/n|||1ia|10w||1
+La Reserva|h|2|16|Finca Herrerías Bajas|41890|||||1
+Venta De Abajo|h|1|11|C/ Venta De Abajo, 14|41889||19bl|gfw||1
+Hospedaje Los Llaos|h||||||19fh|ges|o
+Hotel Gerra Mayor|h|||Guerra|||19ht|gku|o
+Surf House Gerra|ah||||||19dc|gl3|o
+Alojamiento Rural “La casa de Lolo”|ch||||||1i5|yw|mo

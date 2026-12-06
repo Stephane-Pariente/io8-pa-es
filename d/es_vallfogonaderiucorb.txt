@@ -1,0 +1,9 @@
+@es_vallfogonaderiucorb|41.3|1.1|es|Vallfogona de Riucorb
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Balneari de Vallfogona|h|3|96|Carretera Balneari s/n|43427|||||3
+Regina SPA|h|4|47|Carretera Balneari KM 13|43427|||||3
+Fangara|h||29|Avinguda Miquel Piera s/n|43427|||||3
+Alberg CCN|ah||||||1rj|110|o
+Hotel Balneari de Vallfogona de Riucorb|h|3||Carretera del Balneari|43427||21b|180|o
+Refugi de Forès|ah||||||1i0|129|o
+Appartement touristique (nom non renseigné)|ap||||||1vs|19x|mo

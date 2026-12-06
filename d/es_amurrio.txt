@@ -1,0 +1,11 @@
+@es_amurrio|42.9|-3.3|es|Amurrio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Albizabal|h|||Aiara kalea 10|01470||168|2ad|o
+Aldama|h|1||Dionisio Aldama 12|01470|||||11
+Arcos de Quejana|h||||||1ea|1r8|o
+Ayala|pe|||Aiara 2|01470|||||11
+Hospedaje Albizabal|pe|||Aiara 10|01470|||||11
+Las Cabañas de la Cascada|ah||||||187|166|o
+Belaustenea|ch|||Calle la Iglesia 10|01479||1dr|1z6|mo
+Saiaritz|ap|1||Avenida Erroke, 12|01470||||m|11
+Zelaikoetxe|ch||||||1d9|1na|mo

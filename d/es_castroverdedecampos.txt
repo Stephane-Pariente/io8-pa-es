@@ -1,0 +1,4 @@
+@es_castroverdedecampos|41.8|-5.5|es|Castroverde de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Casa la Hidalga|h||||||1zz|20t|o
+Lera|h|3||Calle Conquistadores Zamoranos 6|49110||1ak|1fk||8

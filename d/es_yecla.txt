@@ -1,0 +1,6 @@
+@es_yecla|38.5|-1.3|es|Yecla
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Avenida|h|||Calle San Pascual, 3|30510||vu|1fm||12
+La Paz|h|||de La Paz|30510|||||12
+Casa Rural el Castillico|ch|||Camino del Castillo|||un|1e0|mo
+Casa Rural el Olivar de las Pepians|ch|||Camino de la Boca del Cántaro|30510||139|1eo|mo

@@ -1,0 +1,27 @@
+@es_huesca|42.0|-0.6|es|Huesca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Pedro I De Aragón|h|4|129|C/ Del Parque, 34|22003||12n|1g1||7
+Hotel Abba Huesca|h|4|84|C/ Tarbes, 14|22005||10w|1hn||7
+Sancho Abarca|h|4|56|Coso Alto, 52|22002||12s|1gn||7
+Aparthotel Huesca|h|3|54|C/ José Gil Cávez, 3|22005|||||7
+Jaime I De Aragón|h||28|Paseo Ramón Y Cajal, 67|22006|||||7
+San Marcos|h||27|San Orencio,10|22001|||||7
+El Centro|h||25|C/sancho Ramírez, 3|22001|||||7
+Rugaca|h||24|C/ Porches De Galicia, 1, 1º A|22002||122|1hb||7
+Un Punto Chic|h||23|C/ Joaquín Costa, 20-22|22003||13g|1gg||7
+Bandrés|pe||20|C/ Fatas, 5|22002|||||7
+Lizana|h||19|Plaza Lizana, 8|22002|||||7
+Lizana Ii|h||15|Plaza De Lizana, 6-8|22002|||||7
+Alfonso I|h||11|C/ Padre Huesca, 67|22002|||||7
+Residencia Fueros|pe||10|Pza. Fueros De Aragon, 11|22001|||||7
+Alviz|h||8|Avda. Juan Xxiii, 11|22003|||||7
+La Posada De La Luna|h|3|8|C/ Joaquín Costa, 10|22003||138|1gg||7
+Albergue de Peregrinos San Galindo|ah||||||12g|1kl|o
+Apartahotel Huesca|h|3|||||113|1gw|o
+Hostal Centro|h||||||128|1i2|o
+Hostal Jaime I|h||||||12x|1kr|o
+Hostal Lizana 1|h||||||12w|1gr|o
+Hostal Lizana 2|h||||||12x|1gs|o
+Hostal Ordesa|h||||||11b|1hl|o
+Papillón|mh|||Calle de San Lorenzo 72|22002||11b|1i6|o
+Casa Miranda|ch|||Calle la Fuente 7|||19a|121|mo

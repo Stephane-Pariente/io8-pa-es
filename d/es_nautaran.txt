@@ -1,0 +1,60 @@
+@es_nautaran|42.5|-7.2|es|Naut Aran
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+MiM Baqueira|h|4|138|Carrer Av. Perimetrau s/n|25598|||||3
+Val de Neu|h|5|120|Carrer Perimetrau UA2-Val de Ruda s/n|25598||1id|1qs4||3
+AC Hotel Baqueira|h|5|96|Carretera Perimetrau s/n|25598|||||3
+Himalaia|h|4|92|Urbanització Val de Ruda-Av Perimetrau s/n|25599|||||3
+Vilagròs|h|4|43|Carretera 5 s/n|25539|||||3
+Tredòs|h|4|42|Carretera Vaquèira s/n|25598|||||3
+Val de Ruda|h|4|32|Carretera Bonaigua s/n|25598||1ji|1qqp||3
+Casa Irene|h|4|22|Carrer Major 22|25599|||||3
+Deth Pais|h|2|18|Plaça Pica s/n|25598||1ll|1qib|o
+Seixes|h|3|17|Carrer Seixes 3|25598|||||3
+Aiguamòg|h||16|Carrer Sant Andreu 12-14|25598|||||3
+Colomers|h|2|13|Carrer Mola 8|25598||1lf|1qiv||3
+Hostal Peira Blanca|h||13|Carrer Deth Solei 1|25539|||||3
+Hotel Mauberme|h|3|11|Carretera a Bagergue 3|25598||1m1|1qj9||3
+Escuils|h||10|Carrer Major 11|25598|||||3
+Eira Style Hotel|h|4|8|Carretera Beret Tanau s/n|25598|||||3
+Garòs-Ostau|h||8|Carrer Cal 3|25539||1jr|1q2g||3
+Casa Ademà|h||5|Carrer Santa Eulàlia 3|25598|||||3
+Hostau era Claverola|h||5|Carrer Sant Andreu 2|25598|||||3
+Casa Benito|h||4|Carrer Santa Eulàlia 7|25598||7z7|s7||3
+Hostal Plaça Garos|h||4|Carrer dera Hònt 2|25539|||||3
+La Creu|h|2|3|Carretera Esterri-Vielha s/n|25598|||||3
+Chalet Bassibe|h|4|2|Carretera Beret s/n|25598|||||3
+Seixes|h||2|Carrer Seixes 3|25598|||||3
+Casa Micalot|h||1|Carrer Sentero 19|25598|||||3
+Eth Saueth|h|1|1|Travessia Santa Maria 7|25598||1jz|1qma||3
+Aparthote Es de Don Joan|h||||||1mf|1qin|o
+Aran hostel|ah||||||1ln|1qj7|o
+Aubèrja Era Garona|ah||||||1lm|1qjl|o
+Banhs De Tredos|h|3||Camí Aiguamoix s/n|25598||173|1qpp||3
+Besiberri|h|1||Carrer Fort 2|25599||1j5|1qa2||3
+Casat|h|||Carrer Carretera s/n|25598|||||3
+Edelweis|h|2||Carretera Baquèira 13|25599|||||3
+Garona|h|2||Carrer Cardenal Casañas s/n|25598|||||3
+Garòs|h|||Carrer Hont 10|25539|||||3
+Hostal Era Claveròla|mh||||||1lm|1qir|o
+Hostal Esculis|ah|2|||||1ml|1qiv|o
+Hotel Tuc Blanc|h|4||Carretera de la bonaigua 1|25598||1jc|1qr8||3
+La Cuma|h|1||Carrer Estudis 5|25598|||||3
+Lo Obago Aparthotel|ap|1||Polígon Lacuma-parc 9|25598|||||3
+Melia Royal Tanau|h|5||Urbanització Tanau Beret s/n|25598|||||3
+Mim|h|||C. Perimetrau, s/n, 25598 Baqueira, Lleida, Espagne|||1i8|1qs9|o
+Mont Romies YOY|h||||||1lg|1qia|o
+Mont-Rumies|h|2||Plaça Major 1|25598|||||3
+Montanha|h|||Carrer Major 8|25598|||||3
+Montarto|h|||Carrer Carretera ARTIES 2|25599||1jc|1qqg||3
+Montarto|h|4||Carretera Bonaigua s/n|25598||1jc|1qqg||3
+Orri|h|3||Carretera Tredòs s/n|25598|||||3
+Parador Nacional Don Gaspar de Portolà|h|4||Carrer Sant Joan 1|25599|||||3
+Parador d'Artíes|h||||||1jq|1qa8|o
+Petit Lacreu|h|3||Carretera C-142 KM 179,2|25598||1lg|1qha||3
+Plaus|h|||Plaça Muna 3|25599|||||3
+Portola|h|||Plaça Ortau 4|25599|||||3
+Rafael Hoteles La Pleta|h|5||Carretera Beret s/n|25598|||||3
+Refugi Rosta|mh||||||1le|1qia|o
+Villa Maladeta|h|||Plaça Major s/n|25598|||||3
+Es de Don Joan|ap|3||Carrer Major 33|25598||||m|3
+Hôtel (nom non renseigné)|h||||||1jz|1qaj|mo

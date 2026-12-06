@@ -1,0 +1,11 @@
+@es_elperello|40.7|0.5|es|el Perelló
+Pensió Rosa Dels Vents|ah||5|Carrer Sant Joan 3|43519||1cv|1n1|o
+Atalaia 1|h|1|||||1dy|1n8|o
+Atalaia 2|h||||||1e0|1n9|o
+Atalaia 3|h||||||1e4|1nm|o
+Can Dragó|ah|||Camí de les Comes i Tita|||1a9|1jj|o
+Casa de Campo - Casa uno|ah|||Camí de les Comes i Tita|||1a7|1jh|o
+Hotel Sea Garden|h||||||xw|1ge|o
+les Oliveres|h|4|||||yr|1uh|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1cd|1mz|mo
+Cazare lampolla Spania|ap||||||ys|1u4|mo

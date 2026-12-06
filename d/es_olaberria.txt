@@ -1,0 +1,5 @@
+@es_olaberria|42.9|-2.3|es|Olaberria
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Borda (Landa Etxea)|h|||Errekalde auzoa 5A|20212||y5|s4|o
+Castillo|h|3||Basozabal Industrialdea 4|20212|||||11
+Zezilionea|h|2||San Juan Enparantza 3|20212|||||11

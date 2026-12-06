@@ -1,0 +1,17 @@
+@es_lliria|39.4|-1.0|es|Llíria
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Puerta De La Serrania|h|3|17|Carretera Ademuz, Km 32|46160||1zf|2pa||4
+Les Reixes|h|1|14|Calle Llano Del Arco, 77|46160||1sv|357||4
+Sleep Turia|h|2|11|Calle Trulls De Cortina, 8|46160||1q3|35x||4
+Siglo Xxi|pe||6|Calle Nuestra Señora De Montiel, 34|46160|||||4
+Amarain Casa Rural|h|||Calle Trinquete 3|46166||1kp|1ad|o
+Apartamentos Rurales "La Muela"|mh||||||1zs|ud|o
+Ca Tona|mh||||||1z6|u3|o
+Casa Cortina|h||||||200|1qj|o
+El Collado de la Seca|h||||||2wh|2c8|o
+El Pozo|ah||||||1z2|u1|o
+Hotel Mas de Canicattí|h||||||1d6|2kp|o
+Miralrio Chulilla|ah||||||1zw|uc|o
+Refugio "El Altico"|ah||||||20l|tx|o
+Appartement touristique (nom non renseigné)|ap||||||22z|3ng|mo
+Pla de Marco, Olocau|ch||||||29e|3hb|mo

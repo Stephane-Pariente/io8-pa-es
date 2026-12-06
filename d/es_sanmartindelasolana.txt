@@ -1,0 +1,5 @@
+@es_sanmartindelasolana|42.3|-0.2|es|San Martín De La Solana
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa De San Martín|h|3|10|C/ Única, 1|22371||1gt|1gs||7
+Casa Arana|ch||||||194|17o|mo
+Chalet (nom non renseigné)|ch||||||16x|1bu|mo

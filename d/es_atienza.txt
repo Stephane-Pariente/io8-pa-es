@@ -1,0 +1,9 @@
+@es_atienza|41.0|-3.0|es|Atienza
+Hotel Rural Palacio de Atienza|h|3|15|Plaza de Agustín González Martínez 1|19270||1jb|10j|o
+Casa Rural Alfonso VIII|h|||Carretera de Berlanga 22|19270||1jn|10g|o
+Hotel Rural La Botica|h||||||18v|227|o
+Hotel Salinas de Imón|h||||||18t|220|o
+CR La Morada de Doña Jimena|ch||4|Calle Carretas 19|||24h|t5|mo
+AT El Palomar|ap|||Calle Palomar 9|||24c|sk|mo
+Casa Rural Fonda El Molinero|ch|||Calle Héctor Vázquez 11|19270||1jt|zt|mo
+La Casa de San Gil|ch||||||1j4|10e|mo

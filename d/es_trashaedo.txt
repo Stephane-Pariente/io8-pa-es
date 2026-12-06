@@ -1,0 +1,3 @@
+@es_trashaedo|42.5|-4.1|es|Trashaedo
+Casa rural La Bernarda|mh|||5|||1e8|195|o
+Los Quejigares|mh||||||167|25e|o

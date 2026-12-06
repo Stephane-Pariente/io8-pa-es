@@ -1,0 +1,45 @@
+@es_torrevieja|36.6|-4.3|es|Torrevieja
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Playas De Torrevieja|h|3|187|Urbanización Cabo Cervera. C/ Del Cabo, S/n|03188|||||4
+Fontana Plaza|h|3|173|Rambla Juan Mateo García, 19|03181||amj|rxo||4
+Torrejoven|h|3|110|Carretera Torrevieja-cartagena, Km., 4,7|03185||aen|roa||4
+Doña Monse|h|4|69|Urbanización Los Balcones, Av. De Orihuela, 75|03186|||||4
+Cano|h|1|57|Calle Zoa, 53|03182||an5|ry5||4
+Masa International|h|3|50|Calle Alfredo Nobel, 150|03183||ask|s59||4
+Aparthotel Sole Bello|ap|3|49|Avenida Del Mar, 1-3|03188|||||4
+As Hotel Madrid|h|3|40|Calle Villa Madrid, 15|03181|||||4
+Tuto|h|3|31|Calle Callosa Del Segura (playa De Los Naufragos), 4|03185|||||4
+Central|h|1|28|Rambla Juan Mateo, 18|03181|||||4
+Hb Torrevieja|pe||24|Calle Apolo, 45|03182|||||4
+Juan Carlos|h|1|24|Calle Apolo, 85|03182||33t|il5||4
+Torresal|pe||18|Calle Torresal, 2|03181|||||4
+Gran Via|h|1|17|Calle Patricio Zammit, 60|03182||anj|ryt||4
+Vita Verde|h||12|Calle San Pascual, 175|03180|||||4
+Alba|h|1|11|Avenida Españoles, 17|03188||13h|1hy||4
+7a|h||7|Calle Almudena, 4-bj|03182|||||4
+H's Beach|h||6|Calle Fragata, 1, Local 4|03182|||||4
+Lavela|h||5|Calle San Pascual, 210|03182|||||4
+La Mar Salá I|pe||2|Calle Gabriel Miro, 9 Esc 1 P1|03181|||||4
+Apartrenhogar|h|||Calle Navegantes 9|03182||amo|s19|o
+Holiday Apartment - HadRentalsSpain.com|h||||||aon|s2h|o
+Hostal Carmen|mh||||||33x|il3|o
+Hostal HB|h|||Calle Apolo 45|03182||an2|rxx|o
+Hotel Cabo Cervera|h|3||Carretera Torrevieja a La Mata, s/n|03188||atn|s5x|o
+Hotel Dña Monse Spa & Golf|h|4|||||aj8|ris|o
+Hotel Madrid|h|||Calle Villa de Madrid 15|03181||amz|rux|o
+La loma 107|mh|||Calle La Loma|||anv|s1n|o
+Ona Aldea del Mar|h||||||aox|s2i|o
+Ona Aldea del Mar|h|||Calle de Gabriela Mistral 1|03183||ap0|s32|o
+Unique Hotel Apartments|ap|||Calle Salero 3|03181||amf|rw3|o
+apartamente|mh|||Calle Fragata 42a|||ao2|s0r|o
+Lloyds Beach Club|ap|3|28|Avenida Holandeses, 2|03188||az8|s4w|m|4
+Laguna Salada|ap|1|16|Calle Monteperdido, Urb. Los Altos, 22|03185||||m|4
+Apart Montana|ap|||Calle Goleta 39|03182||anx|s19|mo
+Apartment Tereza|ap||||||ax7|s3h|mo
+Appartement touristique (nom non renseigné)|ap||||||adp|rp7|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||avs|rtf|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Calle La Loma 82|||ann|s0v|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle Los Emilio 26|03183||ap8|rzd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle Zoa 1|03183||aob|rxy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||add|rol|mo
+Maison d'hôtes (nom non renseigné)|mh|||Avenida Roentgen 4|||aou|s3d|mo

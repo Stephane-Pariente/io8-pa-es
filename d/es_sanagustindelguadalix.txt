@@ -1,0 +1,5 @@
+@es_sanagustindelguadalix|28.1|-17.0|es|San Agustín del Guadalix
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Alcala|h|||CALLE de las Cambroneras 4|28750||si|1b4||9
+El Figon De Raul|h|2||AVDA de Madrid 19|28750|||||9
+Hotel Missisippi|h|||Avia A-1 35|28750|||||9

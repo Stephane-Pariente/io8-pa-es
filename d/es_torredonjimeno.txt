@@ -1,0 +1,5 @@
+@es_torredonjimeno|0|0|es|Torredonjimeno
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Twist|h|2|32|Ctra. De Jaen, S/n|23650|||||1
+Vista Alegre|h|1|30|Av De Jaen 60|23650|||||1
+Los Arcos|pe||9|Cr De Jaen S/n 0|23650|||||1

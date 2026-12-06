@@ -1,0 +1,15 @@
+@es_escalona|39.3|-6.0|es|Escalona
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Revestido|h|1|25|Avenida Pineta, S/n|22363||oop|1bek||7
+Arnal|h|3|24|Avenida Pineta, S/n|22363||ood|1bet||7
+Cinca|h|1|19|C/ La Ribera, S/n|22363|||||7
+Patricio|h||18|Plaza San Sebastián, Nº 5|22363||17x|y8||7
+Vispe|pe||10|C/ Mayor, 9|22362||oo9|1bek||7
+Naval|pe||8|C/. Mayor, 3|22363|||||7
+Fonda Naval|mh||||||ooa|1bel|o
+Hostal León|h||||||180|yf|o
+Hotel Victoria|h|3|||||17x|y0|o
+Auberge de jeunesse (nom non renseigné)|ah||||||opz|1bhb|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Plaza del Campillo 13|||181|ya|mo
+Casas la Ribera|ch||||||opo|1bfi|mo
+El hospedaje del Rey|ap||||||17v|xn|mo

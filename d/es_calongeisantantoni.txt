@@ -1,0 +1,16 @@
+@es_calongeisantantoni|41.7|2.9|es|Calonge i Sant Antoni
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cap Roig|h|4|160|Carretera Palamós s/n|17251||zg|1f3||3
+Park Hotel San Jorge|h|4|116|Avinguda Andorra 28|17251||z6|1ej||3
+Rosamar|h|3|78|Passeig Josep Mundet 43|17251|||||3
+Aubi|h|2|72|Carrer Sant Antoni 253|17252|||||3
+Hostal Olga|h||49|Passeig Josep Mundet 48|17252|||||3
+Reimar|h|3|49|Passeig Torre Valentina s/n|17252||12f|1hj||3
+Maria Teresa|h|1|29|Passeig Mar 3|17251|||||3
+Can Fabrellas|h||12|Carrer Vermell 25|17251|||||3
+Masfalet 1682|h|4|11|Carrer Asturies 11|17252|||||3
+Terra de Vents Hotel|h|3|10|Carrer Major 6|17251|||||3
+Hotel Mas 1670|h|3|8|Carrer de Josep Tarradellas 27|17251|||||3
+Costa Brava|h||6|Carrer Sol-M. Numància s/n|17251|||||3
+Marakasa BB|h||5|Carrer St. Antoni 153|17252|||||3
+Apartaments Gibert|ap|||Carrer de Josep Mercader 1|17252||12h|1hp|mo

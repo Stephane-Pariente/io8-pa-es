@@ -1,0 +1,6 @@
+@es_calesdemallorca|39.3|3.1|es|Cales de Mallorca
+HSM Canarios Park|h|3|323|carrer Cala Antena 23|07689||1b8|1cu|o
+Son Josep de Baix|h||||||1id|1df|o
+Son Mola Vell|h||||||1lw|12s|o
+Villa Sa Marina|mh||||||1bb|1bc|o
+es Picot|h||||||1gz|10o|o

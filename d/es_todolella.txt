@@ -1,0 +1,11 @@
+@es_todolella|40.4|-0.4|es|Todolella
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Guerrer|h|2|5|Calle Carretera, 9|12312||1wa|16h||4
+El Faixero II|h||||||1f2|1er|o
+Hostal Aguilar|h||||||1wa|1ka|o
+Mas Nou|mh||||||193|1he|o
+Palau dels Osset-Miró|h||||||1w7|1jp|o
+Casa Rural Nuri de Rei - la Todolella|ch||||||1wm|16i|mo
+Love Rural|ap||||||1nr|x5|mo
+Masico Santana|ch||||||1we|15x|mo
+Molino Royo|ch||||||1n9|s5|mo

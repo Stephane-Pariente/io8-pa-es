@@ -1,0 +1,3 @@
+@es_cambil|0|0|es|Cambil
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Alcaidia De Mágina|h|2|11|Calle El Santo Nº 17|23120|||||1

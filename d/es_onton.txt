@@ -1,0 +1,5 @@
+@es_onton|43.2|-3.3|es|Ontón
+Albergue Tu Camino|ah||||||15t|zn|o
+Hipermueble El Haya|h|||N-634|39706||13c|142|o
+Hotel Restaurante El Haya|h|2||N-634|39706||13a|142|o
+Auberge de jeunesse (nom non renseigné)|ah||||||10o|tv|mo

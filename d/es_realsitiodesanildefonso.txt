@@ -1,0 +1,21 @@
+@es_realsitiodesanildefonso|40.7|-4.2|es|Real Sitio de San Ildefonso
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel AR Isabel de Farnesio|h||26|Travesía de la Reina 4|40100||1k5|1hl|o
+Pensión Pozo de la Nieve|mh||16|Calle de los Baños 6|40100||1jw|1ig|o
+Albergue de Puerta del Campo|ah||||||1jx|19a|o
+Camino de Lis|ah||||||1jn|1i5|o
+El Jardin De La Hilaria|h|3||Carretera C.L.-601 KM 124|40109|||||8
+Hostal Restaurante El Valle - Valsain|h|1||Carretera Madrid 1|40100|||||8
+Hotel San Luis|h||||||1jv|1hn|o
+Hotel Santana|h||||||1mf|133|o
+Isabel De Farnesio|h|4||Travesía . DE LA REINA, 4|40100|||||8
+La Chata|h|1||Calle EMBAJADORES, 3|40100|||||8
+La Farm|h|2||Calle BARCO, 8|40100|||||8
+La Querencia De Valsain|h|3||Carretera DE MADRID 39|40109|||||8
+Parador De Turismo De La Granja|h|4||Calle INFANTES, 3|40100|||||8
+Paradores de La Granja|h|4||Calle Infantes 3|40100||1jx|1he|o
+Roma|h|2||Calle GUARDAS, 2|40100|||||8
+Apartamentos Alfonso XIII|ap||||||1k9|1i5|mo
+Apartamentos La Reina|ap||||||1jw|1h2|mo
+Casa Plantel|ap||||||1jh|1ie|mo
+Casa del Abuelo Juan|ap||||||1jx|1i6|mo

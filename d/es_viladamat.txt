@@ -1,0 +1,5 @@
+@es_viladamat|42.0|2.9|es|Viladamat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+L'esplai|h|2|26|Carretera GI-623 KM16|17137||115|1et||3
+Hotel Can Dispès|h|4|7|Carretera de Figueres 11|17137|||||3
+Brindis|h||6|Carretera Corçà-Figueres 16|17137|||||3

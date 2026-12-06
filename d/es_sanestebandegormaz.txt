@@ -1,0 +1,13 @@
+@es_sanestebandegormaz|41.4|-3.4|es|San Esteban de Gormaz
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Rivera Del Duero|h|3|25|Avenida VALLADOLID 131|42330||1bz|1j3|o
+Convento de San Esteban|h||||||1c7|1ij|o
+El Alquerque|h|3||Plaza SAN ESTEBAN 25|42330|||||8
+La Bodega Del Baldomero|h|3||Calle MAYOR 126|42330|||||8
+Moreno|h|1||Avenida VALLADOLID 59|42330|||||8
+CR Los Celtíberos|ch||5|Plaza de San Esteban 7|42330||1ci|1ib|mo
+Casa Rural El Zaguán del Rivero|ch||5|Calle de Santa María 1|42330||1cj|1hh|mo
+CR El Alquerque|ch||4|Plaza de San Esteban 25|42330||1cd|1ie|mo
+CR La Huerta del Rivero|ch||3|Calle Salida de Aranda 42|42330||1cm|1h3|mo
+Casa Rural El Rincón de Elena|ch|||Calle Mayor 119 bis|42330||1cr|1he|mo
+Casa Rural La Chimenea de mi Abuela|ch|||Calle del Hoyo 16|||20g|1fd|mo

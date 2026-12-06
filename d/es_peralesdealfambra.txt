@@ -1,0 +1,6 @@
+@es_peralesdealfambra|39.8|-5.0|es|Perales De Alfambra
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Perales|pe|3|20|Ctra. Visiedo, S.c.|44163||19j|1e3||7
+Nati|h||12|C/ Mayor, Nº 26|44163|||||7
+Hostal Adán|h|2|||||191|1ec|o
+Hotel Ébora|h|3|||||193|1ei|o

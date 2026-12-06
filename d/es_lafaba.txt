@@ -1,0 +1,4 @@
+@es_lafaba|42.5|-7.2|es|La Faba
+Albergue de Peregrinos de La Faba|ah||3|Calle de la Iglesia|24526||1f2|1hp|o
+El Rincón del Bierzo|ah||2|C. Santiago 8|||1fg|1gw|o
+Casa Albaredo|mh||||||16r|1cj|o

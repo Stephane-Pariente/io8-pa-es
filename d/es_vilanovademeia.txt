@@ -1,0 +1,4 @@
+@es_vilanovademeia|41.8|0.8|es|Vilanova de Meià
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Montsec|h||7|Carrer Església 3|25736||1hm|1hm||3
+Alberg de Bonrepòs|ah||||||1um|1y3|o

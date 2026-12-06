@@ -1,0 +1,5 @@
+@es_barbadelo|42.5|-7.6|es|Barbadelo
+Albergue Xunta de Peregrinos de Barbadelo|ah||2||27616||220|15f|o
+Albergue O Pombal|ah||||27616||21j|15y|o
+As Rodas|mh||||||1u0|192|o
+Hotel Arume|h|1|||||14q|x2|o

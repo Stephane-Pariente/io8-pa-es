@@ -1,0 +1,3 @@
+@es_laguardiadejaen|37.5|-3.9|es|La Guardia de Jaén
+Centro de transeuntes|mh||||||1vm|1lj|o
+Cañada de la Azadilla|ch||||||173|1fn|mo

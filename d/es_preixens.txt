@@ -1,0 +1,4 @@
+@es_preixens|0|0|es|Preixens
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Castell de Pradell de Sió|h||10|Plaça l'Església 2|25316|||||3
+Hotel Ca l'Agustina|h|4|9|Carretera d' Agramunt 19|25316|||||3

@@ -1,0 +1,12 @@
+@es_erratzu|43.0|-1.6|es|Erratzu
+Bergatxenea|mh|||Eguzkialde karrika 4|31714||1e9|146|o
+Erronea|mh||||||1ej|19i|o
+Indatxipia|mh|||Eguzkialde karrika 4|31714||1ed|140|o
+Apartamentos Rurales Kastonea II nekazal apartamentuak|ap|||Nafarroabide karrika 2|31714||1e3|141|mo
+Ballenea|ch|||Nafarroabide karrika 4|31714||1e3|143|mo
+Camping Baztan|ap||||||1e4|159|mo
+Chalet (nom non renseigné)|ch|||Ds Erratzu|31714||1e3|14y|mo
+Eguzkialde|ch|||Azkate Auzoa|31714||1fo|122|mo
+Etxebeltzea|ch|||Herriko Plaza 1|31714||1e5|13y|mo
+Indakoborda|ch|||Larreta auzoa|31714||1d6|194|mo
+Indakoetxea|ap||||31714||1f1|13d|mo

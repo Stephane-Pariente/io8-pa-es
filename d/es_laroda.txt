@@ -1,0 +1,7 @@
+@es_laroda|39.0|-2.5|es|La Roda
+Juanito|h|3|29|Calle Mártires 15|||1l5|2mo|o
+Albergue de Peregrinos|ah||||||1kc|2p0|o
+El Polígono|h||||||1ht|2qb|o
+Hostal Antolín|mo||||||24a|1cg|o
+Hotel Restaurante Flor de La Mancha|h|3||Calle Alfredo Atienza 139|02630||1k7|2pk|o
+Hôtel (nom non renseigné)|h||||||1jz|2ql|mo

@@ -1,0 +1,4 @@
+@es_vilagrassa|41.5|1.0|es|Vilagrassa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal del Carme|h|3|38|Avinguda de Catalunya 2|25330||14v|ss|o
+Del Carmen|h|3|31|Carretera N-II, KM 504|25330|||||3

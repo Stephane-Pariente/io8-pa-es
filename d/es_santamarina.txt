@@ -1,0 +1,6 @@
+@es_santamarina|42.7|-9.1|es|Santa Mariña
+Albergue Casa Pepa|ah||5|4|15256||1zc|1ej|o
+Albergue Antelo|ah|||Santa Mariña AC 400|15256||1zi|1cb|o
+Casa Pedrolo|h||||||1ey|1e5|o
+Fogar dos Antigos|h|||Santa Baia|15256||1l6|19u|o
+Alojamiento rural El Huyo|ch|||Barrio La Plaza 11|39716||590|15m2|mo

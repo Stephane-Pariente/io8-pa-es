@@ -1,0 +1,11 @@
+@es_colmenar|36.7|-4.5|es|Colmenar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Venta Los Arrieros|h|2|14|Cr Casabermeja-colmenar Pk.8 0|29170|||||1
+Arco Del Sol|h|2|13|Cl Fresca 18|29170||1mx|14r||1
+Fantasia De Colmenar|h|1|13|Ctra.colmenar-alfarnate Km. 14|29170|||||1
+Balcon De Los Montes|h|3|12|Serrania De Ronda 7|29170||1k9|17p||1
+Belen|h|2|11|Urb. Chorro Pino|29170|||||1
+Casona Los Moriscos|h|2|11|Los Moriscos, S/n|29170||1pg|128||1
+Casa Gimmert B&B|mh|||Calle Valle del Gualdalhorce|||1k6|179|o
+El Aguilar Libre|mh||||||23d|1kz|o
+Mansión Piedras Blancas|mh|||Piedras Blancas|||1g0|174|o

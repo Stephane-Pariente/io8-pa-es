@@ -1,0 +1,3 @@
+@es_figarol|42.2|-1.5|es|Figarol
+Albergue Doshaches|ah|||Paseo Fueros 22|||161|zp|o
+Casa Rural Casa Juana|ch||||||133|zv|mo

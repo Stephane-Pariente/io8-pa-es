@@ -1,0 +1,5 @@
+@es_sanromandaretorta|42.8|-7.9|es|San Román da Retorta
+Albergue de peregrinos de San Román da Retorta|ah||2|Castrelo|27234||161|16k|o
+Albergue O Candido|ah|||O Castrelo|27234||16a|16s|o
+O Cruco do Burgo|h||||||16a|yd|o
+O Lar de Alecrin|ah||||||15u|z1|o

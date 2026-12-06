@@ -1,0 +1,7 @@
+@es_albadetormes|40.7|-5.7|es|Alba de Tormes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alameda|h|2||Avda. Juan Pablo Ii, 39|37800|||||8
+America|h|1||La Guia, S/n|37800|||||8
+Hostal El Trébol|h||||||z4|1fn|o
+Hosteria Don Fadrique|h|2||Ctra. Salamanca, Km. 17,400|37800||10w|1c9||8
+Trebol|h|1||Calle PIZARRO, 1|37800|||||8

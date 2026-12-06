@@ -1,0 +1,6 @@
+@es_caletadevelez|36.6|-4.2|es|Caleta de Vélez
+Penthouse El Carmelo|mh||2|Avenida de Andalucía 66|29751||15f|124|o
+El Paraiso|h||||||15h|10t|o
+Hotel El Puerto|h|2|||||15d|11l|o
+Intercentro de Apartamentos|h||||||14q|152|o
+DavAlgarrobo estudio|ap||||||14m|157|mo

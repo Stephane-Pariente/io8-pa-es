@@ -1,0 +1,6 @@
+@es_belchite|41.2|-0.9|es|Belchite
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Oleum|h|2|12|C/ San Ramon, 1|50130|||||7
+El Pueyo|pe||9|Ctra. Zaragoza, Km 1,200|50130|||||7
+Apartahotel Belchite|h|2|7|C/ Portal De La Villa, 24|50130||sx|14g||7
+Hostal Restaurante El Pueyo|h||||||ue|17s|o

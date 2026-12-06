@@ -1,0 +1,13 @@
+@es_lanucia|38.4|-0.3|es|La Nucia
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Barcelo La Nucia Palms|h|5|148|Partida Buenavista, 2|03530||1e2|1c9||4
+Bcl Podium La Nucia|h|4|142|Avenida Muixará, 2|03570|||||4
+Kaizen|h||25|Calle Finestrat, 1|03530|||||4
+Sunami|h|1|22|Calle Marina Baixa, 54|03530|||||4
+Jome Stays La Nucía|pe||5|Plaza Mayor, 8|03530|||||4
+Hostal rural León Dormido|h||||||1px|1ai|o
+Pensión Plaza Mayor|mh||||||1ob|1da|o
+Sunrise|mh|||Urbanizacion los hibiscus 56 28|03530||1be|1a9|o
+Barcelo La Nucia Hills|ap|5|94|Calle Pagre, 5-7-9|03530||||m|4
+Lobelando|ch|||Calle Nimega 17|||1if|16i|mo
+Villa Palmera|ch||||||1da|1en|mo

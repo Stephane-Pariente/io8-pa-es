@@ -1,0 +1,9 @@
+@es_serra|39.5|-0.6|es|Serra
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ecosmart Boutique Hotel Serra Nature|h|4|15|Avenida Antonio Ros, 2|46118|||||4
+Yerba Buena|pe||7|Calle Jaen, 140|46118|||||4
+A la sombra de la Torre|ah|||Plaça del Doctor Domingo 15|46118||1f8|1bd|o
+Alberg Betania|ah||||||1dg|1mi|o
+Alberg Luvenes|ah||||||1ee|1qk|o
+Ca'ls avis|mh|||Carrer de M. Teresa Navarro 13|46118||1fk|1b6|o
+Hôtel (nom non renseigné)|h||||||1f8|1be|mo

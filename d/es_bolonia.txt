@@ -1,0 +1,5 @@
+@es_bolonia|35.9|-5.9|es|Bolonia
+Apartamentos Mateo|h||||||1fo|10y|o
+Apartamentos Miramar|h||||||1fl|10y|o
+Bellavista|h||||||1g5|10x|o
+Apartamentos Trajano Bolonia|ap||||||1g5|113|mo

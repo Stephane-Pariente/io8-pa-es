@@ -1,0 +1,11 @@
+@es_banosdelaencina|38.0|-3.9|es|Baños de la Encina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Baños Peñon Gordo Gestión Hotelera S.l.|h|3|27|Cerro La Llanada|23711|||||1
+Hospederia Rural Palacio Guzmanes|h|3|20|C/ Trinidad, 4|23711|||||1
+Palacete Maria Rosa|h|1|9|Calle Trinidad Nº 25|23711||1bc|z7||1
+Casa Rural "El Palomar"|mh||||||1c2|z2|o
+Casa Rural "La Tienda de Paco Valle"|mh||||||1bq|yv|o
+Casa Rural "Posada El Majuelo"|mh||||||1bq|yt|o
+Casa Rural "Posá La Cestería"|mh||||||1bc|yx|o
+Casa Rural "Tío Leandro"|mh|||Calle Cruz|||1c1|zu|o
+Hospedería Rural "Palacio de los Guzmanes"|mh|3||Calle Trinidad 4|23711||1bi|z2|o

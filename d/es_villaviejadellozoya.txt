@@ -1,0 +1,9 @@
+@es_villaviejadellozoya|40.8|-3.9|es|Villavieja del Lozoya
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hospederia El Arco|h|1||CALLE del Arco 6|28739||1li|1rm||9
+Posada SPA & Granja La Tejera de Lozoya|h||||||1ca|1fp|o
+Alojamientos La Erilla|ch|||Calle Pozo 5|28737||1u9|1zu|mo
+Chalet (nom non renseigné)|ch||||||1h3|1hl|mo
+Martin Taberna|x|||CALLE del Pino 14|28739||||m|9
+Posada De Villavieja|x|||CALLE del Norte 30|28739||||m|9
+Proyectos y Desarrollos Empresariales Europeos|ch|||Travesía General Mola 2|28737||1um|1zq|mo

@@ -1,0 +1,6 @@
+@es_elrosario|28.3|-16.5|es|El Rosario
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Cañadas|h|1|7|Ctra. General La Esperanza, Km.7'5 ,|38290|||||2
+Ohana|h||7|C/ Preventorio, 17, 17|38290|||||2
+Finca Susanna|pe|3|3|C/ Elías Bacallado Hernandez , 57|38290|||||2
+Finca La Majaders|mh||2|Calle Las Rosas 58|38290||11a|105|o

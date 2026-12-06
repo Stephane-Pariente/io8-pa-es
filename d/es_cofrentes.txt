@@ -1,0 +1,9 @@
+@es_cofrentes|39.1|-1.2|es|Cofrentes
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hervideros De Cofrentes|h|3|276|Pasaje Balneario De Cofrentes, S/n|46625|||||4
+Confluent Healt Resort|h|4|51|Polígono Poblado De Basta, S/n|46625|||||4
+Casa Lamberto|mh||10|Calle Pelayo|||102|12t|o
+Torralba|pe||10|Calle Santa Ana, 3|46625|||||4
+Ca' la Conchin|h||||||13k|207|o
+Casa Fortuno|h||||||13l|208|o
+Hostal Fortunato|ah||||||13e|20h|o

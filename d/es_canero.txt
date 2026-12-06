@@ -1,0 +1,4 @@
+@es_canero|43.4|-6.6|es|Canero
+Hotel Canero|h|2|17|Carretera Irún - Santiago|33787||14n|115|o
+Albergue Playa de Cueva|ah||||||14n|114|o
+Albergue Turistico La Yalga|ah||||||14u|17d|o

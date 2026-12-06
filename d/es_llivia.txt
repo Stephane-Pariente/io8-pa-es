@@ -1,0 +1,12 @@
+@es_llivia|42.3|1.8|es|Llívia
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Llívia|h|3|28|Avinguda de Catalunya 111|17527|||||3
+Bernat de So|h|3|21|Carrer Cereja 5|17527||1a9|1e6||3
+Esquirol|h|1|13|Avinguda Catalunya s/n|17527||19c|1dl||3
+Gastronòmic beauty Llívia|h|3|11|Carrer Esport 2|17527|||||3
+Fonda Mercè|h|3|9|Carrer Estavar 29|17527||19d|1fn||3
+Hostal Rusó|h|2|9|Pujada Església 2|17527||19r|1ei||3
+Aparthotel Les Corts|h||8||||19g|1er|o
+Alberg Anna Maria Janer|ah|||Carrer dels Forns 19|||19p|1ep|o
+Les Corts|ap|1|8|Carrer Canà 7|17527||||m|3
+Mas Farner|ap||||||1cz|1b8|mo

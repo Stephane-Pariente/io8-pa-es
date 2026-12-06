@@ -1,0 +1,5 @@
+@es_platjademuro|39.7|3.0|es|Platja de Muro
+Iberostar Selection Playa de Muro Village|h|5|190|Avinguda de s'Albufera 6|07458||tc|ww|o
+HSM Lago Park|h|3|135|Carrer Iola|07458||vt|vm|o
+Lago Park II|h|3|||||vq|vm|o
+Prinsotel La Dorada & Spa|h|||Carrer Romaní|07458||t5|wa|o

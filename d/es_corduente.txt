@@ -1,0 +1,5 @@
+@es_corduente|40.7|-2.1|es|Corduente
+Hospedería de la Virgen de la Hoz|h||||||101|ru|o
+Hostal El Barranco|mh||||||13m|xs|o
+Apartamentos Miraltajo|ap||||||140|x0|mo
+Casa Rural Hipólito|ap||||||13u|xk|mo

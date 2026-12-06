@@ -1,0 +1,14 @@
+@es_penarandadeduero|41.5|-3.6|es|Peñaranda de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Posada Ducal|h|2|16|Calle la Cava 1|||1g8|xf|o
+Alojamientos Palacete|pe|||Calle DEL RÍO 1|09410||1g7|xj||8
+Casa rural El Trinquete|mh|||Calle Trinquete 5|||1gf|xe|o
+Casa rural de La Abuela|mh|||Calle la Cava 27|||1gc|xr|o
+Castilla Termal|h||||||1ga|xa|o
+Castilla Termal Palacio De Avellaneda|h|5||Plaza DE LOS DUQUES DE PEÑARANDA 1|09410|||||8
+El Refugio De Don Miguel|h|3||Calle La Botica, 21|09410|||||8
+HR El Refugio de Don Miguel|h|||Calle de la Botica 21|||1g7|ww|o
+Hospedería Jaramillo|mh|||Calle Real 9|||1gg|xa|o
+Señorio De Velez|h|2||Plaza PLAZA DUQUES DE ALBA, 1|09410||1gf|xa||8
+CR El Viejo Lagar|ap|||Calle de la Botica 14|||1gb|x0|mo
+Casa rural El Mirador de la Liria|ch|||Calle Santa Coloma 30|||1h2|yd|mo

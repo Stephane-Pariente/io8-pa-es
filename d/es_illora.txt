@@ -1,0 +1,5 @@
+@es_illora|0|0|es|Illora
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Granja Escuela Parapanda|pe||31|Camino De Tocon S/n|18350|||||1
+Huerta Nazari|h|3|19|Huerta Cambil, S/n|18350|||||1
+" Parapanda "|pe||8|Cl Carretera De Illora S/ 0|18350|||||1

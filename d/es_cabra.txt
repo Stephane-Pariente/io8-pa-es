@@ -1,0 +1,8 @@
+@es_cabra|37.3|-4.6|es|Cabra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Fuente Las Piedras|h|4|59|Avenida Fuente Las Piedras Nº S/n|14940||1f8|13r||1
+San Jose|pe||25|Avda. Fuente Del Rio, Nº 12|14940|||||1
+Pension Guerrero|pe||20|Calle Pepita Jimenez Nº 7|14940||1bv|18e||1
+Hotel Mitra Crisalida|h|2|15|Avenida Fuente Las Piedras Nº S/n|14940||1fh|13j||1
+Villa Maria|h|2|12|C/ Antonio Povedano Nº 23|14940||1bb|18j||1
+Albergue Turístico Municipal De Cabra En La Vía Verde|x||22|CALLE SANTA TERESA DE JORNET Pta/Letra 99|14940||||m|1

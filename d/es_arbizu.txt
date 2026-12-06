@@ -1,0 +1,4 @@
+@es_arbizu|0|0|es|Arbizu
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Izar-Ondo|h|||Iruñeko Etorbidea, s/n 0|31839|||||10
+Olatzea|h|3||ErrotaKalea 4|31839|||||10

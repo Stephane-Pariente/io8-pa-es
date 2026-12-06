@@ -1,0 +1,4 @@
+@es_creixell|41.0|1.3|es|Creixell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Masieta|h|3|15|Carrer Doctor Pujol 16|43839||1at|12p||3
+La Plana|h|1|10|Urbanització La Plana-Dante 7|43839|||||3

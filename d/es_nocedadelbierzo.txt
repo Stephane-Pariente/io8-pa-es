@@ -1,0 +1,4 @@
+@es_nocedadelbierzo|0|0|es|Noceda del Bierzo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Verdenal|h|1||Calle ISIDRO ARIAS 51|24319|||||8
+Las Fontaninas|h|3||Calle LA IGLESIA, 13|24319|||||8

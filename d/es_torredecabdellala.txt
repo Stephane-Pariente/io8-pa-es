@@ -1,0 +1,10 @@
+@es_torredecabdellala|42.2|0.7|es|Torre de Cabdella, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vall Fosca|h|3|21|Carretera Cabdella KM 12|25512||1li|24p||3
+Montseny|h|3|20|Carrer Carretera s/n|25515||20x|28c||3
+Hotel Arturo|h|2|14|Carrer Major 21|25513||141|20a||3
+Casa Batlle|mh||||||1fw|1at|o
+Casa Leonardo|h||||||ym|1tq|o
+Casa Sastre|h||||||1yu|280|o
+Refugi Tacita|ah||||||22s|28p|o
+L'Era del Marxant|ap|2|5|Plaça Portal 25|25513||||m|3

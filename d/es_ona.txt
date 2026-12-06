@@ -1,0 +1,12 @@
+@es_ona|42.5|-3.7|es|Oña
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue "Virgen de Pedrajas"|ah||||||1a1|1p3|o
+Albergue Municipal de Oña|ah||||||1tq|27s|o
+CTR "Rufos y Topos"|mh||||||1a3|1jc|o
+El Rincón Del Convento|h|3||Calle Convento, 16|09530||1sz|27d||8
+Hotel Restaurante Casa Martín|h||||||19i|1jh|o
+La Casa del Ceramista|mh||||||1va|xi|o
+La Casona Del Obispo|h|3||Calle AGUA 3|09530|||||8
+La Muralla|h|2||Calle Ronda, 69|09530|||||8
+Puerta De Caderechas|h|3||Calle Capitán Rueda, 30|09593||1pn|1wt||8
+Casa Judería|ap||||||1t6|27k|mo

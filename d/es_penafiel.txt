@@ -1,0 +1,14 @@
+@es_penafiel|41.4|-4.3|es|Peñafiel
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Lavida Vino-spa Hotel|h|4|17|Plaza PLAZA MAYOR 1|47313||18n|19u|o
+AZZ Peñafiel Las Claras Hotel & Spa|h|4||Plaza de Adolfo Muñoz Alonso|47300||1ii|1do|o
+Af Pesquera|h|4||Calle C/ DE LA ESTACIÓN, Nº 1|47300|||||8
+Campo|h|1||C/ Nueva, S/n|47300||1kb|1ex||8
+Hostal Pili|h||||||1j7|1cy|o
+Hotel Convento Las Claras|h|4||Plaza ADOLFO MUÑOZ ALONSO SN|47300|||||8
+Hotel Pesquera AF|h|4||Calle de la Estación 1|47300||1kd|1fb|o
+Infante|h|2||Avenida AVENIDA VALLADOLID-SORIA, Nº 116|47300||1jy|1ad||8
+Líber|ah||||||1jb|1cb|o
+Casas Bodegas Marcos|ch|||6|47300||1jm|1hh|mo
+Finca Valdobar|ap|||Calle Afueras de Juan Manuel 40|47300||1fh|1cy|mo
+La Casa del Coso|ch|||Plaza del Coso 22|47300||1hl|1ei|mo

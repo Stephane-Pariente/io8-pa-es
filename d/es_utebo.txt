@@ -1,0 +1,9 @@
+@es_utebo|41.5|-1.2|es|Utebo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Europa|h|4|77|Cuidad Ponce, 4|50180|||||7
+Las Ventas|h|3|58|Autovia De Logroño, Km. 10,5|50180||1ie|1mj||7
+El Aguila|h|3|50|Ctra. Logroño, Km 13,400|50180||1me|1g4||7
+Silvano|pe||9|C/ Cuenca, 2|50180||1mt|1kg||7
+Don Juan|pe||6|San Lamberto, 14, 1º|50180|||||7
+Hogar de la Brisa|ch|||Calle del Rio Aragón 7|50298||1pw|14f|mo
+Hôtel (nom non renseigné)|h||||||1mf|1g3|mo

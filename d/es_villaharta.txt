@@ -1,0 +1,6 @@
+@es_villaharta|38.0|-5.1|es|Villaharta
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Balneario Aguas De Villaharta|h|4|19|Camino De Pedrique Nº 6|14210|||||1
+El Cruce De Villaharta|h|2|16|CARRETERA NACIONAL 432 Km 233 Compl.Dom. SALIDA VILLAHARTA-FUENTE AGRIA|14210||z1|1ja||1
+Albergue de peregrinos|ah||||||12p|1j8|o
+Casa del Peregrino de Villaharta|ah|||Calle Pósito 3|||12o|1it|o

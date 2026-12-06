@@ -1,0 +1,4 @@
+@es_bunol|0|0|es|Buñol
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Venta Pilar|pe||22|Avenida Perez Galdos, 5|46360|||||4
+Condes De Buñol|h|2|14|Avenida Blasco Ibañez, 13|46360|||||4

@@ -1,0 +1,4 @@
+@es_fresnedala|40.8|-0.1|es|Fresneda (la)
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Convent|h|3|20|C/ El Convento, 1|44596|||||7
+La Grancha|h||6|C/ Arrabal, 43|44596||10b|1cf||7

@@ -1,0 +1,7 @@
+@es_torredelesmacaneslatorre|38.5|-0.6|es|Torre De Les Maçanes, La / Torremanzanas
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Sester|h|3|14|Calle Finestrat, 2|03108||v8|1do||4
+Masia Los Castellanos|pe||8|Partida Alcoies, S/n|03108|||||4
+La Torre|pe||5|Avenida Villajoyosa, 1|03108|||||4
+Hôtel (nom non renseigné)|h||||||ug|zi|mo
+Pla del Viudo|ch|||Montagut 27|||s0|1f9|mo

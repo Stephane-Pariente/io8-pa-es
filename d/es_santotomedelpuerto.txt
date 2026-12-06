@@ -1,0 +1,6 @@
+@es_santotomedelpuerto|41.0|-3.7|es|Santo Tomé del Puerto
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Restaurante Langa|h||||||1oy|uc|o
+Mirasierra|h|3||Autovia AUTORIVA A-1, KM. 99|40590|||||8
+Rubesara|pe|||Avda. De La Estacion, 3|40590||1hu|xx||8
+Venta Juanilla|h|4|||||1hr|wf|o

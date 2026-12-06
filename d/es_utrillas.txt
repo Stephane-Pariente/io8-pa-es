@@ -1,0 +1,5 @@
+@es_utrillas|40.7|-1.0|es|Utrillas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Villa De Utrillas|h|3|24|C/ San Vicente De Paul, 5|44760||v7|16x||7
+Los Angeles|h|2|16|Avda. Valencia, 8|44760|||||7
+Meson El Fogon|pe||3|C/ Albarracin, 4|44760|||||7

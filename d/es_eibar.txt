@@ -1,0 +1,8 @@
+@es_eibar|43.0|-2.6|es|Eibar
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Hotel Eibar|h|2|15|Arrate Balle, 34|20600||1h4|15k|o
+Sosola|mh||4|Mandiola balle 36|20600||1gf|x2|o
+Arrateko kolonia|ah||||||1ky|16f|o
+Eibarrooms|pe|||Isasi, 28|20600||1f2|yh||11
+Ixua|h|1||Mandiola Balle, 8|20600|||||11
+Ixua hotela|h|||Mandiola balle 8|20600||1lj|y4|o

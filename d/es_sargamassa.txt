@@ -1,0 +1,5 @@
+@es_sargamassa|38.8|1.4|es|S’Argamassa
+Acora|h|||Carrer del Mestral 3|07849||1i8|1an|o
+S’Argamassa Villas|ch||15|Avinguda de s'Argamassa 103|07849||1i1|1a8|mo
+Appartement touristique (nom non renseigné)|ap|||Carrer del Mestral 11|07849||1i4|1an|mo
+Hôtel (nom non renseigné)|h|||Avinguda de s'Argamassa 82|07849||1hv|19h|mo

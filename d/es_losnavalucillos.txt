@@ -1,0 +1,9 @@
+@es_losnavalucillos|39.4|-5.1|es|Los Navalucillos
+Casa Rural La Cabrera|h||||||1la|33m|o
+Casa Rural La Cerecera|h|||Calle Toro 22|45130||20g|3k2|o
+Casa Rural La Joyona|h||||||ul|36r|o
+Casa Rural Vallecasar|h|||Calle San José 11|45130||20e|3js|o
+Casa rural Las Becerras|mh||||||1k0|39n|o
+Hostal Román|ah||||||192|11f|o
+Valdolázaro|h|||Carretera a Robledo del Buey|45130||1wa|3f4|o
+Auberge de jeunesse (nom non renseigné)|ah||||||191|11f|mo

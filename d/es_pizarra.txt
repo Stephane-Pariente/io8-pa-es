@@ -1,0 +1,11 @@
+@es_pizarra|36.6|-5.7|es|Pizarra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo Del Arte|h|3|17|Ctra.pizarra Estacion De Cartama A7054 Km. 22|29560||15b|7pd||1
+Posada La Vega Del Marques|h|2|14|Ingeniero Pablo Esteban, 1|29560|||||1
+Adrian|pe||9|Francisco Bravo, 2|20560|||||1
+Villegas|h|1|6|Cl Francisco Bravo 1|29560||17xn|1eb||1
+Finca Limon|h||||||1ed|7nj|o
+Hospedería de Los agustinos|mh||||||17x0|1dl|o
+Hostal Patricia|mh||||||17xt|1dv|o
+Rancho Rustico|h||||||16p|82o|o
+Casa Rural Finca La Rociá|ch|||Carril de la Dehesa Alta|29570||xe|7vx|mo

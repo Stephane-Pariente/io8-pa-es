@@ -1,0 +1,6 @@
+@es_subirats|41.3|1.6|es|Subirats
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sol i Vi|h|2|25|Carretera C-243a Sant Sadurni d'Anoia-Vilafranca del Penedes KM 4|08739|||||3
+Joan Marina|h||9|Carrer Doctor Bofill s/n|08739|||||3
+Crestabocs|h||4|Carrer Farigola 14|08739|||||3
+Masia Olivera|ch||||08739||sb|173|mo

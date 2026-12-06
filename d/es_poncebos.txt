@@ -1,0 +1,4 @@
+@es_poncebos|43.1|-5.0|es|Poncebos
+Mirador de Cabrales|h|2|24||||17s|1ao|o
+Hotel Garganta del Cares|h|1|7||||17q|1aj|o
+Hostal Poncebos|mh||||||191|1aw|o

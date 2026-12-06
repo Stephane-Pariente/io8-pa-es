@@ -1,0 +1,4 @@
+@es_borobia|0|0|es|Borobia
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Borobia Lactea|h|3||Calle REAL 4|42138|||||8
+El Rincon De Borobia|h|2||Carretera DE OLVEGA SN|42107|||||8

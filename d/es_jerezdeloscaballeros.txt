@@ -1,0 +1,6 @@
+@es_jerezdeloscaballeros|38.1|-7.1|es|Jerez de los Caballeros
+Albergue "El Coto"|ah||||||1rr|168|o
+Albergue Juvenil|ah||||||1if|19j|o
+Hostal Mijina|h||||||1r3|2jz|o
+Hotel Los Templarios|h|3||Carretera Zafra a Villanueva del Fresno|06380||1pu|2ha|o
+Hotel Oasis|h|3|||06380||1px|2ji|o

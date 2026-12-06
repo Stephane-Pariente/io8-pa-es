@@ -1,0 +1,9 @@
+@es_morellel|41.0|1.0|es|Morell, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Avenida|h|2|37|Avinguda de Tarragona 7|43760|||||3
+Fonda El Cau|h||21|Carrer Sant Josep 17|43760|||||3
+Hotel Morell|h|1|21|Avinguda de Tarragona 23|43760||1h6|1le||3
+Pension Goya|h||15|Carrer Verge de Montserrat 11|43760|||||3
+Hotel La Grava|h|3|12|Carrer pareteta 6|43760|||||3
+Hotel Monument Mas Passamaner|h||||||1fu|18i|o
+Mas Miró|mh||||||1j1|2ah|o

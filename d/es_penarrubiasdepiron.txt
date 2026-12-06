@@ -1,0 +1,8 @@
+@es_penarrubiasdepiron|40.9|-4.3|es|Peñarrubias de Pirón
+Casa Rural El Molino de Peñarrubias|h||||40393||1ic|1or|o
+Casa rural El Alimoche|h||||40393||1iz|1na|o
+Casa rural El Trillo|h||||40393||1iv|1ne|o
+Hotel Del Verde Al Amarillo|h||||40393||1ia|1n3|o
+Las Abesanas|h|||Camino de Otones de Benjumea|40393||1k7|1ol|o
+Las Casas del Pirón|h||||40393||1it|1nj|o
+Casa Rural El Camino Real|ch||4|Calle La Golondrina 6|40393||1nr|1d0|mo

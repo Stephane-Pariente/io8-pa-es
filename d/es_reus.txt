@@ -1,0 +1,17 @@
+@es_reus|41.0|1.0|es|Reus
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Reus Park|h|3|110|Carrer Jaume Vidal i Alcover 7|43204||157|vj||3
+Gaudí|h|3|87|Carrer Raval Robuster 49|43204|||||3
+Ciutat de Reus|h|4|84|Avinguda Marià Fortuny 85|43203|||||3
+Quality Reus|h|3|60|Carretera Reus-Salou 129|43205||12o|wo||3
+Breas Hotel|h|4|50|Carrer Estanislau Mateu Valls 2|43204|||||3
+Ollé|h|1|30|Passeig Prim 45|43205|||||3
+Oklahoma|h||21|Passatge Urpí 5|43203|||||3
+Hotel Centre Reus|h|3|20|Carrer de l'HOSPITAL 6-8|43201||16y|um||3
+Santa Teresa|h||15|Carrer Santa Teresa 1|43201||17g|t7||3
+Fonda Suiza|h||12|Carrer Ample 16|43202|||||3
+Brea's|h||||||15l|zj|o
+Hotel NH Ciutat de Reus|h||||||18v|vr|o
+Residencia Ulloa|ah|||Carrer de Sant Lluis 11|43201||16o|t4|o
+Apartamento Turístico Nórdico Reus|ap|||Carrer de la Mare Molas 26|43202||161|s5|mo
+Chalet (nom non renseigné)|ch|||12|43392||1gv|t3|mo

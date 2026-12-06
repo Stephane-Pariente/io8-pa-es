@@ -1,0 +1,6 @@
+@es_zoritadeloscanes|40.2|-3.1|es|Zorita de los Canes
+Posada de Zorita de los Canes|mh||16|Calle del Castillo 2|19119||10f|1mv|o
+Hospedería Real de Pastrana|h||||||1l4|1ex|o
+Hotel Altomira|h||||||zx|1w8|o
+Hotel Mayno|h|2||Calle Trarancon 1|||1os|1dx|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ot|1di|mo

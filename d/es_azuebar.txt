@@ -1,0 +1,5 @@
+@es_azuebar|39.7|-0.6|es|Azuébar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hotel Espadan|ap|1|10|Avenida Castellon, 10|12490||116|1rb||4
+La Posada de Chóvar|mh||||||15w|25s|o
+La Surera|mh||||||1bm|1gl|o

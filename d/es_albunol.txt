@@ -1,0 +1,4 @@
+@es_albunol|0|0|es|Albuñol
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Conchas, Las|h|2|30|Cl Paseo Maritimo 55|18700|||||1
+Beatriz|h|1|14|Cl Alfonso Zamora S/ 0|18700|||||1

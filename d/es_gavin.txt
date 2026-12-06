@@ -1,0 +1,9 @@
+@es_gavin|42.5|-0.5|es|Gavín
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Lausan|h|2|11|C/. Esperanza, 24|22639|||||7
+Gavín|h|1|10|Avenida Ordesa, 3|22639||x9|1k9||7
+Casa Rural Araceli|mh||5|Calle La Plaza 2|22639||x2|1xn|o
+Casa Chorche|mh||4|Calle Única 92|22639||xc|1k6|o
+Apartohotel Lausan|ap|2||Avenida de Ordesa|22639||x7|1kd|o
+Apartamentos Casa Diego|ap|||Avenida de Ordesa|22639||xa|1kf|mo
+Chalet (nom non renseigné)|ch||||||y0|1hh|mo

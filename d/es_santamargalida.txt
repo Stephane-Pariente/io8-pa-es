@@ -1,0 +1,62 @@
+@es_santamargalida|38.6|1.3|es|Santa Margalida
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Grupotel Gran Vista & Spa|h|4|440||||8zr|e92|o
+Tonga Tower|h|4|370||||8z3|e9p|o
+Exagon Park|h|4|285|Carrer RONDA DE LA PLETA, 46. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8x4|eea||5
+Son Baulo|h|3|251|Carrer RONDA DEL TORRENTE, 1. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Haiti|h|3|241|ARTA-ALCUDIA, KM 22, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Bq Can Picafort|h|4|235|Carrer ARENAL, 24. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||905|e9z||5
+Stil Picafort Park|h|4|234|Avinguda SON BAULÓ, 2. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Hotel Globales Janeiro|h|4|211|Carrer VIA DIAGONAL, 41. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8y4|eer||5
+Nordeste Playa|h|3|210|Carrer VIA FRANÇA, 10. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||904|eaf||5
+Thb Gran Playa|h|4|177|Passeig COLON, 126. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Farrutx|h|4|174|Miquel Del Sants Oliver, 3|||90k|e9e||5
+Vista Park|h|3|173|Avinguda ROMANÍ, 10. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8yd|eea||5
+Grupotel Montecarlo|h|4|169|Carrer JOVELLANOS, 2. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+The Sea Hotel|h|4|163|Pere Alcàntara Penya, 2||||||5
+Js Hotel Yate|h|4|156|Carrer VIA FRANÇA, 12. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Hotel Globales Concord|h|4|148|Carrer ISAAC PERAL, 82. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8y5|ef5||5
+Js Hotel Miramar|h|3|138|MAGALLANES S/N, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Zafiro Alzinar Mar|h|4|128|Carretera ALCUDIA-ARTA S/N , POLÍGON 2- SECTOR 6, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8yg|eab||5
+Bq Sarah|h|3|115|Avinguda DIAGONAL, 6. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Js Hotel Can Picafort|h|3|100|Carrer VIA ALEMANYA, 2. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Sultan|h|2|84|COLON, 147. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Ilusion Markus & Spa|h|3|83|Via SUÏSSA, 66. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Horitzo|h|3|75|Carrer VIA ALEMANYA, 1. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Galaxia|h|1|59|COLON, 91. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||901|eat||5
+Js Hotel Sol De Can Picafort|h|3|54|Passeig COLON, 88. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Hotel Octopus|h|2|36|Passeig Colon, 108. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Bonsai|h|3|29|ISAAC PERAL, 112. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Casal Santa Eulalia|h||25|SANTA MARGALIDA-CAN PICAFORT, KM. 6, S/N. 07450 SANTA MARGALIDA, Mallorca|07450|||||5
+Hostal Blanca|h|1|24|Passeig COLON, 79. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Vent I Mar|h|2|16|Avinguda JOSEP TRIAS, 1. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||90q|ea0||5
+Sarah|h|3|15||||8y4|eeh|o
+Sa Roqueta|h|2|11|Silenci, 18|||110|14l||5
+Africamar|h||||||908|e94|o
+Bauló Mar|h||||||8yf|ee5|o
+Blue Beach|h|1|||||90y|e9q|o
+Es Baulo Petit Hotel|ap|4||SANTA MARGALIDA, 28. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Llaüt Boutique Hotel|ap|4||Carrer RESIDÈNCIA, 1. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Mar Brava|h||||||902|e9v|o
+Montecarlo|h||||||90f|e8z|o
+Sol|h|4|||||90b|eab|o
+Tonga Tower Design Hotel & Suites|ap|4||ALCUDIA-ARTÀ NÚM 78, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458|||||5
+Vell Marí Hotel & Resort|ap|4||Carretera ARTA-ALCUDIA, 127. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8xh|eci||5
+Yate|h|4|||||8zz|eab|o
+Zafiro Can Picafort|ap|4|300|Avinguda CAMP D´AVALL, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8yy|e91|mo
+Zafiro Mallorca|ap|4|252|Avinguda SANTA EULALIA, 10. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||901|e7x|mo
+Can Picafort Palace|ap|4|185|Carretera ARTA-PTO.ALCUDIA, KM.22,9, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||8za|e9i|mo
+Africa Mar|ap|3||Passeig JOSEP TRIAS, 28. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||906|e93|m|5
+Dunamar|ap|4||COLON, 134. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||91b|e96|m|5
+Dunes Platja|ap|4||COLON,138-140.SOLAR 19 - SECTOR 5, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||91g|e8s|m|5
+Gran Bahia|ap|4||ALMIRANTE CERVERA, 1. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||||m|5
+Gran Vista & Spa|ap|4||ARTA - PORT D´ALCUDIA, 68. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||||m|5
+Hôtel (nom non renseigné)|h||||||90g|e91|mo
+Hôtel (nom non renseigné)|h||||||8wm|e54|mo
+Hôtel (nom non renseigné)|h||||||8hm|eq0|mo
+Maracaibo|ap|3||ALEMANIA, 24. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||||m|5
+Mariona|ch||||||8zb|e3f|mo
+Picafort Beach|ap|4||Avinguda COLON, 134. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||914|e9e|m|5
+Platja Daurada|ap|4||Avinguda COLON, S/N. 07458 Can Picafort, SANTA MARGALIDA, Mallorca|07458||||m|5
+Son Serra Sea Coast Villa|ap|||Carrer de Joan Frontera Riera 29b|07459||8qr|eww|mo
+Vila Rosa|ap|||Carrer de Joan Frontera Riera 25a|07459||8qq|ewz|mo

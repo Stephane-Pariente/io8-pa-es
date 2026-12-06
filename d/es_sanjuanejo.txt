@@ -1,0 +1,4 @@
+@es_sanjuanejo|40.4|-6.6|es|Sanjuanejo
+Casa Rural La Parcela|ch||||||1ab|v3|mo
+Casa Rural Ronda del Valle|ch|||Ronda del Valle 12|37591||1b2|ud|mo
+Casa Rural San Blas|ch|||Calle 15 de Octubre 11|37591||1bb|uc|mo

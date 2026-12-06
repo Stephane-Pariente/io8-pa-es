@@ -1,0 +1,4 @@
+@es_guadahortuna|37.4|-3.7|es|Guadahortuna
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+" Leyvamar "|pe||12|Cr Ctra. Cordoba-almeria Km. 176|18560||190|2b6||1
+Las Aguas del Arbuniel|h||||||1sr|1av|o

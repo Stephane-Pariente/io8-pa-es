@@ -1,0 +1,7 @@
+@es_guijuelo|40.4|-5.9|es|Guijuelo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Entredos|h|3|20|C/ La Encina, 26-28|37770||16z|1qh|o
+Albergue parroquial Santa María|ah|||Calle Larga 37|||19t|1as|o
+Alda Guijuelo|h|2||Calle SAN MARCOS, 3|37770|||||8
+Hotel Torres|h|2||Calle San Marcos 3|37770||183|1re|o
+Casa rural Arrieros Familia García|ch||4||||19z|1ae|mo

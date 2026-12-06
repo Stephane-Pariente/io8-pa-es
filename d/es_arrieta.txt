@@ -1,0 +1,13 @@
+@es_arrieta|29.0|-13.6|es|Arrieta
+Txoriene|h|1|10|Barrio Oxiñas, 78|48114||32nj|2bm0|o
+Aquablanca Suite Deluxe|mh||||||146|15p|o
+Location d'apartements|ah||||||z3|y9|o
+Residence Inn|h||||||32pt|2bcr|o
+Apartamentos El Charcón|ap|||Calle El Charcón 13|||10u|12z|mo
+Apartment Caracola (2)|ap|||Calle Cueva de los Verdes|||13k|152|mo
+Apartment Lapa (3)|ap|||Calle Cueva de los Verdes|||13k|152|mo
+Apartment Lara (1)|ap|||Calle Cueva de los Verdes|||13k|153|mo
+Casa Rural Barturen|ch||||||32px|2bcn|mo
+Castillo del Mar|ch||||||14c|167|mo
+Lina‘s Appsrtments|ap|||Calle Gaviota 7|35542||zz|127|mo
+Urresillo Landetxea|ch||||||32sm|2bgr|mo

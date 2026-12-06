@@ -1,0 +1,25 @@
+@es_castrojeriz|42.1|-4.3|es|Castrojeriz
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Orion|ah||22|Avenida de la Colegiata 28|09110||1h7|1b7|o
+La Posada De Castrojeriz|h|3|21|Cl/landelino Tardajos,3|09110||1ga|183|o
+Hotel Spa John Te Lo Busca|h|4|14|Calle REAL 13|09110||1g9|18t|o
+Iacobus|h|2|14|Paseo Puerta del Monte 3|09110||1g8|18b|o
+Posada Emebed|mo|3|10|Plaza Mayor 5|09110||1ga|18h|o
+Hotel La Cachava|h|1|9|Calle Real de Oriente 83|09110||1gn|1a7|o
+El Veredero|mh||6|Calle Real de Oriente 72|09110||1gi|1a0|o
+Hostal El Manzano|h|1|5|Avenida VIRGEN DEL MANZANO 5|09110||1hg|1bu|o
+Albergue Rosalía|ah||4|Calle del Cordón 2|09110||1gd|17z|o
+Casa Grevillea|mh||4|Calle Real de Oriente|09110||1gc|19h|o
+Casa Rural El Camino|ah||4|Camino de Santiago 1|09110||1h6|1at|o
+Casa Rural La casa cueva|mh||4|Calle del Castillo 103|09110||1gm|19x|o
+Albergue Casa Nostra|ah||3|Calle Real de Oriente 52|09110||1ge|19q|o
+Albergue A Cien Leguas|ah||2|Calle Real de Oriente 78|09110||1gj|1a3|o
+Refugio de peregrinos de San Juan|ah||2|Calle del Cordón 7|09110||1gj|17q|o
+Refugio de San Antón|ah||1|Ctra. Hontanas-Castrojeriz ( Convento de San Antón)|09110||1hi|1jt|o
+Albergue Ultreia|ah|||Calle Real de Oriente 77|09110||1gm|1a5|o
+Albergue de peregrinos San Esteban|ah|||Pl. Mayor 16|09110||1gh|18b|o
+Casa Rural La Mora Cantana|mh|||Avenida de la Colegiata 4|09110||1hg|1bj|o
+Casa Rural Real de Poniente|mh|||Calle Real de Poniente 32|09110||1gn|17u|o
+Meson De Castrojeriz|h|2||Calle CL/CORDON, 1|09110|||||8
+Quinta San Francisco|h|4||Carretera Hontanas 24|09110||1fy|19r||8
+Casa rural La Nuez|ch||||||1ll|zc|mo

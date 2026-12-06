@@ -1,0 +1,35 @@
+@es_galende|41.9|-6.9|es|Galende
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Don Pepe|h|2|17|Carretera Ribadelago km 14,6|49362||1nm|19w|o
+Albergue Juvenil San Diego|ah||||||1gj|1v6|o
+Albergue Juvenil San Martín de Castañeda|ah||||||1t3|1g7|o
+Albergue privado|ah||||||1ra|1oi|o
+Carmen|h|2||Carretera CARRETERA ILANES S/N|49350|||||8
+Casa Maribona|h|2||Carretera ILANES 1|49350|||||8
+Casa Rural Los Millares|h|4|||||1pu|146|o
+Cesar|h||||||1nk|18v|o
+El Chiviteiro|pe|||Calle C/ Ladrio, s/n|49361|||||8
+El Mirador de Sanabria|h||||||1tq|1f7|o
+El Recreo|h|3||Calle CORREDOIRA S/N|49361|||||8
+Hostal Restaurante El Ruso|h||||||1kn|1u5|o
+Hotel rural «El Balcón del Lago»|h||||||1sr|1cn|o
+La Yensula|h|4||Calle Río Truchas 17|49350||1e5|1z9||8
+Los Chanos|h|2||Carretera DEL LAGO s/n|49360|||||8
+Los Rochi|h|2||Carretera Ilanes 35|49350||1fi|1xt||8
+Martin|h|2||Plaza ESPAÑA 1|49362|||||8
+Rochi|h|1||Carretera Ilanes s/n|49350|||||8
+Villa Lucerna Sports And Hotel Resort|h|5||Polígono 4 PARCELA 2880 2880|49361||1rw|1lw||8
+Apartamentos Rurales Doña Petra|ap||||||1td|1lv|mo
+Appartement touristique (nom non renseigné)|ap||||||1tc|1m6|mo
+Cabañas de madera Sanabria|ch||||||1u6|1n2|mo
+Cabañas el Ruso|ch||||||1kh|1uf|mo
+Casa Rural Entre Acebos|ch|||Calle del Canto 32-34|||1hb|1dx|mo
+Casa Rural Leonor|ch||||||23m|1un|mo
+Casa Rural Nika|ch|||Calle Peña 7|||23p|1uu|mo
+Casa Rural Xiromo|ch||||||23y|1ve|mo
+Casa rural "Molino de montaña"|ch||||||1bz|23h|mo
+Casas Rurales|ch||||||1nq|1sd|mo
+Chalet (nom non renseigné)|ch||||||1kk|1uj|mo
+Chalet (nom non renseigné)|ch||||||1rv|1jv|mo
+El Fontano|ap|1||Carretera LAGO S/N|49360||1kt|1tf|m|8
+Hôtel (nom non renseigné)|h||||||1nn|19q|mo

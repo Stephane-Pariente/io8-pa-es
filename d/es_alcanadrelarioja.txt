@@ -1,0 +1,4 @@
+@es_alcanadrelarioja|42.3|-2.3|es|Alcanadre (La Rioja)
+Albergue de Peregrinos|ah||||||tv|1dg|o
+Albergue de peregrinos de Alcanadre|ah|||Calle San Isidro 7|26509||sx|1dk|o
+La Casa Azul de Ramón y la Asun|mh|||Trasera de Pilares 29|26509||ss|1e3|o

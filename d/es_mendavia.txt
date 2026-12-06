@@ -1,0 +1,4 @@
+@es_mendavia|0|0|es|Mendavia
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Petit Abay Mendavia|pe|2||De la Estación 27|31587|||||10
+Villa de Mendavia|h|||Ayuntamiento 7|31587|||||10

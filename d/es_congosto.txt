@@ -1,0 +1,9 @@
+@es_congosto|40.3|-6.8|es|Congosto
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Prieto|pe|||C/ La Estación, Nº 18|24398||w3|nwl||8
+Los Rosales|h|2||Carretera AUTOVIA A6 KM 377|24398|||||8
+Nruta|h||||||hxf|2oj|o
+Pensión Salomé|h||||||iho|29u|o
+The Rock Suites & Spa|h|3||Paraje LA PEÑA DE CONGOSTO S/N|24398||hxw|25k||8
+Casa Rural Calzada Real|ap||||||hw5|25y|mo
+Hôtel (nom non renseigné)|h|||Carretera de Toreno|||ir4|1ie|mo

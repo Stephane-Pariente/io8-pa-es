@@ -1,0 +1,8 @@
+@es_villardeciervos|41.8|-6.5|es|Villardeciervos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+HR Remesal|h||7|Calle del Mediodía 25|||13s|1nm|o
+El Salao|h|1|5|Calle Zamora 1|49562||133|1nn|o
+CTR Veniata|h||||||si|x0|o
+Lupus Silva|h|2||Calle EL MEDIO 12 B|49562|||||8
+Remesal|h|3||Calle Mediodía 25|49562|||||8
+Tres Lobitos|ap|2||Calle La Cuesta 9|49562||||m|8

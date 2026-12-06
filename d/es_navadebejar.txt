@@ -1,0 +1,4 @@
+@es_navadebejar|40.3|-5.9|es|Nava de Béjar
+Casa Rural "El Corral de la Antigua"|mh||5|Calle del Pocillo|37776||1cq|1pt|o
+Albergue las Palomas|ah||||||1af|1e9|o
+Casa Rural "Sierra de Béjar"|mh||||||1cx|1pl|o

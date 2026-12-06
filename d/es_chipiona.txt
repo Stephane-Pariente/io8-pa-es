@@ -1,0 +1,54 @@
+@es_chipiona|36.5|-9.0|es|Chipiona
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Best Costa Ballena|h|4|618|Plaza Europa Nº 6|11550||1ia|jw9||1
+Best Village Chipiona|h|4|420|PLAZA Europa Nº 2|11550|||||1
+Agaró Chipiona|h|4|102|Avenida De La Cruz Roja Nº 36|11550||1t8|jr3||1
+Sercotel Cruz Del Mar|h|4|68|Avenida De Sanlucar De Barrameda Nº 1|11550|||||1
+Chipiona|h|2|53|Cl Gomez Ulla, 19|11550||1tn|jrm||1
+Al Sur De Chipiona|h|3|50|Av De Sevilla, 101|11550||1s7|jrj||1
+Vertice Chipiona Mar|h|3|46|Paseo Costa De La Luz Nº 55|11550|||||1
+Brasilia|h|3|42|Av Del Faro, 12|11550||1u4|jr7||1
+Playa De Regla|h|3|30|Paseo Costa De La Luz Nº 29|11550||1t8|jqx||1
+Guadalupe|h|1|29|AV DE SEVILLA Nº - Calif.Nº 93|11550|||||1
+Española (la)|h|2|28|Cl Isaac Peral 3|11550|||||1
+Paquita|h|1|20|Cl Francisco Lara 26|11550|||||1
+Puerto (el)|h|1|19|Av Del Ejercito 10|11550|||||1
+Gran Capitan|h|1|18|CALLE CL FRAY BALDOMERO GONZALEZ Nº - Calif.Nº 7|11550|||||1
+Andalucia|h|1|17|Calle Larga Nº 14|11550|||||1
+Sevillana Costa|h|1|17|Calle Francisco Lara Nº 9|11550|||||1
+Quinto Pino (el)|h|2|16|Cr Rota, Km 3,3 0|11550|||||1
+San Miguel|pe||16|Av De Regla 79|11550|||||1
+Faro (el)|h|1|15|Av Del Faro, 25|11550|||||1
+Nuestra Señora De Belen|pe||15|Av Del Ejercito, 5|11550|||||1
+Cruz 1872 (la)|h|2|14|Calle Larga Nº 40|11550|||||1
+Cristina|h|1|13|C/. Ntra. Sra. De La O, Nº 79|11550|||||1
+Pozo Rey|h|1|13|Nuestra Señora De La O, 36|11550|||||1
+Tranvia (el)|h|1|13|Paseo Costa De La Luz, 27 Nº -|11550|||||1
+Concha (la)|h|1|11|Av Sevilla 70|11550|||||1
+Costa De La Luz|h|1|11|Av De Jerez 24|11550|||||1
+Nieves Chipiona|h|1|11|Av.de Cadiz, 67|11550||1t3|jrt||1
+Arcos (los)|h|1|10|Cl Clavel, 22|11550|||||1
+Galias (las)|h|2|10|Av De Sevilla Nº 65|11550|||||1
+Hospederia Nieves Centro|h|1|10|Calle Lara Y Araujo Nº 16|11550|||||1
+Naval|h|1|10|Cl Francisco Lara 14|11550|||||1
+Rompeolas|h|1|10|Av Jerez|11550||17do|13h||1
+Montserrat|h|1|9|Paseo Costa De La Luz, 45|11550|||||1
+Villa Mercedes|pe||9|Cl Delfin, 12|11550|||||1
+Galias Ii (las)|h|1|8|Av De La Cruz Roja Nº 52|11550|||||1
+Pinzapa|pe||8|Av Andalucia S/n 0|11550|||||1
+Hostal Avenida|h|1|7|Calle Clavel Nº 31|11550|||||1
+Rocio|pe||7|Cl Isaac Peral, 29|11550|||||1
+Nardos (los)|h|2|6|Calle Victor Pradera Nº 2|11550|||||1
+Victoria Mar|h|1|6|C/. Clavel, Nº 14|11550||1tj|jru||1
+Chipibeach B&b|h|1|5|C/rio Tajo, 30|11550|||||1
+El Faro|h||||||1u3|jr0|o
+Hotel Talaso Atlántico|h|4|||||1781|tk|o
+Monterrey Costa|h||||||1sp|jr9|o
+Soremna|h||||||173a|uc|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1r2|jrk|mo
+Doña Reyes|ap|1||Avda. De Regla Nº 56|11550||||m|1
+Hôtel (nom non renseigné)|h||||||1u2|jr1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1un|js0|mo
+Marina Luz|ap|2||Av De Sevilla, 88|11550||1s5|jre|m|1
+Santo Rostro|ap|||Avenida de Nuestra Señora de Regla 71|11550||1sc|jrt|mo
+Villa|ap||||||17ao|x0|mo

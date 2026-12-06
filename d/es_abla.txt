@@ -1,0 +1,7 @@
+@es_abla|37.0|-2.9|es|Abla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirasierra|pe||4|Carretera De Almeria, 13|04510|||||1
+Albergue de peregrinos|ah||2|Calle San Antón 2|04510||12w|wr|o
+Albergue de pereginos "La Escuela"|ah||||||10m|1ch|o
+Hostal restaurante Mirasierra|h||||||148|xc|o
+Las Tres Villas|h||||||11n|1gk|o

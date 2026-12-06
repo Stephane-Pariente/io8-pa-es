@@ -1,0 +1,7 @@
+@es_manzanares|38.7|-3.5|es|Manzanares
+Parador de Manzanares|h|4|49|Autovía del Sur - A4|13200||27g|wy|o
+Antigua casa de la bodega|h||||||2bz|yx|o
+El Cruce|h|||Autovía del Sur Km 173|13200||2d7|wc|o
+El Hidalgo|h||||||yd|sv|o
+Hotel Los Desmontes|h|||Carretera de Manzanares a La Solana 87|||246|19h|o
+La Flor de la Mancha|mo||||||1jr|ui|o

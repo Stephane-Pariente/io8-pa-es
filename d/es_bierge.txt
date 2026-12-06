@@ -1,0 +1,11 @@
+@es_bierge|41.9|-0.3|es|Bierge
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hosteria Sierra De Guara|pe||20|C/ Oriente, S/n|22144|||||7
+Hostería De Guara|h|3|20|C/ Oriente, 2|22144||20x|1py||7
+Era Conte|h|1|5|C/ Serrator, S/n|22144|||||7
+Albergue Pertusa|ah||||||sg|1c7|o
+Casa Rufas|mh|||Calle de la Cruz 2-A|22144||21a|1p6|o
+Restaurante - Albergue El Salto|ah||||||23s|1ma|o
+Rincón de Guara|ah||||||212|1ol|o
+Appartement touristique (nom non renseigné)|ap||||||21f|1ot|mo
+Casa Borlas|ap||||||215|1oi|mo

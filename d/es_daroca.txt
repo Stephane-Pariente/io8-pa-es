@@ -1,0 +1,9 @@
+@es_daroca|41.0|-1.6|es|Daroca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Posada Del Almudi|h|3|30|Grajera, 5,7,9|50360|||||7
+Cienbalcones|h|3|29|Mayor, 88|50360|||||7
+La Casa De Las Aldeas|h|3|10|Pedro Ciruelo, 1|50360|||||7
+Legido|h||9|Crta. Sagunto Burgos, Km 220|50360||w9|1hg||7
+Casa Martell|h||4|Urb Del Pinar De San Cristobal|50360|||||7
+Hotel Agirina|h||||||wp|1hy|o
+Melihah|h|2||Mayor, 76|50360|||||7

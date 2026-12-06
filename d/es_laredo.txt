@@ -1,0 +1,11 @@
+@es_laredo|43.3|-3.6|es|Laredo
+Albergue Bajamar|ah|||Calle de Menéndez Pelayo 7|39770||v3|1fy|o
+Albergue Casa Loopez|ah|||Calle de Fuente Fresnedo 1|||uw|1gg|o
+Casa de la Trinidad|ah|||Calle de San Francisco 22|||ut|1gk|o
+El Risco|h||||||tr|1g5|o
+Hostal Restaurante El Carro|h||||||su|1g8|o
+Hotel Cortijo|h|||Calle de González Gallego 3|39770||ud|1ds|o
+Hotel Montecristo|h||||||uc|1du|o
+Hotel Ramona|h|1|||||ul|1fp|o
+Chalet (nom non renseigné)|ch||||||vf|1ko|mo
+Hôtel (nom non renseigné)|h|||Calle de Calvo Sotelo|||ub|1ds|mo

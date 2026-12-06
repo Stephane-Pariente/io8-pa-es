@@ -1,0 +1,7 @@
+@es_abegondo|43.0|-8.5|es|Abegondo
+Albergue de Presedo|ah||20|Presedo|15318||1l1|1t5|o
+A Ponte Noval|mh|||Mera de Arriba 9|15330||1gf|1y2|o
+Casa das Veigas|h|||As Veigas, Sarandós 1|15318||1pk|1bi|o
+Chalet (nom non renseigné)|ch|||5|||17s|1qh|mo
+Chalet (nom non renseigné)|ch||||||1ks|1bw|mo
+Chalet (nom non renseigné)|ch||||||1mh|1n8|mo

@@ -1,0 +1,33 @@
+@es_alaior|39.7|3.9|es|Alaior
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+San Valentin|h||312|C/llevant Núm. 2 Parc.h-2||||||6
+Sol Milanos|h||300|Platja Son Bou||||||6
+Sol Pingüinos|h||300|Platja Son Bou||||||6
+Club Royal Son Bou|h||252|Parc. 5 (apart. 11 Alaior)||||||6
+Jardin De Menorca|h||151|C. De L´escull De Sa Galera (parc. H-3)||||||6
+Bluesea Playa Azul|h||125|Pg. Marítim, 27||||||6
+Arenas De Son Bou|h||95|C/ Via Mare Nostrum, S/n|||1l8|1an||6
+Ibb Paradis Blau|h||59|Pg. De La Playa, Núm. 22||||||6
+Club Menorca|h||28|Pg. Maritim, 64, Parc. 37||||||6
+Sa Paissa|h||27|Av.central, 3||||||6
+Sa Barrera|h||26|C/ De Sa Barrera, Núm. 12|||1c5|1so||6
+Castell De Ló|h||17|Av. Central, 75|||1co|1tf||6
+Cap Menorca|h||15|Poligono 17 Parcela 14|||1fs|1gi||6
+Apartamentos Girasoles 36|h||||||1l4|1b1|o
+Club Mar Blau|h||||||1lo|1an|o
+Fontenille Torre Vella|h||||||1hb|1ko|o
+HG Jardín de Menorca|h||||||1mc|1al|o
+Menorca Experimental|h||||||1gu|1gj|o
+Royal Son Bou Family Club|h||||||1j5|1ds|o
+Sol Milanos Pingüinos|h||||||1j5|1da|o
+Son Bou Gardens - Zone 3|h||||||1k3|1cr|o
+Son Bou Gardens - Zone 4|h||||||1kl|1bk|o
+Son Bou Gardens - Zone 5|h||||||1kv|1ba|o
+Son Cart Bio|h|||Carretera de Son Bou|07730||1oi|1mo|o
+Torralbenc Hotel|h||||||1g0|1wc|o
+Torralbenc restaurant|h||||||1fz|1wf|o
+Torralbenc spa and gym|h||||||1g0|1wq|o
+Villa Mari|mh|||Carrer de Sant Jordi 42|||1dn|1te|o
+Chalet (nom non renseigné)|ch||||||1nk|1q9|mo
+Hôtel (nom non renseigné)|h||||||1cn|1tf|mo
+Hôtel (nom non renseigné)|h||||||1fw|1wa|mo

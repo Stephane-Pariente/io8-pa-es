@@ -1,0 +1,8 @@
+@es_fuenteelsazdejarama|37.4|-6.0|es|Fuente el Saz de Jarama
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Fuente El Saz|h|||CALLE Mayor 6|28140|||||9
+El Juncal|x|||CALLE Palomares 2|28140||13n|xk|m|9
+La Imprenta|x|||AVDA Julián Sánchez 3|28140||||m|9
+Luna|x|||CALLE Torrelaguna 13|28140||||m|9
+Mayor|x|||CALLE Mayor 7|28140||||m|9
+Mi Casuca|x|||CALLE Madrid 76|28140||||m|9

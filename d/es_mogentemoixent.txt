@@ -1,0 +1,9 @@
+@es_mogentemoixent|38.7|-1.0|es|Mogente/moixent
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Makasa|h|1|5|Calle Gregal, 1. Pol. Ind. Jaume I|46640||1bw|1so||4
+La Batuta|h||4|Avenida Guerrer De Moixent, 10|46640|||||4
+Albergue Las Ermitas de Vallada|h||||||1gz|2fj|o
+Casa della Erbe Valencia|ah||||||22l|242|o
+Cruz roja + Albergue|ah||||||1dw|1wx|o
+Hostal La Batuda|ah|||10|||1ck|1wu|o
+Chalet (nom non renseigné)|ch||||||1po|w6|mo

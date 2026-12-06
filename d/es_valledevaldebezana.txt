@@ -1,0 +1,10 @@
+@es_valledevaldebezana|42.8|-4.0|es|Valle de Valdebezana
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Soncillo|ah||||||198|1qd|o
+Balneario De Corconte|h|3||Carretera CL-630, KM. 2|09372||1s3|y1||8
+Camino De Burgos|pe||||09572||1i3|131||8
+El Capricho De Clemente|h|3||Plaza CARLOS II 12|09572||1b8|1ng||8
+El Escudo|h|1||Carretera BURGOS-SANTANDER, N-623, km. 84|09572|||||8
+La Pradera|h|3||Carretera Santander 18|09572|||||8
+Monica|h|1||Ctra. Burgos-santander, Km. 323|09572|||||8
+Molino de Luna|ch|3|10|Calle Diseminado 1|09572||1c9|1m8|mo

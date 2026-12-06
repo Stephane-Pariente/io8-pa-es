@@ -1,0 +1,6 @@
+@es_molinsderei|41.3|1.9|es|Molins de Rei
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Holiday Inn Express Molins de Rei|h|3|111|Carrer Primer de Maig 9|08750||sy|xw||3
+Ibis Barcelona Molins De Rei|h|2|104|Avinguda Caldes 60|08750|||||3
+Calasanz|h|3|24|Avinguda Barcelona 36-38|08750||uc|xe||3
+Ibis|h|2||Avinguda de Caldes 60|||w0|v6|o

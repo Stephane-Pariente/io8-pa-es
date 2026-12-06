@@ -1,0 +1,5 @@
+@es_laraya|42.9|-5.5|es|La Raya
+Hotel Restaurante La Braña|h|3|16||||19q|v5|o
+La Braña|h|1|12||||19q|v8|o
+Albergue La Braña|ah||||||19u|v4|o
+Ensidesa|h||||||19l|uq|o

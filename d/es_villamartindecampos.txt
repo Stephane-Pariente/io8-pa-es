@@ -1,0 +1,4 @@
+@es_villamartindecampos|41.9|-4.8|es|Villamartín de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural De Villamartin|h|3||Calle ARRABAL S/N|34170|||||8
+Posada de Campos|h|||Calle Arrabal|34170||wk|122|o

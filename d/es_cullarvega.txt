@@ -1,0 +1,3 @@
+@es_cullarvega|0|0|es|Cullar Vega
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Rosario Galindo|h|1|9|Calle Malaga S/n Nº Sn|18195|||||1

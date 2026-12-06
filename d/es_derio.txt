@@ -1,0 +1,9 @@
+@es_derio|43.1|-3.0|es|Derio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+New Bilbao Airport|h|3|55|Zarandoa, 3|48160||1le|ta|o
+Holiday Inn Express|h||||||1ll|th|o
+Holiday Inn Express Bilbao|h|3||Zarandoa Kalea, 5|48160|||||11
+Hospedería San José|h|||Barrio San Isidro 10|48160||1mv|x1|o
+Seminario|h|3||Larrauri, 1|48160||1hh|y5||11
+The Park|h|3||Camino Ereaga|48160|||||11
+Udondo|pe|||Mungialde Etorbidea, 3|48160||1hd|ux||11

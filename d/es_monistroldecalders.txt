@@ -1,0 +1,3 @@
+@es_monistroldecalders|0|0|es|Monistrol de Calders
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Masia del Sola|h||8|Carretera Sabadell-Prats KM 32|08275|||||3

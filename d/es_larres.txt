@@ -1,0 +1,6 @@
+@es_larres|42.4|-0.6|es|Larrés
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Churrón|h||16|Ctra. Acumuer-larrés, S/n|22612||18x|1nz||7
+El Churrón Ii|h||13|C/. Acumuer, S/n|22621|||||7
+Casa Rural Os Ormos|ap||4|Calle Santa Isabel 7|22714||193|1bd|mo
+Casa Bergua|ap|||Calle Santos Justo y Pastor 2|22714||193|1bk|mo

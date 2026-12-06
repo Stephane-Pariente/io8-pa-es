@@ -1,0 +1,16 @@
+@es_olmedo|41.1|-5.4|es|Olmedo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos Alcazarén|ah||||||236|5l7|o
+Albergue de Peregrinos Villeguillo|ah||||||16c|6bv|o
+Anden|h||||||1dm|5ke|o
+Castilla Termal Olmedo|h|4||Calle Sancti Espíritu|47410||1gg|5jz|o
+Don Alonso|h|2||C/ Gamazo, 7|47410|||||8
+Gran Posada La Mesnada|h|||Calle Buenavista 2|||1fw|5i3|o
+Hotel Balneario Villa De Olmedo|h|4||Carretera PAGO DE SANCTI SPIRITUS, S/N|47410|||||8
+Hotel Estación|h|4||Calle CAMINO ESTACIÓN 8|47410|||||8
+Hotel Pideras Blancas|h||||||1fc|5jt|o
+La Mesnadita|h|1||Plaza SAN JULIÁN 2|47410|||||8
+Olmedo Hostal Plaza|h|2||Plaza SAN ANDRES 7|47410|||||8
+Piedras Blancas|h|2||Ctra. Madrid-gijon, Km. 148|47410||a7j|1ee||8
+Casa rural La Olmedana|ch|||Calle C 40|47410||1fu|5jw|mo
+Casas Rurales Las Cavas|ch|||Calle Labrador 1|47410||1gk|5go|mo

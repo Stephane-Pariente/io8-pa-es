@@ -1,0 +1,4 @@
+@es_peligros|0|0|es|Peligros
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Conquista De Granada|h|4|38|Avda. Reina Sofía, S/n|18210|||||1
+Mirador De Fonseca|h|3|24|Avenida De Fonseca Nº 1|18210|||||1

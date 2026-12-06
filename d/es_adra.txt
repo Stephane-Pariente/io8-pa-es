@@ -1,0 +1,5 @@
+@es_adra|0|0|es|Adra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Mirador De Adra|h|4|90|Cl Fabricas, 84|04770|||||1
+La Curva|h|2|31|C/ Murcia, Nº 30|04779|||||1
+Rivera Y Brao|h|1|10|C.n. 340, Km 396 - Venta Nueva|04779|||||1

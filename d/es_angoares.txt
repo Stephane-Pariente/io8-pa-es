@@ -1,0 +1,13 @@
+@es_angoares|42.0|-8.7|es|Angoares
+Balneario de Mondariz|h|4|194||||1r3|1t2|o
+Pensión restaurante As Pontes|h||23||36867||17w|1iz|o
+A Cantaruxa Maruxa|mh||4||||1ky|1ve|o
+Albergue Juvenil da Picaraña|ah||||||1hc|1p7|o
+Apartamentos Mondaclaro|mh||||||1qo|1rv|o
+Boavista|mh||||||1da|22i|o
+Hotel CEMAR|h||||||1q9|1pn|o
+Pensión Anduriña|mh||||||1tb|1q8|o
+Plaza|h||||||1si|1wk|o
+Pousada do Cuco|mh||||||1t1|1pt|o
+Viñosbroso|mh||||||1k0|1x9|o
+Casa Uma|ch||||||10q|215|mo

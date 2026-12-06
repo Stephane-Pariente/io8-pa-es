@@ -1,0 +1,4 @@
+@es_burbaguena|40.9|-1.5|es|Burbaguena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Zamacén|h|1|6|C/ Cañar, S/n|44330||wz|17o||7
+Auberge de jeunesse (nom non renseigné)|ah||||||12y|13q|mo

@@ -1,0 +1,100 @@
+@es_conildelafrontera|36.1|-6.3|es|Conil De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hipotels Gran Conil|h|4|299|Calle Pleamar 2|11140||1ex|1k3|o
+Calas De Conil|h|4|295|Avenida Europa|11149|||||1
+Hotel ILUNION Calas de Conil|h|4|295|Urb. Cabo Roche,|11140||1lq|15s|o
+Gran Conil|h|4|292|Calle Pleamar Nº 2|11140|||||1
+Fuerte Conil Resort|h|4|282|Avenida Playa De La Fontanilla Nº S/n|11140||1ei|1kf||1
+DAIA Slow Beach Hotel Conil|h|5|236|Playa Playa De La Fontanilla Nº S/n|11140|||||1
+Barceló Conil Playa|h|4|210||||1g8|1ib|o
+Grupotel Conil Playa|h|4|210|Calle Cañada Del Rosal Nº 102|11149|||||1
+Garbi Costa Luz|h|4|197|Calle Fuente Del Gallo|11149|||||1
+Fergus Conil Park|h|4|139|Camino De La Fontanilla Nº S/n|11140||1dk|1l8||1
+Flamenco Conil|h|4|114|Calle De Sevilla Nº 64-68|11149|||||1
+Hipotels Flamenco Conil|h|4|114|Calle Sevilla 64-68|11140||1hd|1gl|o
+Mellizos (los)|h|1|63|CARRETERA NAL. 340 Km 17.3 Compl.Dom. EL COLORADO|11149|||||1
+Pradillo|h|3|50|Carretera Pradillo Nº S/n|11149|||||1
+Cumbres (las)|pe||49|CARRETERA NAL. 340 Km 17.0 Compl.Dom. EL COLORADO|11149|||||1
+Andalussia|h|3|46|CALLE 8 DE MARZO Nº 6 Compl.Dom. URBANIZACION CAÑADA HONDA|11140||1eq|1pj||1
+Diufain|h|3|46|Avda. Fuente El Gallo, S/n|11140||1fz|1kf||1
+Tres Jotas|h|2|39|Cl San Sebastian, 27|11140||1dv|1nr||1
+Oasis|h|1|32|Carril De La Fuente, 3|11140|||||1
+Conilsol|h|3|31|Jerez, S/n|11140|||||1
+San Vicente|h|2|30|CALLE JEREZ Nº 2 Calif.Nº A|11140|||||1
+Antonio|h|2|29|CARRETERA NAL. 340 Km 16,8 Compl.Dom. EL COLORADO|11149|||||1
+Oasis-atalaya|h|1|28|Camino Hijuela De Lojo|11140|||||1
+Alzocaire|h|1|25|Calle Cadiz Nº 25|11140|||||1
+Bari|h|1|22|Cl Carril De La Fuente 31|11140||1cu|1lq||1
+Blanco Y Verde|h|2|22|Cerrillo, 1|11140|||||1
+Al Andalus Conil|h|1|21|Pascual Junquera, Nº 65|11140|||||1
+Posada (la)|h|1|19|Quevedo Nº S/n|11140|||||1
+Campito|h|1|18|Cl Pascual Junquera, 10|11140||1cy|1na||1
+Almadraba Conil|h|3|17|Señores Curas, Nº 4|11140||1ck|1mr||1
+Mina (la)|h|1|17|Calle Reyes Católicos Nº S/n|11140|||||1
+Casa Del Arco (la)|h|1|16|Calle Capitan Perez Moreno Nº 5|11140|||||1
+Leonor|h|2|16|Calle Carretera Nº 2|11140|||||1
+Oasis Centro|h|1|16|Calle Carril De La Fuente Nº 1|11140|||||1
+Torre De Guzman|h|2|16|Cl Hospital 5|11140|||||1
+Cabo Roche|h|1|15|Carretera Puerto Pesquero - Roche Viejo|11149|||||1
+Fonda (la)|h|1|15|Calle Virgen Nº 2|11140|||||1
+Hostal del Faro|h|1|15|CARRETERA PUERTO PESQUERO Km 2|11149|||||1
+Lojo|h|1|15|Canarias, S/n|11140|||||1
+Pasajera (la)|h|1|15|Calle Herreria Nº 9|11140|||||1
+Playa Conil|h|2|15|Cl Carril De La Fuente S/n. 0|11140|||||1
+Antantie|h|2|13|Calle Prieta Nº 5|11140|||||1
+Costa De La Luz Ii|h|1|13|Pascual Junquera, 46|11140|||||1
+Rio Salado|h|1|13|CALLE Hnos. Alvarez Quintero Nº 16|11140|||||1
+Avenida|h|1|12|CARRETERA NAL. 340 Km 17,948 Compl.Dom. EL COLORADO|11149|||||1
+Bodega Galindo|h|1|12|Lagar, 2|11140|||||1
+Conil|pe||12|Calle Chiclana Nº 35|11140|||||1
+Flor De Lis|h|1|12|Calle Baleares Nº 11|11140|||||1
+Malia|h|1|12|Paseo Junquera, 46|11140|||||1
+Paco Pepe|h|1|12|Crtra. Del Punto, 20|11140|||||1
+Sonrisa Del Mar|h|1|12|Av De La Playa 3|11140|||||1
+Casa Alborada|h|1|11|C/ General Gabino Aranda Nº 5|11140|||||1
+Casandra|h|1|11|Sagasta/maria Santana 6|11140|||||1
+Hermanos Zara|h|1|11|Cl Pascual Junquera 69|11140|||||1
+Princesa Y El Guisante (la)|h|2|11|Calle Antonio Ureba Nº 14|11140|||||1
+Canario (el)|h|1|10|CARRETERA CADIZ-MALAGA Km 20,8|11149|||||1
+Casa Fina|h|1|10|CARRETERA De Conil Compl.Dom. CA-213 km 0.3|11140|||||1
+Conileña (la)|h|1|10|Arrumbadores, Nº 1|11140||1dy|1mm||1
+Yunque (el)|h|1|10|Crtra.el Punto, 5|11140|||||1
+Chiclanero (el)|h|1|9|Carretera De Roche|11149|||||1
+Extramuros|h|1|9|C/extramuros, 1º A|11140|||||1
+Ferreira|h|1|9|General Gabino Aranda, Nº 3|11140||1cq|1ms||1
+Maria Jose|h|1|9|Cl Magallanes, S/n|11140||pys|19yv||1
+Nuevo Hostal Pericon Conil|h|1|9|Calle Rosa De Los Vientos Nº 6|11140|||||1
+Pensión Socaire Conil|pe||9|Pl De España, 6|11140|||||1
+Salitre Rooms|h|1|9|Hernan Cortes, 12|11140||4y1|kx8||1
+Santa Catalina|h|1|9|Carcel, 2|11140|||||1
+Alojado De Velarde (el)|h|1|8|Calle Jose Velarde Nº 17|11140|||||1
+Brisas De Conil|h|1|8|Calle Fuente Vieja Nº 10|11140|||||1
+Tarantelo Conil|h|1|8|Cervantes, 10|11140|||||1
+Hotel Arena House|pe||7|Calle Extramuros Nº 2|11140|||||1
+Pericon|pe||6|Cl Rosa De Los Vientos, S/n 0|11140||1dr|1mx||1
+Alojamiento Rural El Charco del Sultan|h||||||1h8|1ok|o
+Apartahotel Rompeolas|ap|1||Carril De La Fuente|11140|||||1
+Aparthotel Loto Conil|h|||Calle de la Carretera|||1ej|1o2|o
+Apartment Las tres piedras|h||||||1e4|1ky|o
+Casas Fuente del Sol|h||||||1ie|1fj|o
+Daia Conil|h|5||Avenida de la Marina|11140||1e9|1kn|o
+Fuerte Costa Luz|h||||||1ei|1ki|o
+Hotel Marhava|h||||||1g7|1un|o
+LaLuz Surf Lodge|h||||||11t|1rf|o
+Meson Torre de Guzman|ah||||||1cm|1mn|o
+Piedramar|h||||||1ho|1h9|o
+Pradillo Conil|h|4|||||1gk|1lt|o
+Take Hostel Conil|x||7|Calle Almadraba Nº 7|11140||1c4|1n0|m|1
+Trozo de Luz|ap||1|Calle de Trafalgar 3|11140||1dx|1mv|mo
+Apartamentos Turísticos Ragel Costa|ap||||||11k|1s5|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Lepanto 7|||1e1|1n4|mo
+Casa Trujillo|ap||||||1gy|1kr|mo
+Chalet (nom non renseigné)|ch||||||11b|1v2|mo
+Chalet (nom non renseigné)|ch||||||10p|1uj|mo
+Chalet (nom non renseigné)|ch||||||10v|1tq|mo
+Conil Homes|ap|||Calle de Puerta Cádiz 8|||1cp|1mc|mo
+Hamus|ap|3||AVENIDA del rio Nº S/N|11140||||m|1
+Loto Conil|ap|3||Calle Carretera, Nº 39|11140||||m|1
+San Vicente|ap|1||Avda. De La Musica, Nº 17|11140||||m|1
+Villas Flamenco Beach|ap|||avenida Badajoz|||1ht|1g4|mo
+parning|ap||||||1d5|1nk|mo

@@ -1,0 +1,13 @@
+@es_arrecife|28.8|-13.7|es|Arrecife
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Arrecife Gran Hotel & Spa|h|5|160|Avda. Mancomunidad S/N,|35500||17r|14f||2
+Hotel Lancelot Playa|h|3|111|Avda. Mancomunidad, 9|_U||17z|144||2
+Hotel Diamar|h|3|90|Fred Olsen, 8|35500||184|13f||2
+Miramar|h|3|85|Avda. Coll, 2|_U|||||2
+Cardona|pe|2|62|18 De Julio, 11|35500||185|14n||2
+San Gines|pe|1|37|Molino, 9|35500||198|15r||2
+Hostal España|pe|1|26|Gran Canaria, 4|35000|||||2
+La Villa Vik|h|5|14|Urb. La Bufona , 1 Y 3|35550|||||2
+Ramos|pe|1|6|Gran Canaria, 3|_U|||||2
+Pitaya Coliving|mh|||Calle Jacinto Borges Diaz 57|35500||196|16k|o
+Vitahome Tribeca|ah|||Calle Antonio Porlier y Sopranis 4|||188|15r|o

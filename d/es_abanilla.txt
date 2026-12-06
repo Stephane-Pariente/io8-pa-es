@@ -1,0 +1,5 @@
+@es_abanilla|0|0|es|Abanilla
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+La Posada 'casa Pepe'|pe|||Calle Salzillo, 22|30640|||||14
+Santa Cruz|h|||Industrial El Semolilla (Carretera RM 414)|30640|||||12

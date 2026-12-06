@@ -1,0 +1,7 @@
+@es_torrelodones|40.2|-6.0|es|Torrelodones
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+La Finca de San Antonio|h||5||||39l|gbi|o
+Casa Cyril|mh||||||2xk|g7j|o
+El Solitario|h|||AVDA de Rosario Manzaneque 1|28250||ye|12t||9
+Hostal Pax Torrelodones|h|||CALLE Sama de Langreo S/N|28250||2v6|g07||9
+Pax Torrelodones|h|3||CALLE Sama de Langreo S/N|28250||2v6|g07||9

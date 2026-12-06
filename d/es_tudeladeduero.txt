@@ -1,0 +1,6 @@
+@es_tudeladeduero|41.4|-4.7|es|Tudela de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Ideal|h|1||Plaza PLAZA DEL PLANTIO, Nº 1|47320||1ee|yi||8
+Jaramiel|h|3||Ctra. Soria, Km. 14 (autovía 122)|47320|||||8
+Las Casitas del Jardín|h|||Calle Jaramiel 1|47320||1gx|s2|o
+Puerta Del Arco|h|3||Avenida AVENIDA VALLADOLID, 2|47320||1fy|wx||8

@@ -1,0 +1,4 @@
+@es_comares|0|0|es|Comares
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Atalaya|h|1|7|Cl Las Encinillas S/n 0|29195|||||1
+Mirador De La Axarquia|h|1|4|Encinillas 4|29195|||||1

@@ -1,0 +1,6 @@
+@es_villanovilla|42.5|-0.6|es|Villanovilla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Garcipollera|pe||5|Plaza, Nº 4||||||7
+Albergue de la Garcipollera|ah||4|Calle de la Plaza 4|22710||ws|vc|o
+Casa Rural Villanovilla|mh||3|Calle de la Iglesia 16|22710||wn|ve|o
+Chalet (nom non renseigné)|ch||||||16n|1b4|mo

@@ -1,0 +1,8 @@
+@es_melgardefernamental|42.3|-4.4|es|Melgar de Fernamental
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural|mh||8|Calle Sabiniano Sierra 5|09100||t2|17g|o
+Albergue Muncipal "Villa de Melgar"|ah||||||sx|16f|o
+Carrecalzada|h|2||Paraje Embarcadero de Carrecalzada|09100||um|xe||8
+Concha|ah||||||si|16v|o
+Leo|h|1||Gral. Mola, 6|09100|||||8
+Religiosas Sagrada Familia de Burdeos|ah|||Calle Sabiniano Sierra 4|09100||t3|17j|o

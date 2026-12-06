@@ -1,0 +1,18 @@
+@es_moraderubielos|38.8|-3.0|es|Mora De Rubielos
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mora|h|3|53|La Pinada, S/n|44400|||||7
+La Trufa Negra|h|4|39|Avda. Ibañez Martin, 10-14|44400|||||7
+Jaime I|h|3|31|Pza. De La Villa, S/n|44400|||||7
+La Rueda|h|3|21|Ctra. Alcala, Km. 0'900|44400|||||7
+Masia La Torre|h|3|11|Carretera 232, Km. 21,600|44400||az0|hhr||7
+La Vereda|h||5|Urbanización La Soledad, 38-40|44400||1d9|w0||7
+La Flor De La Vida|h||4|Urbanizacion Espinoso, 44|44400||w66|a4n||7
+01 suite Belea|mh||||||w9o|a4g|o
+02 suite Beigorri|mh||||||w9s|a4k|o
+03 suite Okolin|mh||||||w9v|a4m|o
+04 suite Bedats|mh||||||w9y|a4t|o
+05 suite Mirua|mh||||||wa0|a4p|o
+Basoa Suite|h||||||w9j|a4k|o
+Etxeberria|ah||||||wcw|a8m|o
+Juanzorena landetxea|ah||||||wcx|a8u|o
+Maison d'hôtes (nom non renseigné)|mh||||||b0w|gw1|mo

@@ -1,0 +1,4 @@
+@es_turegano|0|0|es|Turégano
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Casona Del Molinero|h|3||Calle CALLEJAS 8|40370|||||8
+Tio Javi By Thius|h|3||Calle CAMINO DEL MOLINO 16|40181|||||8

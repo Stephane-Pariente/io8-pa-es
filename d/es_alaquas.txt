@@ -1,0 +1,6 @@
+@es_alaquas|39.3|-0.6|es|Alaquàs
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Alaquas|h|3|65|Avenida Pablo Iglesias, 32|46970|||||4
+Plaza|h|3|28|Calle Hermanas Mirabal, 1|46970|||||4
+Checkin València - Alaquàs|h|||Avinguda Pablo Iglesias 12|46970||15u|12t|o
+Hostal Europa|h||||||17s|10l|o

@@ -1,0 +1,4 @@
+@es_santantonidebenaixeve|39.4|-0.6|es|Sant Antoni de Benaixeve
+Motel Luve|mo|3|42|Calle Vereda 40|46184||183|t3|o
+Casa Aloe Almeria. Pensión|mh||||||ze|ug|o
+Finca BabaCool|ap||||||1ll|10z|mo

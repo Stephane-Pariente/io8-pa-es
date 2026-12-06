@@ -1,0 +1,59 @@
+@es_girona|41.8|2.7|es|Girona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+DoubleTree by Hilton Hotel Girona|h|4|115|Carrer Mossèn Joan Pons 1|17001||1ex|uv|o
+Ibis|h|2|115|Carrer Francesc Ferrer 16-18|17006|||||3
+URH Girona|h|4|115|Carrer Joan Pons 1|17001|||||3
+Hotel Cmc Girona|h|4|111|Carrer de Barcelona 112|17003||1bc|vm||3
+Ibis Budget|h||92|Carrer Francesc Ferrer 16-18|17006|||||3
+Carlemany|h|4|90|Plaça Miquel Santaló s/n|17001|||||3
+Hotel AC Palau de Bellavista|h|4|74|Pujada dels Polvorins 1|17004||1dq|101|o
+Hotel Palau De Bellavista Girona|h|4|74|Pujada dels Polvorins 1|17004|||||3
+Gran Ultònia|h|4|72|Carrer Gran Via Jaume I 22|17001||1fj|xm||3
+Hotel BESTPRICE Girona|h|1|51|Avinguda de Mariano Álvarez de Castro 2|17001||1ee|x3||3
+Peninsular|h|3|48|Carrer Nou 3|17001|||||3
+Costabella|h|3|47|Avinguda França 61|17007||1j7|ww||3
+Ultònia|h|3|45|Carrer Gran Via Jaume I 22|17001||1fh|xp||3
+Hotel Ciutat De Girona|h|4|44|Carrer del Nord 2|17001||1fc|y5||3
+Condal|h|1|38|Carrer Joan Maragall 10|17002||1dz|xr||3
+Palau Fugit|h|4|25|Carrer BONAVENTURA CARRERAS I PERALTA 4|17004||1ff|yx||3
+Erba By Pillow|h|2|22|Carrer d' Ultònia 1|17002|||||3
+Nord 1901|h|4|21|Carrer Nord 7|17001||1fd|y3||3
+Europa|h|2|16|Carrer Juli Garreta 23|17002||1dl|x4||3
+Mercè|h||16|Carrer Sant Ignasi 11|17003|||||3
+Pensio Viladomat|h||16|Carrer dels Ciutadans 5|17004||1f0|yp|o
+Casa Cacao|h|4|15|Plaça de Catalunya 23|17002||1ei|y3||3
+Hotel Museo Llegendes|h|4|15|Carrer del Portal de la Barca 4|17004|||||3
+Alhambra|h||14|Carrer Bassegoda 18|17006|||||3
+Hotel Museu Llegendes de Girona|h|4|14|Carrer del Portal de la Barca 4|17004||1ge|ym|o
+Bed Breakfast 10 Girona|h||12|Carrer Saragossa 10|17003|||||3
+Viladomat|h||10|Carrer Ciutadans 5|17004|||||3
+Hostal Milana|h||9|Plaça Sant Pere 8|17007|||||3
+Històric|h|4|8|Carrer Bellmirall 6|17004||1fr|z5||3
+Pensió Borràs|h||8|Travessia Auriga 6|17004|||||3
+Bellmirall|h||7|Carrer de Bellmirall 3|17004|||||3
+Pensio Bellmirall|h|2|7|Carrer de Bellmirall 3|17004||1fr|z4|o
+BB Bells Oficis|h||4|Carrer Germans Busquets 2|17004|||||3
+El Porxo Bb|h||4|Pujada de la Creu de Palau 54|17003|||||3
+La 19|h||4|Carrer de la Mare de Déu del Mont 19|17005|||||3
+Quiet Apartment Girona|mh||1|Pujada a la Torrassa 58|17007||1gj|104|o
+Alberg - residència Cerveri de Girona|ah||||||1f2|ys|o
+BYPILLOW The Bloom|h||||||1dz|xr|o
+Bed & Breakfast|h|||Carrer de Saragossa 10|||1bp|w6|o
+Bells Oficis|mh||||||1ew|yh|o
+Can cocollona|ah||||||1cw|vc|o
+Carlemany Girona|h|4||Plaça de Miquel Santaló|17002||1dm|xp|o
+Casa Cundaro|h||||||1fw|yv|o
+Flateli Lorenzana 35 C|mh|||Carrer Bisbe Lorenzana 35 1-3|17002||1dl|xd|o
+Girona Loft Apartments|h|||Carrer de la Barca 17|||1gd|yk|o
+Hap Dreams|mh||||||1f5|zc|o
+Hostal Coll|h|1||Carrer de les Hortes 24|17001||1f7|xx|o
+Hostatgeria del Monestir de Sant Daniel|ah||||||1ga|111|o
+Hotel peninsular Sarah|h||||||1er|y0|o
+Pension Margarit|h|||Carrer d'Ultònia 1|17002||1do|yc|o
+Pensión Borrás|h|1||Travessia de l'Auriga 6|17005||1em|yq|o
+Sleep&Stay San Daniel|mh|||Carrer de la Torrassa 20|||1gh|103|o
+ibis Girona Costa Brava|h||||||1j1|wo|o
+ibis budget Girona Costa Brava|h||||||1j3|wm|o
+Athenou Apartaments|ap||||||1f1|za|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pujada a la Torrassa 27|17007||1gi|zx|mo
+Mas Vinyoles|ap||||||16t|1ks|mo

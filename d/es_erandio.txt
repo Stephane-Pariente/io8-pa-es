@@ -1,0 +1,6 @@
+@es_erandio|43.2|-3.1|es|Erandio
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Hotel Blu Sondika|h|||Avda. La Avanzada 2-4|||s1|17z|o
+Nebarrebak|pe|||Kalea/Calle Jado Kalea, Nº 4|48950|||||11
+Paratene Ostatu|pe|||Erandiogoikoko San José, 1|48950||u7|15d||11
+Hôtel (nom non renseigné)|h||||||vl|18i|mo

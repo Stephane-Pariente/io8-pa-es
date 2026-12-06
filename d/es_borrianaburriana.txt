@@ -1,0 +1,9 @@
+@es_borrianaburriana|39.7|-0.2|es|Borriana/burriana
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Aloha|h|2|30|Avenida Mediterraneo, 74|12530|||||4
+Beatriz|h|1|21|Calle D'artur Perucho I Badia, 30|12530||1fy|xc||4
+Verasuits|pe||12|Camino Ecce-homo, 14-d|12530|||||4
+Alquería Calatrava B&B|h||7|Avinguda la Marina 3|12530||1g2|y9|o
+Edificio Alqueria De Calatrava|pe||7|Avenida La Marina, 3|12530|||||4
+Jardin|pe||4|Pasaje San Juan Bosco, 11|12530|||||4
+Puerto Azahar Burriana|ap|1|20|Calle Illes Columbretes, 15|12530||||m|4

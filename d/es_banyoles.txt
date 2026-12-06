@@ -1,0 +1,12 @@
+@es_banyoles|42.0|2.6|es|Banyoles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+L'Ast|h|2|27|Passeig Dalmau 63-69|17820|||||3
+Mirallac|h|4|27|Passeig Darder 50|17820||wc|17a||3
+Fonda La Paz|h||13|Carrer del Ponent 18|17820|||||3
+Ca l'Arpa|h|4|8|Carrer Indústria 5|17820|||||3
+Casa Maui|h|1|7|Carrer PERE ALSIUS I TORRENT 17|17820|||||3
+Ca la Flora|h||5|Carrer Llibertat 91|17820||xy|19c||3
+Can Xabanet|h||5|Carrer Carme 24-27|17820|||||3
+Alberg de Banyoles|h||||||wn|1a5|o
+Ca La Lidia|ap||||||te|1ae|mo
+Casa de Colònies el Vilà|ch||||||x8|14u|mo

@@ -1,0 +1,6 @@
+@es_estamariu|42.2|1.4|es|Estamariu
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+L'hotelet d'estamariu|h|3|14|Carrer Soldevila 32|25719||1c5|y2||3
+L'Era de Cal Bastida|h||8|Carrer Soldevila 8|25719|||||3
+La Quera|h||4|Carretera N-260, km 219 s/n|25719|||||3
+Dolçet L'Hotel|h||||||16h|tu|o

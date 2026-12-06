@@ -1,0 +1,9 @@
+@es_peralada|42.2|2.8|es|Peralada
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Peralada Wine Spa Y Golf|h|5|54|Carrer Rocabertí s/n|17491|||||3
+De la Font|h|2|12|Baixada Font 15-19|17491|||||3
+Castell De Vallgornera|h|3|9|Camí VALLGORNERA s/n|17491|||||3
+Hostal Can Palol|h||8|Carrer Sant Joan 5|17491||u2|1mh||3
+La Masia de Montpedrós|h||4|Mas Cerdà|17491||zu|1cw|o
+Can Salas Casa Rural|h|||Carrer de Figueres 13|17753||1gx|1jz|o
+Hotel Canaleta Hera|h|5|||||1hb|1jy|o

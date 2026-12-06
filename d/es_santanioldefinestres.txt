@@ -1,0 +1,5 @@
+@es_santanioldefinestres|41.9|2.5|es|Sant Aniol de Finestres
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Ventós|h|4|10|Carretera Sant Iscle Colltort s/n|17154|||||3
+La Vall del Llèmana|h||7|Carrer Sant Esteve 14|17154|||||3
+Can Buch|h|1|6|Disseminat MAS CAN BUCH S/N|17154||zu|138||3

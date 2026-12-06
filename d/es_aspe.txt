@@ -1,0 +1,11 @@
+@es_aspe|38.2|-0.9|es|Aspe
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Ya|h|2|24|Avenida 3 De Agosto, 40|03680|||||4
+Motel Mayordomo|h|1|8|Carretera De Novelda, Km 5,6|03680||17s|z6||4
+Albergue del Peregrino y Juvenil de Orito|ah||||||1da|1mw|o
+Hostal Pasaje|mh||||||1f8|10p|o
+Hostal Suiza|mh||||||1g3|zt|o
+Hotel Avenida|h|||Avenida de Aspe 30|||1dn|1am|o
+Hotel Palacios|h||||||1fz|12s|o
+Hotel Restaurant Palacios|h|3|||||1fy|12t|o
+Bellevall|ap|1|14|Camino Silvano (paraje La Ofra), 18|03680||||m|4

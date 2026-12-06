@@ -1,0 +1,8 @@
+@es_moradebre|40.9|0.5|es|Móra d'Ebre
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Gastronòmic La Creu|h||15|Avinguda Comarques Catalanes 75|43740|||||3
+Casa Michaels|h||6|Carrer de Santa Madrona 15|43740|||||3
+7 de Ribera|h||4|Carrer Gràcia s/n|43740|||||3
+Casa del Castell|h|3|4|Carrer Calvari 2-4|43740|||||3
+Hostal Font de Móra|ah||||||1jw|162|o
+Hostal La Creu|h|||Avinguda de les Comarques Catalanes 75|43740||1gc|12p|o

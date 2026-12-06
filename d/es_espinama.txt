@@ -1,0 +1,9 @@
+@es_espinama|43.0|-4.9|es|Espinama
+Albergue Briz|ah||5||39588||zf|v8|o
+Hotal Puente Deva|mh||||||zp|uv|o
+Máximo|ah||||39588||zf|vs|o
+Nevandi|h|1|||39588||zp|vd|o
+Puente Deva|ah|1|||39588||zn|v9|o
+Remoña|ah||||39588||zi|vj|o
+Sebrango|mh||||||z3|w7|o
+Sobrevilla|h||||39588||zx|vh|o

@@ -1,0 +1,5 @@
+@es_purullena|37.2|-3.4|es|Purullena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Caminero|h|1|11|Av Andalucia 30|18519||ww|1l2||1
+" Ruta Del Sur "|pe||9|Cr Carretera De Granada 2|18519||4my|6ln||1
+Cuevas Almagruz|h||||||116|1ci|o

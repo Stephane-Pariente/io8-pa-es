@@ -1,0 +1,13 @@
+@es_mino|43.2|-8.4|es|Miño
+Albergue Marista|ah|||Ctra. Perbes Arbosa 150|15607||1ec|1eq|o
+Albergue de Miño|ah||||||16j|1hi|o
+Albergue de peregrinos de Miño|ah|||Rúa das Marismas|||15s|1ha|o
+Albergue de peregrinos de Miño|ah||||||16j|1hi|o
+Casa Basi|mh||||||168|1fw|o
+Casa Pousadoira|mh||||||y4|1wc|o
+Hostal la Terraza|mh||||||14g|1hm|o
+Hotel Crisol de las Rías|h|||Rúa Loios 53|||16r|1fg|o
+Pensión Casa Savi|mh||||||1cn|1h5|o
+Pensión O Cantiño *|mh|||Rúa Loios 39|15630||16d|1fo|o
+Chalet (nom non renseigné)|ch|||7 B|15635||11k|1su|mo
+Hôtel (nom non renseigné)|h|||161|||11n|1h4|mo

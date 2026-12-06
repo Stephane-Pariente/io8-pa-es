@@ -1,0 +1,19 @@
+@es_calamillor|39.4|3.2|es|Cala Millor
+Bluesea Cala Millor|h|3|208|Carrer de les Caravel·les 4|07560||1jc|1ep|o
+Hipotels Hipocampo|h|4|204|Carrer Bonança 4|07560||1ip|1ez|o
+Hipotels Hipocampo Playa|h|4|204|Avinguda de Sa Coma 45|07560||1gl|1f8|o
+Hipotels Hipocampo Palace|h|5|203|Carrer de s'Estanyol 13|07560||1gx|1ei|o
+Hipotels Said|h|4|187|Avinguda del Bon Temps 23|07560||1ip|1ed|o
+Meliá Cala Millor|h|4|171|Carrer Castell 7|07560||1fw|1fm|o
+Hipotels Bahía Grande|h|4|159|Carrer Castell 1|07560||1g4|1f5|o
+Hipotels Bahía Cala Millor|h||140|Carrer Castell|07560||1fz|1ff|o
+BLUESEA Don Jaime|h|3|120|Carrer de Sa Jordana 20|07560||1l6|1fo|o
+Universal Hotel Bikini|h|4|108|Carrer de les Caravel·les 9|07560||1j7|1f0|o
+Hipotels Mercedes|h|4|96|Avinguda de Sa Coma 1|07560||1hw|1ex|o
+Protur Atalaya Apartamentos|h|3|78|Carrer del Sol Naixent|07560||1jo|1eu|o
+Apmts La Santa María|h||||||1in|1dy|o
+Castell de Mar|h||||||1ij|1eu|o
+La Pinta|h||||||1jf|1es|o
+La Santa María Playa|h||||||1ij|1ea|o
+Vista Blava|h|||Carrer de ses planes|||1kl|1em|o
+Xaloc|ap||5|Carrer d'Es Rafalet|07560||1kg|1fm|mo

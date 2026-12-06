@@ -1,0 +1,7 @@
+@es_santvicencdemontalt|41.4|2.4|es|Sant Vicenç de Montalt
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Mora de Dalt|h|3|11|Barri Font Mitjana 3|08394|||||3
+Ab Boutique Hotel|h|4|10|Passeig DEL MARQUES DE CASA RIERA 7|08394|||||3
+Montaltmar|h||9|Avinguda Montaltmar 1|08394|||||3
+Castell de l'Oliver|h|4|7|Cases Can Milans s/n|08394||1fz|wn||3
+Can Colomer|mh||||||1oc|yn|o

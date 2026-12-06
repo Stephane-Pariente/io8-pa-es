@@ -1,0 +1,4 @@
+@es_valledevaldelucio|0|0|es|Valle de Valdelucio
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Cañada|h|1||Carretera CTRA/BURGOS-AGUILAR|09127|||||8
+La Cañada|pe|||Carretera CTRA/BURGOS,3|09127|||||8

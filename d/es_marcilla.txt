@@ -1,0 +1,7 @@
+@es_marcilla|42.2|-1.9|es|Marcilla
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Hostal La Atalaya|h||||||12j|sn|o
+Hotel Villa Marcilla|h||||31340||11c|1e8|o
+La Antigua Azucarera|h|2||de la Azucarera 2|31340|||||10
+Palacio Ochagavia|h||||||1fy|sv|o
+Villamarcilla|h|4||Estación, s/n 0|31340|||||10

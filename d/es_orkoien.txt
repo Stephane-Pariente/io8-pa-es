@@ -1,0 +1,4 @@
+@es_orkoien|0|0|es|Orkoien
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Andía|h|4||Ipertegui 1|31160|||||10
+El Prado|pe|1||Bordaldea 16 1º D|31160|||||10

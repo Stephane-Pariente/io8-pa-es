@@ -1,0 +1,8 @@
+@es_castillejoderobledo|41.4|-3.6|es|Castillejo de Robledo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Senda|mh||6|Calle de las Eras 39|||18a|t1|o
+El Mirador De Los Templarios|h|1||Las Eras, 119|42328|||||8
+El Robledal I y II|mh|||Calle de la Iglesia|||17j|t1|o
+Isabel y Fernando|mh|||Calle de la Erilla 12|||184|sv|o
+La Sabina|h|2||Calle DOÑA GREGORIA ARRANZ 6|42382||188|sb||8
+Venta De Corpes|h|1||Real, 39|42328||18d|t9||8

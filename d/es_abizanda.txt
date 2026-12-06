@@ -1,0 +1,11 @@
+@es_abizanda|42.1|0.0|es|Abizanda
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Restaurante Casa Fumanal|h|3|10|C/. Afueras, S/n. Bº Solanilla|22392|||||7
+Albergue Casa Salinas|mh||||||133|1se|o
+Albergue de Ligüerre|ah||||||1ec|1in|o
+Casa A Chaminera|h||||||1au|1iv|o
+Casa Fumanal|h|||C/ Afueras|22392||141|1km|o
+Casa Rural El Rincón de Abizanda|mh|||Calle Alta 4|22392||13i|1ii|o
+Hotel de Ligüerre|h||||||1fs|1nq|o
+Pajar de Moreta|h||||||1ap|1j0|o
+Maison d'hôtes (nom non renseigné)|mh||||||138|1se|mo

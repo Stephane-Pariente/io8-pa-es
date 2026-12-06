@@ -1,0 +1,10 @@
+@es_santantonidevilamajor|41.5|2.2|es|Sant Antoni de Vilamajor
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Llobera|h||8|Avinguda Alfons I 22|08459|||||3
+Hotel Molí Cardedeu|mh||5|Carretera de Cànoves 106|||13s|17d|o
+Can Ribalta|h||||08459||19w|1h9|o
+can puigOriol RAMASAN|ah||||||1d3|13z|o
+Casa Moderna de Totxana|ch||||||12o|1jv|mo
+Casa Modernista|ch||||||12l|1jk|mo
+Casa Modernista|ch||||||12i|1kf|mo
+Torre Montserrat|ch||||||125|18n|mo

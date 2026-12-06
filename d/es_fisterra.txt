@@ -1,0 +1,34 @@
+@es_fisterra|42.7|-9.4|es|Fisterra
+Hotel Rústico Finisterrae|h||17||||1kx|10c|o
+Hostal Rivas|ah||9|Rúa Alcalde Fernández 53|15155||1lb|11j|o
+Hotel Naturaleza Mar da Ardora|h||6|Rúa da Potiña|15155||1lp|10f|o
+Albergue O Encontro|ah||5|Rúa do Campo 7|15155||1l7|11u|o
+Albergue da Paz|ah||5|Rúa Víctor Cardalda 11|15155||1kr|12g|o
+Albergue Por Fin|ah||4|Rúa Federico Ávila 19|15155||1le|11m|o
+Albergue Ara Solis|ah||2|Rúa Ara Solís 3|15155||1l2|123|o
+Albergue La Espiral|ah||2|Rúa Fonte Vella 19|15155||1l7|11s|o
+Albergue Mar de Rostro|ah||2|Rúa Alcalde Fernández 45|15155||1lj|11i|o
+Albergue de Peregrinos Fisterra|ah||2|Rúa Real 2|15155||1lp|121|o
+Albergue Cabo da Vila|ah|||Avenida da Coruña 13|15155||1m7|125|o
+Albergue Finistellae|ah|||Rúa Manuel Lago Pais 7|15155||1ko|124|o
+Albergue Mar de Fóra|ah||||||1lg|113|o
+Albergue de Sonia Buen Camino|ah|||Rúa da Atalaia 11|||1lq|117|o
+Albergue provisional de Peregrinos|ah||||||1l7|12j|o
+Apartamentos O Almacén|mh||||||1mm|128|o
+Hospedaxe Memorias de Sophia|mh||||||1md|12a|o
+Hostel Albergue Oceanus|ah|||Avenida da Coruña 33|15155||1md|121|o
+Hotel Costa da Morte|h|||Rúa Alcalde Fernández 73|15155||1l1|11n|o
+Hotel Rústico Prado da Viña|h|||Camiño Barcia 40|15155||1m3|11e|o
+Hotel Sempre Fisterra|h|3||Rúa Real 42|15155||1le|121|o
+Hotel Temático do Banco Azul|h||||||1l5|12e|o
+Langosteira|h|||61|||1mq|11t|o
+Mar de Fisterra|h|||Rúa San Roque|15154||1nb|11l|o
+O Semáforo de Fisterra|h|||Carretera del Faro|15155||1ev|zl|o
+Pensión López|mh||||||1m4|124|o
+Residencia Turística Mirador Fin da Terra|mh|||Rúa do Montarón 15|||1m3|11o|o
+Vida Finisterre Centro|h||||||1ll|11p|o
+La Casa de Ana|ap||3|Rúa das Pardas 8|15155||1nq|11c|mo
+Apartamento Finisterrae|ap|||Rúa Cabello 5|15155||1n8|11h|mo
+Casa da Ramona|ch||||||1l0|10d|mo
+Finisterrae Faro|ap||||||1kr|109|mo
+Vivenda de Uso Turístico Finisterrae Mar|ap||||||1le|10t|mo

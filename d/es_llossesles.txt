@@ -1,0 +1,4 @@
+@es_llossesles|39.7|2.9|es|Llosses, les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+L'Hostalet|h||7|Carretera Llosses KM 174,5|17512||17o|117||3
+CDRPortavella|h||5|Edifici Sant Martí de Vinyoles 5|17512|||||3

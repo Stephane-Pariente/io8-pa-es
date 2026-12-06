@@ -1,0 +1,5 @@
+@es_villablanca|37.2|-7.5|es|Villablanca
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural Terrablanca|h|1|15|PARAJE LA TABOA Nº s/n|21590|||||1
+Villablanca|pe||10|C/real De La Feria, Nº. 3|21590||s0|17m||1
+Hotel Terrablanca|h|||Paraje la Taboa|21590||rv|14z|o

@@ -1,0 +1,3 @@
+@es_castrillodelval|42.1|-4.3|es|Castrillo del Val
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Camino De Santiago|h|3||Carretera LOGROÑO KM 102|09193||1h7|1aw||8

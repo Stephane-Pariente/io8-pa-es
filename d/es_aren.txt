@@ -1,0 +1,6 @@
+@es_aren|0|0|es|Aren
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Domenc|h|2|11|C/ El Sol, 31|22583|||||7
+Lo Pas D'arán|h||7|Ctra. Nacional 230, Km. 98,5|22583|||||7
+Escarlá|h||5|Ctra. N-230, Km. 101|22583|||||7
+Anmella|pe||4|Plaza Iglesia, S/n|22583|||||7

@@ -1,0 +1,15 @@
+@es_bocairent|38.6|-0.8|es|Bocairent
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+L'estació|h|3|14|Calle Parc De L'estació, S/n|46880|||||4
+Ferrero|h|5|12|Carretera Ontinyent-villena Km. 16|46880|||||4
+L'agora|h|3|8|Calle Sor Piedad De La Cruz, 3|46880||1a1|1go||4
+Casa Rural Mirador|mh||6|Carrer del Mirador 19|46880||1aj|1h6|o
+L'agora Rooms|pe||5|Calle Sor Piedad De La Cruz, 7-1ª|46880||1a1|1go||4
+Casa Montana|mh||4|Carrer Sor Piedad de la Cruz 13|46880||1a0|1gm|o
+Casa Rural Mariola|ah||||||1df|26w|o
+Casa Rural Masia l'Alboret|mh||||46880||1am|1na|o
+Hostal Monterrey|ah||||||1pd|1ew|o
+Hostel Villa Carmen|ah||||||19r|1iy|o
+Pension Mariola|h||||||1e8|26w|o
+Riera d'Agres|ah||||||1ho|25r|o
+Burhan spain|ap||||||1ol|1l0|mo

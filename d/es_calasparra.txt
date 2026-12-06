@@ -1,0 +1,4 @@
+@es_calasparra|0|0|es|Calasparra
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Hostería La Merced|h|||Calle El Olivarejo, 7|30420|||||12
+Hotel Primavera|h|||Avenida Cooperativa Virgen de la Esperanza, 23|30420|||||12

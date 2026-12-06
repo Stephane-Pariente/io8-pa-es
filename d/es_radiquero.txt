@@ -1,0 +1,2 @@
+@es_radiquero|42.0|-0.2|es|Radiquero
+Apartamentos Villacampa|ap|1||Calle de La Iglesia 8|22145||1c0|1if|mo

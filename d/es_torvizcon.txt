@@ -1,0 +1,5 @@
+@es_torvizcon|36.7|-3.5|es|Torvizcón
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Moreno|pe||7|Arroyo Plaza, 4|18430|||||1
+Kamala Akademie Alpujarra Retreats|mh||5|Puerto Jubiley|||1fi|18s|o
+Hotel Sahyl|h|1||Calle Carretera|||1dt|1jg|o

@@ -1,0 +1,30 @@
+@es_lastrillala|39.2|-4.3|es|Lastrilla (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Agroturismo Petit Hotel Son Perdiu|h||||||1kg|1jph|o
+Apartamentos Veladíez|h||||||dm8|1jy|o
+Avenida Del Sotillo|h|2||Avenida . DEL SOTILLO, 1|40196|||||8
+Cerro De La Fuente|pe|||Cerro DE LA FUENTE, 33|40196|||||8
+El Mirador|h|2||Ctra. De Valladolid, Nº 3|40196|||||8
+Hostal Restaurante Boal|h||||||dmw|1ih|o
+Las Brasas|h|2||Plaza LA COSTANA 1|40196|||||8
+Las Dos Jj|pe|||Carretera VALLADOLID S/N|40196|||||8
+Puerta De Segovia|h|4||Carretera DE SORIA 12|40196||dlx|1ju||8
+Venta Magullo|h||||||dld|1jg|o
+Venta Magullo - Complejo Hostelero|h|2||Carretera CTRA. SORIA-PLASENCIA, KM. 189|40196|||||8
+Yolanda|pe|||C/ Cerro De La Fuente, 50|40196||1eg|1ju5||8
+la Verana|h||||||1gp|1jq3|o
+Ap. Llimonera|ch||||||1fi|1ju6|mo
+Apartments Susana|ch||||||1en|1jug|mo
+Aralso|ap|2||Avenida GRAN CANARIA, 20|40196||dl9|1kx|m|8
+Casa Granada|ch||||||1fe|1jua|mo
+Casa Jasmin A|ch||||||1er|1jub|mo
+Casa Jasmin C|ch||||||1es|1jud|mo
+Casa Lavanda|ch||||||1fe|1ju9|mo
+Casa Llimonera|ch||||||1fh|1ju5|mo
+Casa Olivo|ch||||||1fc|1ju9|mo
+Casa Sandra + Casa Palmeras|ch||||||1e2|1juu|mo
+Casa Taronja|ch||||||1ff|1ju4|mo
+Casa Yacaranda|ch||||||1ff|1ju6|mo
+Chalet (nom non renseigné)|ch||||||1k0|1jr8|mo
+Hôtel (nom non renseigné)|h||||||1r1|1jjm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1eh|1jud|mo

@@ -1,0 +1,51 @@
+@es_sarria|42.6|-7.6|es|Sarria
+Hotel Alfonso IX|h|4|60|Rúa do Peregrino 29|27600||1d2|1gn|o
+Albergue Alma do Camino|ah||10|Rúa da Liberdade 199|27600||1d1|1hj|o
+Albergue Puente Ribeira|ah||8|Rúa do Peregrino 23|27600||1cv|1gf|o
+Albergue La Casona de Sarria|ah||5|Rúa San Lázaro 24|27600||1eb|1ds|o
+Albergue do Mosteiro da Madalena|ah||5|Avenida da Mercede 60|27600||1do|1dt|o
+Albergue Barbacoa del Camino|ah||4|Rúa dos Esqueiredos 1|27600||1cf|1e4|o
+Albergue Don Álvaro|ah||4|Rúa Maior 10|27600||1d6|1ew|o
+Albergue International|ah||4|Rúa Maior 57|27600||1d9|1fm|o
+Albergue Oasis|ah||4|12|27600||1ct|1i3|o
+Albergue Mayor|ah||3|Rúa Maior 64|27600||1d7|1fn|o
+Pensión Escalinata|ah||3|Escalinata da Fonte 10|27600||1d8|1fr|o
+Albergue Obradoiro|ah||2|Rúa Maior 49|27600||1db|1f9|o
+Albergue A Pedra|ah|1||19|27600||1ct|1id|o
+Albergue Credencial|ah|||Rúa do Peregrino 50 b|27600||1ck|1gz|o
+Albergue Internacional|ah|||Rúa Maior 57|||1db|1fc|o
+Albergue Iñaki Goikuria Aterpetxea|ah|||Markinako errepidea 3|01139||2ts|10v6|o
+Albergue Los Blasones|ah|||Rúa Maior 31|27600||1d9|1f3|o
+Albergue Matías Locanda Italiana|ah|||Rúa Maior 4|27600||1d5|1et|o
+Albergue O Durminento|ah|||Rúa Maior 44|27600||1da|1ff|o
+Albergue San Lázaro|ah|||Rúa San Lázaro 7|27600||1e8|1e2|o
+Albergue Xunta de Sarria|ah|||Rúa Maior 79|27600||1db|1ff|o
+Albergue de peregrinos de Sarria|ah|||Rúa Maior 79|27600||1da|1fs|o
+Albergue dos Oito Marabedís|ah|||Rúa Conde de Lemos 23|27600||1cy|1er|o
+Albergue dpCristal|ah||||||1ct|1hs|o
+Andaina|ah|||Rúa da Liberdade 11|||1ez|1em|o
+Aqua Rooms Sarria|mh|2|||||1d7|1fl|o
+Baixo a Lúa|mh|2|||||1cp|1h2|o
+Barullo|ah||||||1cq|1hg|o
+Casa Barán|mh|3|||||1db|1fa|o
+Casa Kely|mh|||30|27600||1cr|1id|o
+Casa Matías|mh||||||1eq|1ez|o
+Casa Taboada|mh|3|||||1d9|1f0|o
+Casa da Marquesa|mh||||||1df|1fs|o
+El Malecón|mh|2|||||1d8|1ge|o
+El Rinconcito de dpCristal|mh|2|||||1d2|1hd|o
+Hotel Novoa|h|1||Praza da Constitución 4|27600||1d5|1f0|o
+Hotel Roma|h|3||Rúa da Liberdade 2|||1f2|1ed|o
+Hotel Villa de Sarria|h|2|||||1cr|1fx|o
+La Casona de Sarria|mh|3|||||1e7|1e8|o
+Pensión Don Álvaro|mh||||||1d3|1ey|o
+Pensión La Estación|mh|2|||||1er|1fg|o
+Pensión Praza Camelias|h|||Rúa Camelias 9|27600||1e8|1fe|o
+Pensión Rúa Peregrino|mh|2|||||1cw|1gw|o
+Pensión Sarria|mh|2|||||1dz|1g3|o
+Pensión Serrano|mh||||||1cw|1hz|o
+Siete en el camino|ah|||10|27600||1cu|1i2|o
+Travesía Rooms|ah|1|||||1da|1fn|o
+casa solance|ah|1|||||1db|1fd|o
+dp Centro Histórico|mh|1|||||1d9|1f2|o
+Apartamentos Ático Credencial|ap|||Rúa do Peregrino 31|||1cw|1gn|mo

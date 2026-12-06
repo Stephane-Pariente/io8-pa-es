@@ -1,0 +1,9 @@
+@es_lantz|42.8|-1.8|es|lantz
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Iribarnia Nekazal Hotela|h||22|calle San Jose 8|31798||1it|1dx|o
+Albirena|mh||||||1k8|168|o
+Iribarnia|h|3||San José 8|31798|||||10
+Lantzeko aterpetxea|ah|||San Jose kalea 12|31798||1ix|1e2|o
+Txolinenea|mh|||6|31798||1is|1e2|o
+Baleztenea|ap||||||1iv|1dz|mo
+Hôtel (nom non renseigné)|h||||||1m2|19h|mo

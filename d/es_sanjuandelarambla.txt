@@ -1,0 +1,11 @@
+@es_sanjuandelarambla|28.2|-16.8|es|San Juan de la Rambla
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Finca San Juan|h||8|C/ Mazape|38420|||||2
+El Hostal del Cubo|ah||5|Calle El Sol 2|38420||1hz|16e|o
+Hotel Rural Finca San Juan|h|3|||||1gw|17d|o
+Casa Cho Juan|ch||||||1du|14i|mo
+Casa Rural Virgen del Rosario|ap||||||1i9|1b3|mo
+El Faro|ch||||||1i0|19z|mo
+Finca Casa Tejero|ch||||||1cf|156|mo
+Finca La Gotera|ch||||||1cg|154|mo
+La Casa del Arbol|ap||||||1gu|z8|mo

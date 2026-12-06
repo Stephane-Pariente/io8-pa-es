@@ -1,0 +1,10 @@
+@es_elciego|42.3|-2.8|es|Elciego
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Casa Rural Rojanda|mh||5||||1of|1e5|o
+Ciudad de Cenicero|h|4|||||1e8|18b|o
+La Cueva landetxea|mh||||||1nj|1f8|o
+Marques De Riscal The Luxury Collection|h|5||Torrea 1|01340|||||11
+Valdelana|mh||||||1ng|1f6|o
+Villa De Elciego|h|2||Norte 1|01340||1nz|1ei||11
+Casa Rural La Corchea|ap||4|Barco kalea 19|01340||1nf|1eg|mo
+La Corchea|ap|||Barco kalea 19|01340||1nd|1ee|mo

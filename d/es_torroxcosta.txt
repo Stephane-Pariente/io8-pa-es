@@ -1,0 +1,12 @@
+@es_torroxcosta|36.6|-4.1|es|Torrox-Costa
+Iberostar Waves Málaga Playa|h|4|413|Avenida Ferrara|29793||10o|zr|o
+Apartamentos Fuerte Calaceite|h||||||11x|1ad|o
+Centro de Ocio y Tiempo Libre “Cristo Rey”|mh|||Avenida del Faro 7|29793||zi|13e|o
+Atico Buenavista|ap|||Calle Casa Balcones 3|29793||10v|116|mo
+Villa Canderi|ch||||||134|18c|mo
+Villa El Sueño|ch||||||137|18a|mo
+Villa Luisa Seaview 1|ch||||||116|17z|mo
+Villa Luisa Seaview 2|ch||||||115|180|mo
+Villa Luisa Seaview 3|ch||||||115|180|mo
+Villa Luisa Seaview 4|ch||||||114|182|mo
+Villa Marrakesch|ch||||||127|183|mo

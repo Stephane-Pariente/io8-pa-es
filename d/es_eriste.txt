@@ -1,0 +1,5 @@
+@es_eriste|42.4|0.3|es|Eriste
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Tres Picos|h|1|19|Ctra. Benasque, S/n|22469|||||7
+Eriste|h|2|14|Ctra. Benasque, S/n|22469||1gs|1ig||7
+Casa Rosita|h||10|Ctra. Benasque, Km. 92,50|22469|||||7

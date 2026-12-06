@@ -1,0 +1,7 @@
+@es_carucedo|42.3|-6.9|es|Carucedo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Aira Do Trigo|pe|||C/general, 14|24442|||||8
+Gonzama|h|1||Calle CAMINO DE YERES, S/N|24442|||||8
+Hotel Medulio|h|2||Calle MEDULAS SN|24442||18i|10q||8
+La Peregrina|h|3||Calle LAS MEDULAS 21|24442||1fr|12q||8
+Meson Agoga|pe|||Calle LAS MEDULAS|24442|||||8

@@ -1,0 +1,3 @@
+@es_olombrada|41.3|-4.3|es|Olombrada
+Hôtel (nom non renseigné)|h||||||x3|1d9|mo
+La Higuera|ch|||Calle Real 12|40220||w1|139|mo

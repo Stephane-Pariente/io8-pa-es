@@ -1,0 +1,4 @@
+@es_fuentepalmera|0|0|es|Fuente Palmera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Carlos Iii|h|1|12|Calle Paseo Blas Infante, S/n|14120|||||1
+Posada Herrera Ruiz|pe||7|Reloj, Nº 6|14110|||||1

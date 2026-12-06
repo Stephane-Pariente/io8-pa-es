@@ -1,0 +1,11 @@
+@es_pozuelodealarcon|40.2|-4.0|es|Pozuelo de Alarcón
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Ac La Finca|h|4||PASEO Club Deportivo 1|28223||1p6|1ij||9
+Eurostars I Hotel|h|4||CALLE Virgilio 4|28223||1iu|1ks||9
+Exe Pozuelo|h|3||CALLE Luis Buñuel 21|28223||1j4|1mu||9
+Hostal Jaenes|h|1|||||1te|1ey|o
+La Cabaña|pe|||CALLE Cáceres 1|28223|||||9
+Nodis Pozuelo Apartamentos Hotel|h|1||AVDA Europa 26|28224|||||9
+Sercotel Pozuelo|h|4||Cmno De Las Huertas, 2|28223||1u2|1el||9
+Appartement touristique (nom non renseigné)|ap||||||1un|1mn|mo
+avenida de Europa 24 Pozuelo de Alarcón, Madrid|ap||||||1un|1mn|mo

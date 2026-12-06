@@ -1,0 +1,8 @@
+@es_casetas|42.5|-3.1|es|Casetas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+San Miguel|h|3|20|Del Palacio, 3, 1º 2º 3º 4º|50620|||||7
+Conchi|pe||13|La Parra, 5|50620||1fo|17d||7
+El Andaluz|h||13|Avda Logroño, 23 C/ Parque Ric|50620|||||7
+Casa Pita|pe||4|San Miguel, 30|50620|||||7
+Albergue juvenil Fernán González|ah||||||1e3|18w|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fn|170|mo

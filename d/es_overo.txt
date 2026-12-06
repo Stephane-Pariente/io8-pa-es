@@ -1,0 +1,4 @@
+@es_overo|43.4|-6.0|es|Overo
+La Posada de Overo|h||||33416||14c|wj|o
+Pensíon la Estacion|mh||||||xy|104|o
+Terramar|h||||||153|141|o

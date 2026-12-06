@@ -1,0 +1,6 @@
+@es_lavin|43.0|-3.8|es|Lavín
+Albergue El Carrascal|mh||||39806||1h6|1ry|o
+Albergue La Incera|mh||||||1j3|1wc|o
+Posada el mirador|mh||||39806||1h9|1s1|o
+La Cabaña de la Cascada|ch||||||1kx|1nd|mo
+Las casucas del Asón|ch||||||1rf|1is|mo

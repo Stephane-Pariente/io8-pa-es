@@ -1,0 +1,10 @@
+@es_agudina|41.9|-7.3|es|A Gudiña
+Albergue de Peregrinos|ah||||||18x|19i|o
+Albergue de Peregrinos Casa da Viúva|ah|||Avenida Beato Sebastián de Aparicio|||18l|187|o
+El Cazador|h|2|||||126|1w0|o
+Hostal A Madrileña|mh||||||18i|1a7|o
+Hotel Bruma II|h|2|||||17h|167|o
+Hotel Relojero|h|1|||||17u|169|o
+Mesón Erosa|h||||||105|x7|o
+Pensión Don Pepe|mh||||||12d|1w7|o
+Óscar|h||||||18k|1a0|o

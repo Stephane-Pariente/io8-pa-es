@@ -1,0 +1,9 @@
+@es_ripoll|42.0|2.0|es|Ripoll
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Trobada|h||62|Passeig Honorat Vilamanyà 4|17500||1jo|1hl||3
+Solana del Ter|h|3|39|Carretera C-17 KM 92.5|17500||1em|1if||3
+Ca la Paula|h||11|Carrer Pirineus 6|17500|||||3
+Hostal Ripollès|h||8|Plaça Nova 11|17500|||||3
+Cal Campaner|mh|2|||||11z|12f|o
+Portavella Turisme Rural|mh||||||11v|122|o
+Turisme Rural La Font Les Llosses|ch||||||18r|10h|mo

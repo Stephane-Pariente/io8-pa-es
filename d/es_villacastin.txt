@@ -1,0 +1,8 @@
+@es_villacastin|40.6|-4.6|es|Villacastín
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Buenos Aires|h|1||Carretera MADRID-CORUÑA, KM 84|40150|||||8
+El Candil|h|2||Carretera N. VI MADRID - LA CORUÑA, KM. 88|40150|||||8
+Hostal El Peñón|mo||||||1d6|1m7|o
+Hosteria El Pilar|h|1||Calle Caballeros (Carretera MADRID- CORIÑA km 84) 17|40150||1dy|1go||8
+Victoria|h|1||Carretera N-110, KM. 227|40150|||||8
+La Casona Alpau|ch||||||1di|1fd|mo

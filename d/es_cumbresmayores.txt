@@ -1,0 +1,3 @@
+@es_cumbresmayores|0|0|es|Cumbres Mayores
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Cabañas De Buffalos|x||14|FINCA LA LANCHA Km 2|21380||||m|1

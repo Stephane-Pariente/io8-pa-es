@@ -1,0 +1,6 @@
+@es_lastorresdecotillas|37.9|-1.4|es|Las Torres de Cotillas
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Albergue Turístico de las Torres de Cotillas|ah|||Av. Parque Tercera Avenida 100A|30565||tf|19q|o
+Las Torres|pe|||Narciso Yepes|30565|||||14
+Los Romeros|h|||Urbanizacion Los Romeros -Calle D, 1|30565|||||12

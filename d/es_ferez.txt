@@ -1,0 +1,12 @@
+@es_ferez|38.2|-2.3|es|Férez
+Agroturismo La Artezuela|h||||||1bv|1hp|o
+Casa Miranda|h||||||ti|318|o
+Casas Rurales El Parador|h||||||19s|1jb|o
+Cortijo Los Pradillos – Alojamiento en casa rural|h||||||15g|2b3|o
+Hostal Posada de la Sierra|h||||||t6|30b|o
+Hotel Moreno|h||||||1xq|1zg|o
+Los Olmos Alojamiento Rural|mh||||||vd|335|o
+Posada Maruja|ah||||||2mq|2nz|o
+Casa Rural La Granja|ch||||||19z|1hy|mo
+Chalet (nom non renseigné)|ch||||||19x|1j3|mo
+Chalet (nom non renseigné)|ch||||||1ad|1jd|mo

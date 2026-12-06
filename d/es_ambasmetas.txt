@@ -1,0 +1,4 @@
+@es_ambasmetas|42.5|-7.1|es|Ambasmetas
+Casa Cantadora|ah||2||||19z|1bg|o
+Albergue Das Ánimas|ah||1|Calle Campo Bajo 3|24524||1a0|1bj|o
+El Rincón del Apóstol|ah||||||19x|1b0|o

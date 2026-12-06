@@ -1,0 +1,14 @@
+@es_laorotava|28.2|-16.7|es|La Orotava
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Parador De Turismo Las Cañadas Del Teide|h|3|37|Las Cañadas Del Teide, S/N.,|38300|||||2
+Victoria|h||14|Hermano Apolinar, 8, 8|38300|||||2
+Gato Azul Coliving|ah||11|Calle León 41|38300||1ga|1d3|o
+Orotava|h||6|C/. Carrera Escultor Estevez, 17|38300|||||2
+Alhambra|h|2|5|Nicandro Gonzalez Borges, 19, 19|38300|||||2
+Casa Nati|pe|1|4|Boruga, 20, 20|38300|||||2
+Silene|pe|2|3|Tomas Zerolo, 9, 9|38300|||||2
+Hostel Mamio Verde Tenerife|ah||||||1kj|1ir|o
+Hotel Rural La Orotava|h||||||1gj|1ci|o
+Hotel Rural Victoria|h||||||1gb|1ck|o
+Jardin Secreto|h||||||1gh|1cg|o
+Finca Las Toscas|ap|||Calle Amapola 16|38312||1fm|17e|mo

@@ -1,0 +1,8 @@
+@es_xunqueiradeambia|42.0|-7.9|es|Xunqueira De Ambia
+Albergue de Peregrinos|ah|||Rúa Asdrúbal Ferreiro|32670||1k2|1b4|o
+Casa Rural Miraval|mh||||||1ks|1a3|o
+Casa do Mosteiro|mh||||||sf|1ug|o
+Casa do Souto|h||||||1l0|1a3|o
+Couso Galán|ah||||||th|2j7|o
+Fundación Ramón González Ferreiro|ah||||||1jh|16f|o
+Pension Casa Tomas|ah||||||1kw|19u|o

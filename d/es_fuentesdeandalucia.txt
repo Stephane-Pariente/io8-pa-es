@@ -1,0 +1,3 @@
+@es_fuentesdeandalucia|0|0|es|Fuentes De Andalucia
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Manolo|pe||16|Cl Carrera 145|41420|||||1

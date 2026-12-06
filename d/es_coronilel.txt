@@ -1,0 +1,4 @@
+@es_coronilel|0|0|es|Coronil, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Don Juan|h|1|8|C/ Bosque, 2|41760|||||1
+Maras|pe||5|Sol, 14|41760|||||1

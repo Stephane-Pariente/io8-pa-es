@@ -1,0 +1,39 @@
+@es_altea|38.4|-0.2|es|Altea
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Cap Negret|h|4|252|Carretera Valencia-alicante, Km. 132|03590||1m3|18x||4
+Sh Villa Gadea|h|5|202|Partida La Olla Urb. Villa Gadea, S/n|03590|||||4
+Zem Wellness Clinic Altea|h|5|95|Calle Suecia, S/n|03590|||||4
+Galera Del Mar|h|1|26|Calle Tórtola, 7, 7|03599|||||4
+Altaia Art I Platja|h|3|24|Calle Sant Pere, 28|03590|||||4
+San Miguel|h|1|24|Avenida Mar, 65|03590|||||4
+Nomad Hotel & Spa Altea|h|5|22|Calle Costera Dels Matxos, 8|03590|||||4
+Tossal D'altea|h|4|22|Calle Plà De Castell, 96|03590|||||4
+El Fornet|h|1|20|Calle Beniarda, 1|03590|||||4
+Maison Salva|h||20|Calle Salva, 1|03590|||||4
+El Trovador|h|2|17|Partida Cap Negret, Olla De Altea, 15|03590||1mp|19k||4
+La Mar|pe||11|Calle La Mar, 82|03590||1iu|15n||4
+La Serena|h|3|11|Calle Alba, 10|03590|||||4
+Abaco Altea|h|3|10|Calle Salva, 13|03590|||||4
+Blue Sardine 56|h||10|Calle La Mar, 56|03590|||||4
+Altea House|h||9|Calle La Mar, 58|03590|||||4
+Altea Karma|h||9|Calle Les Piteres, 1|03590|||||4
+Blue Sardine|h||9|Calle La Mar, 54|03590||1j3|15x||4
+Ocean Lounge|h||8|Avenida Puerto, 3|03590|||||4
+Ábaco Fusión|h|3|8|Calle Santísima Trinitat Y Calle Unió 1, 2|03590|||||4
+Casa Del Mar|h||7|Calle La Mar, 51|03590||1iu|15n||4
+Gran H La Marina|pe||7|Calle La Mar, 100|03590||1ig|155||4
+Luxury Nit I Dia|h||7|Calle La Mar, 3|03590|||||4
+Perla Blanca|h||7|Calle Sant Josep, 34|03590|||||4
+Altea Paradise 1917|h|2|6|Partida Los Arcos, 50|03590|||||4
+Moona Hostal Altea|h||6|Calle La Mar, 52|03590|||||4
+Portanova|h||5|Calle Belén, 10|03590|||||4
+La Costera|h||4|Calle Costera Mestre La Música, 8|03590|||||4
+Altea Suite Vault|h|5|1|Carrer Sant Pau 25|03590||1j9|14p|o
+Altaia|h|||Carrer Sant Pere 28|||1ic|15b|o
+Altea Beach|h|4|||||1s5|1hy|o
+Moona|mh||||||1j4|15y|o
+Mimar Altea Rooms|ap|2|5|Calle Carreta, 18|03590||||m|4
+Casa Eline|ap||||||1il|149|mo
+Casa Torre de Bellaguarda Altea|ap|||Carrer de la Cantereria 7|||1jy|15o|mo
+Maison Condesa|ap|||Carrer de la Tórtola 30|03590||1rc|1fm|mo
+Residencial Solmarina|ap|||Carrer Costa Dorada 32|03599||1ty|1cx|mo

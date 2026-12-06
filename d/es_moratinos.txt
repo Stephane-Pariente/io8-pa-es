@@ -1,0 +1,2 @@
+@es_moratinos|42.2|-5.1|es|Moratinos
+Hostal Moratinos|ah|2|5|Calle REAL 12|34349||18l|1cn|o

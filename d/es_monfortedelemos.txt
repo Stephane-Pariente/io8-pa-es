@@ -1,0 +1,8 @@
+@es_monfortedelemos|42.4|-7.7|es|Monforte De Lemos
+Parador de Monforte de Lemos|h|4|50|Plaza Luis de Góngora y Argote|27400||yf|1gm|o
+Albergue Santiago 15|ah||||||xp|1cz|o
+Hostal As Viñas|ah||||||16n|2dc|o
+Hotel Cardenal|h||||||xu|1ff|o
+Hotel Casa Reboiro|h|||Bergazos - Ribasaltas 4|27410||176|1l7|o
+Ribeira Sacra|h|||Rúa do Conde 17|||x8|1fn|o
+Terra Galega Meiga|h||||||zs|1ao|o

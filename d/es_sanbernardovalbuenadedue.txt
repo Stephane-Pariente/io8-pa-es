@@ -1,0 +1,4 @@
+@es_sanbernardovalbuenadedue|41.5|-4.4|es|San Bernardo;Valbuena de Duero
+Monasterio de Santa María de Valbuena|h|5|||||zz|12g|o
+Casa Rural Entreviñas|ch|||Calle Peñafiel 2|47359||106|123|mo
+Casa Rural la Casa de Andrea|ch|||Calle del Río 10|47359||zz|11o|mo

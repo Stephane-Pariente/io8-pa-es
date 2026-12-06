@@ -1,0 +1,4 @@
+@es_lucenadelpuerto|37.1|-6.9|es|Lucena Del Puerto
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo Las Malvasias|h|1|13|Urb. Santa Catalina, Nº 42|21820||1bx|19o||1
+Maison d'hôtes (nom non renseigné)|mh||||||1bz|19s|mo

@@ -1,0 +1,8 @@
+@es_aldeanuevadelcamino|40.1|-6.1|es|Aldeanueva del Camino
+Casa Rural "La Cañada"|mh||4||||18m|1c0|o
+Albergue Turístico La Casa De Mi Abuela|ah||2|Calle Alcázar 4|||18a|1bt|o
+Albergue de peregrinos de Aldeanueva del Camino|ah|||Calle las Olivas 52|||181|1ax|o
+El Guía del Abad|ah||||||18f|y7|o
+Hostal Montesol|h||||||198|1dq|o
+Hotel Rural Tres Mentiras|h|||Matanzas 2|10740||18t|1cc|o
+Hôtel (nom non renseigné)|h||||||1ar|1hj|mo

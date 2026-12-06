@@ -1,0 +1,4 @@
+@es_larabita|36.6|-3.3|es|La Rábita
+Hotel Las Conchas|h|2|30|Paseo Marítimo 1|18760||15a|za|o
+Hotel Beatriz|h|3|||||153|140|o
+Villa Juana|ch||||||16h|1c9|mo

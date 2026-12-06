@@ -1,0 +1,4 @@
+@es_barasoainbarasoain|42.5|-1.8|es|Barásoain / Barasoain
+Casa Julito - Casa Rural|h|||Calle Palacio de Dundrin 12|31395||st|16r|o
+El Mirador de Barasoain|h|||Polígono Industrial Txapardia 33|31395||vk|18d|o
+Casa El Herrero - Casa Rural|ch|||Calle Txapardia 7|31395||sq|17o|mo

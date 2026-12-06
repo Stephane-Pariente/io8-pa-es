@@ -1,0 +1,11 @@
+@es_cepeda|40.3|-6.2|es|Cepeda
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal San Marcos|h|2||Carretera CORIA S/N|37656||1an|189||8
+Casa Los Peregrinos|ch|||Calle Eloy Bullón 29|37656||19t|18d|mo
+Casa Rural Casa Teresa|ch|||Calle Eloy Bullón 12|37656||19v|18d|mo
+Casa Rural Casa Victoria I y II|ch|||Calle Eloy Bullón 11|37656||19z|18e|mo
+Casa Rural El Rincón de San Marcos|ch||||||1aa|177|mo
+Casa Rural La Casa de Cutu|ch|||Calle Endrinal 18|37656||19z|18k|mo
+Casa Rural María|ch|||Calle Eloy Bullón 10|37656||19w|18d|mo
+Casa Rural Melania|ch|||Calle Arriba 11|37656||19s|18g|mo
+Casa Rural Montés I|ch|||Plaza Mayor 1|37656||1a2|18a|mo

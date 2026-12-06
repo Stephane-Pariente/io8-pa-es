@@ -1,0 +1,5 @@
+@es_villaobispodeotero|42.3|-6.2|es|Villaobispo de Otero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Rosa De Los Tiempos|h|3||Calle LAS BRUJAS 9|24719||1d5|16d||8
+Casa rural La Dama del Alba|ch||||||1xe|10l|mo
+La Central de Robledo|ch||||||24p|x3|mo

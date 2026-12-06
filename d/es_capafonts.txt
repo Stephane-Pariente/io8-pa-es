@@ -1,0 +1,6 @@
+@es_capafonts|41.1|0.9|es|Capafonts
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Davall Plaça|h|4|8|Carrer Farratgetes s/n|43364|||||3
+Cal Perelló|mh|||Carrer de les Fonts 6|43364||1i6|zc|o
+Casa de pagès Cal Llarg|mh|||Calvari 8|43364||1ic|z7|o
+Mas de Fortet|mh|||Carretera d’Alcover a Capafonts|43364||1jm|13y|o

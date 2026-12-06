@@ -1,0 +1,6 @@
+@es_poladeallandelapuela|43.0|-6.8|es|Pola de Allande / La Puela
+Hotel Restaurante Lozano|h||9|Avenida de Galicia 5|33890||23g|1gc|o
+Albergue Polagrino|ah||3||||23h|1gx|o
+Hotel La Casilla|h|2|||||165|20w|o
+La Casita de ABA|ah||||||23n|1gi|o
+La Nueva Allandesa|h|||Donato Fernández 3|||23g|1gm|o

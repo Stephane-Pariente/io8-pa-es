@@ -1,0 +1,3 @@
+@es_benameji|0|0|es|Benameji
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Carmona Montes|h|1|13|CARRETERA N-331 CÓRDOBA-MÁLAGA Km 98|14915|||||1

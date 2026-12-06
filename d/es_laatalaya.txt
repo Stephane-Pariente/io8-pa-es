@@ -1,0 +1,4 @@
+@es_laatalaya|40.4|-6.6|es|La Atalaya
+Casa Rural La Marianá|h|||Calle Peñalara|40194||49n|jsx|o
+Casa Rural El Corralón|ch||6|Calle Correos 6|37591||sp|1fc|mo
+Sama Atalaya|ap|||Calle Atalaya 16|40194||49l|jtj|mo

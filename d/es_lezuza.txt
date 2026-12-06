@@ -1,0 +1,6 @@
+@es_lezuza|38.6|-2.7|es|Lezuza
+Casa Rural Mis Angelitos|h|||Calle Mayor 16|02160||2p3|2oi|o
+El Puchero|h||||||2os|19c|o
+Hostal morote cano|mo|||Avenida del Rey|02160||2os|2o7|o
+La Vega|ah||||||1cg|26v|o
+Miguel Hernández|h||||||3dq|1lf|o

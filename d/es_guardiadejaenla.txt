@@ -1,0 +1,3 @@
+@es_guardiadejaenla|0|0|es|Guardia De Jaen, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia Municipal San Sebastian|h|1|6|C/ Ubeda, Nº 1|23170|||||1

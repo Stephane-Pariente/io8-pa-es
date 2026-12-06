@@ -1,0 +1,6 @@
+@es_tarbena|38.5|-0.3|es|Tàrbena
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Tàrbena|h|2|11|Calle Santisima Trinidad, 1|03518|||||4
+Casa Lehmi|h|4|8|Partida El Buscarro, 1|03518||1kq|1m0||4
+Can Sueño|mh||||||1mx|1bg|o
+Casa Rural Finca el Tossal|h||||||1bd|1ko|o

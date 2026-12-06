@@ -1,0 +1,3 @@
+@es_atajate|0|0|es|Atajate
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Sierra|pe||6|Nueva, 47|29494|||||1

@@ -1,0 +1,4 @@
+@es_pedrosadeduero|41.5|-4.1|es|Pedrosa de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Bodegas Traslascuestas|h|3||Carretera CTRA/PEDROSA-MAMBRILLA, S/N|09317||1f4|vg||8
+Palacio de Guzman Hotel Boutique|h|4||Calle San Juan 17|09314|||||8

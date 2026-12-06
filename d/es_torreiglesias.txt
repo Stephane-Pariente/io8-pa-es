@@ -1,0 +1,8 @@
+@es_torreiglesias|40.9|-4.2|es|Torreiglesias
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural El Balcón de Nut I|h||||||1at|1el|o
+Casa Rural El Balcón de Nut II|h||||||1av|1ek|o
+Casa Rural El Rinconcillo de Torreiglesias|h|||Plaza de la Esquina 5|40192||1jk|1ab|o
+Casa Rural Viejo Horno|h|||Calle Escuelas 16|40192||1jy|1ai|o
+El Planeta Escondido|h|3||Plaza MAYOR 6|40192||1au|1d7||8
+El Rincón de Pirón|ch||||||1aw|1d4|mo

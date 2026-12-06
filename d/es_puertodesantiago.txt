@@ -1,0 +1,9 @@
+@es_puertodesantiago|28.1|-17.0|es|Puerto de Santiago
+El Marqués Palace|h||||||12t|18l|o
+Harbour Club|h|2|||||13o|18h|o
+Ona El Marqués|h|||Calle las Rosas 4|38683||133|18h|o
+Ona Las Rosas|h|||Calle las Rosas 2|38683||137|186|o
+Vigilia Park|h||||||12r|188|o
+Colonial Parque|ap||||||136|197|mo
+Las Rosas|ch||||||137|18b|mo
+Terrazas Los Gigantes|ap||||||13a|197|mo

@@ -1,0 +1,3 @@
+@es_teba|0|0|es|Teba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Molino De Las Pilas|h|3|6|Molino De Las Pilas. Apdo 209|29327|||||1

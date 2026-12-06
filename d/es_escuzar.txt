@@ -1,0 +1,3 @@
+@es_escuzar|0|0|es|Escuzar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Godi|h|1|8|Cl San Blas, 25|18130|||||1

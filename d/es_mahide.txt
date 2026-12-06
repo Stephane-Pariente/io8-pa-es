@@ -1,0 +1,4 @@
+@es_mahide|0|0|es|Mahide
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Áurea|pe|||Calle Arroyo 50|49561|||||8
+Veniata|h|3||Calle LA IGLESIA s/n|49560|||||8

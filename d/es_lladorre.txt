@@ -1,0 +1,7 @@
+@es_lladorre|42.5|1.1|es|Lladorre
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Llacs de Cardós|h|1|27|Carrer Únic s/n|25577||13w|17j||3
+Estanys Blaus|h|3|20|Carrer Tavascan s/n|25577||13u|17l||3
+Hotel Marxant|h|1|18|Carrer Unic 20|25577||13z|17l||3
+Casa Feliu|h||||||13y|17n|o
+Forn de Serra|ap||||||vt|156|mo

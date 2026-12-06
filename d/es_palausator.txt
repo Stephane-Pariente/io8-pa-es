@@ -1,0 +1,4 @@
+@es_palausator|41.8|3.0|es|Palau-sator
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Exus Natur|h||14|Carrer Ponent 8|17256||1hw|xb||3
+Sant Feliu Hotel|h|1|6|Plaça Església s/n|17256|||||3

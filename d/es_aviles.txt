@@ -1,0 +1,15 @@
+@es_aviles|43.4|-6.1|es|Avilés
+El Horreo|h|2|12|Calle de Llaranes Viejo 8|33460||15v|1k7|o
+Albergue de Peregrinos Pedro Solìs|ah||1||||15z|1e8|o
+Hostal La Fruta|ah||||||17i|1dc|o
+Hotel 40 Nudos|h|||Calle La Fruta 9|33402||17e|1dc|o
+Hotel Alda Palacio Valdés|h||||||17a|1e0|o
+Hotel Don Pedro|h|||Calle La Fruta 22|||17i|1de|o
+Hotel Parque Empresarial|h||||||17p|1k1|o
+Hotel Restaurante el Balcón|h|||Avenida de Lugo 81|33401||1bu|1bk|o
+Hotel URH Zen Balagares Hotel & Spa|h|4||Avenida de los Balagares|||13y|1l7|o
+Motel Cancun Luanco|mo||||||1h6|1j9|o
+Oca Villa de Avilés|h|||Calle del Prado 3|||180|1bf|o
+Palacio de Avilés|h||||||172|1db|o
+Puente Azud|h||||||162|1fi|o
+Suite 1907|ap|||Calle Galiana 25-27|33402||16j|1cc|mo

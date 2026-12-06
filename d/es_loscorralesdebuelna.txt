@@ -1,0 +1,3 @@
+@es_loscorralesdebuelna|43.1|-4.2|es|Los Corrales de Buelna
+Hotel Principal del Parque|h|||Calle Peñas Arriba|39400||18c|zu|o
+Pensión La Vasca|mh||||||16g|11a|o

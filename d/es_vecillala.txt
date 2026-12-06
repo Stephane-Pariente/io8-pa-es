@@ -1,0 +1,4 @@
+@es_vecillala|0|0|es|Vecilla (La)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casacandana|h|1||Calle C/ DAMA ARINTERO, 84|24848|||||8
+Hostal Las Hoces|h|1||Calle LA ESTACION 27|24840|||||8

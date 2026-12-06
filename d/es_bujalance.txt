@@ -1,0 +1,4 @@
+@es_bujalance|0|0|es|Bujalance
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hospederia La Querencia|h|3|11|Plaza Mayor Esq. C/ Monjas|14650|||||1
+Los Arcos|pe||4|Consolacion, Nº 28|14650|||||1

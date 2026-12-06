@@ -1,0 +1,3 @@
+@es_arquillos|0|0|es|Arquillos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Noria|h|1|8|Av. Andalucia Y Parque Las Norias, S/n|23230|||||1

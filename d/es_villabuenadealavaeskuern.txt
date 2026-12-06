@@ -1,0 +1,4 @@
+@es_villabuenadealavaeskuern|42.3|-2.9|es|Villabuena de Álava/Eskuernaga
+Viura|h|4|35|La Colina, 6|01307||1wx|1tb|o
+cada Peru|mh||||||1j1|16f|o
+La Matilla|ch||||||1jy|174|mo

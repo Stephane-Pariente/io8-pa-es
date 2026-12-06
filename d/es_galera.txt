@@ -1,0 +1,16 @@
+@es_galera|37.6|-2.7|es|Galera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Galera|h|2|10|Cl San Miguel, 21|18840||14b|15a||1
+Casa Lua|h||||||16a|139|o
+Casa Rural El Portón|mh|||Calle Cervantes|18840||13o|156|o
+Casas Cueva el Mirador de Galera|h|||Calle Collado Alto|18840||12y|15j|o
+Cueva Cascada|h||||||12t|16b|o
+Cueva Chelaja|h|||Calle Cerro de la Virgen|18840||13r|15x|o
+Cueva Solaz|h|||Calle Collado Alto|18840||12u|15k|o
+Cuevas Carrasco|h||||||130|169|o
+Cuevas de la Luz|h|||Calle Collado Alto|18840||12l|15j|o
+Molino de Morillas|mh|||Carretera de Cúllar a Puebla de Don Fadrique por Huéscar|18840||13m|198|o
+la Gran Casa de Galera|h|||Calle Federico García Lorca|18840||14f|168|o
+la Petite Chaouen de Galera|h|||Calle Collado Alto|18840||12w|15j|o
+Cortijo Los Nogales|ap|||Carretera de Cúllar a Puebla de Don Fadrique por Huéscar|18840||198|15p|mo
+El Molino de Batán|ap|||Carretera de Cúllar a Puebla de Don Fadrique por Huéscar|18840||1aw|177|mo

@@ -1,0 +1,3 @@
+@es_vilarmaior|43.2|-8.3|es|Vilarmaior
+Albergue Turístico Rural - Equipamento de Educación Ambiental|ah|2|12|Breanca, Doroña|||1d3|155|o
+Pensión el Pinar|mh||||||1b6|xo|o

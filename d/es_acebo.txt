@@ -1,0 +1,12 @@
+@es_acebo|40.0|-6.9|es|Acebo
+Albergue Sierra de Gata|ah||||||1qh|2h7|o
+Apartamentos Sierra de Gata|h||||||1u2|2df|o
+Casa Rural El Vínculo|ah||||||1pz|2hp|o
+Casa Rural La Barquilla|mh|||Calle Barquilla 6|||1k9|1eq|o
+Casa Rural Las Martas|mh||||||1jz|1en|o
+Casal Rural Buenos Aires|h||||10857||1oh|1f8|o
+El Arenal Apartamentos|mh||||||1jh|1ep|o
+Hotel Rural Corvina|mh|3||Calle Ramón y Cajal 19|10857||1ka|1en|o
+Posada Norberta|h||||||1tv|2c9|o
+Apartamento Rural La Colmena|ap||||||1u5|2c3|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1pv|2ht|mo

@@ -1,0 +1,7 @@
+@es_arnes|40.8|0.1|es|Arnes
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vilar Rural d'Arnes|h|4|95|Camí Els Ports s/n|43597||ti|183||3
+Hostal Arnes - Can Barrina|h||8|Carrer de Santa Madrona 27|43597|||||3
+Hort de Fortunyo|h|2|7|Partida Calsines-pol 5-parc 339|43597|||||3
+Cal Badat|mh||||||uv|18o|o
+Cal Gorro|mh||||||up|18h|o

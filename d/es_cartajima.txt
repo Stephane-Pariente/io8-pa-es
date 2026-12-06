@@ -1,0 +1,3 @@
+@es_cartajima|0|0|es|Cartajima
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Los Castaños|h|2|7|PLAZA Miguel Martín, 3|29452|||||1

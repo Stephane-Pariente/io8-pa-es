@@ -1,0 +1,4 @@
+@es_valtierra|42.0|-1.8|es|Valtierra
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Cuevas Bardenas|h|||Calle de Los Palomares 48|31514||1je|19b|o
+Oasis de Bardenas|h|||Ebro 7|31514|||||10

@@ -1,0 +1,13 @@
+@es_cerler|42.4|0.4|es|Cerler
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Monte Alba|h|3|133|Estación De Esquí, Parcela 12,|22449|||||7
+Hg Cerler|h|3|80|Urbaniz. Estación De Esquí Par|22449||1hy|133||7
+Cerler Edelweiss|h|3|56|Edificio Edelweiss, S/n|22449|||||7
+Hg Cerler Ii|h|3|51|Urbaniz. Estación De Esquí, C/|22449|||||7
+Casa Cornel|h|3|21|C/ El Obispo, 11|22449||1hz|12n||7
+Areulo|h|3|8|C/ La Fuente, 5|22449|||||7
+Casa la Abadía|h||6|Plaza La Iglesia 1|22449||1i3|12f|o
+Apartahotel Prados de Velarta|h||||||1i2|12z|o
+Hotel Evenia Monte Alba|h|3|||||1gh|13e|o
+Hotel SNÖ Edelweiss|h|3|||||1hb|12b|o
+Hôtel (nom non renseigné)|h|3|||||1gi|13e|mo

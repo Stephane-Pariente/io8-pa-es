@@ -1,0 +1,23 @@
+@es_calarajada|39.6|3.3|es|Cala Rajada
+Son Moll Sentits Hotel & Spa|h|4|125|carrer de les Nereides 1|07590||tj|17i|o
+HSM Regana|h|4|122|Carrer de l'Agulla|07590||x9|17w|o
+Welikehotel Tritón Beach|h|3|104|Carrer Magallanes 11|07590||tx|17y|o
+Mar Azul Pur Estil Hotel & Spa|h|4|86|Carrer de sa Regana Blava|07590||x9|17t|o
+Alondra|h|3|||||tw|17r|o
+Baviera|h|||carrer Xuclamel|||ud|183|o
+Hostal Alfonso|mh||||||v1|18j|o
+Hostal Ca Bombu|ah||||||v2|19n|o
+Hostal Ca'n Gallu|h|||Carrer Juan Sebastián Elcano 63|07590||vj|19p|o
+Hostal Casa Bauza|ah||||||vc|19l|o
+Hostal Marina|h||||||v4|19u|o
+Hostal Villa Massanet|ah||||||va|19j|o
+Onmood Cala Rajada|h|||Carrer Castellet 12|||us|18m|o
+Paraíso|h||||||wx|18p|o
+Parque Nereida|h|||carrer de na Lliteres 4|07590||x2|191|o
+R2 Bahía de Cala Ratjada|h|||Carrer Floreal|||v7|178|o
+Smartline Bellavista & Spa|h|2||Calle del Mestre Vicenç Nadal 30|07590||vf|195|o
+THB Cala Lliteras|h||||||x7|198|o
+THB Guya Playa|h||||||x7|18e|o
+ses Roges|h||||||u9|185|o
+Bona Mar|ch||||||u2|17p|mo
+s'Àmfora|ap||||||x9|18l|mo

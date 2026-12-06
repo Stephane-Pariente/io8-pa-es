@@ -1,0 +1,6 @@
+@es_ablitas|41.8|-1.8|es|Ablitas
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Château Pago de Cirsus|h|4||Ablitas-Ribaforada, Km 5 0|31523|||||10
+Hostal Restaurante El Lechuguero|h||||||1ja|xj|o
+Hotel Pago de Cirsus|h|||Carretera Cascante - Ablitas - Ribaforada 5|31523||1gh|1o7|o
+RuralSuite Hotel Apartamentos|h||||||1lx|11u|o

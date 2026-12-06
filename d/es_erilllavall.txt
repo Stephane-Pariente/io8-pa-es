@@ -1,0 +1,5 @@
+@es_erilllavall|42.4|0.7|es|Erill la Vall
+Casa Ferro|h||||||yt|z3|o
+Hostal Carmen Pascual|ah|2||Pont de Boí|25528||10j|10s|o
+Hostal La Plaça|h|||Plaça de l'església 1|||yo|yy|o
+Apartaments La Peguera|ap||||||13b|12l|mo

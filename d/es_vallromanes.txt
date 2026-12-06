@@ -1,0 +1,6 @@
+@es_vallromanes|41.4|2.2|es|Vallromanes
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Salagros|h|5|54|Cases Can Sala Gros s/n|08188|||||3
+Can Galvany|h|4|43|Avinguda Can Galvany 11|08188|||||3
+Mas Salagros Ecoresort & Aire Ancient Baths|h|5||Riera de Vallromanes|08188||ze|uo|o
+Nits de Bosc|h||||||11n|yu|o

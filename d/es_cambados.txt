@@ -1,0 +1,4 @@
+@es_cambados|42.4|-9.0|es|Cambados
+Hotel Marisqueria Casa Rosita|h||||||zr|1gf|o
+Casa dos Maza|ch||10|Cortiñas 8|36630||zb|1kn|mo
+Chalet (nom non renseigné)|ch||||||zc|1kr|mo

@@ -1,0 +1,6 @@
+@es_planoles|42.1|1.9|es|Planoles
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Cal Daldó|h||10|Plaça de la Baronia 1|17535|||||3
+Can Gasparó|h|1|7|Carrer Can Gasparó s/n|17535|||||3
+Alberg Pere Figuera|ah|||Crta. de Nevà Prat - Cap Riu|17535||1n6|1jk|o
+Santuari de Santa Maria de Montgrony|h||||||1a0|1fj|o

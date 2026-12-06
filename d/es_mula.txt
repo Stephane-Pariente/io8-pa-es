@@ -1,0 +1,5 @@
+@es_mula|0|0|es|Mula
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+Alcázar|h|||Carretera de Pliego|30170|||||12
+Hospedería Rural Casas Nuevas|h|||Carretera Pliego-Lorca, km 14|30177|||||12
+Hotel Apartamento El Molino De Felipe|h|||Rivera de Los Molinos|30170|||||12

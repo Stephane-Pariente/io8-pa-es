@@ -1,0 +1,6 @@
+@es_conquista|38.3|-4.7|es|Conquista
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posada Camino De La Plata|pe||14|Nueva, 14|14448||ui|1j8||1
+Balneario Fuencaliente|h|||Calle Baño 4|13130||tc|31o|o
+Hotel Peña Escrita|h|||Calle Baño|||tc|31p|o
+Hotel Sierra Madrona|h||||||yv|306|o

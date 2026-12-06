@@ -1,0 +1,11 @@
+@es_arguedas|42.0|-1.8|es|Arguedas
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue Rural La Alberca|ah|||Ctra Arguedas-Tudela|31513||18m|1ll|o
+Albergue Vigen del Yugo|ah||||31513||1lb|1nn|o
+Camino de las Bardenas|h|1||De la Noria 4|31513||1cu|1k0||10
+Casa Rural La Bardena Blanca|mh|||Calle San Francisco Javier 11|31513||1d1|1kl|o
+El Belcho|mh|||Calle San Francisco Javier 29|||1cr|1ko|o
+Hernani|pe|1||De la Ribera 52|31513|||||10
+Hostal Hernani I|h||||||1ee|1ib|o
+Villa Sendaviva|h||||||1gb|1p5|o
+Casa Rural Cantos Rodados|ch||||||1ar|1uk|mo

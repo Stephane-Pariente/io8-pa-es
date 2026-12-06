@@ -1,0 +1,66 @@
+@es_vielhaemijaran|42.5|0.6|es|Vielha e Mijaran
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Parador Nacional Vall d'Aran|h|4|120|Carretera Túnel s/n|25530|||||3
+Acevi Val d'Aran|h|4|56|Avinguda Alcalde Calbetó Barra 20|25530||1l2|1if||3
+Hotel Peña|h|4|49|Carretera N-230 s/n|25537|||||3
+Aran La Abuela|h|3|43|Avinguda Castiero 5|25530||1k7|1i3||3
+Turrull|h|3|38|Carrer Reiau 13|25530||1kj|1ik||3
+Eth Pomèr|h|3|33|Carrer Gausac 4|25530||1kk|1hm||3
+Beret|h|3|29|Carrer ETH ROSER 3|25339|||||3
+Hotel Casa Estampa|h|3|28|Carrer Sortaus 9|25539|||||3
+Gran Chalet|h|3|27|Plaça Cal 3|25539||1it|1m7||3
+Hostal Pradets|h||24|Carrer Es Pradets 9|25530|||||3
+Bonaigua|h|2|23|Carrer Casteth 9|25530|||||3
+Hotel Tierras De Arán|h|3|13|Carrer SACORREGES 5|25537|||||3
+Iorihotel|h|3|10|Carrer Frederic Mistral 1|25530|||||3
+Hetelet De Betlan|h|2|9|Carrer SACORREGES 1|25537|||||3
+Çò de Pierra|h|3|9|Carrer Major 25|25539|||||3
+Pirene|h|2|7|Carretera Túnel s/n|25530|||||3
+Viella|h|2|7|Carretera Gausac 18|25530|||||3
+Casa Lola Pirene|mh||4|Montcorbison 18|25530||1kr|1gv|o
+Era Borda|h|2|4|Carrer Federic Mistral 6|25530|||||3
+Eth Solan|h|3|4|Avinguda Baile Calbeto Barra 14|25530||1kx|1ic||3
+La Borda Del Gato Rafa|h||4|Carrer Frederic Mistral 6|25530|||||3
+Puig|h||4|Carrer Reiau 4|25530|||||3
+Casa Vicenta|h||3|Camí Reiau 3|25530|||||3
+Era Nheuada|h||3|Carrer Nacionau 8|25537|||||3
+Es Pletieus|h|2|3|Carretera C-28 s/n|25539|||||3
+Pedebaile|h||1|Plaça Carrera 1|25537|||||3
+Ribaeta|h|2|1|Carrer Sarriulera 5|25530||1jw|1i8||3
+Anglada|h|||Carrer Anglades s/n|25530|||||3
+Apartotèl Eth Refugi d'Aran|h||||||1k4|1jj|o
+Artigané|h|||Carretera França s/n|25530|||||3
+Barrados|h|1||Carretera França s/n|25530|||||3
+Beret|h|3||Carretera Vielha-Salardú KM 45,5|25539|||||3
+Busquets|h|||Carrer Major 11|25530|||||3
+Castiero|h|||Carretera C-142 KM 185|25539|||||3
+Dedieu|h|||Carrer Carretera s/n|25530|||||3
+Delavall|h|2||Carrer Eth Pas d'Arro s/n|25530|||||3
+Et Hurat|h||||||1kc|1ie|o
+Fonfreda|h|3||Passeig Libertat 18|25530|||||3
+Hostal Nau Pradets|ah||||||1k5|1hz|o
+Hotel Albares|h||||||1ke|1ib|o
+Hotel Baricauba|h|3||Carrer SANT NICOLAU 3|25530|||||3
+Hotel El Ciervo|h|||Plaça Sant Orens 3|25530|||||3
+Hotel Fontfreda|h||||||1kf|1if|o
+Hotel Hipic|h||||||1lq|1iv|o
+Hotel Riu Nere|h|3||Carrer Major 4|25539||1k2|1i7||3
+Iori|h||||||1jk|1i9|o
+Irissa|h|1||Carrer Irissa s/n|25530|||||3
+La Petite Boheme (anteriormente Petite Verneda)|h|2||Carrer deth Sauquer 6|25538|||||3
+Malida|h|||Plaça Major s/n|25538||1l3|1fh||3
+Menjuch|h|||Carrer Palha 7|25530|||||3
+Montcorbisum|h|||Plaça Major s/n|25538|||||3
+Oc|h|||Carrer Castèth 13|25530|||||3
+Orla|h|2||Avinguda Castiero 3|25530|||||3
+RVHotels Tuca|h|||Carretera Baqueira 25|||1im|1l2|o
+Sascumes|h|1||Carretera França s/n|25530|||||3
+Sol Vielha|h|4||Carrer Aneto 1|25530|||||3
+Tuca|h|4||Carretera Vaquèira 25|25539|||||3
+Urogallo|h|2||Avinguda Castiero 7|25530||1k8|1i2||3
+otel Ço de Pierra|h|3|||||1j2|1lb|o
+Eth Refugi d'Aran|ap|3|3|Avinguda Garona 27|25530||||m|3
+Eth Palai|ap|3||Avinguda Garona 7|25530||1ke|1ja|m|3
+Hôtel (nom non renseigné)|h||||||1j0|1qa|mo
+La Vall Blanca|ap|2||Carrer Aneto 7|25530||||m|3
+Nou Vielha|ap|1||Avinguda Alcalde Calbetó Barra 10|25530||||m|3

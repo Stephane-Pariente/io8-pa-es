@@ -1,0 +1,15 @@
+@es_vilalba|43.1|-7.8|es|Vilalba
+Albergue Municipal de Vilaba|ah||3||||1lu|12m|o
+Albergue Privado Villaba|ah||1|Rúa das Pedreiras 16|27800||1jb|vz|o
+Pensión A Carballeira|ah||1|Rúa Cidade de Viveiro 34|27800||1kd|xn|o
+Albergue As Pedreiras|ah||||||1jc|wq|o
+Casa Rigueira|mh||||||x3|1gw|o
+Hostal Seijo|h|||Rúa Plácido Peña 36|||1jr|xq|o
+Hostal Terra Cha|h||||||1jx|y8|o
+Hotel O Cristo|h|2|||||1o8|1cf|o
+Parador Nacional|h||||||1iy|wl|o
+Pazo de Verdes|h|||Avenida Terra Chá 85|27377||12g|1tr|o
+Venezuela|h||||||1j0|ws|o
+Vila do Alba|h||||||1jm|y3|o
+Villa Alta|ah||||||1ja|xk|o
+Casa Moisés (Casa de Cabana)|ch|||2|||1o9|1wa|mo

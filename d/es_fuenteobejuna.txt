@@ -1,0 +1,4 @@
+@es_fuenteobejuna|0|0|es|Fuente Obejuna
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Comendador|h|1|16|Luis Rodriguez Cabezas, Nº 25|14290|||||1
+Romero Torres|h|3|16|Carretera De La Granjuela, Sector 1|14290|||||1

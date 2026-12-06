@@ -1,0 +1,4 @@
+@es_montellaimartinet|0|0|es|Montellà i Martinet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel El Niu De Martinet|h||18|Plaça Sant Eloi 1|25724|||||3
+Martinet|h||7|Carrer Segre 40|25724|||||3

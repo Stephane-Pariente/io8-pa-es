@@ -1,0 +1,20 @@
+@es_guardamardelsegura|37.9|-0.8|es|Guardamar Del Segura
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Playas De Guardamar|h|3|502|Calle Grecia - Playa De Moncayo, 1|03140||1a1|15b||4
+Europahouse Guardamar|h|3|260|Avenida del Puerto 3|||1ii|12d|o
+Parquemar|h|3|58|Calle Gabriel Miró, S/n.|03140||1g8|15m||4
+Guardamar|h|2|52|Calle Puerto Rico, 11|03140||1ew|15x||4
+Meridional|h|4|51|Avenida Llibertat, 64|03140||1dq|160||4
+Eden Mar|h|2|37|Calle Mediterraneo, 19|03140||1f0|150||4
+Hotel Quino|h|2|35|Carrer Doctor Luis Rivera 94|03140||1fo|14u|o
+Quino Ii|h|2|35|Calle Luis Rivera, 94|03140|||||4
+Levante|h|1|32|Avenida Libertad, 2|03140|||||4
+Mediterraneo|h|2|30|Calle Cartagena, 26|03140||1f2|158||4
+Trinidad|pe||21|Calle Crevillente, 18|03140|||||4
+1980 Rooms|h||15|Avinguda del País Valencià 47|||1g2|14l|o
+Jaen Rooms 1980|pe||15|Avenida Del País Valenciano, 49|03140|||||4
+Europa|h|1|10|Calle Jacinto Benavente, 1|03140|||||4
+Europahouse Sunbeach 1|h|||Avinguda del Port|||1ih|12g|o
+Pension Centro B&B|h|||Carrer Miguel Hernández 14|03140||1gk|14l|o
+Vacanza sun beach|h||||||1ii|12d|o
+Casa Miguel|ch|||Carrer Les Mimoses 11|03140||10j|13l|mo

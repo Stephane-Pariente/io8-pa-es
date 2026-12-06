@@ -1,0 +1,5 @@
+@es_lamason|43.1|-4.7|es|Lamasón
+Albergue Los Pumares|ah||||||16u|1ei|o
+Albergue de Cicera|ah||||||11s|15s|o
+El Molino de Cicera|ap||||||120|15c|mo
+El Tombo de Santa Catalina|ap||||||11y|14o|mo

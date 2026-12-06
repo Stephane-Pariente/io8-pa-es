@@ -1,0 +1,58 @@
+@es_acoruna|43.2|-8.6|es|A Coruña
+Eurostars Atlántico|h|4|199|Avenida Porto da Coruña 4|15006||1ar|1jc|o
+Exe Coruña|h|4|181|Rúa Ramón y Cajal 53A|15006||173|1iv|o
+Attica 21|h|4|160|Rúa Enrique Mariñas Romero 34|15009||12s|1ia|o
+Eurostars Ciudad de A Coruña|h|4|131|Rúa do Juan Sebastián Elcano 13|15002||1f8|1l1|o
+Hesperia A Coruña Centro|h|4|126|Rúa Juan Flórez 16|15004||1a5|1h5|o
+AC Hotel|h|4|116|Rúa Enrique Mariñas Romero 34|15009||12q|1if|o
+NH Collection A Coruña Finisterre|h|5|92|Paseo do Parrote 2|15001||1av|1lk|o
+Eurostars Blue Coruña|h|4|70|Rúa Juana de Vega 7|15004||1a8|1i0|o
+DoubleTree by Hilton A Coruña|h|4|59|Rúa Zalaeta 12|15002||1cd|1jg|o
+Alda Galería Coruña|h||20||||1be|1jz|o
+Hostal Palas|mh|3|15|Rúa Marqués de Amboage 21A|15006||16z|1i7|o
+Hostal Carbonara|mh|2|14|Rúa Nova 16|15003||1b2|1it|o
+Pensión132|mh||5|Ronda de Outeiro 132|15007||16z|1go|o
+Adelia|h|2|||||17f|1gs|o
+Alda Alborán Rooms|mh|3|||||1bf|1kb|o
+Alda Puerta Coruña|mh|3|||||13h|1hu|o
+Almirante|h|1||Paseo de Ronda 54|15011||1bb|1ev|o
+Brisa|h|1||Paseo de Ronda 60|15011||1b9|1f2|o
+Carrís Marineda|h|4||Estrada dos Baños de Arteixo 43|15008||14f|1bl|o
+CoruñaMar|h|1||Paseo de Ronda 50|15011||1bd|1eo|o
+Cristal 1|h|1||Rúa Venezuela 1|15011||1bo|1dg|o
+Cristal 2|h|2||Avenida San Roque de Fóra|15011||1bv|1e6|o
+El Trastero de Palmero|mh||||||129|1lt|o
+Francisco Javier|h|1|||||1bo|1d3|o
+Hospedaje Lopez|mh||||||12b|1ls|o
+Hospedaxe da Casa do Mar|mh|||Rúa Ramón y Cajal 2|15006||17v|1jg|o
+Hostal Centro Gallego|mh|2||Rúa Estrela 2|15003||1b0|1ir|o
+Hostal Costa Coruña|mh|||Rúa Primavera 16|15006||17k|1im|o
+Hostal Hotil|mh||||||1bd|1jh|o
+Hostal Linar|mh||||||1b4|1j5|o
+Hostal Mara|mh|2||Rúa Galera 49|15003||1b7|1j7|o
+Hostal Provinciana|mh|3||Rúa Nova 7|||1az|1is|o
+Hotel Costa Atlantica|h|||Rúa Brasil 18|15140||130|16x|o
+Ibis Styles A Coruña|h|4||Rúa Gambrinus 14|15008||16g|1d6|o
+Lois|h|2||Rúa Estrela 40|15003||1ar|1ii|o
+Mar del Plata|h|2||Paseo de Ronda 58|15011||1ba|1ez|o
+Maycar|h|2||Rúa San Andrés 159|15003||1an|1hv|o
+Meliá María Pita|h|4||Avenida Pedro Barrié de la Maza 3|15003||1cp|1it|o
+Moon|h|2||Rúa Ramón y Cajal 47|15006||177|1ix|o
+Nido|h|1||Rúa San Andrés 146|15003||1as|1i1|o
+Nogallás|h|1||Rúa Julio Rodríguez Yordi 11|15011||1b6|1ec|o
+Pensión A Cerca|mh||||||16a|1l2|o
+Pensión Las Rías|mh|||Rúa San Andrés 141|15003||1aq|1i8|o
+Pensión Roma|mh|3||Rúa Nova 3|||1az|1iu|o
+Plaza|h|4||Rúa Santiago Rey Fernández Latorre 45|15006||17c|1ie|o
+Residencia Rialta|mo||||||xn|1hq|o
+Riazor|h|4||Avenida Pedro Barrié de la Maza 29|15004||1aq|1h0|o
+Santa Catalina|h|2||Rúa Fernando Arenas Quintela 1|15003||1ar|1id|o
+Santa Clara|mh|||Rúa Arquitecto Rey Pedreira 19|15011||1aj|1d4|o
+Saudade|mh|||Travesía Rianxo 6|15009||16a|1ja|o
+Sol|h|2||Rúa Sol 10|15003||1bp|1j3|o
+Zenit|h|||Rúa Comandante Fontanes 19|15003||1ax|1hq|o
+Apartamentos Portazgo|ap||45|16|15009||zg|1mw|mo
+HC Apartamentos|ap|||Estrada de Mesoiro 84|15190||10j|1cg|mo
+Noro Plaza|ap|||Rúa Praza 5|15001||1bv|1kb|mo
+Oxford Suites Ciudad de A Coruña|ap|||Rúa do Socorro 35|15003||1bm|1is|mo
+Someso|ap||||||12i|1fu|mo

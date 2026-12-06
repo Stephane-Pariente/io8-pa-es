@@ -1,0 +1,6 @@
+@es_larrasoana|42.8|-1.7|es|Larrasoaña
+El Camino|mh||3|Portalzelai kalea 12|31698||rw|179|o
+Acá y Allá|ah||2|Calle San Miguel Kalea 18|31698||v9|1d0|o
+Bide Ederra|ah||2|Calle San Nicolás 27|31698||s7|183|o
+Albergue San Nicolás|ah|||Calle Sorandi 5-7|31698||sr|18w|o
+Larrasoañako Kontzejua;Albergue de peregrinos / Erromesen aterpetxea|ah|||Calle San Nicolás|31698||s3|17x|o

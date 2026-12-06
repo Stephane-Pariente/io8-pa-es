@@ -1,0 +1,5 @@
+@es_guinguetadaneula|0|0|es|Guingueta d'Àneu, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Restaurant Castellarnau|h|3|42|Avinguda BURGAL 1|25596|||||3
+Poldo|h|3|17|Carretera Esterri s/n|25597|||||3
+Cases|h|3|13|Avinguda Valls d'Àneu s/n|25597|||||3

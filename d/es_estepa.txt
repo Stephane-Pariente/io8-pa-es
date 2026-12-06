@@ -1,0 +1,9 @@
+@es_estepa|36.6|-5.1|es|Estepa
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Don Polvoron|h|3|18|Autovia A-92, Km. 105,250|41560|||||1
+Balcon De Andalucia|h|1|17|Av Andalucia 23|41560|||||1
+Rico|pe||17|Cr Sevilla-malaga, Km. 110|41560|||||1
+El Algarrobo|pe||14|Cr Sevilla-malaga Km. 118|41560|||||1
+Casa De Larios|h|1|10|Avda Andalucia, 178|41560||wy|58j||1
+Manantial De Roya|h|1|9|Paseo De Roya, S/n|41560||5b0|1i4||1
+Albergue Turístico Municipal de El Rubio|ah||||||5vl|xs|o

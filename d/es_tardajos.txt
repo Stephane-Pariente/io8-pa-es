@@ -1,0 +1,6 @@
+@es_tardajos|42.2|-4.0|es|Tardajos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de peregrinos Municipal de Tardajos|ah||3|Calle Asunción|09130||156|1eu|o
+Albergue La Fábrica|ah|||Camino de la Fábrica 27|09130||14a|1gs|o
+Albergue la Casa de Beli|ah|||Avenida de España 16|09130||15j|1f6|o
+Mary|pe|||Calle Pozas, 10|09130|||||8

@@ -1,0 +1,8 @@
+@es_santperederibes|41.1|1.6|es|Sant Pere de Ribes
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Desitges|h|4|43|Carrer del Xarel·lo 2|08812|||||3
+Ibai|h|3|14|Carretera Canyelles 1|08810|||||3
+Palou|h|3|10|Carrer Palou 15-17|08810||841|1vh||3
+Sumidors|h||9|Carretera Vilafranca KM 4,2|08810|||||3
+Masia Casa del Mar|h|5|6|Camí Colls s/n|08810||xa|15s||3
+Appartement touristique (nom non renseigné)|ap|||carrer de Jordi Puig-La Calle 5 BX A|08800||yf|13o|mo

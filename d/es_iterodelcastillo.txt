@@ -1,0 +1,4 @@
+@es_iterodelcastillo|42.1|-4.4|es|Itero del Castillo
+Albergue Municipal de Itero del Castillo|ah||1|Plaza del Ayuntamiento|09107||1gu|179|o
+Albergue de Itero del Castillo|ah||1|Calle del Sol 2|09107||1gl|17f|o
+San Nicolas de Puentefitero Hospital de Peregrinos|ah||1|Puente Fitero|09107||1dp|17j|o

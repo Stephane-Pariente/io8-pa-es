@@ -1,0 +1,6 @@
+@es_olvega|0|0|es|Ólvega
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alda Mirador Del Moncayo|h|3||Calle DOCTOR SALCEDO 28|42110|||||8
+El Gallo|pe|||Calle MAYOR 91|42110|||||8
+Gargal|h|1||Calle NUEVA, 5-1º|42110|||||8
+Los Infantes|h|2||Avenida EUROPA 5|42110|||||8

@@ -1,0 +1,6 @@
+@es_almodovardelcampo|38.5|-4.4|es|Almodóvar del Campo
+Casa rural Los Maestros|mh|||Calle Maria Antonia Zamorano|||2na|sl|o
+El Nido de Alcudia|h|||Calle Huertas 21|13580||1ll|1q1|o
+El Nido de Alcudia|h|||Calle Hospital 5|13580||1mf|1p0|o
+Hotel Rural Las Cinco Ranas|h|||Calle del Carmen 28|||189|tr|o
+Hotel Rural Sisapo|h||||||1m6|1q1|o

@@ -1,0 +1,23 @@
+@es_pinto|37.2|-6.1|es|Pinto
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Bellver|h|||CALLE de las Monjas 14|28320||i9x|1vda||9
+Don Luis|h|1||CALLE de la Maestra María del Rosario 16|28320|||||9
+Egido Villa de Pinto Hotel|h||||||nhb|ijs|o
+El Indio|h||||||nha|iij|o
+Eurostars Arenas De Pinto|h|4||CALLE de las Arenas 1|28320||no5|ilj||9
+Hostal Gran Via|mh||||||nh6|iis|o
+Hostal Gran Via Pinto|h|||Calle Egido De La Fuente 22|28320|||||9
+Hotel Indiana|h|2||CALLE de Castilla 8|28320||ni9|ijm||9
+Hotel Sercotel Las Artes Pinto|h|3||PASEO de las Artes 15|28320|||||9
+Las Artes|h|3||Paseo de las Artes 15|28320||nkz|ik6|o
+Mirador|h||||||i9z|1vde|o
+Plaza de Santiago|h||||||nhz|iif|o
+Posadas De España|h|2||CALLE Sierra Nevada 3|28320||37w|13p2||9
+Posadas De España Pinto|h||||||nn4|ikr|o
+Princesa De Eboli|h|4||CALLE de Pablo Picasso 10|28320||ngg|iko||9
+Toledano|h|||CALLE de Alvar Fáñez 8|28320||waj|1rtf||9
+Venecia|pe|||CALLE del Hospital 26|28320|||||9
+Villa De Pinto|h|||CALLE del Barco 10|28320|||||9
+Apartamento vacacional Plaza Santiago|ap|||Plaza de Santiago 5|28320||nhv|iii|mo
+Bienvenido|x|||CALLE de Cádiz 5|28320||1fv|ve|m|9
+Casa De Huéspedes Villa Del Castillo|x|||CALLE de la Villa del Castillo 2|28320||||m|9

@@ -1,0 +1,9 @@
+@es_riaza|41.2|-3.5|es|Riaza
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Riaza|h|2||Calle ISIDRO RODRIGUEZ, 18|40500|||||8
+La Encantada|h|2||Calle ENMEDIO 12|40510|||||8
+La Romerosa|h|3||Calle Val Bajo 34|40500|||||8
+Molino De La Ferreria|h|3||Camino DEL MOLINO S/N|40512||wq|10u||8
+Plaza Casa Pastor|h|2||Plaza Mayor, 4|40500|||||8
+Apartamentos el Molino de la Ferrería|ap|||Camino al Molino de la Ferreria|||yn|12c|mo
+Chalet (nom non renseigné)|ch||||||w1|1b9|mo

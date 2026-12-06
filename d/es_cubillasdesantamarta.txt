@@ -1,0 +1,4 @@
+@es_cubillasdesantamarta|41.7|-4.8|es|Cubillas de Santa Marta
+Pago De Trascasas|h|4|8|Calle PONIENTE 16|47290||111|1ex|o
+Casa rural El Sarmiento|ch||3||||118|1fm|mo
+Casa rural El Cordonero|ch||||||10x|1ez|mo

@@ -1,0 +1,6 @@
+@es_colmenardeoreja|39.9|-3.5|es|Colmenar de Oreja
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Colmenar|pe|||CALLE de Goya 14|28380||1nr|uj||9
+Diezma|mh||||||1mw|ud|o
+Hacienda Castellar|h|||Carretera CM-322, km 12|45360||10y|11c|o
+Hôtel (nom non renseigné)|h||||||10z|119|mo

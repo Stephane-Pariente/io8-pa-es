@@ -1,0 +1,4 @@
+@es_mos|42.0|-8.8|es|Mos
+Albergue de Peregrinos de Mos|ah|||Camiño da Rúa 3|||1ku|1ht|o
+Albergue de Santa Ana de Veigadaña|ah||||||1f5|1e6|o
+A Casa dos Parladoiros|ch||||||1jx|1gv|mo

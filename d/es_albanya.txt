@@ -1,0 +1,5 @@
+@es_albanya|42.1|2.5|es|Albanyà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Santuari De La Mare De Deu Del Mont|h||6|Carrer SANT LLORENÇ s/n|17733||180|1lj||3
+La Rectoria d'Albanyà|mh|||Plaça Major 8|||1kt|1p1|o
+Can Bosch|ch||||17853||1be|1bm|mo

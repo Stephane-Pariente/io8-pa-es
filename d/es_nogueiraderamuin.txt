@@ -1,0 +1,8 @@
+@es_nogueiraderamuin|42.3|-7.9|es|Nogueira de Ramuín
+Parador de Santo Estevo de Ribas de Sil|h|4|77||32162||wm|1nl|o
+Pazo de Turbisquedo|h||10||||1eo|11v|o
+Hotel O Casino da Rasa|h|2|8|Calle A Rasa 63|32163||tk|1wx|o
+Acea do Búbal|h||||||16q|1aj|o
+Casa Alpargateiro|mh||||||16c|1ay|o
+Fazenda Prádio|mh|||Carretera Orense-Peares, 68|32150||12t|td|o
+O Remanso dos Patos|h||||||11x|160|o

@@ -1,0 +1,6 @@
+@es_mollerussa|41.5|0.7|es|Mollerussa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Jardi Apartaments|ap|1|59|Plaça de lEstació 2|25230|||||3
+Can Jaume|h||14|Carrer Sant Ramon 27|25230|||||3
+Hostal Cal Jaume|h|2||Avinguda de la Pau 30|25230||ze|1j6|o
+Hotel Jardí Apartments|h|||Plaça de l'Estació 2|25230||10k|1il|o

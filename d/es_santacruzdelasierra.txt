@@ -1,0 +1,6 @@
+@es_santacruzdelasierra|39.0|-6.0|es|Santa Cruz de la Sierra
+25 de Abril|mh|||Calle de Balmes 6|||2lc|16k|o
+Casa Rural Casa del Conde|mh|||Plaza de la Independencia 9|10260||2ld|16x|o
+Casa rural El Recuerdo|mh|||Calle Aguaperal 8|||323|1nx|o
+Hostal La Estrella|h|1|||||1bw|sn|o
+Casa Rural El Miajón|ch||||||1ih|1qu|mo

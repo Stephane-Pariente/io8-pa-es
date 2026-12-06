@@ -1,0 +1,8 @@
+@es_rabedelascalzadas|42.2|-4.0|es|Rabé de las Calzadas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Liberanos Domine|ah||4|Plaza Francisco Riberas 10|09130||12u|19r|o
+Camino De Rabé|h|2||Calle Alta, s/n|09130||13l|19h||8
+Casa Rural la Calleja|mh||||||12t|19p|o
+La Fuente|h|1||CL/Santa Marina, 17|09130|||||8
+Restaurante-Hostal Fuente de Rabé|h|||Calle Santa Marina 17|09130||132|1a5|o
+Óspital Santa Marina y Santiago|ah|||Plaza Francisco Ribera 6|09130||12w|19u|o

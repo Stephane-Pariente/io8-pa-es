@@ -1,0 +1,3 @@
+@es_fuentepelayo|41.1|-4.3|es|Fuentepelayo
+Hostal Restaurante Sinodal|h|2||Plaza de la Fuente 15|40340||z1|1g2|o
+Posada Estrella Matutina|ch|||Plaza de Gracia 1|40260||xl|ye|mo

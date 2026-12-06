@@ -1,0 +1,3 @@
+@es_orisoain|42.5|-1.8|es|Orísoain
+El Pajar|ah|||Calle el Sombrio 1|31395||rv|1ii|o
+Palacio de Orisoain|h|||Calle Mayor 3|31395||s8|1i9|o

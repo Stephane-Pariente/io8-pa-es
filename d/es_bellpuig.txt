@@ -1,0 +1,3 @@
+@es_bellpuig|0|0|es|Bellpuig
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Stop|h|1|14|Carretera NACIONAL II KM 494|25250|||||3

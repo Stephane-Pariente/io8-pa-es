@@ -1,0 +1,67 @@
+@es_jerezdelafrontera|36.5|-6.3|es|Jerez De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sherry Park|h|4|173|Avenida Alvaro Domecq Nº 11|11401|||||1
+Hipotels Hotel Sherry Park|h|4|171|Avenida Alcalde Álvaro Domecq 11|11405||1hl|1a1|o
+Barcelo Montecastillo Golf & Sport Resort|h|5|140|Cr Arcos K 9,8 Ur.montecastillo 0|11400|||||1
+Exe Guadalete|h|4|137|Av Duque De Abrantes Nº 84|11407||1it|1ao||1
+Jerez|h|4|131|Av Alcalde Alvaro Domecq, 35|11405||1i3|1aj||1
+Hotel Rh Jerez Centro|h|4|98|Avenida Marques De Casa-domecq Nº 13|11403|||||1
+Nh Avenida Jerez|h|4|95|Av Alvaro Domecq, 10|11402|||||1
+B&b Hotel Jerez|h|4|90|Av Chema Rodriguez, S/n|11405||1i3|1aj||1
+Parra (la)|h|3|88|CARRETERA MADRID - CÁDIZ Km 628|11401|||||1
+Ibis|h|2|83|Cl Holanda, 1|11408|||||1
+Soho Boutique Jerez|h|4|59|Calle Nuño De Cañas Nº 2|11402|||||1
+Trafalgar|h|3|54|Calle Corredera Nº 58|11402||ucs|k1q||1
+Cueva Park (la)|h|4|53|Crtra. Jerez-arcos, Km. 6,5|11406|||||1
+Itaca Jerez|h|4|53|Diego Fernandez Herrera, 1|11401|||||1
+Serit|h|3|35|Cl Higueras, 7|11402|||||1
+Vignette Casa Compositor|h|4|34|Calle Larga Nº 54|11403|||||1
+Nova Centro|h|2|32|Cl Alvar Nuñez, 13|11402|||||1
+Villa Marta Boutique Rooms|h|2|32|Calle Ávila Nº 3|11401|||||1
+Eurostars Asta Regia|h|4|31|San Agustin, Nº 9 Y 9 Dpd|11403||1e5|190||1
+Al Andalus Jerez|h|2|30|Cl Arcos, 29|11402|||||1
+Doña Blanca|h|3|30|Cl Bodega, 11|11402|||||1
+San Andres Ii|h|1|30|Cl Morenos 14|11402|||||1
+Joma|h|2|29|C/ Medina, Nº 28|11402|||||1
+Yit Casa Grande|h|4|29|Plaza De Las Angustias, 3|11402||1eb|1aa||1
+Bodega Tio Pepe|h|4|27|Plaza Encarnación Nº 1|11403|||||1
+San Andres|pe||26|Cl Morenos 12|11402||1f8|1a1||1
+Trujillo|h|1|26|Av Medina, 36|11402|||||1
+Coloso (el)|h|2|25|Cl Pedro Alonso, 13|11402|||||1
+Quitagolpe|h|1|25|Cr.madrid-cadiz, Km.640|11400||1e9|15b||1
+Nuevo Hotel|h|1|24|Cl Caballero 23 0|11405|||||1
+Palacio Corredera|h|3|21|Calle Corredera Nº 49-51|11402||1ea|19z||1
+Casa Palacio Maria Luisa|h|5|20|Calle Tornería Nº 22|11403||1fj|195||1
+Sanvi Xerez Centro|pe||20|Cl Morenos 10|11402|||||1
+Astuto Boutique|pe||19|Calle Chancilleria Nº 21-23|11403|||||1
+Hacienda El Boyal|h|1|18|Carretera Ca-5021|11595|||||1
+Jeys Catedral Jerez|h|2|18|Plaza Del Arroyo, Nº 45|11400|||||1
+Villa Jerez|h|5|18|Av Cruz Roja, 7|11407||1i3|1aj||1
+Albarizuela (la)|h|3|17|Honsario, 6|11406||1f7|1ak||1
+Palacio Garvey|h|4|16|Torneria, Nº 24|11403||1fl|196||1
+Fenix|h|2|14|Calle Cazon Nº 7|11406|||||1
+Ancla (el)|h|2|13|Pl Mamelon, 13|11403|||||1
+Gitanilla (la)|h|1|10|Calle Barranco Nº 12|11403||1f2|17z||1
+San Martin|pe||10|Cl Caballeros 28|11401|||||1
+Bf Boutique Jerez|h|2|9|CALLE Jose Luis Diez Nº 8|11403|||||1
+Hotel Sidonia|h|5|9|Plaza Del Arroyo Nº 13|11403||1eo|17x||1
+Bonilla|h|1|6|CALLE RIOS Nº - Calif.Nº 9|11570|||||1
+Albergue Juvenil|ah||||||1bw|190|o
+Antonio calle canaria 61. 682206749|mh||||||1c1|19i|o
+Casa Lela|h|||Calle Juan de Torres 14|||1ge|17r|o
+Casa Palacio Jerezana|mh||||||1g3|1aj|o
+Club Deseo|mo||||||1l4|18z|o
+El Cortijo Matacaliente|mh||||||vu|279|o
+Hostal Sanvi|ah|2||Calle Morenos 10|11402||1f9|1a2|o
+Hotel Barceló Montecastillio Golf|h||||||1k9|20r|o
+Hotel Jerez Centro|h||||||1fy|192|o
+Hotel NH|h|||Avenida Alcalde Álvaro Domecq 2|||1h9|1af|o
+Natasha sdaet|mh|||Avenida del Amontillado 8|||1hm|16y|o
+Residencia Escolar Rancho Colores Jerez|ah||||||1ar|12q|o
+Soho Boutique Hotels & Spa|h|4||Calle Nuño de Cañas 1|11402||1gk|1a8|o
+Vivian¿s Guest House|x||21|Calle Higuera Nº 17|11402||||m|1
+AT Alfonso X|ap||||||1eg|1ar|mo
+Barcelo Jerez Montecastillo & Convention Center|ap|4||Cr.de Arcos, S/n|11406||||m|1
+Entre Bodegas|ap|||Calle San Blas|11404||1f1|16y|mo
+Hôtel (nom non renseigné)|h||||||1gp|1a9|mo
+Tandem Solera|ap|||Calle Naranjas 2|11402||1f2|19p|mo

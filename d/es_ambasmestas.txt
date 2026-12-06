@@ -1,0 +1,6 @@
+@es_ambasmestas|42.5|-7.1|es|Ambasmestas
+CTR Ambasmestas|h||23|Antigua Carretera Nacional VI|24524||1a3|1bo|o
+Albergue Casa del Pescador|ah||4|Antigua N VI|||1a1|1bn|o
+Albergue Camynos|ah||1|Antigua Carretera Nac.VI 43|24524||19h|1c6|o
+Vagabond Vieiras|ah||1|Calle Carretera Nacional VI 1|24524||18p|1d1|o
+Casa del Pescador|ah|||Ambasmestas|24524||19m|1c3|o

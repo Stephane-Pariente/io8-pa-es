@@ -1,0 +1,23 @@
+@es_pinedademar|41.5|2.1|es|Pineda de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Golden Taurus Park Resort|h|4|439|Passeig Marítim 33|08397||xb|4i0||3
+FERGUS Club Pineda Splash|h|4|246|Carrer de les puntaires 20|08397||yw|4ku||3
+Sumus Hotel Stella & Spa 4*S|h|4|195|Carrer de les Puntaires 1|08397|||||3
+H Top Pineda Palace|h|4|194|Passeig Marítim 9|08397|||||3
+htop Pineda Palace Adults Only|h||194|Passeig Marítim 9|08397||xt|4jx|o
+Aqua Hotel Promenade|h|4|172|Passeig Marítim 7|08397|||||3
+Checkin Pineda|h|3|157|Carrer Església 76|08397|||||3
+Hotel Merce|h|3|153|Carrer Reverend Antoni Doltra 2-4|08397|||||3
+Mont Palau|h|3|128|Carrer Roig i Jalpí 1|08397|||||3
+Hotel Sorrabona|h|4|75|Passeig Marítim 10|08397||xq|4jq||3
+Paradis Park|h|3|44|Rambla Catalunya 40|08397|||||3
+Nostre Mar Aparthotel|ap|3|31|Carrer Tarragona 2|08397|||||3
+Hotel Sabiote|h|1|26|Carrer del Reverend Antoni Doltra 15|08397|||||3
+Can Gil|h||20|Carrer Puntaires 9|08397||1rw|1kf||3
+Hostal Bell Sol|h||15|Passeig Marítim 46|08397|||||3
+Pensión Margarita|h||14|Carrer de la Justícia 26|08397|||||3
+Hostal Manel|h||9|Carrer Comtal 35|08397|||||3
+Aqua Hotel Nostre Mar|h|4||Carrer de Tarragona 2|||y3|4k5|o
+Aquahotel Promenade|h|4|||||xx|4kc|o
+SUMUS Stella & SPA|h|||Carrer de les Puntaires 1|08397||yl|4ks|o
+Les Casetes del Congost|ap|||Carrer dels Cingles|||1tk|1bj|mo

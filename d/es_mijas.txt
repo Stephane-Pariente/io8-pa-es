@@ -1,0 +1,56 @@
+@es_mijas|36.3|-4.9|es|Mijas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gran Hotel Costa Del Sol|h|4|302|Cl Butibamba, S/n|29650|||||1
+Trh Mijas|h|4|204|Cl Urb.tamisa 2|29650||2au|21w||1
+Hotel La Zambra|h|5|187|Avenida Louison Bobet Nº 9|29650||1y7|1sm||1
+Hotel Ilunion Hacienda de Mijas|h|4|151|Carretera Mijas-Fuengirola|29650||262|211|o
+Ilunion Hacienda Del Sol|h|4|151|Cr Mijas-fuengirola Km.4 0|29650|||||1
+La Cala Resort|h|4|107|Ur La Cala Country Club 0|29650|||||1
+El Oceano Beach|h|4|44|Urb.torrenueva|29650||1h1|1ky||1
+Tamisa Golf|h|4|22|Cl Camino Viejo Coin.km.3.3 0|29650|||||1
+The Orange House Boutique Hotel|h|2|20|Calle Tolox Nº 3|29649||1l1|1pz||1
+Carmen|h|2|13|Bulevar De La Cala Nº 7|29649||1l2|1pw||1
+Diamante Villa Mijas|mh||12|Calle Murillo de Las Lomas 6|29650||286|24g|o
+Veramar|h|1|11|Cl Torreon, La Cala 6|29650|||||1
+Rancho La Paz|pe||10|Ur Torreblanca Del Sol 0|29650|||||1
+El Escudo De Mijas|h|1|9|Trocha De Los Pescadores, 7|29650|||||1
+Opuntia|h|3|8|Plaza Constitución Nº 17|29650|||||1
+La Posada De Mijas|h|1|5|CALLE coin Nº 47|29650|||||1
+Rafi|pe||3|Ctra. De Cadiz, 7|29649|||||1
+Aparthotel Cordial Mijas Golf|ap|4||Avenida Avda De Gran Bretaña, 9|29650|||||1
+Aparthotel Torrenueva Park|ap|||Avenida Jeréz de Torrenueva 20|29649||1ja|1m3|o
+Casa Tejon|mh|||Calle Málaga 15|29650||2a7|20n|o
+Doña Lola|h||||||1gd|1fz|o
+Hostal El Escudo|mh|||Calle Trocha de los pescadores 7|29650||29v|20t|o
+Hostal La Casa de La Iglesia|mh|||Calle Campos 1|29650||29m|1z1|o
+Hostal La Posada|mh|||Calle Coin 47|29650||29s|200|o
+Hotel Chaparral Holidays|h|||Calle Camino Romeral del Chaparral 10|29649||1lo|1tf|o
+Hotel L‘escala|h||||||1j1|1lq|o
+Hotel Mesto|h||||||1vy|1rh|o
+Macdonald La Ermita Resort|h|||Calle Era del Compas 7|29650||2a0|21m|o
+OPUNTIA Hotel Boutique|h|||Plaza de la Constitución 16|29650||29x|20l|o
+Roca Verde|ah||||29130||2og|215|o
+VIK Gran Hotel Costa del Sol|h|4||Calle La Butibamba 9|29649||1jw|1oh|o
+Villarocamar|h||||||25p|1xy|o
+La Fuente 8|ap||2||||2bd|22j|mo
+Residencia Tamisa Apartment E|ap||2|Calle Tamisa E|29650||2an|220|mo
+Apartamento El Arco|ap|||Calle Gibraltar del Faro 4|||1n5|1zk|mo
+Appartement touristique (nom non renseigné)|ap||||||253|212|mo
+Appartement touristique (nom non renseigné)|ap||||||1j1|1me|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||29r|201|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||29m|1z1|mo
+Casa Coco|ch|||Calle Ciruelo de Buenavista 4|29650||29f|28q|mo
+Club Bellasol|ap||||||1i0|1h8|mo
+Club Marbella|ap|||Calle Monte Paraíso de Calahonda 2|29649||1i5|1dz|mo
+Grangefield Oasis Club|ap||||||1jn|1fu|mo
+Hôtel (nom non renseigné)|h||||||1kn|1no|mo
+Hôtel (nom non renseigné)|h||||||1zi|1rt|mo
+Las Atalayas de Riviera|ap||||||1kd|1eg|mo
+Los Amigos Beach Club|ap|||Mijas Costa|29647||1m0|1yg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lh|1gd|mo
+Matchroom Country Club|ap||||||1x4|1uz|mo
+Medina del Zoco|ap||||||1gx|1fc|mo
+Miraflores Beach & Country Club|ap|||Calle Jazmín de Miraflores 2|||1h9|1k8|mo
+Paseo del Mar|ch|||Calle Palencia del Faro 5|29649||1m7|1z0|mo
+Rancho de la Luz 53|ap|||Rancho de la Luz 53|29650||25w|1ya|mo
+Villas Los Flamencos|ap||||||1k5|1fc|mo

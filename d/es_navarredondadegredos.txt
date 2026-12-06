@@ -1,0 +1,10 @@
+@es_navarredondadegredos|40.2|-5.3|es|Navarredonda de Gredos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Juvenil Navarredonda de Gredos|ah||||05635||177|1eu|o
+Almanzor|h|2||Calle CTRA. BARCO, KM. 11|05635|||||8
+El Refugio De Gredos|h|1||Calle PAJIZO, S/N|05635|||||8
+Garabatos|h|2||Calle CTRA. VENTA RASQUILLA-BARCO DE AVILA, KM. 12'800|05635||185|1b7||8
+Hotel Rural La Dehesilla|h|3||Calle SAN BENITO 29|05635||19a|16l||8
+Parador De Gredos|h|4||Carretera AV-941, KM. 10|05635||170|1fu||8
+Casa del Altozano|ch|3||Calle del Altozano 2|||19i|17r|mo
+La vista de Gredos|ch||||||17e|1e1|mo

@@ -1,0 +1,22 @@
+@es_sabadell|41.4|1.9|es|Sabadell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gran Hotel Verdi|h|4|172|Avinguda de Francesc Macià 62|08208||179|1j1||3
+Holiday Inn Express & Suites Sabadell|h|3|130|Carrer Vall Moranta 2|08205|||||3
+Hotel Urpi|h|3|121|Carrer SANT MATIES 5|08208|||||3
+Aparthotel Attica 21 Vallés|ap|3|119|Carrer MILENA JESENSKA 40-60|08206|||||3
+Hotel Catalonia Sabadell|h|4|110|Plaça de Catalunya 10|08206|||||3
+Fonda Huix|h||19|Carrer Sant Maties 135|08208|||||3
+Aviles Sabadell|h|2|10|Carrer Bergueda 119|08207|||||3
+Hostal Ric|h|2|10|Carretera Terrassa 114|08206|||||3
+Hostal Pension Los Martinez Sl|h||8|Carrer CAN VILOCA 52|08204|||||3
+Us Urban Sabadell|h||7|Ronda ZAMENHOF 21|08201|||||3
+La Creu|h||6|Passatge Santa Isabel 3|08204|||||3
+Urban Sabadell|h||6|Passatge de Joan XXIII 5|08201|||||3
+Alberg Molí de Sant Oleguer|ah||||||12i|1qt|o
+Aparthotel Attica21 Vallès|h||||||17f|1d6|o
+Arrahona|h|||Carretera de Barcelona 446|08203||10k|1nj|o
+Holiday Inn Express & Suites Barcelona-Sabadell|h|||Carrer de la Vall Moranta 2|08205||vp|1kq|o
+Hotel Sabadell|h|4|||||15m|1ix|o
+casa Beatriz|ah||||||z1|1o1|o
+xavier|mh||||||18j|1k4|o
+Sercotel Arrahona|ap|3|88|Carretera de Barcelona 446|08203||||m|3

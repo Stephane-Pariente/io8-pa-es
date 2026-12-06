@@ -1,0 +1,10 @@
+@es_arlanzonburgos|42.1|-3.7|es|Arlanzón BURGOS
+Albergue El Molino|ah||9|Camino los Molinos|09199||1ou|1rx|o
+Al Píe del Árbol|h||||||1ko|1eq|o
+Albergue Tren Minero|ah||||||1ou|1s4|o
+Bungalows Granja Escuela Arlanzon|ah|||Camino de Los Molinos|||1ou|1rq|o
+Casa Rural Bigotes|mh||||||1pp|1v6|o
+Casa Rural Jardín de la Demanda|mh||||||1pn|1up|o
+Casa Rural La Torquilla|mh||||||1bb|2b1|o
+Casa Rural de Cabrera|mh||||||1ba|2an|o
+Casa Rural la Yedra|ch||||||v8|1uo|mo

@@ -1,0 +1,10 @@
+@es_malpartidadecaceres|39.3|-6.8|es|Malpartida de Cáceres
+Albergue El Pericuto|ah||||||vt|tb|o
+Albergue San Isidro|ah||||||zq|295|o
+Apartamentos Rurales Los Alisos|mo||||||yx|ui|o
+El Cortijo|mh||||||yi|ur|o
+Hotel Rural Villa Matilde|h|||Calle Gabriel y Galán 8|10910||156|296|o
+La Tierra Roja|h||||||y0|to|o
+Peña Cruz|h||||||15k|29j|o
+Posada de María|mh||||||14k|29a|o
+Motel (nom non renseigné)|mo||||||13t|29b|mo

@@ -1,0 +1,7 @@
+@es_poblaciondecampos|42.1|-4.6|es|Población de Campos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue La Finca|ah||20||||1aq|18b|o
+Albergue Municipal de Población de Campos|ah||1|Paseo del Cementerio 11|34449||1az|173|o
+Amanecer En Campos|h|2||Calle FUENTE NUEVA, S/N|34449||1av|16x||8
+El Patio de Amayuelas|ah||||||t4|sz|o
+Casa Rural el Arrabal|ch|||Avenida del Arrabal 47|||w2|190|mo

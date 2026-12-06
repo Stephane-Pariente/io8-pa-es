@@ -1,0 +1,14 @@
+@es_costacalma|28.0|-14.4|es|Costa Calma
+Apartementos Morasol|h|||Calle Baja de los Erizos|35627||172|1b7|o
+Apt: Bahia Calma|h||||||17p|1bh|o
+BLUESEA Golden Beach|h||||||17j|1ah|o
+Bahia Calma Beach|h||||||17w|1bg|o
+Morasol Atlantico|h|||Calle Baja de los Erizos 1|35627||174|1b6|o
+Risco del Gato Suite Hotel|h|4||Calle Sicasumbre 2|35627||16d|1ao|o
+Appartement touristique (nom non renseigné)|ap||||||16y|1bb|mo
+Bahia Playa|ch|||Calle Roque del Morro 1|||17l|1b9|mo
+Casa Vovo|ap||||||173|1be|mo
+Jardin de Costa Calma|ch||||||177|1a9|mo
+Ultra Tres|ap|||Calle Risco Blanco 6|||17i|1bm|mo
+Villa Facilitas|ap||||||16v|1bl|mo
+Villas Patio|ap||||||15w|1ac|mo

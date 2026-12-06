@@ -1,0 +1,6 @@
+@es_bobiariba|43.2|-5.1|es|Bobia Riba
+Hotel Rural El Rexacu|h||15||||z3|u8|o
+La Alborada|mh||3||||yu|ut|o
+La Caleya II|mh||3||||z7|ua|o
+La Caleya III|mh||3||||zc|u9|o
+Albergue de Lindebobia|ah||||||10a|vy|o

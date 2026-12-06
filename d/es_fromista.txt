@@ -1,0 +1,18 @@
+@es_fromista|42.1|-4.6|es|Frómista
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+San Martin|h|1|19|Plaza PZA.SAN MARTIN, 7|34440||1af|1hm|o
+Hotel Doña Mayor|h|3|12|Calle Francesa 31|34440||1ay|1in|o
+Camino De Santiago|ah|1|10|Calle C/ LAS FRANCESAS, Nº 26|34440||1b0|1i9|o
+Hotel Rural San Telmo|ah||9|Calle Martín Veña 8|34440||1aj|1ie|o
+Hostal El Apóstol|mh||7|Avenida del Ejército Español 5|34440||1az|1i7|o
+Albergue Municipal de Frómista|ah||6|Plaza de San Martín|34440||1ah|1hk|o
+Albergue Estrella del Camino|ah||3|Avenida del Ejército Español|34440||1b4|1id|o
+Albergue Betania|ah||1|Avenida del Ejército Español 26|34440||1b2|1if|o
+Albergue Canal de Castilla|ah|||Calle La Estación 2|34440||19p|1iu|o
+Eco Hotel Terrafranca|h|3||Calle FRANCESA 31|34440|||||8
+Hotel Rural Oasibeth|h|3||Calle FRANCESA 20|34440|||||8
+Hotel Rural San Pedro|h|2||Avenida DEL EJÉRCITO ESPAÑOL 8|34440|||||8
+Luz de Frómista|ah|||Avenida del Ejército Español|34440||1au|1ia|o
+Pensión La Vía Láctea|pe|||Calle C/ Carremonzon, 2 - esc. 1 - 1º. C|34440|||||8
+Casas rurales "Antonio y Marcelino" y "Serviarias"|ch||4|Calle Magistral Aguado 14|34440||1al|1hl|mo
+Casa Rural El Milagro|ch||2|Calle El Milagro 8|34440||1ah|1hc|mo

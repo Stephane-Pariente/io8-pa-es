@@ -1,0 +1,8 @@
+@es_foncebadon|42.3|-6.5|es|Foncebadón
+Hostal Restaurante "Convento de Foncebadon"|h||5|Calle Real|24722||1h4|181|o
+Albergue La Posada del Druida|ah||4|Calle Real|||1h6|17q|o
+Albergue la Cruz de Fierro|ah||2||||1hc|17q|o
+Albergue Casa Chelo Foncebadon|ah|||Calle Real 63|24722||1h7|17j|o
+Albergue El Convento de Foncebadón|ah|||Calle Real|24722||1h4|180|o
+Albergue Monte Irago|ah|||Calle Real|24722||1h2|17r|o
+Albergue Parroquial Domus Dei|ah|||Calle Real|24722||1hb|17h|o

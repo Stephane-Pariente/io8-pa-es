@@ -1,0 +1,5 @@
+@es_elmasnou|41.3|2.2|es|El Masnou
+Hotel Llar de Capitans|h|3||Passeig de Prat de la Riba 48|08320||1e0|y2|o
+Hotel Vilador|h|||Passeig de Prat de la Riba 67-68|08320||1e3|yg|o
+Masia La Bomba|mh|||Camí del Mig 15|08320||1fq|12h|o
+Maison d'hôtes (nom non renseigné)|mh||||||1gt|15j|mo

@@ -1,0 +1,39 @@
+@es_puertodesantamariael|28.8|-13.8|es|Puerto De Santa Maria, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Puertobahia & Spa|h|4|330|Av De La Paz, 38|11500|||||1
+Punta Bermeja Premium Beach Hotel|h|4|172|Camino De La Bermeja Nº 13|11500||1o8h|1m0w||1
+Monasterio San Miguel|h|4|165|Cl Virgen De Los Milagros, Nº 27|11500|||||1
+Soho Boutique Puerto|h|4|101|Avenida De La Bajamar Nº S/n|11500||1o4x|1mfe||1
+Campomar|h|3|75|Calle Gaviota Nº 12|11500|||||1
+Dunas Puerto|h|3|62|Urb. Pago Alhaja, S/n|11500||1o3p|1maq||1
+Puerto Sherry|h|4|59|Av De La Libertad, S/n|11500||1o1p|1m7r||1
+(the Place) Bodega Real|h|4|52|Albareda, 4|11500|||||1
+Del Mar Hotel & Spa|h|3|40|Calle Babor Nº 5|11500|||||1
+Sercotel Puerto De Santa Maria|h|3|39|Calle Curva Nº 6|11500|||||1
+Chaikana|h|2|34|Cl Javier De Burgos 17|11500|||||1
+Hotel Soho Boutique Duques de Medinaceli|h|5|28|PLAZA de los Jazmines Nº 2|11500|||||1
+Sur Utopia|h|1|24|Cl Tortola, 10|11500|||||1
+Loreto|pe||18|C/ Ganado, 17|11500||25h3|2zaj||1
+Playa Valdelagrana|h|2|17|Avda. De La Paz, Nº 4|11500||1o26|1mhu||1
+El Caseron|pe||16|Calle Juan Ignacio Varela Gilabert Nº S/n|11500|||||1
+Palma (la)|pe||16|Cl Los Atalaya 11|11500||116|1e9||1
+Casa Del Regidor|h|2|15|Ribera Del Rio, 30|11500||1o6m|1mgr||1
+Palacio San Bartolome|h|2|11|Calle San Bartolome Nº 21|11500|||||1
+Costa Luz|h|2|10|Niño Del Matadero, 2|11500|||||1
+Manolo|h|1|10|Cl Jesus De Los Milagros, 18|11500|||||1
+Tiburon|pe||10|Cl Bolivia, 1|11500|||||1
+Alhaja Playa|h|2|8|Malaquita, 1|11500|||||1
+Baobab|h|1|8|CALLE PAGADOR Nº 37 Plta/Piso 1 Pta/Letra A|11500|||||1
+Casa De Huespedes Santa Maria|pe||7|Calle Pedro Muñoz Seca Nº 38|11500||1o64|1mfg||1
+El Hostal|pe||7|CALLE LOS TOREROS Nº - Calif.Nº 42|11500|||||1
+Casa Numero 6|pe||4|Cl San Bartolome 14|11500|||||1
+Esperanza (la)|pe||3|Calle Jesus De Los Milagros Nº 21|11500|||||1
+Coto de la Isleta|h|2|||||1o1e|1mld|o
+Hotel-apartamento Soho Boutique Vistahermosa|ap|4||CALLE CL AMPARO OSBORNE, Nº S/N Compl.Dom. URB. VISTA HERMOSA.|11500|||||1
+Los Cántaros|h|3|||||1o6i|1mge|o
+Los Jándalos Vistahermosa|h|4|||||1o6s|1m86|o
+Ceaan Coto De La Isleta|x||38|Camino Tiro Pichon, S/n|11500||||m|1
+Appartement touristique (nom non renseigné)|ap||||||1o9n|1lz4|mo
+Hôtel (nom non renseigné)|h||||||1o3r|1mag|mo
+Pinomar|ap|3||Jade, 9|11500||||m|1
+Suites De Puerto Sherry (las)|ap|4||Avenida De La Libertad Nº S/n|11500||||m|1

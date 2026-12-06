@@ -1,0 +1,10 @@
+@es_monrealdelcampo|40.6|-1.7|es|Monreal Del Campo
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Botero|h||30|Avda. Madrid, 2|44300||1fe|2pu||7
+Las Ventas|h||18|Ctra. Sagunto-burgos, Km. 172|44300||8ge|5hf||7
+Brin|h||14|Ctra. Sagunto-burgos, Km. 174|44300|||||7
+Dtransit|h||13|Autovia A-23, Km. 165|44300|||||7
+Molino Bajo|h|2|11|Poligono 509, Parcela 295 Y 29|44300||1i5|2pn||7
+AS Hoteles Monreal del Campo|mo|1||Autovía Mudéjar A-23|44300||174|2se|o
+Albergue Sierra Menera|ah||||||vv|1cv|o
+Finca Las Ventas|h||||||1ae|2qt|o

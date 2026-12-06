@@ -1,0 +1,9 @@
+@es_maderuelo|41.3|-3.7|es|Maderuelo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Capitulo Trece|h||||||1fo|1d8|o
+Casa Aurora|mh||||||1fw|1di|o
+El Secreto Del Castillo|h|3||Calle CASTILLO 22|40554||1g9|1e5||8
+Hotel Boutique & Spa Capitulo Trece|h|3||C/ San Miguel, nº 18|40554|||||8
+La Botica|mh|||Calle de Arriba 2|40554||1ft|1di|o
+Maderolum|mh||||||1g1|1dj|o
+Posada del Medievo|mh||||||1fj|1d4|o

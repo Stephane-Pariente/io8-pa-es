@@ -1,0 +1,17 @@
+@es_andujar|37.9|-4.2|es|Andujar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Del Val|h|3|80|Hermanos De Val, 1|23740|||||1
+El Soto|h|1|40|Cr Autovia Andalucia, Km 325'5 0|23740||px8|4p1||1
+La Mirada|h|1|36|Cr Sant.virgen De La Cabeza , S/n|23740|||||1
+Hotel Logasasanti|h|1|31|Cl Doctor Fleming, 5|23740|||||1
+El Botijo|pe||18|Autovia De Andalucia, Km. 324|23740||7ht|lzw||1
+Santuario|h|2|18|Ctra. Andujar - Puerto Llano, Km. 33|23740|||||1
+La Casa Azul|h|2|16|PLAZA Del Castillo Nº 7|23740|||||1
+Hotel Oleum|h|4|15|Calle San Bartolome Nº 7|23740|||||1
+Sierra De Andujar|h|2|14|Cr Sant. Virgen De La Cabeza|23740|||||1
+Albergue de Peregrinos|ah||||||6ts|m57|o
+Albergues Romeros "Mirando al Santuario"|ah||||||26k|17q|o
+Albergues Romeros 'Virgen de la Cabeza'|ah||||||279|18g|o
+La Hospedería del Santuario|mh||||||25j|19u|o
+Logasanti Hotel|h|1||Calle Doctor Fleming 5|23740||12i|13l|o
+Palacio Sirvente de Mieres|ap|||Altozano Serrano Plato 4|||122|13z|mo

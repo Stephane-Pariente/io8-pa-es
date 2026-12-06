@@ -1,0 +1,9 @@
+@es_sanbartolome|28.8|-13.8|es|San Bartolomé
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Finca De La Florida|h||15|El Islote, 90|_U|||||2
+Caserio De Mozaga|h||12|Calle Malva|_U||1p7|1fn||2
+Finca Tomaren|h||7|Tomaren, 33|35550|||||2
+CabanaLanz|mh||3|Calle Cesar Manrique 95B|35550||1fd|1hi|o
+Finca Rural José Manuel|h|||Calle Cesar Manrique 100|35550||1i0|1ge|o
+Hotel Rural Finca De La Florida|h|||Calle El Parral 1|35550||1m2|1av|o
+La Casería de Tito|ch|||Plaza de la Ermita 1|23413||1z75|28ut|mo

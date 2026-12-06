@@ -1,0 +1,10 @@
+@es_atarfe|37.1|-3.9|es|Atarfe
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Doncel|h|2|29|Ctra. Circunvalacion, S/n|18230||xb|1o2||1
+Flamenco|h|1|29|CARRETERA CORDOBA Km 432|18200|||||1
+Las Yucas|h|2|25|Cl Ctra. De Cordoba Km. 432|18230||w7|1m7||1
+Amalurra|h|2|19|Plaza Iglesia, 8|18290|||||1
+Grupo Sierra|pe||19|Ctra. Granada-cordoba, Km. 429|18230|||||1
+Corona De Atarfe|h|2|17|C/ Cuba, 1|18230||wy|1lk||1
+Albergue de peregrinos de Pinos Puente|ah||||||17d|16n|o
+Café - Hostal Casa Manolo|ah|||Carretera de Granada a Badajoz 8|18230||x2|1jv|o

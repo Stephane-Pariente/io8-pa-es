@@ -1,0 +1,7 @@
+@es_santfeliudepallerols|41.9|2.3|es|Sant Feliu de Pallerols
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Rec|h||29|Carrer Major 7|17174|||||3
+Santuari de la Salut|h|3|23|Carrer Mare de Déu de la Salut s/n|17174||19b|1if||3
+Finet|h||11|Carrer Sant Antoni 3|17174|||||3
+Nova Pensió Finet|h||10|Carrer Soler 6|17174|||||3
+Caliu Rural|ch|||Carrer del Puig 15|17174||1d2|1li|mo

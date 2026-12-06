@@ -1,0 +1,6 @@
+@es_huetorvega|37.0|-3.7|es|Huetor Vega
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Rebites|h|3|11|Cl España, 6|18198||16k|zy||1
+Villasur|h|4|11|Av Andalucia 57|18198||14q|yd||1
+Quinta Real Granada|h|3|10|Avenida Andalucia Nº 56|18198|||||1
+Hotel Quinta Real|h|||Avenida de Andalucía 56|||14l|z5|o

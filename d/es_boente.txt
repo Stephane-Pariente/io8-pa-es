@@ -1,0 +1,4 @@
+@es_boente|42.8|-8.2|es|Boente
+Albergue Fuente Saleta|ah||8||15826||w7|xt|o
+Albergue Boente|ah||6|Boente|15810||w8|y1|o
+Albergue El Alemán|ah||4|Boente de Arriba 49|15826||w5|zn|o

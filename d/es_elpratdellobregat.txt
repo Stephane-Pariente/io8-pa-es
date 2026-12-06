@@ -1,0 +1,13 @@
+@es_elpratdellobregat|41.1|1.9|es|el Prat de Llobregat
+ACAR - El Prat|h||||||1dy|1d6|o
+ALFA Aeropuerto|h||||||1rh|1n5|o
+AeroHotel Barcelona Airport|h|||Carrer de la Vila de Begur 2|08820||1rt|1jt|o
+AirHostel Barcelona|h|||Carrer de Narcís Monturiol 48|08820||1qe|1hv|o
+BAH Barcelona Airport Hotel|h|4||Plaça de la Volateria|08820||1of|1cf|o
+Barcelona PR Guesthouse|mh|||Carrer de Viladecans 29|08820||1re|1ij|o
+Centre Esplai|ah|||Carrer del Riu Anoia 42-54|08820||1nu|1ep|o
+Hostal Cal Siles|h|||Carretera de l'Aviació|08820||1pe|1hr|o
+Hotel Sallés Ciutat del Prat|h|||Avinguda del Remolar 46|08820||1qj|1fz|o
+INNSiDE by Meliá Barcelona Aeroport|h|4||Plaça del Pla de l'Estany 1-2|08820||1n2|1at|o
+Mucha Masia Hostel Rural-Urbà|h|||Carrer de Jaume Casanovas 55|08820||1rg|1hk|o
+Pensió Rosita|mh|||Carrer de Lo Gaiter del Llobregat 32|08820||1rg|1ih|o

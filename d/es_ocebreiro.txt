@@ -1,0 +1,8 @@
+@es_ocebreiro|42.6|-7.2|es|O Cebreiro
+Albergue Venta Celta|ah||10||||tw|176|o
+Hospedería San Giraldo de Aurillac|h||6||27670||tx|17j|o
+Albergue - Hostal Casa Campelo|mh||4||27671||tw|178|o
+Albergue do Cebreiro|ah||||27670||ty|16r|o
+Casa Antón O Cebreiro|h||||27671||tz|17a|o
+Hotel O Cebreiro|h|||13|27670||tz|17d|o
+Maison d'hôtes (nom non renseigné)|mh||||||tz|17e|mo

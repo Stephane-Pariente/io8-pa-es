@@ -1,0 +1,3 @@
+@es_casariche|0|0|es|Casariche
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Apartahotel Villa Olivar|ap|2||Calle Canteruelas Nº 1|41580|||||1

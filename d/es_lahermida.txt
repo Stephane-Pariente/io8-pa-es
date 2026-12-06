@@ -1,0 +1,7 @@
+@es_lahermida|43.1|-4.8|es|La Hermida
+Albergue La Hermida|ah||||39580||16y|1g2|o
+Hospedaje Marisa|mh||||||16u|1fv|o
+Hotel Balneario La Hermida|h|4|||39580||16b|1hn|o
+Casa Rural Pocotrigo|ch||||||16m|1ns|mo
+Posada Rural Campo|ch||||39580||171|1fb|mo
+Posada Rural La Cuadrona|ch||||39580||171|1f8|mo

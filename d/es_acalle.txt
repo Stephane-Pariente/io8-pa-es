@@ -1,0 +1,4 @@
+@es_acalle|42.7|-8.9|es|A Calle
+Casa Rosalía|h||||||15g|1qp|o
+Hotel Gastronómico Casa Rosalía|h||||||15g|1qq|o
+Hotel Restaurante Camiño do Mar|h|1||Rúa de Compostela 17-19|||10s|1a9|o

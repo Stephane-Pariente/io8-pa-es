@@ -1,0 +1,3 @@
+@es_orena|43.2|-4.3|es|Oreña
+Hotel Puerto Calderón|h|2||Barrio Viallán 255|39525||1hz|19t|o
+Posada El Pescador|h|2||Barrio Viallán 255|39525||1i1|19z|o

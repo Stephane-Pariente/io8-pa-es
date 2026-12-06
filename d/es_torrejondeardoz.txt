@@ -1,0 +1,47 @@
+@es_torrejondeardoz|36.5|-6.2|es|Torrejón de Ardoz
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+ApartaHotel Resitur|ap|||Calle Salado 4|41010||6se|1jk|o
+Asset Hoteles Sl|h|2||CALLE Zeus 4|28850|||||9
+Asset Torrejon|h|4||AVDA Constitución 32|28850||uit|kzr||9
+Be Relax Torrejón|h|||CALLE Arroyo 1|28850|||||9
+El Peine|h|||CALLE Soledad 12|28850|||||9
+Futurotel|ah||||||6s5|1kc|o
+Golden Torrejon|h|||Avda De La Constitucion 98|28550||uj8|l1p||9
+Henares|h|2||AVDA Constitución 128|28850||ubc|kjq||9
+Hostal El Arco|mh|||Plaza de España 3|||u2h|kxb|o
+Hostal Torrejon|h|||AVDA Constitución 173|28850|||||9
+Hotel Aida|h|3||AVDA Constitución 167|28850|||||9
+Hotel Avant Aeropuerto|h|||Calle del Término|||ufy|kxb|o
+Hotel Avant Torrejón|h||||||ufv|kxf|o
+Hotel Montecarmelo|h|4|||||6rj|1ke|o
+Hotel-apartamento|h|1||CALLE Jerónimo Suñol 28|28850||6sy|1ja||9
+Inver Olivar|pe|||AVDA Cristóbal Colón 12|28850|||||9
+Inversiones Margarfer,sl|pe|||AVDA Cristóbal Colón 16|28850|||||9
+La Carretera|h|||AVDA Constitución 139|28850|||||9
+La Casa Grande|h|4||CALLE Madrid 2|28850|||||9
+Las Fronteras|h|||CALLE Manuel Sandoval 40|28850|||||9
+Loob|h|1||AVDA Descubrimientos 38|28850|||||9
+Los Claveles|pe|||CALLE San Isidro 17|28850||uh6|tz3||9
+Madrid Chipen|h|||CALLE Primavera 37|28850|||||9
+Madrid Torrejon Plaza|h|2||AVDA Constitución 21|28850||uiv|kzs||9
+Olimpo|h|||CTRA Loeches 63|28850||1hyp|kho||9
+Palace|h|2||CALLE Solana 12|28850||t4|d1s||9
+Pension Abedul|pe|||CALLE Abedul 5|28850|||||9
+Pensión Casaro|pe|||CALLE Higueras 1|28850|||||9
+Plaza De España|pe|||CALLE Cristo 13|28850|||||9
+Plaza Mayor|h|||CALLE Cristo 21-23|28850|||||9
+Porcel Avant|h|4||AVDA Estaciones 20|28850|||||9
+Prim|h|||AVDA Constitución 139|28850|||||9
+San Pablo|pe|||CALLE Granados 27|28850||6zf|23n||9
+The Aparment By Asset Hoteles|h|2||AVDA de los Fresnos 8|28850|||||9
+Torre Hogar|h|4||AVDA Constitución 96|28850|||||9
+Torrehogar|h|4|||||uj3|l1q|o
+Villa Soledad|h|3||CALLE Soledad 22|28850||ujk|l0i||9
+Zarzuela Host|pe|||AVDA Cristóbal Colón 2-4|28850|||||9
+Chalet (nom non renseigné)|ch|||Calle del Azufre 23|||uio|l5i|mo
+Hospedaje Corredor del Henares|ap||||||uhp|l2s|mo
+Hospedaje Gracia|x|||CALLE Quintana 1|28850||||m|9
+Maison d'hôtes (nom non renseigné)|mh|||Calle Farmacéutico Murillo Herrera 6|||6ss|1j6|mo
+Plaza España 2|x|||CALLE Ronda del Poniente 4|28850||||m|9
+Plaza España 3|x|||CALLE Libertad 45|28850||||m|9
+Torrejon|x|||AVDA Constitución 78|28850||||m|9

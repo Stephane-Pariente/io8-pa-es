@@ -1,0 +1,4 @@
+@es_llanars|0|0|es|Llanars
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Grèvol Spa|h|4|36|Carretera Camprodon-Setcases s/n|17869|||||3
+Hostal L'Escon|h||12|Carrer Conflent 6|17869|||||3

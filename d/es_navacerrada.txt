@@ -1,0 +1,14 @@
+@es_navacerrada|40.6|-4.2|es|Navacerrada
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Hotel La Barranca|h||44||||16b|1l5|o
+Las Postas|h|3|18|CTRA Nacional 601 10,200|28491||xp|1e0|o
+Albergue Los Almorchones|ah||6|Carretera M-607|28491||10x|1l0|o
+Arcipreste De Hita|h|4||CTRA Nacional 601 12|28491||11b|1e4||9
+Box Art Alpino|h|||AVDA de Madrid 58 BIS|28491|||||9
+Casa Rural El patio de Valentina|h|||Calle de la Iglesia 14|28491||109|1fn|o
+El Torreon De Navacerrada|h|||CALLE Tejera 16|28491|||||9
+Hacienda De Los Robles|h|||AVDA de Madrid 27|28491||ye|1dr||9
+Hotel Rural El Torreón de Navacerrada|ah|||Calle de la Tejera 18|28491||yv|1do|o
+Mayte|h|||AVDA de Madrid 5|28491|||||9
+Nava Real|h|||CALLE de las Huertas 1|28491||zx|1fs||9
+Hôtel (nom non renseigné)|h||||||166|1l1|mo

@@ -1,0 +1,23 @@
+@es_molinaseca|42.3|-8.7|es|Molinaseca
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Compostela|ah||32|Calle Iglesia 39|24413||1tx|gtm|o
+Hotel Restaurante de Floriana|h||22|Avenida Fraga Iribarne|24413||1uh|gsi|o
+Albergue Señor Oso|ah||16|Calle Real 43|24413||1u3|gtl|o
+La Posada de Muriel|h||7|Plaza del Santo Cristo|24413||1u9|gsy|o
+Rosa Del Agua|pe||3|Calle REAL 52|24413||1iz|hbb|o
+Albergue Municipal de Peregrinos de Molinaseca|ah|||Travesía Manuel Fraga Iribarne|24413||1v6|gra|o
+Albergue Santa Marina|ah|||Avenida Fraga Iribarne|24413||1ux|gru|o
+Casa El Reloj|h|1||Avenida FRAGA IRIBARNE S/N|24413|||||8
+Casa Morrosco|pe|||Calle MANUEL FRAGA IRIBARNE, 17|24413|||||8
+Casa Rural Elias|mh|||Calle las Estapias 18|||1tx|gt2|o
+Casa Rural Molinaseca|mh|||Calle Iglesia|||1u0|gte|o
+Casa San Nicolas|h|1||Calle LA IGLESIA 43|24413||4fu|18o||8
+De Floriana Eventos S.l.|h|4||Avenida FRAGA IRIBARNE|24413|||||8
+El Capricho De Josana - Molinaseca|h|2||Plaza Santo Cristo 1|24413|||||8
+El Horno|h|1||Calle RAÑADERO 3|24413|||||8
+Hotel Restaurante Casa Real|h||||||1ue|gso|o
+Hotel Rural Pajarapinta|h||||||1u4|gtf|o
+La Casa Del Peregrino|pe|||C/real, 67-69|24413|||||8
+Molinareal|h|1||Calle REAL 27|24413|||||8
+Pajara Pinta|h|2||Calle REAL 30|24413|||||8
+The Way Hostal|h|1||Calle PALACIO 10|24413|||||8

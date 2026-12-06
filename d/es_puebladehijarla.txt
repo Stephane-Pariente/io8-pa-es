@@ -1,0 +1,6 @@
+@es_puebladehijarla|41.1|-0.6|es|Puebla De Hijar, La
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Venta Del Barro|h||43|Venta Del Barro, S/n|44510||vq|10r||7
+La Hospederia|h|4|35||||1iv|27c|o
+La Botica|pe||6|C/ Joaquin Costa, 1|44510|||||7
+Hotel Rural "La Casa de los Diezmos"|h||||||1t5|1v7|o

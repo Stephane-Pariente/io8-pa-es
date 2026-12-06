@@ -1,0 +1,4 @@
+@es_valdelugueros|42.8|-5.6|es|Valdelugueros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Los Argüellos|h|2||Calle SAN MAMES 2|24843|||||8
+Casas de Lugueros|ch||||||1f2|1fo|mo

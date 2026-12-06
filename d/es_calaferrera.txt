@@ -1,0 +1,5 @@
+@es_calaferrera|39.2|3.1|es|Cala Ferrera
+MarSenses Natura Olea Hotel|h|4|70|Carrer Forn 29|07669||1eb|12e|o
+MarSenses Ferrera Blanca Hotel Aduls Only|h|4|58|Carrer Partions 1|07669||1e8|125|o
+Apartamentos Azul Playa|h|||Avinguda Cala d'Or 21|07669||1dv|12a|o
+Marina Cala Ferrera|h||||||1e4|12s|o

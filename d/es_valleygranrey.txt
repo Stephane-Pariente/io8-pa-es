@@ -1,0 +1,5 @@
+@es_valleygranrey|27.9|-17.5|es|Valley Gran Rey
+Residencial El Conde|h||||||1ff|19h|o
+residential El Llano|h|||Calle El Pescuecito 1|38870||1fk|19t|o
+Apartamentos Los Azahares|ap||||||1g5|19z|mo
+Apartamentos Yasmina|ap|||Calle El Lomo 5|||1fd|1a6|mo

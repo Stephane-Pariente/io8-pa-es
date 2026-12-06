@@ -1,0 +1,4 @@
+@es_velezrubio|0|0|es|Velez-rubio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Velez|h|1|20|Av De La Libertad, 6|04820|||||1
+Venta Los Gemelos|h|1|13|C/ Rio Mula De Arriba, Nº 7,8 (fuente Grande)|04820|||||1

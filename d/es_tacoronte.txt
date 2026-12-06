@@ -1,0 +1,12 @@
+@es_tacoronte|28.3|-18.0|es|Tacoronte
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Casa Casilda|h||6|C/ Calvario, 53,|38350||2rd|13v||2
+Casa Carlota|h||||||1j4|c72|o
+Casa Carlotta|mh||||||1ju|c64|o
+Lagarto Backpackers Hostel|ah||||||1t4|cg9|o
+Casa Otto|ch||2|Médico Ernesto Castro 65|38350||1j6|c8j|mo
+Casa Rural La Higuerita|ch||||||2rc|12k|mo
+Casita La Rosa|ap|||Camino Pepe Jiménez 22|||2qb|12a|mo
+Estudio Agua Marina|ap|||Calle Medico Ernesto Castro 57|38350||1j3|c8w|mo
+Finca La Atalaya|ap||||||1ih|cdj|mo
+Valle de Guerra Rural Home|ap||||||1os|ccl|mo

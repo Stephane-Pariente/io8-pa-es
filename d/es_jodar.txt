@@ -1,0 +1,4 @@
+@es_jodar|0|0|es|Jodar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ciudad De Jodar|h|2|21|Ermita Vieja, S/n|23500|||||1
+Los Molinos|h|1|14|Cl Sanabria 47|23500|||||1

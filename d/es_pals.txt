@@ -1,0 +1,15 @@
+@es_pals|39.4|2.3|es|Pals
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel La Costa|h|4|120|Avinguda Arenals de Mar 3|17256|||||3
+Mas Salvi|h|4|30|Carrer Carmany s/n|17256|||||3
+Barris|h||15|Carrer Enginyer Algarra 51|17256||jti|6jr||3
+Hotel Mas Roig|h|4|9|Carretera DE PALS A TORROELLA 17|17256|||||3
+Can Ruben|h||8|Carrer Molinet 9|17256|||||3
+Can Bassalis|h||7|Carrer Barri Vinyers 7|17256|||||3
+Arkhé Empordà S.l.u|h||6|Carrer del Raval 5|17256|||||3
+Aparthotel Golf Beach|ap|||Avinguda del Mediterrani 344|17256||jxn|6w7|o
+Pirates Village|h|||avinguda del Rei Jaume I 114|||wc|1fr|o
+Vacational House Costa Brava|mh||||||jv9|6pi|o
+Golf Beach|ap|3|118|Carretera Platja de Pals KM 4|17256||w7|1fd|m|3
+Arenal|ap|2|5|Carrer Canigó-Puigmal s/n|17256||||m|3
+Résidences Sa Guilla II|ap||||||jxt|6wp|mo

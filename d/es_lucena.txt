@@ -1,0 +1,12 @@
+@es_lucena|37.2|-4.7|es|Lucena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Los Bronces|h|4|40|Carretera Málaga|14900|||||1
+Hostal Los Santos|h|2|33|Los Santos Nº 107|14900|||||1
+An Santo Domingo|h|4|30|Juan Jimenez Cuenca, 16|14900||1m8|1n7||1
+Al-yussana|h|2|17|Veracruz, Nº 1|14900||1m8|1o4||1
+El Poligono|h|1|16|CARRETERA CORDOBA-MALAGA, Km. 470|14900|||||1
+Las Palomas|pe||14|Ctra. Madrid-malaga, Km. 476|14900|||||1
+Sara|pe||8|Cabrillana, Nº 49|14900|||||1
+Sierra De Araceli|h|1|8|Cta. Santuario Virgen De Araceli, Km. 3,7|14900|||||1
+Doña Lola Alojamiento Boutique|h|1|6|CALLE MONTENEGRO Nº 2 Blq. 1|14900|||||1
+Pension La Palomas|mh||||||1gb|1ij|o

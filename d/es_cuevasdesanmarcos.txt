@@ -1,0 +1,18 @@
+@es_cuevasdesanmarcos|28.5|-18.1|es|Cuevas De San Marcos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Vista Bella|pe||7|Cr Pantano 6|29210||1iv|14f||1
+Casa Las Tías|ah||||||1i7|169|o
+Casa Victor|mh||||||1k2|194|o
+Villa Vista Azul|mh||||||1d2|15y|o
+Casa Benicia|ch||||||1nr|12k|mo
+Casa Leti|ch||||||1nn|12v|mo
+Casa Lulu|ap|||Camino de los Barreros 10|||1gv|16b|mo
+Casa Naranja|ch||||||1ig|14n|mo
+Casa Sol y Mar|ch||||||1nl|12s|mo
+Chalet (nom non renseigné)|ch||||||1db|16m|mo
+Chalet (nom non renseigné)|ch||||||1du|16v|mo
+Chalet (nom non renseigné)|ch||||||1fg|19k|mo
+La Ermita Del Mirador|ap|3||Poligono 11 Parcela 1273 Loma De La Encina|29210||||m|1
+Villa Don Pedro|ch||||||1cy|14x|mo
+Villa Nerea|ch||||||1d0|14v|mo
+Villa Tojayma|ch||||||1ib|13z|mo

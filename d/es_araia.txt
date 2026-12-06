@@ -1,0 +1,5 @@
+@es_araia|42.7|-2.5|es|Araia
+Albergue municipal Korta|ah|||Andra Mari kalea 23|01250||1gn|1dt|o
+Txarrua|mh||||||1gf|1en|o
+Zirauntza Etxea|h|||Iturbero kalea 6|01250||1gk|1et|o
+Mendiaxpe|ch||||||1ig|1gb|mo

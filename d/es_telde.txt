@@ -1,0 +1,9 @@
+@es_telde|27.8|-15.6|es|Telde
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Oliva|pe|2|28|Luis Morote, 58|35214|||||2
+Cortijo De San Ignacio Golf|h||18|Autopista Del Sur Gc-1, Km.6,4,|35218|||||2
+Hostal Albacar|h|2|14|Padre Cueto, 14|35215||1go|1py||2
+Sahera Hotel Boutique|h|1|11|Calle Ruben Dario, 4 Esq. Antonio Betancor Massiu, 9|_U|||||2
+Siglo Xvi|h||7|Marin Y Cubas, 2, Esquina Calle Duende,|35215|||||2
+Canary Sun Hostel|ah|||Calle Navarra 6|||1iu|1f5|o
+La Marine Boutique Hotel|h|4||Calle Luis Morote|_U|||||2

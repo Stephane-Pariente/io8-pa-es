@@ -1,0 +1,7 @@
+@es_bricia|43.3|-5.0|es|Bricia
+La Portilla|h|3|||||12j|186|o
+Apartamentos Buga|ap||||||yy|10q|mo
+Appartement touristique (nom non renseigné)|ap||||||z2|10e|mo
+Casa Marivi|ap||||||122|18c|mo
+Casa Villana|ap|||80|33594||zm|136|mo
+Hôtel (nom non renseigné)|h||||||z8|127|mo

@@ -1,0 +1,53 @@
+@es_almunecar|36.6|-3.9|es|Almuñecar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Playacalida Spa|h|4|325|Urbanizacion La Galera|18690|||||1
+Bahia Tropical|h|4|253|Playa Del Pozuelo, S/n|18690||14l|1tu||1
+Best Alcazar|h|4|241|Urb. Punta De La Mona, S/n|18697||zn|1b0||1
+Helios|h|3|232|Ps De San Cristobal S/ 0|18690|||||1
+Hotel Helios Costa Tropical|h|3|232|Paseo de San Cristóbal 12|18690||10s|1jv|o
+Ibersol Almuñecar Beach&spa|h|4|227|Paseo De La China, Rio Seco (paseo San Cristobal, 4)|18690|||||1
+Bahia De Almuñecar|h|4|104|Avda. Juan Carlos I, S/n|18690||114|1mx||1
+Victoria Playa|h|4|102|Av Amelia Sanchez Alcazar Nº 49|18690||11f|1jt||1
+On Aleta Room|h|4|64|Paseo Playa Cotobro Nº 9|18690|||||1
+Sol Los Fenicios|h|4|43|Cl Paseo Andres Segovia S/ 0|18697||104|19h||1
+Almijara|h|3|40|Cl Acera Del Pilar, 6|18697|||||1
+Casablanca|h|3|39|Pl San Cristobal 4|18690|||||1
+Toboso Almuñecar|h|3|39|Calle Larache Nº 2|18690|||||1
+Victoria Centro|h|1|37|Pl De Damasco 2|18690|||||1
+Arrayanes Playa|h|3|33|Cl Rincon De La China S/ 0|18690|||||1
+Hotel Noy|h|3|30|Cl Guadix 13|18690|||||1
+Velilla|h|2|29|Cl Playa Velilla S/ 0|18690|||||1
+Goya|h|1|24|Av Europa 31|18690|||||1
+Playa De San Cristobal|h|1|22|Pl San Cristobal 5|18690||100|1l1||1
+Boutique La Caleta Bay|h|1|21|Paseo Andres Segovia Nº 11|18690|||||1
+Hostal Altamar|h|2|19|CALLE ALTA DEL MAR Nº 13 Plta/Piso 1|1869||10w|1m8||1
+La Herradura|pe||19|Cl Real 5|18697|||||1
+Hostal Boutique Peña Parda|h|1|18|Paseo Andres Segovia Nº 65|18697|||||1
+Rocamar|pe||16|Cl Cordoba 3|18690|||||1
+San Sebastian|h|2|15|Cl Trapiche, 18|18690|||||1
+Hostal Plaza Damasco|h|1|14|Cl Cerrajeros 8|18690|||||1
+Medina|h|1|14|Cl Ctra. De Malaga S/ 0|18690|||||1
+Ha Tesoro Mediterráneo|h|1|13|Cl Playa El Tesorillo S/ N|18690|||||1
+El Poblado Del Amanecer|h|2|12|Cortijo Valdivia, Rio Seco|18690|||||1
+La Casita De Fina|pe||11|Cl San Jose, 9|18690|||||1
+Tropical|h|1|11|Av Europa Nº 39|18690|||||1
+Andalucia|h|2|10|Cl Cerveteri 2|18690|||||1
+Hotel Boutique Palacete Del Corregidor|h|3|10|Calle Escamado Nº 7|18690|||||1
+La Tartana|h|1|10|CALLE LA TARTANA Nº 1 Compl.Dom. HOTEL LA TARTANA|18697|||||1
+Verdiales Los|pe||9|Cr Crta De Malaga S/ 0|18697|||||1
+Paramo|pe||8|Cr Ctra. Malaga-almeria 5|18697|||||1
+Hyalma Cliff|h|2|6|Calle General Las Palomas Nº 603|18697|||||1
+Almuñécar Playa|h|4|||||10g|1kb|o
+Cortijo De La Luna La Casita|mh||||||18s|1ti|o
+Hostal el Puente|ah||||||11u|1lr|o
+Las Olas de Almuñécar|h||||||10w|1lb|o
+Pensión Casa Fina Ruíz|ah|||Calle San José Baja 9|||111|1m8|o
+Penthouse Diana|mh|||Calle del Camping|||14f|1tp|o
+Senzia Playacálida Spa & Wellness|h|4|||||14u|1w9|o
+DaVelilla|ap||1||||11k|1r5|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||118|1mk|mo
+Chalet (nom non renseigné)|ch||||||18x|1tk|mo
+Cortijo Quirós|ch||||||186|1ku|mo
+Hôtel (nom non renseigné)|h||||||10h|1k7|mo
+Suites Albayzin Del Mar|ap|4||Av Avda. Costa Del Sol 23|18690||125|1kw|m|1
+Villa Los Pinos|ch|||Calle Torrepinos 1|18690||118|1qb|mo

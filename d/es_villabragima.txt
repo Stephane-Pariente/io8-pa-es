@@ -1,0 +1,4 @@
+@es_villabragima|41.3|-2.7|es|Villabrágima
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Ursi|h|3||Plaza MAYOR 1|47820|||||8
+Puerta Villa|h|2||C/ La Silera, Nº 4|47820||1g3|1ac||8

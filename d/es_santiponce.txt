@@ -1,0 +1,7 @@
+@es_santiponce|37.3|-6.2|es|Santiponce
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Anfiteatro Romano|h|3|39|Cr Extremadura 13|41970||13z|16m||1
+Hostal El Madero|h||||||wq|19c|o
+Los Girasoles|h||||||y9|19b|o
+Italica Hostel|x||3|Plaza De La Constitucion Nº 10|41970||||m|1
+Auberge de jeunesse (nom non renseigné)|ah|||Plaza de la Constitución 10|41970||12m|18o|mo

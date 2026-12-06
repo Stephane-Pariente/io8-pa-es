@@ -1,0 +1,11 @@
+@es_reolid|38.4|-2.9|es|Reolid
+Albergue Hospedería San Francisco|ah||||||228|36l|o
+Balneario de Benito|h||||||1nf|2ib|o
+Balneario de La Esperanza|h||||02316||1on|2lq|o
+Hostal Los Julianes|h||||||2bo|2ak|o
+Hostal Mirador|h||||||21c|35j|o
+Hostal Restaurante Ribera de Salobre|ah||||||1hb|2pv|o
+Hostal-Restaurante El Cazador|h||||||23q|345|o
+Hotel Zielo las Beatas|h||||||2lo|10i|o
+Las Burbujas|h||||||2li|10k|o
+Venta Bonanza|h||||||2v4|3gz|o

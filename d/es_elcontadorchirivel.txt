@@ -1,0 +1,4 @@
+@es_elcontadorchirivel|37.4|-2.7|es|El Contador - Chirivel
+Casa Lorenzo|h|3|||04825||1im|2mn|o
+Cueva Pura Vida|mh|||Lugar Aldea Pulpite 46|||1cy|1bx|o
+WC 24h Casa Lorenzo|h||||||1ik|2mo|o

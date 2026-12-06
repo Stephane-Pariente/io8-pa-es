@@ -1,0 +1,3 @@
+@es_juviles|0|0|es|Juviles
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pensión Bar Tino|pe||4|Cl Altillo Bajo S/ 0|18452|||||1

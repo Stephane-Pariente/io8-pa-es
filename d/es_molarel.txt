@@ -1,0 +1,12 @@
+@es_molarel|39.0|-3.8|es|Molar, El
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Alcudia Sierra Norte|h|||CALLE de la Carnicería 2|28710||ddb|1ol||9
+Azul|h|||AVDA de España 57|28710|||||9
+Casa Olivares|mo||||||ddw|1oe|o
+Hostal Bar-Restaurante Alcalá|mh||||||cy0|1f9|o
+Hostal Paraiso|h|||PLAZA del Paraíso 2|28710|||||9
+Hotel Juaneca|h||||||cpp|1ku|o
+La Torreta|h|1||CALLE de Santa María de la Cuesta 26|28710||185|qjq||9
+Landhaus|h|||AVDA de Madrid 68|28710|||||9
+Posada del Lobo|mo||||||dds|1p6|o
+Residencia Tercera Edad Gerontos|h||||||dg7|1hm|o

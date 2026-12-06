@@ -1,0 +1,5 @@
+@es_castellodelaplana|39.8|-0.2|es|Castelló de la Plana
+Colegio Menor|ah||||||1e2|184|o
+Hotel Intur Castellón|h||||||1eh|18j|o
+Hotel NH Mindoro|h|||Carrer de Moyano 4|12002||1ev|18u|o
+Auberge de jeunesse (nom non renseigné)|ah|||Avinguda dels Germans Bou 26|12003||1er|1ar|mo

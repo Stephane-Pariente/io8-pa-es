@@ -1,0 +1,11 @@
+@es_boltana|42.3|-0.1|es|Boltaña
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Monasterio De Boltaña|h|5|149|Afueras, S/n|22340||11o|1d7||7
+Casa Juez|mh||3|Calle Única 5|22347||1db|157|o
+Apartamento Monte Perdido|mh||1|Avenida Ordesa 37|22340||13i|1bb|o
+Alberge Juvenil|ah||||||13x|1bh|o
+Boltaña Ordesa|h||||22340||13l|1bg|o
+Casa Dieste. Apartamentos rurales en Boltaña.|ap||7|Calle San Pablo 8|22340||14d|1aj|mo
+Apartamentos "Las Villas"|ch||||||11t|1cn|mo
+Chalet (nom non renseigné)|ch||||||10e|1dw|mo
+Chalet (nom non renseigné)|ch||||||10l|1d9|mo

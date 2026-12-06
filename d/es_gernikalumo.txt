@@ -1,0 +1,12 @@
+@es_gernikalumo|43.1|-2.8|es|Gernika-Lumo
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Gernika|h|3|40|Carlos Gangoiti 17|48300||1ot|xj|o
+Boliña|h|1|16|Barrenkalea, 3|48300||1nq|y1|o
+Aldori Nekazalturismoa|mh||6||||1de|v0|o
+Iberreko Errota|mh||5||||1ar|w2|o
+Akelarre|pe|||Barrenkalea, 5|48300||1nr|y0||11
+Albergue Gernika|ah||||48300||1oz|zd|o
+Andiketxe Aterpetxea|ah||||||1fv|19s|o
+Neguetxea|pe|||San Pedro, 34|48300||1nu|wf||11
+Pensión Gernika|mh||||||1n3|xz|o
+Apartamentos Hondarmendi|ap||||48315||1qe|10s|mo

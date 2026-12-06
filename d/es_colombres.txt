@@ -1,0 +1,10 @@
+@es_colombres|43.2|-4.7|es|Colombres
+Casa de Peregrinos Colombres|ah||2|C. la Serna Vivienda 1|||1c5|172|o
+Agroturismo Muriances|h||||||1an|1cl|o
+Casa rural Asturias la tienda de Villanueva|h||||||18u|15k|o
+El Cantu|ah|||Calle Lamadrid|33590||1co|196|o
+Hotel Casa Junco|h|1|||||1e2|14o|o
+Pensión Oyambre|mh|1|||||1e6|14v|o
+Chalet (nom non renseigné)|ch||||||1ec|168|mo
+Desconocido|ch||||||1ee|17v|mo
+Vivienda rural|ch||||||1cg|19d|mo

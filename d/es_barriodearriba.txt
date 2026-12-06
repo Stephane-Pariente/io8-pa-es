@@ -1,0 +1,4 @@
+@es_barriodearriba|43.2|-3.8|es|Barrio de Arriba
+Posada rural Las Albarcas|h|||Avenida de Alisas 51|39720||13l|102|o
+Apartamentos turísticos Lindavista|ch|||Avenida de Alisas 27|39720||13x|yi|mo
+La casa de Chipi|ch||||||137|u1|mo

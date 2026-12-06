@@ -1,0 +1,3 @@
+@es_pechina|0|0|es|Pechina
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Baños Sierra Alhamilla|h|2|19|Baños De Sierra Alhamilla|04250|||||1

@@ -1,0 +1,10 @@
+@es_broto|42.5|-0.3|es|Broto
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Latre|h|1|34|Avda. Ordesa, 23|22370||te|1cw||7
+Pradas Ordesa|h|3|21|Avda. Ordesa, 7|22370||su|1dh||7
+Sorrosal|h|2|21|Avda.ordesa, 10|22370||sz|1de||7
+Gabarre|h|1|17|Avenida Ordesa, 6|22370||sx|1dj||7
+La Posada|h|1|13|C/ Los Arcos, S/n|22370||sy|1cw||7
+La Posada|pe||11|C/ Los Arcos, S/n|22370||sy|1cw||7
+A Borda Felices|mh||||||st|1dj|o
+Hostel Español|ap||||||t6|1d2|mo

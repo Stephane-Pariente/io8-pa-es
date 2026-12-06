@@ -1,0 +1,20 @@
+@es_sotoserrano|40.3|-6.2|es|Sotoserrano
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural El Balcón del Soto|mh||||||12n|19w|o
+Casa Rural El Dragón Serrano|mh|||Camino del Regajo 9|37657||11y|1ao|o
+Casa Rural Las Canalejas|mh||||||10c|1aw|o
+Chanito|pe|||Calle LAS ERAS, S/N|37657|||||8
+El Mirador del Soto|h|||Carretera de Salamanca 29|37657||10w|1b5|o
+Hotel Rural Sierra De Francia|h|2||Calle DOCTOR REQUEJO 1|37657||128|1ab||8
+Casa Rural Arroal|ch|||Calle del Pino 46|37657||11z|19u|mo
+Casa Rural El Arroyo|ch||||||12r|18x|mo
+Casa Rural El Capricho|ch|||Calle Bienvenido Marcos 22|37656||11z|1ae|mo
+Casa Rural El Casillo|ch|||Calle Castañalejo|37657||12a|1a0|mo
+Casa Rural El Cortijo|ch|||Carretera de Salamanca 19|37657||112|1b0|mo
+Casa Rural El Montito|ch||||||10s|1ax|mo
+Casa Rural La Artesana|ch|||Carretera de Salamanca 30|37657||10p|1aw|mo
+Casa Rural La Costanilla|ch|||Carretera de Béjar 18|37657||10w|1bs|mo
+Casa Rural La Hiedra|ch|||Carretera de Salamanca 30|37657||10r|1ax|mo
+Casa Rural Las Pasaderas|ch|||Calle Bienvenido Marcos 37|37656||11u|1ah|mo
+Casa Rural Los Olivos|ch|||Carretera de Béjar 22|37657||10x|1c2|mo
+Chalet (nom non renseigné)|ch||||||10b|1gi|mo

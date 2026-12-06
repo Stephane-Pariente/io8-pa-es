@@ -1,0 +1,10 @@
+@es_herguijueladelasierra|40.3|-6.3|es|Herguijuela de la Sierra
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Mulero|h||5|Carretera de Coria a Las Hurdes 1|||t0|1nt|o
+Hospedería Hurdes Reales|h|4||Calle Factoría|||yx|17i|o
+La Reserva|h|1||C/ Larga, 7|37619|||||8
+Mesón El Labrador|ah||||||t4|1nq|o
+Alojamiento Rural La Olla|ch||||||zc|15n|mo
+Alojamiento Turístico El Viejo Olmo Vut|ch|||Plaza de España 3|37619||14b|1qn|mo
+Apartamento Rural Luxury Mestas|ch||||||ys|174|mo
+Chalet (nom non renseigné)|ch||||||t3|1nt|mo

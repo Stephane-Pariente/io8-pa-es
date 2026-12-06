@@ -1,0 +1,8 @@
+@es_quintanilladeonesimo|41.5|-4.5|es|Quintanilla de Onésimo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Arzuaga|h|5||Carretera NACIONAL.122 ARANDA - VALLADOLID, KM. 325|47350||101|1cw||8
+Fuente Aceña Hotel Boutique|h|4||Camino DEL MOLINO S/N|47350|||||8
+Fuente de la Aceña|h||||||zg|126|o
+Hotel Rural El Agapio de TRESNIÑO|h|||Calle Santa María 11|47359||125|11w|o
+La Casita De La Planta|h|4||Calle HERMANOS ALONSO PESQUERA 65|47350|||||8
+Quintanilla|pe|||Camino COGECES 3|47350|||||8

@@ -1,0 +1,10 @@
+@es_ojen|36.4|-5.1|es|Ojen
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Wellsness Marbella Hills|h|4|69|PARCELA 506. PUERTO DE OJEN Compl.Dom. Crtra.Comarcal A-355 Km.23|29610|||||1
+Refugio De Juanar|h|3|26|Cr Sierra Blanca 0|29610||1e1|1nm||1
+La Posada Del Angel|pe||17|Mesones, 23|29610|||||1
+La Posada De Ojen|pe||11|Cl Cordoba 0|29610|||||1
+Altos de Istán|h||||||1d9|17e|o
+Hotel Rural Los Jarales|h|1|||||1dj|15q|o
+La Hosteria de Don Jose|h||||||1a7|1w0|o
+Puerto de Ojén|h|3|||||1e6|1zi|o

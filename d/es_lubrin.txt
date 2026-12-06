@@ -1,0 +1,3 @@
+@es_lubrin|0|0|es|Lubrin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Casona Granado|h|1|8|Barriada El Pilar Nº 45|04271|||||1

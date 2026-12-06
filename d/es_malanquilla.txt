@@ -1,0 +1,4 @@
+@es_malanquilla|0|0|es|Malanquilla
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Boutique Malanquilla Inedita|h|1|8|C/ Castillo, 37|50315|||||7
+La Venta|h||8|Ctra Sagunto-burgos, Km. 290|50315|||||7

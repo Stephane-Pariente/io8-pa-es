@@ -1,0 +1,13 @@
+@es_hontanas|42.2|-4.2|es|Hontanas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Mesón Albergue El Puntido|ah||10|Calle la Iglesia 6|09227||vc|17b|o
+Albergue Juan de Yepes|ah||9|Calle Real 1|09227||vb|17l|o
+Albergue Santa Brígida|ah||7|Calle Real 15|09227||va|174|o
+Albergue Fuente Sidres|ah||2||||w9|1bi|o
+Albergue Municipal de Hontanas|ah|||Calle Real 26|09227||vb|173|o
+Fuente Strella|h|1|||||vb|17c|o
+Hostal Fuentestrella|h|1||Calle IGLESIA 6|09227|||||8
+Hotel Rural El Descanso|h|2||Calle REAL 16|09227|||||8
+Santa Brígida Real 14|h|1||Calle REAL 14|09227|||||8
+Villa Fontanas|h|3||Calle Real, 23|09227||va|171||8
+Maison d'hôtes (nom non renseigné)|mh||||||vb|178|mo

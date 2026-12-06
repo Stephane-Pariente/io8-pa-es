@@ -1,0 +1,12 @@
+@es_palmanova|39.4|2.4|es|Palmanova
+Aparthotel Ca's Saboners|h|3||avinguda de Cas Saboners 7|07181||vr|11f|o
+Elba Sunset Mallorca|h|4||carrer Torrenova|07181||uj|147|o
+Globales Apartamentos Nova|h|3||avinguda de Cas Saboners 6|07181||vq|11x|o
+Globales Mimosa|h|4||avinguda de Cas Saboners 28|07181||xm|10k|o
+Globales Panamá|h|4||carrer París 4|07181||x7|111|o
+Globales Santa Lucía|h|4||carrer Duc d'Estremera 6|07181||wc|129|o
+Lunamar|h||||||vw|11t|o
+Palmanova Garden|h||||||yb|11t|o
+Sol Palmanova|h|||carrer dels Pinzons 8|07181||wb|11g|o
+Suites ROC Portonova|h|3||passeig del Mar 2|07181||yt|13i|o
+Cala Blanca|ap||||||wg|121|mo

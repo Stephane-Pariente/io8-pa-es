@@ -1,0 +1,10 @@
+@es_castejondesos|42.3|0.3|es|Castejón De Sos
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Pirineos|h|2|32|Avenida El Real, 38|22466|||||7
+Plaza|h|2|17|Plaza El Pilar, 2|22466|||||7
+Sositana|h||13|C/ Valle Sositana, 2|22466||1n2|1hn||7
+Miranda|h||11|C/ El Real, 68|22466|||||7
+Castejón De Sos|h|3|9|C/ Montesiello, Nº 2|22466|||||7
+Albergue de El Run|ah||7|Calle La Fuente|22466||1km|1ct|o
+Casa Juan|h||7|C/ Condes De Barcelona, S/n|22466|||||7
+Casa Muria|h||7||||1gn|1p8|o

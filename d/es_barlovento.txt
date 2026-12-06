@@ -1,0 +1,6 @@
+@es_barlovento|28.6|-18.0|es|Barlovento
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+La Palma Romantica|h|3|40|Topo De Las Llanadas, S.N.|38726||1pp|1i3||2
+Hostal Bubango|ah||||||1kr|1ql|o
+Residencia El Drago|h||||||1jx|1r3|o
+Casa Los Nacientes|ap||||||1h6|1q7|mo

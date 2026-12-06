@@ -1,0 +1,8 @@
+@es_vilaserio|42.8|-9.0|es|Vilaserio
+Casa Vella Albergue|ah||1|Vilaserio 23|15838||13j|15j|o
+Albergue Municipal de Vilaserío|ah|||at edge of town on AC-5603|15838||14m|14f|o
+Albergue O Rueiro|ah|||Vilaserio 28|15838||13u|15o|o
+Albergue Reitoral de San Mamede da Pena|ah||||||10m|1gv|o
+Alto da Pena|ah||||15830||10g|1h0|o
+Casa Perfeuto María|h||||||s9|wb|o
+Hotel Xallas|h||||||1so|1hj|o

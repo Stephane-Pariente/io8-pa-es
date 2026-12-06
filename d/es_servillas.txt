@@ -1,0 +1,4 @@
+@es_servillas|42.9|-4.1|es|Servillas
+El Palacio del Campo|h|||Barrio El Campo|39292||zx|ue|o
+Hotel Mirador de Lanchares|h||||||12x|yr|o
+Chalet (nom non renseigné)|ch||||||14d|zk|mo

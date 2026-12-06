@@ -1,0 +1,3 @@
+@es_sorihueladelguadalimar|0|0|es|Sorihuela Del Guadalimar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Posada|h|2|6|Fernando Iii, 16|23270|||||1

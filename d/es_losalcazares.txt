@@ -1,0 +1,17 @@
+@es_losalcazares|37.6|-1.0|es|Los Alcázares
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+525|h|||Calle Rio Borines, 58|30710|||||12
+Balneario La Encarnación|pe|||Condesa|30710|||||14
+Corzo|h|||La Base|30710|||||12
+Costa Narejos|h|4||Río Dobra|30710||16x|182||12
+Cristina|h|||La Base|30710|||||12
+El Cordobes|pe|||Avenida 13 de Octubre, 12|30710||12j|14w||14
+Hotel Welcome Suite|h|4|||||179|1a8|o
+Los Narejos|h|2||de la Constitución|30710||17q|18i||12
+Mossaic Los Alcázares|h|||Calle Los Luisos|30710|||||12
+Pagán|h|||Aeropuerto|30710|||||12
+San Diego|pe|||Bienvenido Conejero|30710||129|157||14
+Senator Mar Menor Golf & Spa Resort|h|||Torre de Rame, C/ Infanta Cristina|30710|||||12
+Marrakesh|ap|||Calle Acurio Apt 4014|||19i|18b|mo
+Roda golf|ap|||Avenida del Golf bloque 68|32000||1cf|15f|mo

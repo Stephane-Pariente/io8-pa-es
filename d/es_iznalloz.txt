@@ -1,0 +1,5 @@
+@es_iznalloz|37.3|-3.8|es|Iznalloz
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel La Nava|h|1|36|Venta La Nava|18550||t6|1sp|o
+El 402|h|1|29|Cr Bailen-motril Km. 105|18550|||||1
+Rincón de Pepe|h||||||1ra|191|o

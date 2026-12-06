@@ -1,0 +1,8 @@
+@es_paradadesil|42.2|-7.7|es|Parada de Sil
+A Casa d'Abaixo|mh|||Rúa do Barrio 15|||1ey|107|o
+Casa Cerralleiro|mh|||Rúa do Agro 3|||1ek|10r|o
+Casa O Torgal|mh||||||1er|10k|o
+Casa do Sequeiro|mh||||||1en|10u|o
+Fabrica da Luz|ah|||San Lourenzo de Barxacova|||1ch|1kd|o
+Hotel O Balcón da Ribeira|h|||4, 6|32740||1eq|10l|o
+Apartamentos Ribeira Sacra|ap|||Estrada de Castro Caldelas 17|||1er|112|mo

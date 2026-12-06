@@ -1,0 +1,5 @@
+@es_pradanosdeojeda|42.5|-4.5|es|Prádanos de Ojeda
+FuenVal|h|2|6|Calle Solana 22|34486||1ea|16w|o
+Hostal Casa Marcos|mh||||||18p|1gi|o
+Hostal La Ferroviaria|mh||||||17o|1g9|o
+Casa Ico|ch||||||1lj|yp|mo

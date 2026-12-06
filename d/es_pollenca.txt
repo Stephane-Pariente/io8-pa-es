@@ -1,0 +1,180 @@
+@es_pollenca|39.7|2.8|es|Pollença
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Cabot Pollensa Park, spa|h|4|316|Bot (urb. Uyal), 5. -, -|||1il|24w||5
+Mar Hotels Playa Mar & Spa|ap|4|168|Carrer FORMENTOR, S/N. 07470 Port De Pollença, POLLENÇA, Mallorca|07470||1mo|2at|o
+Puerto Azul Suite Hotel|h|4|148|PERE MELIA, 4. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Globales Don Pedro|h|4|147|Carrer CALA CLARA, S/N. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469||1pd|1yz||5
+Globales Simar|h|3|121|Carrer TEMPORAL, S/N, S/N. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469||1p6|1z3||5
+Illa D´or|h|4|120|De Colon, 265|||1mg|29u||5
+Uyal|h|4|116|Passeig DE LONDRES, S/N. 07470 Port De Pollença, POLLENÇA, Mallorca|07470||1i9|257||5
+Four Seasons Resort Mallorca At Formentor|h|5|110|Zona PLAYA DE FORMENTOR, SN. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Molins|h|5|101|CALA MOLINS S/N, S/N. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469||1p8|1zg||5
+Miramar|h|4|86|ANGLADA CAMARASA, 39. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Romantic|h|3|78|Passeig LONDRES, 46. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Daina|h|4|67|Carrer ATILIO BOVERI, 2. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Pollentia|h|4|64|Passeig DE LONDRES S/N, S/N. 07470 POLLENÇA, Mallorca|07470|||||5
+Sis Pins|h|3|55|ANGLADA CAMARASA, 77. 07470 POLLENÇA, Mallorca|07470||1lz|273||5
+Eolo|h|3|50|ENGINYER GABRIEL ROCA, 2. 07470 POLLENÇA, Mallorca|07470|||||5
+Cala Sant Vicenç|h|4|38|Carrer MARESSERS, 2. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469||1ov|1yo||5
+El Vicenç De La Mar|h|5|37|CERDA I MARROIG.PLAYA MOLINS, S/N. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469|||||5
+Bahia|h|3|34|VORA MAR, 29. 07470 POLLENÇA, Mallorca|07470|||||5
+Capri|h|3|30|ANGLADA CAMARASSA, 69. 07470 POLLENÇA, Mallorca|07470|||||5
+Villa Singala|h|3|29|EL FARO, S/N. 07470 POLLENÇA, Mallorca|07470|||||5
+La Goleta Hotel De Mar|h|4|28|Carrer SARALEGUI, 118. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Hotel Sa Casa des Port|h|5|27|Passeig LONDRES, 84-86. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Son Brull - Hotel & Spa|h|5|27|Carretera PALMA - POLLENÇA - KM 50, S/N. 07460 POLLENÇA, Mallorca|07460||19m|1qe||5
+Hotel Cultural Boutique Hoposa|h|4|24|Carrer MIGUEL CAPLLOCH, 16. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Niu|h|4|24|CALA BARQUES, 5. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469|||||5
+Paris|h|1|24|Carrer MAGALLANES, 18. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Boutique Hotel Oriola|h|3|23|Carrer TORRENT DE CAN BOTANA, 35. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469|||||5
+La Moraleja|h|5|23|LOS ENCINARES, S/N. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469|||||5
+Can Aulí Luxury Retreat|h|5|21|Carrer Mallorca, 40. 07460 POLLENÇA, Mallorca|07460|||||5
+Mar Calma|h|4|20|FORMENTOR (CANTONADA C. ECÒNOM TORRES), S/N. 07470 POLLENÇA, Mallorca|07470||1lj|26g||5
+Hoposa Hotel Panorama|h|4|19|Carrer CORB MARI, 6. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+Los Pinos|h|2|19|CAN BOTANA, S/N, S/N. 07469 Cala Sant Vicenç, POLLENÇA, Mallorca|07469|||||5
+Mon Boutique Hotel|h|4|18|Antoni Maura, 38. -, -||||||5
+Juma|h|3|7|Plaça MAJOR, 9. 07460 POLLENÇA, Mallorca|07460|||||5
+Calvario Plaza Hotel|h|4|4|Placeta MARTORELL, 7-8. 07460 POLLENÇA, Mallorca|07460|||||5
+Ca n'Aulí|h|||carrer Mallorca|07460||1cq|1nk|o
+Cabot Sivella Apartments|h|||passeig de Londres 54|07470||1iq|25a|o
+Cal Lloro|h||||||1d1|1o1|o
+Desbrull|h||||||1cy|1o1|o
+El Vicenç|h||||||1p2|1z8|o
+Formentor|h||||||1qz|2ns|o
+Hotel EU Bahia Pollença|ap|4||Carrer NOGUER, SN. 07470 Port De Pollença, POLLENÇA, Mallorca|07470|||||5
+L'Hostal|h||||||1d8|1od|o
+Llenaire|h||||||1fx|20l|o
+Marsenses Puerto de Pollensa Hotel & Apartamentos|ap|4||Carretera FORMENTOR, S/N. 07470 Port De Pollença, POLLENÇA, Mallorca|07470||1mf|278||5
+Oriola|h||||||1oi|1yx|o
+Panorama|h||||||1ix|24o|o
+Polentia|h||||||1ii|259|o
+Refugi del Pont Romà|ah||||||1eo|1nc|o
+Son Sant Jordi|h|||Carrer de Sant Jordi|||1dv|1oi|o
+casa de Pere|mh|||Carrer de les Creus 30|||1e0|1nf|o
+vall de Pollença|h||||||1aa|1ay|o
+Bellavista|x|2|12|MONGES, 14. 07470 POLLENÇA, Mallorca|07470||||m|5
+Brisa de Mar|ch|||Cami dels Braçals|07400||195|24o|mo
+Ca Na Marina|ch|||Camí de Marina 466|07460||17b|1up|mo
+Ca n'Estern|ch||||||1ah|1y2|mo
+Ca'n Cap de Bou|ch||||07470||1b5|25p|mo
+Ca'n Gardo|ch|||45|07460||17i|1rp|mo
+Ca'n Reus|ch||||07460||18b|1oo|mo
+Cal Perdiu Vell|ch|||72|07460||180|1pl|mo
+Cals Frares|ch||||||1d4|1i7|mo
+Can Chifre|ch||||||1gk|1rf|mo
+Can Ciutadà|ch|||383|07460||17w|1mh|mo
+Can Cladera|ch||||||17v|21k|mo
+Can Colonya|ch|||Camí de na Rostolla|||1gw|1ng|mo
+Can Guillo|ch|||Camí de Can Gallardó|07460||16p|1q8|mo
+Can Llobera|ch||||||17t|1q1|mo
+Can Llobera II|ch|||camí de Can Lloberina|07460||17p|1p9|mo
+Can Maque|ch||||||1es|23a|mo
+Can Me Sents|ch||||||1aj|21t|mo
+Can Melis|ch||||||1hb|1xu|mo
+Can Miquel Morro|ch|||Camí de Can Gallardó 21|07460||164|1r3|mo
+Can Patricia|ch||||07460||1d0|1ug|mo
+Can Petrel|ch|||Camí de Can Bosc 245|07460||19x|1m1|mo
+Can Poleta|ch||||||191|1v2|mo
+Can Pontico|ch||||||1c3|1gz|mo
+Can Pontico|ch||||||1ch|1hi|mo
+Can Poquet|ch|||Camí de Can Daniel 378|07460||1cc|1x3|mo
+Can Reus|ch||||||1i2|1r0|mo
+Can Totxa|ch||||||17z|1q0|mo
+Can Varella|ch|||Camí de Can Bosc|07460||194|1m8|mo
+Can de l'Ausina|ch|||Crta. Pollensa-Lluc|07460||1cn|1i0|mo
+Carels Petit|ch||||||1ev|1om|mo
+Casa Pollensa|ch||||||1ey|1t7|mo
+Casa Rafael|ch|||Camí de Marina 823|07460||17v|1vc|mo
+Chalet (nom non renseigné)|ch||||||19v|1ah|mo
+Chalet (nom non renseigné)|ch||||||1ek|22r|mo
+Chalet (nom non renseigné)|ch||||||1c8|1fe|mo
+Chalet (nom non renseigné)|ch|||Camí de Can Bosc|07460||1am|1m3|mo
+Chalet (nom non renseigné)|ch||||||1jt|20l|mo
+Chalet (nom non renseigné)|ch|||Camí de Can Bosc|07469||17u|1lu|mo
+Chalet (nom non renseigné)|ch||||||17v|1pm|mo
+Chalet (nom non renseigné)|ch|||Camí de Can Bibi|07469||19f|1o3|mo
+Chalet (nom non renseigné)|ch||||07460||16r|1ru|mo
+Club Del Sol|ap|4||ALCUDIA-PORT DE POLLENÇA, KM 62,3, S/N. 07470 POLLENÇA, Mallorca|07470||1dt|25m|m|5
+Duva Conventios Center & Spa|ap|4||Port De Pollença, Km. 58, S/n|||||m|5
+El Campet|ch|||camí vell de Campanet|07460||11v|1q9|mo
+El Olivo|ch|||Camí de Can Gallardó 47|07460||17c|1qy|mo
+Etv/1679|ch|||Camí de Llenaire|||1ej|1zo|mo
+Finca Bonavida|ch||||||1h8|1xp|mo
+Finca Can Cuarassa|ch||||07460||1d2|26h|mo
+Finca Can Tereu|ch|||Camí de Can Bosc 255|07460||19d|1me|mo
+Finca Colonya d'en Jaume|ch|||Camí de Can Colonya 283|07460||18k|1mn|mo
+Finca El Clos|ch||||07460||1ig|1qi|mo
+Finca Elena|ch||||||1h2|1w1|mo
+Finca Elisa|ch||||||1d0|22i|mo
+Finca Fabiana|ch||||||1hn|1z2|mo
+Finca Janina|ch|||Camí de Llenaire|||1eo|1t9|mo
+Finca Luisa|ch||||||1gy|1yx|mo
+Finca Lyan|ch||||||1hp|1yv|mo
+Finca l'Hort Nou|ch||||07460||1ad|18n|mo
+Finca la Belleza|ch||||07460||1a7|1kw|mo
+Flora|ap|3||ROGER DE FLOR, SN. 07470 POLLENÇA, Mallorca|07470||||m|5
+Gulf|ch||||||161|1r0|mo
+Gulf2|ch||||||162|1r2|mo
+Hort de Can Roig|ch|||Camí de la Font del Mal Any|||17n|219|mo
+Hôtel (nom non renseigné)|h||||||yu|1mq|mo
+Hôtel (nom non renseigné)|h||||||1b3|25q|mo
+La Cisterna|ch|||camí de la Cisterna|||1b5|21f|mo
+La Coma|ch|||243|07460||1a2|1ld|mo
+La Coma|ch|||Camí de Can Bosc|07460||19u|1lz|mo
+La Font|ch||||||1iw|1qf|mo
+La Goleta Villas|ch|||Ca'n Sureda|07460||122|1qr|mo
+La Rafal|ch|||Camí de Can Bosc|07460||19j|1mw|mo
+La Rafal d'en Toni|ch|||Camí de Can Bibi|07460||19b|1nt|mo
+La Rota 12|ch||||||1aj|1xi|mo
+La Sort Llarga|ch|||Camí de Can Bosc 276|07460||195|1my|mo
+La Vinya gran|ch||||||1er|21s|mo
+La Vinyeta|ch||||||1h4|1ri|mo
+La torre|ch||||||17f|1zu|mo
+Les Oliveres|ch|||Camí de Can Bosc 22|07460||18g|1m1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dz|1nf|mo
+Massol|ap||||||1ml|26j|mo
+Narvaro|ch||||||1ft|1m6|mo
+Natura|ch||||||1ko|1sx|mo
+Pollençamar|ap||||||1mn|29m|mo
+Renata|ch||||||17o|1qe|mo
+Romero / Ca na Pilar|ch||||||15t|1x1|mo
+Son Empar|ch||||||1ic|1rn|mo
+U Vila|ch|||camí de Can Seguinot|07460||1iz|20j|mo
+Verd|ch||||||1ka|1tl|mo
+Villa Alordes|ch|||242|07460||1a2|1l4|mo
+Villa Auba|ch|||Camí de Can Roig|07460||19v|23h|mo
+Villa Bella Baix|ch||||07460||1aa|1l0|mo
+Villa Bennàsar|ch|||camí vell de Campanet|07460||11y|1qd|mo
+Villa Ca na marga|ch||||||1fn|1zc|mo
+Villa Ca'n Moscard|ch||||||1cp|23c|mo
+Villa Can Papa|ch|||Camí de Can Daniel|||1ck|1y2|mo
+Villa Canaveret|ch|||Camí de Can Canaveret|||1dt|212|mo
+Villa Caragola|ch||||||18m|1or|mo
+Villa Clos|ch|||camí del Rafalet|07470||17m|1mi|mo
+Villa Coloma|ch|||camí de Can Xotí|||1ei|1y6|mo
+Villa Colonya|ch|||Camí de Can Colonya|07460||18s|1mp|mo
+Villa El Pont|ch|||Camí de Can Bosc|07460||17q|1lp|mo
+Villa Font|ch|||Camí de la Font del Mal Any|||188|1yc|mo
+Villa Gloriosa|ch|||camí de Can Bibí 362|07460||194|1o4|mo
+Villa Golf Marina|ch|||Camí de Marina 298|07460||181|1w2|mo
+Villa Granoters|ch||||07460||18y|1oj|mo
+Villa Herrero|ch|||camí del Camp|07460||17r|1ol|mo
+Villa Jardi|ch||||||1fh|1pi|mo
+Villa Kiko Grande|ch||||||1ah|21y|mo
+Villa Kiko Petit|ch||||||1aj|21w|mo
+Villa La Font (Villa Relax)|ch||||||1i5|1r2|mo
+Villa La Rafal|ch||||07460||18o|1p5|mo
+Villa Lloberina|ch|||Cami de Can Llobera|07460||173|1p4|mo
+Villa Mairata|ch|||Camí de Can Bibi|07460||19b|1nt|mo
+Villa Maria|ch|||Camí de Llenaire|||1f2|1z1|mo
+Villa Miguel|ch|||Cami dels Braçals|07470||197|23q|mo
+Villa Modena|ch||||||1op|1yn|mo
+Villa Molnier|ch|||559|07460||1aj|24r|mo
+Villa Perdiu Vell Petit|ch||||07460||184|1px|mo
+Villa Pou|ch||||||1b9|1o8|mo
+Villa Rafal Morro|ch|||Camí de Can Bosc|07460||1ae|1m9|mo
+Villa Roqueta|ch||||||1fq|1pw|mo
+Villa Selene|ch||||||1fe|1zz|mo
+Villa Tramuntana Sol|ch||||||1dx|1jv|mo
+Villa Vision|ch||||07460||16k|1ri|mo
+Villa la Rafal|ch|||Camí de Can Bosc 276|07460||190|1my|mo

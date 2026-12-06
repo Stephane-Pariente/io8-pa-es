@@ -1,0 +1,4 @@
+@es_villanuevadelasmanzanas|42.1|-5.7|es|Villanueva de las Manzanas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Astura|h|2||Plaza DE LA IGLESIA 6|24217||1i7|1f8||8
+Casa Miguel Y Sally|pe|||Calle LA FUENTE 28|24217|||||8

@@ -1,0 +1,13 @@
+@es_villaescusadeharo|39.4|-2.9|es|Villaescusa de Haro
+Hospedería Palacio Buenavista|h|2|32||||18g|1ix|o
+Hotel Restaurante San Cristobal|h||11||||27s|3yz|o
+Palacete Belmonte|mh||7||||17h|1k6|o
+Casa Rural "El Capellán"|h||||||1iv|1r7|o
+Casa Rural "Obispo Ramírez 2"|h||||||1iy|1qr|o
+El Balsamo|h|||Calle Alcalde Antonio Vellisco 14|||18h|1ih|o
+La casa del Villar|mh||||||1tu|2xa|o
+Palacio Rural Universitas (abandonado)|h||||||1ip|1qk|o
+Palacio del Infante Don Juan Manuel|h|4|||||18r|1iv|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1wn|2yb|mo
+Casa Rural La Casona|ch||||||187|1i7|mo
+venta del herrero|ap||||||2gg|2ii|mo

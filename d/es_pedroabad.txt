@@ -1,0 +1,3 @@
+@es_pedroabad|37.8|-4.6|es|Pedro Abad
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Macami|h|2|7|Santa Rafaela Maria, Nº 42|14630||1az|145||1

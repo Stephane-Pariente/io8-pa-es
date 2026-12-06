@@ -1,0 +1,12 @@
+@es_guisando|40.1|-5.3|es|Guisando
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Fogon De Gredos|h|2|11|Calle C/ LINAREJO, 6|05417||y4|14z|o
+Cara Rural La Bodega|mh||||||y5|18a|o
+Cara rural El Linarejo|mh||||||yc|14q|o
+Casa Rural Entregredos|mh|||Calle de la Canal 16|||y9|194|o
+Casa Rural La Hacienda de Gredos|mh||||||10q|1cb|o
+Casa Rural el Cobacho|mh||||||yj|181|o
+Casa rural Río Pelayo|mh||||||xt|17y|o
+Cielo De Gredos|h|1||Carretera CAMPING 52 B|05417|||||8
+La Hacienda de Gredos|ch|||Camino de la Casilla|||10n|1cb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xu|18t|mo

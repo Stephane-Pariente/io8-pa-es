@@ -1,0 +1,11 @@
+@es_monzon|41.8|0.0|es|Monzón
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Masmonzon|h|4|44|Pº San Juan Bosco, 10|22400||wg|1fq||7
+Nuevo Bellomonte|h||16|C/. Bellomonte, 1|22400|||||7
+Venecia I|h||16|C/ Cervantes, 3|22400||ve|1iq||7
+La Carrasca|h||14|Avda. Binaced, 2|22400|||||7
+Venecia Ii|pe||10|C/. Lope De Vega, 6|22400||vd|1iu||7
+Fonda Nueva|pe||8|C/ Cervantes, 2º|22400|||||7
+H Con Encanto|h|3|7|Ctra. Nacional 240 - Km. 137,5|22400|||||7
+My Room Monzon|pe||4|C/. Antonio Torres Palacio, 4,|22400|||||7
+Hôtel (nom non renseigné)|h||||||va|1i8|mo

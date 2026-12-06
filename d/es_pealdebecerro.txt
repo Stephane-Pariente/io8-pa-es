@@ -1,0 +1,4 @@
+@es_pealdebecerro|0|0|es|Peal De Becerro
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Al-andalus|h|2|19|Avda. Juan Carlos I, 15|23460|||||1
+Lumara|pe||10|AVENIDA DE LA CONSTITUCION Km 32|23460|||||1

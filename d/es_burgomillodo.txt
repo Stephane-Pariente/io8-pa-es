@@ -1,0 +1,5 @@
+@es_burgomillodo|41.2|-4.0|es|Burgomillodo
+Casa Rural La Casa del Cañuelo|h||||||19e|18f|o
+Casa Rural la Fuentona y el Vallecillo|h||||||19b|18n|o
+El Rincón de las Hoces|h|||Calle Pajera 11|||12k|vn|o
+Hotel Rural Pantano de Burgomillodo|h||||||12i|vl|o

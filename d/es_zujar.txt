@@ -1,0 +1,8 @@
+@es_zujar|37.4|-3.0|es|Zujar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel La Alcanacia De Los Baños De Zujar|h|3|21|Parc. 1087, Polig.4, Paraje Los Baños Nº S/n|18811|||||1
+Casona Hotel Boutique|h|4|15|Calle Constitucion Nº 14|18811|||||1
+Jaufil|h|1|11|Ctra Baza-pozo Alcon, S/n|18811|||||1
+Casa Bella Teepees|mh||||||191|14v|o
+Hotel Boutique Casona de los Rebolledo|h||||||135|185|o
+Hotel Rutal La Alcanacia|h|||Carretera de los Baños km 7|18811||1ex|1ao|o

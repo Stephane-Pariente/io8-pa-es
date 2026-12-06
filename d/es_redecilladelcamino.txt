@@ -1,0 +1,6 @@
+@es_redecilladelcamino|42.3|-3.2|es|Redecilla del Camino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Redecilla del Camino|h|1|7|Calle Mayor 12|09259||12d|11h|o
+Albergue municipal San Lazaro|ah||5|Calle Mayor 24|09259||12f|11k|o
+Essentia|ah|||Calle Mayor 34|09259||12g|11o|o
+Redecilla Del Camino|h|1||Calle Mayor, 12|09259|||||8

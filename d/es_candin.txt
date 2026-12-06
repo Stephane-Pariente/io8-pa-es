@@ -1,0 +1,5 @@
+@es_candin|42.6|-7.0|es|Candín
+Hotel Rural Miravalles|h||||||27u|1i9|o
+Hotel Rural Valle de Ancares|h||||||1q7|1zj|o
+Pensión La Parada|ah||||||1a6|2v8|o
+Planet Ancares|ap|||Calle Carretera 7|24433||1on|241|mo

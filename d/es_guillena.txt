@@ -1,0 +1,14 @@
+@es_guillena|37.4|-6.3|es|Guillena
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Blu Torre De Sevilla|h|3|132|Paseo De La Alameda, S/n Nº S/n|41218|||||1
+Hotel Ld Sevilla|h|2|26|CARRETERA AUTOVIA RUTA DE LA PLATA A-66 Km 790|41219||1bm|1hg||1
+Cortijo Torre De La Reina|h|3|16|Cl Paseo Alameda,s/n|41209||uq|23o||1
+Los Arcos|h|1|13|Autovia A-66 Punto Km 798 Margen Derecho|41210|||||1
+Hotel Rural Finca Barral|h|3|12|CARRETERA MERIDA-LAS PAJANOSAS Km 147 Compl.Dom. FINCA EL CHAPARRAL|41219|||||1
+Hostal Frances|h|1|11|Av Andalucia 70|41210|||||1
+Extremadura|h|1|7|Cl Concepcion Soto 2|41219|||||1
+Albergue Municipal|pe||2|Avenida De La Vega Nº S/n|41210|||||1
+Hostal Bar Frances|ah||||||13k|1vo|o
+Hostal Restaurante Los Arcos|mo||||||u0|1qm|o
+Hotel JM Jardín de la Reina|h||||||w2|23a|o
+Albergue Luz Del Camino|x||5|Calle Federico García Lorca Nº 8|41210||12a|1wg|m|1

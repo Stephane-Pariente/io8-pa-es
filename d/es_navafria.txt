@@ -1,0 +1,5 @@
+@es_navafria|40.9|-4.0|es|Navafría
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa de los Abuelos|mh|||Calle Colada de Ganados B 1|||16q|1ct|o
+Lobo|pe|||Plaza Mayo, 7|40161|||||8
+Posada Mingaseda|mh|||Calle Colada de Ganados A 11|||16o|1cl|o

@@ -1,0 +1,7 @@
+@es_alcorisa|0|0|es|Alcorisa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hostal Alcorisa|h||18|Pza. Los Arcos, 7|44550|||||7
+El Castillo Ii|h||12|C/ Castillo, 49|44550|||||7
+El Castillo|pe||8|C/ Castillo, 28|44550|||||7
+Casa De La Fuente|h|1|6|C/ Cura Aguilar, 2|44550|||||7
+Capricho De Alcorisa|pe||3|C/ Santa Lucia, 10|44550|||||7

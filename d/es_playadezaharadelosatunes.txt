@@ -1,0 +1,5 @@
+@es_playadezaharadelosatunes|36.0|-6.0|es|Playa de Zahara de los Atunes, Tarifa-Cádiz
+Apartamentos Vacacionales Zahazar (lugar correcto)|h||||||18t|1f0|o
+TUI Blue Zahara Beach|h|||Avenida de Atlanterra 5|11393||109|18k|o
+Hôtel (nom non renseigné)|h||||||11r|187|mo
+Zahara Sol Villas and Apartments|ap|||Calle La Tahona 43|11393||119|190|mo

@@ -1,0 +1,5 @@
+@es_muruzabal|42.5|-1.9|es|Muruzábal
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue El Jardín de Muruzábal|ah||5|Camino Monteviejo 21|31152||1hf|10p|o
+Albergue Mendizabal|ah|||Calle Mayor 7|31152||1ge|101|o
+Casa con encanto y jardín|pe|1||Los Olivares 4|31152|||||10

@@ -1,0 +1,10 @@
+@es_darnius|42.2|2.6|es|Darnius
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Santuari Mare de Déu de Terrades|h||12||||yt|1t3|o
+Club de Tenis Darnius|h|1|11|Camí Vell de Boadella s/n|17722|||||3
+Hostal Darnius|h||10|Carrer de Maçanet 19|17722||1a3|1sl||3
+Can Massot|h||6|Carrer Maçanet 17|17722||1a1|1sr|o
+Hostal de l'Aigua|ah||||||x3|1e2|o
+Santa Anna Rural|h||||||1ao|1sm|o
+Finca Paraiso|ap|||Camí d'Arnera|17722||178|1ru|mo
+Hôtel (nom non renseigné)|h||||||1a9|1rt|mo

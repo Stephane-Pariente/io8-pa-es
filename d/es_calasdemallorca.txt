@@ -1,0 +1,6 @@
+@es_calasdemallorca|39.3|3.1|es|Calas de Mallorca
+HSM Calas Park|h|3|136|carrer Cala Romanguera 3|07689||18k|1e4|o
+Cala Romaní|h||||||19c|1cd|o
+Globales América|h|4||carrer de Cala Domingos|07689||186|1dx|o
+Globales Samoa|h|3||carrer Formentor|07689||18l|1df|o
+María Eugenia|h|||carrer Cala Romanguera|07689||18w|1e3|o

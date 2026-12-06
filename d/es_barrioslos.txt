@@ -1,0 +1,12 @@
+@es_barrioslos|36.0|-5.6|es|Barrios, Los
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Holiday Inn Express Algeciras|h|3|119|Ctra. La Termica, S/n. Polig. Ind. Palmones Iii|11379|||||1
+Azz Guadacorte Campo De Gibraltar|h|4|116|CARRETERA CÁDIZ-MÁLAGA, N 340. AUTOVIA A7-E15 Km 114|11370|||||1
+Campo De Gibraltar|h|4|100|C/. Brujula, S/n|11370|||||1
+Montera Plaza|h|4|64|Avenida Carlos Cano Nº S/n|11370||1df|v2||1
+Hotel El Tujjar|h|3|36|Calle La Tortola Sn Nº 0|11379||1io|1bw||1
+Soriano|h|2|29|C/ Fragata Nº 33|11370|||||1
+Real|h|1|26|Av Pablo Picasso 7|11370|||||1
+Palmones|h|1|21|Avenida Andalucia Nº 63|11379|||||1
+Guadacorte Park|h|4|||||1i3|1bi|o
+Hotel Los Lagos (New Fontana)|h|2|||||1jj|1ch|o

@@ -1,0 +1,7 @@
+@es_polopos|36.6|-3.5|es|Polopos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Onteniente|h|1|24|Cr Almeria-malaga S/ 0|18750||14s|1p4||1
+Amat|pe||10|Cl Dr. Sanchez Moreno 32|18750|||||1
+Cortijo Valle del Eden|mh||||18750||18w|1ms|o
+Villa Atalanta|mh||||||19z|18q|o
+Cortijo de la Jarilla|ch||||||1m2|1q5|mo

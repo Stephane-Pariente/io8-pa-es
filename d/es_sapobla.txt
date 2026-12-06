@@ -1,0 +1,13 @@
+@es_sapobla|39.6|2.8|es|sa Pobla
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Flor de Mandarina|h||||||19w|1py|o
+Son Sabater by Zafiro|h|||Poligono 2, parcela 104|07420||1j2|1q0|o
+The Lodge Mallorca|h|5||Vía de servicio a Pollensa Km1 Salida 37, Ma-13, 07420 Sa Pobla, Balearic Islands|07420||1h1|1ib|o
+Europa|x||8|Carrer MISTERI, 3. 07420 Pobla (La), SA POBLA, Mallorca|07420||||m|5
+Can Corme|ch||||||1gi|1m8|mo
+Can Martí Bea|ch||||||1fo|1ly|mo
+Chalet (nom non renseigné)|ch||||||1hu|1mu|mo
+Ferragut|ch||||||1h4|1mi|mo
+Garreta|ch||||||1el|1ey|mo
+Hôtel (nom non renseigné)|h||||||1lq|1di|mo
+Hôtel (nom non renseigné)|h||||||1jf|1ma|mo

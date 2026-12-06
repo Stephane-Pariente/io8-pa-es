@@ -1,0 +1,6 @@
+@es_lacalzadadebejar|40.3|-6.0|es|La Calzada de Béjar
+Albergue Alba y Soraya|ah|||Calle Baños|||ue|1ew|o
+Casa Rural Alba Soraya|h|||Calle Solano 10|||ur|1f0|o
+Casa Rural Calzada Romana|h|||Calle Ruta de la Plata 34|||uv|1f8|o
+Casa Rural Jorge|h|||Calle Solano|||um|1et|o
+Altair. Centro de Turismo Rural|ch||||||sw|1o5|mo

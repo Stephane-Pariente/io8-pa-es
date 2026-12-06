@@ -1,0 +1,11 @@
+@es_bera|43.1|-1.8|es|Bera
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Alkeberea landetxea|ah||||||1dq|15q|o
+Alkegiberea|ah||||||1dq|15q|o
+Ansonea|h|||Los Fueros 1|31780|||||10
+Ansorenea|h|||Foruen Plaza 1|31780||1ec|vd|o
+Churrut|h|3||de los Fueros 2|31780||1e8|vb||10
+Iratxeko-Berea|h||||||1gr|16b|o
+Laurenea|h|||Kaule auzoa|31780||1gi|16t|o
+Lizuniaga|h|||Garaitarreta Auzoa 26|31780|||||10
+Zalain|h|||Zalain Auzoa 19 2|31780|||||10

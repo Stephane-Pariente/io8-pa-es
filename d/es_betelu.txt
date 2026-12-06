@@ -1,0 +1,4 @@
+@es_betelu|0|0|es|Betelu
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Atabalenea|h|||San Pedro 5|31890|||||10
+Betelu|h|||Mayor 7 1 dcha.|31890|||||10

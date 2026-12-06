@@ -1,0 +1,5 @@
+@es_islantilla|37.1|-7.4|es|Islantilla
+Centro de Turismo Waingunga|h||||||1nm|1g3|o
+Hotel La Noria|h||||||15k|1iw|o
+Appartement touristique (nom non renseigné)|ap||3|Paseo de las Cumbres|21449||us|1ca|mo
+GLC Islantilla|ap||||||v3|1cz|mo

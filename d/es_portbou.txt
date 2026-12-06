@@ -1,0 +1,8 @@
+@es_portbou|42.3|3.0|es|Portbou
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Portbou|h||21|Carrer de Cervera 20|17497||za|183||3
+Juventus|h||15|Avinguda Barcelona 3|17497|||||3
+Comodoro|h|1|14|Carrer Méndez Núñez 1|17497||z1|18k||3
+La Masia|h|1|14|Carrer La Sardana 1|17497||z5|18l||3
+Pensió Juventus|h|||Avinguda de Barcelona 3|17497||z2|18w|o
+Hôtel (nom non renseigné)|h||||||zd|183|mo

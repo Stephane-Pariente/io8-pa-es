@@ -1,0 +1,4 @@
+@es_coripe|0|0|es|Coripe
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Coripe|pe||5|Cl Cadiz, S/n 0|41780|||||1
+Estacion Via Verde De La Sierra De Coripe|h|1|5|Ctra. Coripe-algodonales, Km 2|41780|||||1

@@ -1,0 +1,7 @@
+@es_santona|43.3|-3.6|es|Santoña
+Albergue La Bilbaina|ah|||Plaza de San Antonio 1|39740||13t|13z|o
+Albergue Municipal de Santoña|ah||||||13z|117|o
+Hostal El Cantal|ah|||Calle El Cantal|||14h|13n|o
+Hostel El Paloma|ah||||||14n|141|o
+Hotel Juan de la Cosa|h|4||Playa de Berria 14|39740||19e|zq|o
+Posada Las Garzas|ch|||Primera Avenida 31|39740||199|zs|mo

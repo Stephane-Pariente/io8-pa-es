@@ -1,0 +1,158 @@
+@es_fuengirola|36.4|-4.9|es|Fuengirola
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Palmeras|h|4|398|Ps Maritimo Principe España 0|29640|||||1
+Fuengirola Park|h|4|391|Ur Torreblanca Del Sol 0|29640|||||1
+Hotel Monarque Fuengirola Park|h|4|388|Camino Del Antigüo Ferrocarril Nº 1|29630||198|29c||1
+El Puerto By Pierre Et Vacances|h|3|318|Ps Maritimo Principe De España 0|29640||12q|25l||1
+Occidental Fuengirola|h|4|316|Cl Miguel Marquez 43|29640||10r|24d||1
+Higuerón Hotel Málaga, Curio Collection By Hilton|h|5|290|Avda. Del Higueron, 46|29640||1e1|2cm||1
+Ipv Palace & Spa|h|4|285|Playa Del Ejido|29640||xq|236||1
+Angela|h|4|279|Calle Jaen 2|29640||15i|26x||1
+Globales Gardenia|h|3|230|Ur Torreblanca Del Sol|29640||19q|2b2||1
+Yaramar|h|4|225|PS MARITIMO Calif.Nº 64|29640||15z|27a||1
+Torreblanca|h|4|189|Ur Torreblanca Del Sol 0|29640||16ul|f7a||1
+Hotel Monarque Torreblanca|h|4|184|Avenida Torreblanca Del Sol Nº 0|29640||19r|29o||1
+Leonardo Hotel Fuengirola Costa Del Sol|h|4|184|Calle Galvez Ginachero (ps Maritimo Principe De España)|29640||140|260||1
+Ilunion Fuengirola|h|4|180|Pza.san Rafael, S/n|29640||16o|27o||1
+Las Rampas|h|3|159|Cl Balduino Y Fabiola,rampas 0|29640|||||1
+Fuengirola Beach|h||156|Avenida de la Encarnación|29640||zg|22p|o
+Agur|h|2|68|Toston 4|29640|||||1
+Star Of The Sea|h|2|64|Av Carvajal 51|29640|||||1
+Bluesea Miramar Fuengirola|h|3|59|Avenida Santa Amalia Nº 2|29640|||||1
+Cendrillon|h|3|56|Cr Cadiz K 212 0|29640|||||1
+Hotel Monarque Cendrillon|h|3|56|BAJADA DE LAS GAVIOTAS Km 212|29640||193|29g||1
+El Cid|h|2|55|AVENIDA CONDE SAN ISIDRO, ESQ HNOS PINZON S/V Nº 0 Compl.Dom. HOSTAL EL CID|29640|||||1
+Reyesol|h|2|53|C/cuesta Y C/ Marbella 41|29640||121|248||1
+Easo|pe||47|Cr N 340 K 221 0|29640|||||1
+Villa De Laredo|h|3|46|Ps Maritimo 42|29640||14b|26d||1
+Galicia|h|2|44|Av.conde De San Isidro|29640|||||1
+Italia|h|2|40|Cl De La Cruz 1|29640||o8k|1k7e||1
+Casa Consistorial|h|4|38|Plaza Reyes Catolicos S/n|29640||12h|246||1
+Santa Fe|pe||37|Av Boliches 66|29640|||||1
+Euro Holitel|pe||31|Troncon, 12|29640||12c|24n||1
+Los Corchos|h|2|25|Cl Hernan Cortes 57|29640|||||1
+Marbella|h|2|23|Cl Marbella 34|29640|||||1
+Costabella|h|2|22|Av Boliches 98|29640||1777|1nk0||1
+Nevada|h|2|20|Cl Santa Gema 1. Los Boliches|29640||16l|26y||1
+Cuevas|h|2|19|Capitán Nº 7|29640||1hwu|63k||1
+La Morena|h|1|16|Avenida Condes De San Isidro Nº 41|29640||rjj|s4e||1
+10tosea|h|2|15|Calle Troncon Nº 59|29640|||||1
+Terrace Costa|h|2|15|Av Conde San Isidro 68|29640||11p|240||1
+Las Islas Boutique|h|2|11|C/ Canela, 12 . Urb Torreblanca Del Sol|29640|||||1
+Jomarijo|h|2|10|Av Ramon Y Cajal, Ed Camelia 5|29640|||||1
+Kokkola|h|1|10|Grabina 10-a. 10-b|29640|||||1
+Los Faroles|pe|2|4|Cl Camino De Santiago 22|29640||bgz|ye||1
+Albacara|h||||||rdq|r8x|o
+Apartamentos Fuengirola Playa|h|||Paseo Marítimo Rey de España 147|29640||1b5|2d5|o
+Casa Grande|h||||||qlo|rw8|o
+Casa Maria Juliana|h||||||qlo|rw5|o
+Casa Rural Las Garriolas|mh||||||rxp|s33|o
+Casa rural Tierras de Moya|h||||||r8p|r94|o
+HW Hydros|h||||||1cm|2fp|o
+Holiday World Polynesia Hotel|h||||||1d1|2g3|o
+Holiday World Riwo Hotel|h||||||1d2|2fh|o
+Hotel Moya|h||||||r36|r93|o
+ITACA Fuengirola|h||||||11d|23w|o
+Las Palmeras Affiliated by FERGUS|h|4||Calle Martínez Catena 6|29640||13d|25p|o
+Ona Las Rampas|h|||Calle Pintor Nogales|29640||135|253|o
+Posada Hostal Manolón|mh||||||rfx|s42|o
+Pyr Fuengirola|h||||||13m|25z|o
+Zur Boutique Hostel|x||19|AVENIDA BOLICHES Nº 71 Esc. 01 Plta/Piso 00 Pta/Letra 02|29640||||m|1
+Al Mar|ap|||Paseo Marítimo Rey de España 118|||19h|2af|mo
+Apartamentos Andalucía|ap|||Calle Oliva|||15f|26t|mo
+Appartement touristique (nom non renseigné)|ap||||||1b6|27m|mo
+Appartement touristique (nom non renseigné)|ap||||||14m|252|mo
+Appartement touristique (nom non renseigné)|ap|||Plaza Picasso 38|||13s|25z|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Gálvez Ginachero 2|||142|25o|mo
+Appartement touristique (nom non renseigné)|ap|||Calle San Roque 8|||131|220|mo
+Appartement touristique (nom non renseigné)|ap|||Camino del Caminero 2|||1bs|2dy|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida de Carvajal 25A|||1ae|2c3|mo
+Appartement touristique (nom non renseigné)|ap|||Paseo Marítimo Rey de España 141|||1an|2cm|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida de Carvajal 4|||19x|2b9|mo
+Appartement touristique (nom non renseigné)|ap|||Avenida Ramón y Cajal 49B|||14y|266|mo
+Appartement touristique (nom non renseigné)|ap|||Paseo Marítimo Rey de España 88|||16w|27u|mo
+Appartement touristique (nom non renseigné)|ap|||Paseo Marítimo Rey de España 81|||16e|27k|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Víctor de la Serna 2|||15d|26h|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Víctor de la Serna 13|||15s|26m|mo
+Arco Iris 1|ap|||Calle Víctor de la Serna 1|||15e|26d|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Calle de los Enebros|||19a|264|mo
+Boga-Boga|ap|||Avenida Ramón y Cajal 44|||14q|265|mo
+Crystal|ap|||Paseo Marítimo Rey de España 115|||19e|2a6|mo
+Don Alfonso|ap|||Calle Oliva|||15b|26o|mo
+Don Juan 1 Block 9|ap||||||1b5|2c3|mo
+Don Juan I Block 1|ap||||||1bd|2c6|mo
+Don Juan I Block 10|ap||||||1b9|2c1|mo
+Don Juan I Block 2|ap||||||1b8|2c7|mo
+Don Juan I Block 3|ap||||||1b5|2c9|mo
+Don Juan I Block 4|ap||||||1b2|2cb|mo
+Don Juan I Block 5|ap||||||1b0|2cd|mo
+Don Juan I Block 6|ap||||||1av|2ca|mo
+Don Juan I Block 7|ap||||||1ay|2c7|mo
+Don Juan I Block 8|ap||||||1b1|2c4|mo
+Don Juan II Block 1|ap||||||1bf|2c9|mo
+Don Juan II Block 2|ap||||||1bc|2ca|mo
+Don Juan II Block 3|ap||||||1b8|2cc|mo
+Don Juan II Block 4|ap||||||1b6|2cf|mo
+Don Juan II Block 5|ap||||||1b3|2ci|mo
+Don Juan III Block 1|ap|||Calle Sierra Nevada|||1bg|2cc|mo
+Don Juan III Block 2|ap|||Calle Sierra Nevada|||1be|2cd|mo
+Doña Elvira|ap|||Paseo Marítimo Rey de España 140|||1an|2cl|mo
+Edf España|ap|||Paseo Marítimo Rey de España 83|||16i|27m|mo
+Edf Ester|ap|||Paseo Marítimo Rey de España 82|||16g|27l|mo
+Edf. Aurora 3|ap|||Calle Juan Ramón Jiménez 3|||14a|25j|mo
+Edf. Carlota|ap|||Paseo Marítimo Rey de España 84|||16k|27m|mo
+Edf. Cibeles|ap|||Avenida Ramón y Cajal 46|||14u|268|mo
+Edf. Eucalipto|ap|||Paseo Marítimo Rey de España 107|||190|29s|mo
+Edf. Los Olivos|ap|||Avenida Ramón y Cajal 23|||145|25n|mo
+Edf. Margarita|ap|||Paseo Marítimo Rey de España 106|||18v|29n|mo
+Edf. Maria Paula|ap||||||15b|26w|mo
+Edf. Maritimo|ap|||Paseo Marítimo Rey de España 109|||196|29y|mo
+Edf. Mirador|ap|||Calle Lope de Vega 4|||15n|274|mo
+Edf. Presidente|ap|||Paseo Marítimo Rey de España 55|||158|26v|mo
+Edf. RioMar I|ap|||Calle Hernán Cortés 59|||14v|26m|mo
+Edf. Riverina|ap|||Paseo Marítimo Rey de España 108|||191|29u|mo
+Edf. San Miguel|ap|||Avenida Ramón y Cajal 31|||14d|25r|mo
+Edf. Sol|ap|||Avenida Ramón y Cajal 52|||151|26c|mo
+Edf. Virgen del Carmen|ap|||Calle Maestro Pedro Calvo 2|||15d|26x|mo
+El Rancho|ap|||Paseo Marítimo Rey de España 85|||16l|27n|mo
+Estrellita|ap|||Avenida de Carvajal 4|||19x|2b9|mo
+Eurobell VIII|ap||||||12p|23s|mo
+Eva-Mar|ap||||||1bg|2dp|mo
+Fuengirola Hills|ap|||Calle Madreselva|||1b8|289|mo
+Fuengirola Hills C2|ap|||Madreselva 23|||1bc|287|mo
+Fuengirola Hills C3|ap|||Madreselva 25|||1be|287|mo
+Fuengirola Hills E1|ap||||||1bd|28g|mo
+Fuengirola Hills E2|ap||||||1be|28g|mo
+Fuengirola Hills E3|ap||||||1bf|28f|mo
+Hacienda el Sueño|ap||||||yu|1xs|mo
+Hôtel (nom non renseigné)|h||||||11a|23v|mo
+Ilunion Miramar|ap|3||San Miguel, 1|29640||||m|1
+Isaac Peral 2|ap|||Avenida Nuestro Padre Jesús Cautivo 8|||15p|26f|mo
+Isaac Peral 3|ap|||Calle de Isaac Peral 4|||15n|26g|mo
+Las Antillas|ap|||Paseo Marítimo Rey de España 146|||1b0|2d2|mo
+Las Barcas|ap|||Calle Víctor de la Serna 4|||15g|26f|mo
+Las Camelias|ap|||Avenida Jesús Santos Reín 12|||14o|25o|mo
+Las Camelias 8|ap|||Paseo Jesús Santos Reín 14|||14q|25p|mo
+Lindamar 1B|ap|||Calle Bernabé 1|||158|269|mo
+Lindamar 2|ap|||Calle Bernabé 3|||159|268|mo
+Lindamar 3|ap|||Paseo Jesús Santos Reín 26|||159|263|mo
+Lindamar 4|ap|||Paseo Jesús Santos Reín 24|||157|261|mo
+Lindamar 5|ap|||Calle Cuartel Simancas 2|||152|260|mo
+Los Marinos II|ap||||||1bm|2dz|mo
+Mainare Playa|ap|4||Av De Las Gaviotas 23|29640||190|29f|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||17u|260|mo
+Mar y Luz|ap|||Avenida de Carvajal 21|||1ad|2bz|mo
+Marina del Sol|ap||||||ww|22q|mo
+Marinos 3|ap||||||1bf|2dg|mo
+Mazari|ap|||Avenida de Carvajal 6|||19y|2bj|mo
+Miramar del Sol|ap|||Avenida de Carvajal 37|||1ar|2cf|mo
+Nuriasol|ap|3||Avenida Francisco Rivera Paquirri Nº 23|29640||17h|26m|m|1
+Olimpo 3|ap|||Paseo Marítimo Rey de España|||1a7|2c4|mo
+Opera|ap|||Paseo Marítimo Rey de España 135|29640||1aj|2cc|mo
+Palacio del Mediterráneos|ap||||||1bk|2dj|mo
+Pyr|ap|3||Cl Lamo De Espinosa 6|29640||||m|1
+Reserva del Higueron|ap||||||1dw|2cp|mo
+Rosario 2|ap||||||1bb|2dd|mo
+Sol y Sur|ap|||Pasaje Damaso Alonso 3|||15h|26f|mo
+Veramar|ap|4||Cl Burgos 2|29640||||m|1
+Victoria Towers|ap|||Paseo Marítimo Rey de España 105|||18t|29l|mo

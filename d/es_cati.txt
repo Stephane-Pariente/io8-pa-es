@@ -1,0 +1,5 @@
+@es_cati|0|0|es|Catí
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Masia Espadella|h|3|16|Carretera Nacional -232, Km- 35|12513|||||4
+Casa Banys L'avella|h|1|13|Calle 1 L'avella, 6|12513|||||4
+Prigo,el|pe||8|Calle Santa Ana, 33|12513|||||4

@@ -1,0 +1,6 @@
+@es_consuegra|39.3|-3.8|es|Consuegra
+La vida de antes|h||9|Calle de Colon 2|45700||184|1gu|o
+Casa Rural Azafrán Consuegra|ah||||||185|1hi|o
+El Retiro de La Mancha|ah||||||17u|1hk|o
+Hotel Santa Ana|h||||||1po|24t|o
+Hotel restaurante San Poul|h|||Avenida Alcazar de San Juan 50|45700||17y|1jt|o

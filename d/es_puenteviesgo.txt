@@ -1,0 +1,8 @@
+@es_puenteviesgo|43.1|-4.1|es|Puente Viesgo
+Apartamentos Puente Viesgo|mh|||Calle Manuel Peréz Mazo 51|||1jd|11l|o
+Entre Puentes|mh|||Barrio El Pilar 35|||1ji|11g|o
+Hospedería Santa Cruz|h||||||1op|16m|o
+Hotel Balneario Puente Viesgo|h||||||1jc|119|o
+La hostería de Castañeda|mh|||Barrio El Cuco 23A|||1j1|10x|o
+Las Terrazas de Puente Viesgo|h|||Carretera General|||1j8|10u|o
+Posada Rincón del Pas|mh|||Manuel Pérez Mazo|39670||1jf|11k|o

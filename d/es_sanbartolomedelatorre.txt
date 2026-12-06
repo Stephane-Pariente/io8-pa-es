@@ -1,0 +1,4 @@
+@es_sanbartolomedelatorre|0|0|es|San Bartolome De La Torre
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Labadia|h|1|12|C/pozo Nuevo, S/n|21510|||||1
+Andevalo|pe||11|Avdª.de Alosno, Nº 2|21510|||||1

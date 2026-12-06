@@ -1,0 +1,7 @@
+@es_cabrillanes|0|0|es|Cabrillanes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Babieca|h|1||Calle EL CRUCE|24141|||||8
+El Rincon De Babia|h|4||Calle BARRIO DE QUEJO 2|24141|||||8
+La Casa Del Huevo|pe|||C/ Real, 10|24141|||||8
+La Posada De La Vega|h|1||Calle CTRA LACIANA 14 (BABIA)|24141|||||8
+Picos Blancos|h|1||Calle C/REAL, 6|24141|||||8

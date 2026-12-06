@@ -1,0 +1,2 @@
+@es_horcadas|42.8|-5.2|es|Horcadas
+Albergue EL Toril|ah||2||24918||139|176|o

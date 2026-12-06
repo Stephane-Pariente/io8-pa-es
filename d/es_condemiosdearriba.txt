@@ -1,0 +1,5 @@
+@es_condemiosdearriba|41.1|-3.3|es|Condemios de Arriba
+Campamento juvenil de Condemios|ah||||||ts|19j|o
+Hostal Nuestra Señora del Pinar|h|||Calle Travesaña 18|19275||xr|wm|o
+Hotel Rural Refugio Alto Rey|h|||Barranco de la Hoz|19275||rz|1bq|o
+El Casillo de Galve|ch|||Calle Gorronal 33|||xx|w7|mo

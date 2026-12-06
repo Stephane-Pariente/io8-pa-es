@@ -1,0 +1,5 @@
+@es_sotodelreal|0|0|es|Soto del Real
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Los Corrales De Soto|h|||AVDA de España 3|28791|||||9
+Prado Real|h|3||COL del Prado 8|28791|||||9
+Camino De Soto Bed & Breakfast|x|||CALLE del Puente de la Reina 18|28791||||m|9

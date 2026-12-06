@@ -1,0 +1,6 @@
+@es_santestevedellemena|41.9|2.5|es|Sant Esteve de Llémena
+Hotel Vall Amagada del Moli|h|4|15|Mas El Moli|17154||1a4|v9|o
+Can Plana|mh||||||1b0|185|o
+Claremont Mountain Hideaway|mh||||||1gz|wm|o
+El Siubès|h||||||18r|ry|o
+Oliveres|ch||||||1eo|141|mo

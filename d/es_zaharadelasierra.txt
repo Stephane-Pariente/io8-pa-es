@@ -1,0 +1,7 @@
+@es_zaharadelasierra|39.4|2.6|es|Zahara De La Sierra
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Arco De La Villa|h|3|17|Calle Camino Nazari|11688|||||1
+Tadeos (los)|h|2|17|Paseo De La Fuente, S/n|11688|||||1
+Marques De Zahara|h|2|10|Cl San Juan, 3|11688|||||1
+Caballero|h|1|7|Calle Nueva Nº 1, 2, 3|11688||zd|11u||1
+Al Lago|h|2|4|C/. Felix Rodriguez De La Fuente, Nº 11|11688|||||1

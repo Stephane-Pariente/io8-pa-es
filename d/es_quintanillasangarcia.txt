@@ -1,0 +1,4 @@
+@es_quintanillasangarcia|42.4|-3.4|es|Quintanilla San García
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Palacete Del Obispo|h|4||Barrio Santa María 9|09271||158|1l4||8
+Hostal Restaurante Juli dos|h||||||1pf|15q|o

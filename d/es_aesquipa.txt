@@ -1,0 +1,6 @@
+@es_aesquipa|42.7|-8.6|es|A Esquipa
+Albergue A Fábrica|ah|||55|||1jn|169|o
+Albergue Lavacolla|ah|||Avenida de San Marcos 35|||1jf|17d|o
+Pazo Xan Xordo|mh||||||1k0|145|o
+Pensión Dorotea|ah||||||1jj|16c|o
+Pensión Xacobeo Lavacolla|mh|||3|||1ju|177|o

@@ -1,0 +1,20 @@
+@es_santaponca|39.4|2.3|es|Santa Ponça
+Apartamentos Casa Vida|h|3|26|via del Rei Sanxo 10|07180||vj|1ee|o
+Bon Repós|h||||||vj|1ej|o
+Casa del Mar|h||||||wj|1ek|o
+Casablanca|h||||||vj|1er|o
+Club Santa Ponça|h|||carrer de Nunyo Sanç 14|07180||xl|1cl|o
+Deià|h||||||x8|1ef|o
+Flipflop Surfing Playa Apartments|h|3||avinguda del Rei Jaume I 83|07180||vc|1ci|o
+Globales Apartamentos Verdemar|h|3||carrer de Ramon de Montcada 14|07180||x4|1cw|o
+Globales Pionero|h|4||gran via del Puig des Teix 5|07183||wm|1f6|o
+Globales Santa Ponça Park|h|4||gran via del Puig des Teix 3|07180||wg|1eu|o
+Isabela|h||||||wc|1el|o
+Jardín del Mar|h|3||carrer Huguet des Far 1|07180||xb|1bu|o
+Pins|h|4|||||wn|1fx|o
+Plazamar|h||||||v8|1f6|o
+Punta del Mar|h|||carrer Huguet des Far 11|07180||xa|1ak|o
+Sun Beach|h|||carrer de Ramon de Montcada 25|07180||xa|1e1|o
+Vista club|h||||||xg|1d0|o
+Villa Santa Ponça|ch||||||v2|1b2|mo
+Yacht Club|ch||||||ul|1bd|mo

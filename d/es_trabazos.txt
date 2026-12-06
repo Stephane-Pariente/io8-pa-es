@@ -1,0 +1,4 @@
+@es_trabazos|0|0|es|Trabazos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Cruce|h|2||Calle C/ MARTIN, 82|49516|||||8
+Los Castaños|h|2||Carretera ZAMORA-PORTUGAL, KM 73.5|49516|||||8

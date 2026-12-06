@@ -1,0 +1,4 @@
+@es_seniala|0|0|es|Sénia, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Nova Sénia|h|3|42|Polígon 71-parc 7|43560|||||3
+Casa Manolo|h||30|Carrer Hernán Cortés 10|43560|||||3

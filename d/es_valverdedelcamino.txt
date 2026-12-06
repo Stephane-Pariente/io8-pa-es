@@ -1,0 +1,3 @@
+@es_valverdedelcamino|37.4|-6.9|es|Valverde Del Camino
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Montearoma|h|2|22|Pzª. San Pedro, Nº. 1 - C|21600||1cy|147||1

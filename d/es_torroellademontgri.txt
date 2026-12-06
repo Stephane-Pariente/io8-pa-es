@@ -1,0 +1,55 @@
+@es_torroellademontgri|41.9|3.0|es|Torroella de Montgrí
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Panorama|h|4|153|Avinguda de Grècia 5|17258|||||3
+Flamingo|h|1|87|Carrer Esglesia 112|17258|||||3
+Bell Aire|h|3|76|Carrer Església 39|17258||16r|1iu||3
+Nereida|h|3|70|Avinguda Grècia 61|17258|||||3
+La Masia|h|3|68|Carretera Torroella 154|17258|||||3
+Hotel Les Illes|h|3|63|Carrer de les Illes 55|17258|||||3
+Coral|h|2|59|Plaça Esglèsia 8|17258|||||3
+Medes II|h|3|56|Carrer Guillem de Montgrí 38|17258||16m|1il||3
+Santa Anna|h|3|42|Carrer Port 46-48|17258||172|1js||3
+Can Miquel|h|3|37|Lloc Montgó s/n|17257||1lo|1ah||3
+Moli del Mig|h|4|28|Camí Molí de Mig s/n|17257||116|136||3
+Santa Clara|h||25|Passeig Marítim 18|17258|||||3
+Coll|h|2|24|Carrer Fàtima 2|17257|||||3
+Racó del Mar|h||24|Carrer Església 12|17258|||||3
+Picasso|h|1|20|Lloc La Gola del Ter s/n|17257||xj|1fz||3
+Hostal La Gola|h||15|Carrer La Gola s/n|17257||xt|1g6||3
+Dalfó|h||13|Carrer Port 10|17258|||||3
+Mitja|h||13|Carrer Església 14|17257|||||3
+Cal Tet|h||11|Carrer Santa Anna 38|17258||175|1k0||3
+Palau Lo Mirador|h|4|8|Passeig Església 1|17257||13s|yz||3
+Vila Bella|h|4|3|Carrer Església 20|17257|||||3
+Hotel GR92|h||||||13p|zo|o
+Marcona|h||||||176|1jo|o
+Clipper|ap|4|39|Carretera Torroella de Montgrí-Pals, Mas Pinell s/n|17257||||m|3
+Fonda Comerç|ap|1|10|Plaça Quintana i Combis 15-16|17257||13a|yk|m|3
+10n|ch||||||1mu|18u|mo
+11n|ch||||||1mu|18t|mo
+12n|ch||||||1mt|18t|mo
+13n|ch||||||1mt|18s|mo
+14n|ch||||||1mt|18r|mo
+15n|ch||||||1mt|18q|mo
+16n|ch||||||1mt|18p|mo
+17n|ch||||||1mt|18o|mo
+18n|ch||||||1mt|18n|mo
+19n|ch||||||1mt|18n|mo
+1n|ch||||||1mv|194|mo
+20n|ch||||||1mt|18m|mo
+2n|ch||||||1mv|193|mo
+3n|ch||||||1mv|192|mo
+4n|ch||||||1mv|191|mo
+5n|ch||||||1mv|191|mo
+6n|ch||||||1mv|190|mo
+7n|ch||||||1mv|18z|mo
+8n|ch||||||1mu|18v|mo
+9n|ch||||||1mu|18v|mo
+Casa de colònies Marcel Maillot|ch||||||10w|1fh|mo
+Chalet (nom non renseigné)|ch|||Carrer del Rosinyol 52|||uc|1gg|mo
+Chalet (nom non renseigné)|ch||||||1ms|18t|mo
+La Pineda|ap||||||159|1ie|mo
+Pierre & Vacances|ap|||Avinguda de la Costa Brava 16|17258||159|1i5|mo
+Sales Beach|ap||||||15c|1ie|mo
+Trill Apartmentkomplex|ap||||||15j|1ih|mo
+sun and beach|ch||||||ud|1gw|mo

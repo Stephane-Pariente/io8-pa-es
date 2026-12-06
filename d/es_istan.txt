@@ -1,0 +1,4 @@
+@es_istan|0|0|es|Istan
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Cerros Del Lago|h|3|66|URBANIZACION CERROS DEL LAGO 3 UECL2 Nº 1 Calif.Nº 1 Blq. 1 Portal 1 Esc. 1 Plta/Piso 1 Pta/Letra 1|29611|||||1
+Los Jarales|h|2|11|Finca Los Jarales|29611|||||1

@@ -1,0 +1,3 @@
+@es_marinaleda|0|0|es|Marinaleda
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Rural De Marinaleda|h|1|11|Avenida De La Libertad Nº 119|41569|||||1

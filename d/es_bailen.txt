@@ -1,0 +1,12 @@
+@es_bailen|37.6|-3.9|es|Bailen
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Zodiaco|h|3|52|Carretera Madrid-cadiz|23710||3uj|10z||1
+Hotel Bailen|h|3|40|Cr Madrid Cadiz, Km. 296|23710|||||1
+Hotel Gran Batalla|h|4|27|Cl Sevilla, Nº 92|23710||3t5|y0||1
+Hotel Salvador|h|3|27|Ctra. Madrid-cadiz, Km. 296|23710|||||1
+Loelearcilla S.l./hostal Arcilla|pe||20|Cr. Madrid Cadiz, Km. 294,75|23710|||||1
+El Cordobes|h|1|18|Cr Madrid-cadiz, Km.291 0|23710||12j|nig||1
+El Paso|h|1|15|CARRETERA MADRID-CADIZ Km 294|23710|||||1
+Hostal Alcántara|h||||||3tu|10q|o
+Hôtel (nom non renseigné)|h||||||42d|14q|mo
+Mar Menor Bliss|ap||||||zi|ndt|mo

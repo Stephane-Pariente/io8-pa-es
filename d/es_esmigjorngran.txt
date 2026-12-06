@@ -1,0 +1,24 @@
+@es_esmigjorngran|36.6|-3.9|es|Es Migjorn Gran
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Victoria Playa|h||271|Parc. H6|||11f|1jt||6
+Lord Nelson|h||177|Parc. H3||||||6
+Seth 55 Santo Tomás|h||165|Parc. Zh11, Poligon C||||||6
+Villa Le Blanc, A Gran Melia Hotel|h||161|Parc. H1||||||6
+Lord Nelson|h||143|Parc. H5||||||6
+Seth Santo Tomas|h|4|89|Parc. H2|||pl0|1p91||6
+Binigaus Vell|h||27|Camí De Sa Garba, Km.1||||||6
+Palmera, La|h||14|C. Major, 85||||||6
+S´engolidor|h||4|C. Major, 3||||||6
+Appartementos Hamilton Court|h||||||pkr|1paa|o
+Globales Apartamentos Lord Nelson|h|3||Urbanització Santo Tomàs|07749||pkj|1pan|o
+Globales Lord Nelson|h|4||Urbanització Santo Tomàs|07749||pkv|1p9t|o
+Gran Meliá Villa Le Blanc|h|5|||||pl1|1p8r|o
+Hotel rural Binigaus Vell|h|||Camí de sa Mala Garba|07749||pr3|1p9b|o
+Los Casats de Santó Thomas|h||||||pm0|1p9c|o
+On Aleta|h|4|||||10x|1fx|o
+Tui Blue Victoria Menorca|h|4|||||pkg|1pb1|o
+Vistamar|h|||Urbanització Santo Tomàs H1A|07749||pl7|1p8m|o
+Apartament Rincón de Marinos|ap||3||||121|1i6|mo
+Apal Chinasol|ap|3|||||11d|1is|mo
+Hôtel (nom non renseigné)|h||||||pqy|1p93|mo
+Hôtel (nom non renseigné)|h||||||pjq|1pd7|mo

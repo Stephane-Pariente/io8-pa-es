@@ -1,0 +1,4 @@
+@es_alberic|0|0|es|Alberic
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Balcon Del Jucar|h|2|18|Carretera Autovia Del Levante, Km857|46260|||||4
+El Raco De La Pintora|h|1|7|Urbanización Monte Jucar Parcela 20, 9|46260|||||4

@@ -1,0 +1,53 @@
+@es_maspalomas|27.6|-15.8|es|Maspalomas
+Turbo Club|h|2|120||||1a1|1m6|o
+COOEE Los Calderones|h|4|78|Avenida Touroperador Air Marin 2|||168|1jb|o
+Apartamentos The Koala Garden Suites|h||||||19c|1ls|o
+Apartamentos Villa Eden|h|||Avenida del Oasis 3|35100||12o|1kf|o
+Ataitana Faro|h||||||17u|1j4|o
+Bungalow Sonnemar|h||||||188|1i8|o
+Bungalows Atindana|h|||Avenida de Tirma 13|35100||18p|1r5|o
+Bungalows Duna Flor|h||||||17q|1na|o
+Bungalows Tisaya Golf|h|||Avenida de Touroperador Tjaereborg 6|35100||17f|1nl|o
+Capri|h||||||19a|1mh|o
+Casa Ohana|mh|||Calle Frederico Gerona de la Figuera 42|35100||1ah|1pj|o
+Club Vista Serena|h|||Calle Capricorn 2|||19p|1mn|o
+El Cardonal|h||||||17d|1j4|o
+El Palmeral|h||||||173|1ly|o
+FBC Fortuny Resort|h|3||Avenida Touroperador Air Marin 2|||161|1jc|o
+Farotel Las Palomas|h||||||18w|1md|o
+Green Golf|h||||||16b|1m1|o
+Grimanesa Bungalows|h||||||19v|1mi|o
+Hostal Casa de Huéspedes San Fernando|ah||||||19x|1pl|o
+Hotel Green Oasis|h|||Avenida Touroperador Air Marin 2|||16i|1jb|o
+Islas Bonitas|h||||||19v|1ma|o
+Jardine Dorado|h|4|||||171|1nq|o
+Koka|h||||||18e|1rl|o
+Las Tartanas|h||||||18c|1ra|o
+Los Melocotones|h||||||18b|1mx|o
+Los Parrales|h||||||19e|1m0|o
+Maspalomas Oasis Club|h||||||15p|1je|o
+Palmera Golf|h||||||17s|1nl|o
+Parque Luz|h||||||19j|1mj|o
+Parque Paraiso I|h|3||Avenida de Tirma 16|35100||18n|1ri|o
+Playmar|h|||Avenida de Touroperator Neckermann 3|||180|1nf|o
+Sheraton Salobre|h|||Calle Swing|||1ei|15o|o
+Suns's Gardens|h||||||1a2|1mf|o
+Tislaya Park|h||||||19h|1mr|o
+Tropical La Zona|h||||||18z|1rn|o
+Tropisol|h||||||18t|1lu|o
+Venesol|h|||Calle César Manrique 1|35100||174|1ip|o
+Villas Blancas|h|||Avenida de Touroperator Tjaereborg|||17f|1ni|o
+Villas Las Almenas|h|||Avenida de Touroperator Tjaereborg|||17m|1nu|o
+Vista Oasis|h||||||183|1jb|o
+Vistaflor|h|3|||||181|1nu|o
+Appartement touristique (nom non renseigné)|ap||||||19e|1m9|mo
+Cordial Sandy Golf|ch|||Avenida de Tjaereborg 2|35100||16e|1m9|mo
+Hôtel (nom non renseigné)|h||||||160|1jc|mo
+Hôtel (nom non renseigné)|h||||||19c|1lz|mo
+Hôtel (nom non renseigné)|h||||||19c|1mg|mo
+La Cabana|ch||||||1g7|1e1|mo
+Magnolias Nature FKK Naturistenpark|ch||||||17u|1nt|mo
+Maspalomas Lago|ap||||||18f|1mh|mo
+Parque Nogal|ap|||Calle Leo 2|35100||19l|1me|mo
+Sonora Golf|ap||||||18h|1lz|mo
+Villa El León Blanco|ch||||||1ns|1ex|mo

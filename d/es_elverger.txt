@@ -1,0 +1,4 @@
+@es_elverger|0|0|es|El Verger
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+L'alcoià|pe||8|Avenida Alicante, 1|03770|||||4
+Corinto|pe||5|Avenida Valencia, 54|03770|||||4

@@ -1,0 +1,10 @@
+@es_huercalovera|37.2|-2.1|es|Huercal-overa
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Overa|h|2|43|Autovia - E - 15 - Salida 547|04600|||||1
+Avenida|pe||30|CTRA. N. 340 Km. 232|04600|||||1
+Zurich|h|1|18|Cl Nueva, 5|04600|||||1
+Las Vegas|pe||12|Av San Isidro|04600|||||1
+Ballabona|h|1|11|Ctra. Nacional 340, Km. 543|04600||wi|11v||1
+Miguel Rosi|h|1|9|Cr. Nacional 340, Km. 560|04600||1sy|1gx||1
+Auberge de jeunesse (nom non renseigné)|ah||||||1xf|vk|mo
+Hôtel (nom non renseigné)|h||||||22q|uw|mo

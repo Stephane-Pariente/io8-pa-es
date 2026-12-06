@@ -1,0 +1,12 @@
+@es_colldenargo|42.0|1.1|es|Coll de Nargó
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Betriu|h|1|16|Carretera C-14 km 156,6|25793||1bx|1p6||3
+Fonda Del Llac|h||7|Carretera SEU D'URGELL s/n|25793|||||3
+Alberg d'Organyà (Alberg de Santa Fe)|ah||||||1m2|1qf|o
+Casa Rural Cal Fenollet|mh||||||1kj|1ds|o
+Hotel del Llac|h||||||1cl|1p9|o
+la Cabana|mh||||||1mp|1rq|o
+Apartaments La Rasa|ch||||||1bw|1nq|mo
+Ca la Pruna|ch||||||1bv|1ne|mo
+Cal Remolins|ch||||||1ce|1ns|mo
+Cal Tresonito|ch||||||1cn|1ns|mo

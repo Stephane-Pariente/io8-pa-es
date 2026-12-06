@@ -1,0 +1,25 @@
+@es_merida|38.8|-6.5|es|Mérida
+Hotel ILUNION Las Lomas|h|4|124|Avenida Reina Sofía 78|06800||zs|1ev|o
+Hotel ILUNION Mérida Palace|h|5|76|Plaza de España 19|06800||wg|16l|o
+Hostal Anas|h||18|Avenida Reina Sofía 9|06800||up|17t|o
+AZZ Mérida Medea Hotel|h|4|||||tb|12f|o
+Adealba|h|4|||||w7|173|o
+Albergue Turístico de Cornalvo|ah||||||16u|1xn|o
+Albergue de Peregrinos Municipal|ah||||||15u|2ef|o
+Albergue de peregrinos Molino de Pancaliente|ah||||||xe|14u|o
+Cervantes|h|2||Calle Camilo José Cela 10|06800||x5|17h|o
+El torero|ah||||||up|14b|o
+Emeritae|ah|||Calle Sagasta 40|06800||wl|17z|o
+Hostal La Flor de Al-Andalus|h|||Avenida de Extremadura 6|06800||xc|17m|o
+Hostal Restaurante Kavanna|ah||||||151|2ei|o
+Hostal Salud|ah|||Calle Vespasiano 41|06800||xl|16n|o
+Hostal Senero|h|||Calle Holguín|06800||wp|164|o
+Hostal Viñuela Restaurante|h||||||14z|2f7|o
+Hotel Rambla Emérita|h|||Rambla de la Mártir Santa Eulalia 17|06800||wy|17q|o
+Lusitania|h|||Calle Oviedo 12|06800||vg|179|o
+Vettonia|h|||Calle Calderón de la Barca 26|06800||vb|183|o
+Apartamento Ohana Parking|ap|||Calle Maximiliano Macías 4|||vl|189|mo
+Apartamentos Barbarossa|ap|||Plaza de España 7|06800||w9|16u|mo
+Apartamentos Harmonia|ap|||Calle Delgado Valencia 6|06800||ws|17h|mo
+Edificio Numdinae|ap|||Calle Parejos 23|||wc|184|mo
+Piedra de Luna|ap|||Calle Constantino 51|06800||uz|17g|mo

@@ -1,0 +1,14 @@
+@es_sotres|43.1|-4.9|es|Sotres
+Hotel rural casa Cipriano|h|2|16||33554||10s|16m|o
+Hotel Sotres|h|2|12||||10w|16x|o
+Hotel rural Peña Castil|h|2|11||||10t|169|o
+Casa Pedro Sotres|mh||2||||10w|15w|o
+Casa de aldea El Canalizu L'Abeya|mh||2||||10t|15s|o
+Casa de aldea la Llambria|mh||2||||10u|15j|o
+La Cabaña la Ardina|mh||2||||112|160|o
+La Cabaña de Bernardina|mh||1||||112|15n|o
+La Cabaña de Catalina|mh||1||||10y|167|o
+La cabaña del Valleyu|mh||1||||111|15l|o
+Albergue Peña Castil|ah||||33554||10i|162|o
+Hostal Treselcorral|h|2|||||10v|16p|o
+Maison d'hôtes (nom non renseigné)|mh||||||10v|16d|mo

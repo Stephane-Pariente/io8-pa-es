@@ -1,0 +1,7 @@
+@es_oluladelrio|37.2|-2.6|es|Olula Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Jardines La Tejera|h|4|50|CTRA. BAZA, Km 52|04860||17l|2ez||1
+Hostal J&c|h|1|16|Calle Donoso Cortes Nº 16|04860|||||1
+Diamante|h|1|15|Cl Donoso Cortes, 16|04860|||||1
+Casa Pedro|pe|2|13|Ctra. Baja, 2|04860|||||1
+Albergue Al-Moroc|mh||||||15i|184|o

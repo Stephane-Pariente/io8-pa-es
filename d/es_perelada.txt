@@ -1,0 +1,3 @@
+@es_perelada|42.2|2.9|es|Perelada
+Hotel Perelada|h||64|Carrer de Rocabertí|17491||vs|xz|o
+Chalet (nom non renseigné)|ch||||||v5|yn|mo

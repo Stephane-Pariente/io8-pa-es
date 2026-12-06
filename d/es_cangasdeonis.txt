@@ -1,0 +1,16 @@
+@es_cangasdeonis|43.1|-5.3|es|Cangas de Onís
+Hotel Casa de Campo|h|3|20|C/ Celorio, s/n|33589||1x3|1mg|o
+Hotel Rural Montañas de Covadonga|h||14||||206|1v5|o
+Angliru|h||||||1x4|1m3|o
+El Bricial|h||||||1wb|1nq|o
+Hotel Rural Entremontes|h|2|||||1wf|1t7|o
+La Casona de Llerices|h|||Llecires 11|||1or|1rw|o
+Parador Nacional de Villanueva de Cangas|h||||||220|158|o
+Refugio de la Vega de Enol|ah||||||1av|2bq|o
+Trasgu|h||||||1x5|1ly|o
+Apartamentos Rurales La Granda|ap||||||2d5|1eq|mo
+Apartamentos Turísticos El Castañéu|ap||||||1wg|1uc|mo
+Casa Rural los Castaños|ch||||||2ae|15z|mo
+Complejo Turístico Les Cotolles|ap||||||1wh|1ol|mo
+Hôtel (nom non renseigné)|h||||||1pz|1pq|mo
+La Llosa de Repelao|ch||||||1na|1u7|mo

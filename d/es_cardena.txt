@@ -1,0 +1,3 @@
+@es_cardena|0|0|es|Cardeña
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Posá La Encina (antes Cardeña)|pe||12|Pza. Independencia Local, Nº 9|14445|||||1

@@ -1,0 +1,5 @@
+@es_jaraba|0|0|es|Jaraba
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Balneario Sicilia|h|4|117|Ctra. Calmarza, S/n|50237|||||7
+Hotel Nuevo Balneario De La Virgen|h|3|42|Ctra Calmarza, S/n|50237|||||7
+Balneario La Virgen|h|2|24|Crta. Calmarza, S/n|50238|||||7

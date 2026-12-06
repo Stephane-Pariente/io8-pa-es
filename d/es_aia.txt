@@ -1,0 +1,9 @@
+@es_aia|43.1|-2.4|es|Aia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Altxerri|pe|||Olaskoegia Auzoa, 32|20809|||||11
+Gazteategi|pe|||Elkano 120|||1a0|1iu||11
+Sagarmaneta|h|||Elkano barreiatua 22Y|20809||16b|1m0|o
+Tolare|mh|||Laurgain barreiatua 7|||155|1tu|o
+Casa Rural Begoña|ch|||Urdaneta barreiatua 6 bis|||152|1k9|mo
+Casa Rural Sagarmaneta|ch||||||16g|1lz|mo
+Hôtel (nom non renseigné)|h||||||1a0|1it|mo

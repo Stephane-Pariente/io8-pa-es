@@ -1,0 +1,9 @@
+@es_sanmateo|27.8|-15.7|es|San Mateo
+Hotel Rural Las Calas|h||9|Calle El Arenal 36|35320||1kj|15c|o
+Albergue de Camaretas|ah||||||1g3|13b|o
+Casa Paulino|h|2|||||3bgw|2hoi|o
+Hotel Palacio Garcia Quijano|h||||||3bdn|2hx3|o
+Posada Rural La Montañesa|h||||||3bgu|2hom|o
+Restaurante-Posada Becada de Buelna|h|||15|39408||3bd5|2hpj|o
+Villa Palmeria|mh|2|||||1lh|144|o
+La Becada de Buelna|ch||||||3be3|2hoj|mo

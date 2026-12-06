@@ -1,0 +1,8 @@
+@es_amescoabaja|42.6|-2.4|es|Améscoa Baja
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Ibaisek|h|||San Antón 55|31272|||||10
+Milaleku|h|2||San Miguel 53|31272||190|1nx||10
+Refugio Juvenil Eulate|ah||||||1d3|1h4|o
+Urbasa Abentura|ah||||||1e9|13z|o
+Casa rural Pakienea|ch||||||ur|19n|mo
+Landerren korta|ch||||||xu|1pk|mo

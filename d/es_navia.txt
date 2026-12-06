@@ -1,0 +1,10 @@
+@es_navia|43.4|-6.9|es|Navia
+Albergue San Roque de Navia|ah|||Avenida de Manuel Suárez 3|33710||12p|1dx|o
+Arconavia|mh||||||12i|1cs|o
+Hotel Blanco|h|3|||||124|1hc|o
+Hotel Palacio de Arias|h||||||128|1ct|o
+Las Camelias|h|2|||||12v|155|o
+Pension Cantábrico|mh|||Calle Mariano Luiña 12|33710||12r|1d2|o
+Apartamentos Rurales Montemar|ch||||||15a|1ec|mo
+Hôtel (nom non renseigné)|h||||||11h|1cz|mo
+Hôtel (nom non renseigné)|h||||||12s|1ag|mo

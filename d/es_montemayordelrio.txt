@@ -1,0 +1,5 @@
+@es_montemayordelrio|40.2|-6.0|es|Montemayor del Río
+Casa Rural Adolfina|mh|||Calle Modesto Blázquez 11|37727||14v|t8|o
+Casa Rural Las Verganchas|mh|||Calle Banasteros 6|37727||155|t5|o
+Casa Rural Los Chopos|mh|||Avenida Salamanca 5|37727||152|sv|o
+Hostal Montemayor|mh||||||14v|t7|o

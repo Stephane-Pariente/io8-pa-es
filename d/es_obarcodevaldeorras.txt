@@ -1,0 +1,14 @@
+@es_obarcodevaldeorras|42.3|-7.2|es|O Barco de Valdeorras
+Pensión Aurum|mh||10||||ww|1mc|o
+Albergue de Peregrinos de Xagoaza|ah||2||||122|1jl|o
+Albergue O Bailarín|ah|||Avenida de Manuel Quiroga 19|||vq|1q3|o
+Hostal La Gran Tortuga|h|2|||||wf|1ml|o
+Hostal Mayo|mh|2|||||ww|1m7|o
+Hotel Malecón|h|||Rúa dos Pescadores 3|32300||w7|1n6|o
+O Camiño|h|3|||||z2|1mq|o
+O Lar|h|||Rúa Penas Forcadas 26|32300||wx|1lw|o
+Pazo do Castro|h||||||zs|1m7|o
+Pensión O'Isla|h||||||v6|1pn|o
+Appartement touristique (nom non renseigné)|ap||||||y7|1nv|mo
+Appartement touristique (nom non renseigné)|ap||||||z0|1jd|mo
+Hôtel (nom non renseigné)|h||||||zt|1m6|mo

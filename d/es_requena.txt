@@ -1,0 +1,20 @@
+@es_requena|39.3|-5.0|es|Requena
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Area De Servicio Del Rebollar|h|1|40|Carretera Madrid-valencia Area El Rebollar A-3, Km297|46391|||||4
+Avenida|h|1|35|Calle San Agustín, 10|46340||1gc|u36||4
+Patilla Ciudad De Requena|h|3|22|Carretera Nacional Madrid-valencia A3, Km 283|46340|||||4
+Hotel Patilla|h|3|20||46340||1fe|u70|o
+La Villa|h|2|18|Plaza Albornoz, 8|46340|||||4
+Doña Anita|h|2|13|Plaza De Albornoz, 15|46340||cgx|22n||4
+Sol Ii|h|2|13|Carretera Madrid-valencia (a-3)salida 285, Km 272|46340|||||4
+Finca Calderon Enoresort|h|4|8|Carretera Cv 450, Km 4,8|46390|||||4
+Los Canilleros|pe||6|Calle Castillo, 29|46340|||||4
+La Pension De Doña Anita|pe||4|Calle Mayor ( San Antonio De Requena), 13|46390||cgx|22n||4
+Isla|pe||2|Calle Las Eras, S/n, Casas De Cuadra|46340|||||4
+Albergue La Forja|mh||1||||bse|201|o
+Albergue del Peregrino "Entre Adobes"|ah||||||bro|208|o
+Balcones de Oleana|ah||||||1p3|tnu|o
+Casa Rural Tía Roseta|ah||||||2h7|vk5|o
+Centro de Turismo Rural "El Cerrao"|ah||||||2h2|vky|o
+Balneario Del Cabriel Fuentepodrida|ap|3|57|Carretera N. 322 Km 425, (salida Villatoya)|46354||||m|4
+Cristo de los Pinares II|ch|||Calle de Don Jimeno 9|||cv6|1i8|mo

@@ -1,0 +1,25 @@
+@es_inca|39.5|-2.3|es|Inca
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Casa Del Virrey|h||16|INCA-SENCELLES, KM. 2´4, S/N. 07300 INCA, Mallorca|07300||l1k|1k0||5
+Albergue juvenil|ah||||||kxq|10k|o
+Can Guixe|h||||||1pd|1477|o
+Cas Comte|h||||||1ou|13vi|o
+Es Convent|ah||||||1ov|13v9|o
+Finca Sa Rota|mh||||||18o|14fu|o
+Hospedería de Vico|mh||||||kwn|1a5|o
+Hotel Victoria|h||||||l0t|1h5|o
+Riojana La Posada|h||||||kwu|u2|o
+Riojana Slow|h||||||kwt|u3|o
+Virrey Finca Hotel|h||||||1gd|146g|o
+sa Torrentera|ah||||||19l|149y|o
+sa Vinya des Convent|h||||||1o9|1496|o
+Appartement touristique (nom non renseigné)|ap|||Carrer de Miquel Bisellach 68|||1pn|149g|mo
+Ca'n Pascolet|ch||||07300||1kv|14b5|mo
+Chalet (nom non renseigné)|ch||||||1qe|14hr|mo
+Chalet (nom non renseigné)|ch||||||1q9|14ao|mo
+Hostal des Bou|ch||||07300||1hn|14ep|mo
+Maison d'hôtes (nom non renseigné)|mh||||||kqp|y0|mo
+Melongos|ch||||||1me|144j|mo
+Mil Flores|ch||||||1io|14e3|mo
+Son Catlar|ch||||||1q7|14go|mo
+Son Seriol|ch|||camí vell de Muro|07300||1k8|14iq|mo

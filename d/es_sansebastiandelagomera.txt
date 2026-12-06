@@ -1,0 +1,20 @@
+@es_sansebastiandelagomera|27.9|-17.3|es|San Sebastian De La Gomera
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Jardin Tecina|h|4|434|Tecina,|38600||10c|uo||2
+Parador Nacional Conde De La Gomera|h|4|60|Cerro De La Horca, 1|38800|||||2
+Colombina|pe|1|29|Ruiz De Padrón, 81|38800||1hu|1fw||2
+Hotel Finca El Cabrito|h|2|20|Finca El Cabrito, S/N.|38800|||||2
+Hotel Villa Gomera|h|2|16|Ruiz De Padrón, 68|38600||1hn|1g4||2
+Hespérides|pe|2|8|Ruiz De Padrón, 42|38600||1h7|1gf||2
+Gomera|pe|1|7|Del Medio, 33|38600||1hn|1g4||2
+Colón|pe|2|3|Del Medio, 59|38600|||||2
+Hotel Torre Del Conde|h|3|3|Calle Ruiz De Padron Nº|38600||1h6|1ge||2
+Victorino Leralta|pe|1|2|Del Medio, 23|38600|||||2
+Bancal Hotel Spa|h|4||Sapu Turístico Lomo Del Clavo|_U||1lf|1hu||2
+Hotel El Cabrito|h||||||198|17b|o
+Parador de La Gomera|h|4|||||1h0|1hh|o
+Pension Victor|mh||||||1h9|1gj|o
+Apartament San Sebastian|ap|||Calle Real 20|38800||1hb|1gj|mo
+Apartamentos Quintero|ap|||Plaza de las Américas 6|38800||1gy|1gy|mo
+Apartamentos la Hila|ap|||Camino de la Hila 9|||1h7|1gx|mo
+Appartementos Canarias|ap||||||1gy|1gk|mo

@@ -1,0 +1,4 @@
+@es_almadendelaplata|0|0|es|Almaden De La Plata
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Camino De La Plata|pe||10|La Cruz, 8|41240|||||1
+Cortijo El Berrocal|pe||8|Finca El Berrocal|41240|||||1

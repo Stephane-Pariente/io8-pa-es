@@ -1,0 +1,5 @@
+@es_calanda|0|0|es|Calanda
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Balfagon|h|2|30|Ctra. Alcolea-tarragona,km 404|44570|||||7
+El Molino|h||20|C/ General Franco, 42|44570|||||7
+Cabezo De Buñuel Calanda|h||4|Poligo 11 Parcela 1050 Y 1056|44570|||||7

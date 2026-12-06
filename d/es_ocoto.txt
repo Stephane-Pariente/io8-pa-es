@@ -1,0 +1,5 @@
+@es_ocoto|42.7|-8.1|es|O Coto
+Casa de los Somoza|mo||10||15808||1fd|139|o
+Pensión Baires|mh||||||1fb|13b|o
+Pensión Los Dos Alemanes|mh||||||1fh|13q|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fv|12v|mo

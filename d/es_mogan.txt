@@ -1,0 +1,80 @@
+@es_mogan|27.6|-16.0|es|Mogan
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Servatur Puerto Azul|h|3|520|Avda. De La Cornisa, 21|35130|||||2
+Cordial Mogan Playa|h|4|487|Parcela 6-B, S/N|35140||1pj|1ui||2
+Hotel Riu Vistamar|h|4|475|Cornisa De (La), Parcela H-14, 23|35130||1gc|25d||2
+Radisson Blu Resort & Spa Gran Canaria Mogan|h|5|422|De Los Marrero, 35|35140||1qs|1v7||2
+Taurito Princess|h|4|404|Alhambra, 8|35138||1nv|1w7||2
+Gloria Palace Amadores Thalasso & Hotel|h|4|392|La Palma, 2|35130|||||2
+Hotel Tui Blue Suite Princess|h|4|304|C/ Alcazaba, 4|35138|||||2
+Suite Princess|h|4|304|Calle Alcazaba 4|35138||1nl|1ww|o
+Sunwing Resort Arguineguin|h|3|278|Carretera General Del Sur, Km.. 68,2, S/N|35120|||||2
+Servatur Altamar|h|3|257|Cornisa De (La), 21|35130|||||2
+Riosol|h|3|225|Avenida De La Cornisa, 24|35130|||||2
+Marina Suites|h|4|216|C/ Juan Díaz Rodríguez|_U||1eb|28o||2
+Gloria Palace Royal Hotel & Spa|h|4|197|C/ Tamara, (Parcelas 3r Y 4r) Plan Parcial De Amadores, 1|35130|||||2
+Bull Dorado Beach & Spa|h|3|195|Los Canarios, 1|35120|||||2
+Hotel Livvo Lago Taurito|h|3|192|Alcazaba, 2|35138|||||2
+Paradise Valle Taurito|h|4|190|Calle Alhambra|35138||1o9|1wn|o
+Radisson Blu Resort Gran Canaria|h|5|189|Aquamarina, 1|35129|||||2
+Club Gran Anfi|h|5|185|Anfi Del Mar, 4|35120|||||2
+Revoli|h|4|181|Mogan (De), 13|35130|||||2
+Green Beach|h|3|172|Avda. Los Canarios, 23|35129|||||2
+Sun Suite|h|3|158|Palmeras (Las), S/N|35130|||||2
+El Cardenal|h||134|Calle Petrel 2|35138||1jv|226|o
+Hotel Livvo Valle Taurito|h|4|130|Parcela H-3,|35140|||||2
+H10 Costa Mogán|h|4|125|Playa Del Cura, 4|35138||1j7|228||2
+Ocean Beach Club Gran Canaria|h|4|125|Avda. La Riviera, Urb. Playa Del Cura|35138|||||2
+Anfi Emerald Club|h|4|119|Luxemburgo, 4|35139|||||2
+Amadores View|h|3|116|Islas Afortunadas, 5|35130|||||2
+Maracaibo|h|3|102|Avenida De Mogán|35130|||||2
+Terrazamar Suite|h|3|100|Avda. De Las Palmeras, S/N|35140|||||2
+Casablanca|h|4|97|De Gran Canaria, 24|35130|||||2
+Altamadores|h|4|90|San Borondón, 6|35130||1i0|25y||2
+Morasol Suites|h|4|88|C/ Juan Diaz Rodriguez, 12|35130||1en|28v||2
+Hotel Livvo Costa Taurito|h|4|80|Alcazaba, Parcela 35 (Costa Taurito), 1|35140|||||2
+Servatur Hartaguna|h|3|64|Avenida La Cornisa|_U|||||2
+Hotel Puerto De Mogán|h|4|54|Castillete, S/N|35138|||||2
+Nachosol Atlantic|h|4|51|Fuerteventura, 15|35140|||||2
+Santa Claudia|h|1|29|Timanfaya, 16|35130|||||2
+Mozart|h|2|24|Avenida de La Cornisa 26|35130||1gu|26e|o
+Leon|pe|1|17|Graciliano Afonso, 05|35120|||||2
+Eva|pe|1|10|El Marinero, , 65 Lomoquiebre|35140|||||2
+Lumi|pe|1|8|Manchas, Las (Antes Lomoquiebre, 21 ), 5|35140|||||2
+Nayra|pe|1|8|Saulo Toron, 09|35120|||||2
+Arguineguin Ii|h|1|7|Princesa Tenesoya, 66 Arguineguin|35140|||||2
+Arguineguin|h|1|6|Manuel Pérez De La Barrera,, 6 Arguineguin|35140|||||2
+Playa|pe|1|5|Corriente (La), 13|35140|||||2
+Blablabla Guesthouse of Sumus|ah||4||||24w|1jm|o
+Amadores Beach|h||||||1h1|256|o
+Babalu|h|3||Avenida de La Cornisa 21|35130||1gm|26k|o
+Blue Ocean Camp|mh||||||2dp|1c7|o
+CuraSol|h||||||1jq|22v|o
+Gran Amadores|h||||||1h3|25l|o
+Holiday Club Playa Amadores|h||||||1h6|251|o
+Holiday Club Vista Amadores|h||||||1gx|263|o
+Hotel Chatur Palmera Mar|h|3||Calle Montaña Clara, Nº5|_U|||||2
+Hotel Mogan Princess|h|4||Calle Albaicin 17|35138||1nd|1x9|o
+Hotel Ocean Hill|h|3||Avenida La Cornisa|_U||1gg|26b||2
+Hotel Riviera Vista|h||||||1jc|232|o
+Idyll Suites|h|4|||||1jo|226|o
+Maracaibo aparthotel|h||||||1fx|27c|o
+Mirador Atlantico|h||||||1gx|25i|o
+Monseñor|h||||||1jh|21u|o
+Ocean Beach Club|h||||||1jc|22g|o
+Pension Lumy|h||||||1qp|1u7|o
+Pensión Playa Mogán Salvador|mh|||Calle La Corriente 13|||1ou|1t6|o
+Princess Mogán & Beach Club|h|3||Calle Albaicín|_U|||||2
+Punta del Ray|h||||||1fb|26t|o
+Serenity|h||||||1hs|25f|o
+Suite Monte Golf|h|3|||||1jg|221|o
+Villa Chovita|mh|||Lugar Los Llanos 15|35140||282|25y|o
+XQ Vistamar|h|3||Calle Doreste Y Molina 54|35130||1fb|271|o
+balcon de amadores|h|||Calle Montana Clara 1|||1gr|25v|o
+Aloha-T|ap||||||257|1k4|mo
+Buen Leon|ap||||||232|1ia|mo
+Casa Tereza|ap|||Calle Subida de Los Riscos 38|||1p1|1t7|mo
+Edificio abandonado (Buen sitio para poner tienda)|ch||||||26p|25o|mo
+Hôtel (nom non renseigné)|h||||||1hp|256|mo
+Hôtel (nom non renseigné)|h||||||1gb|25i|mo
+playa de mogán|ap|||Avenida El Marinero 59|||1qb|1u7|mo

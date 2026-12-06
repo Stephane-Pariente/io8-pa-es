@@ -1,0 +1,13 @@
+@es_portdalcudia|39.7|3.0|es|Port d'Alcúdia
+BLUESEA Piscis Adults Only|h|3|206|Carrer de Teodor Canet 41|07400||13p|116|o
+Alcudia Beach|h||||||11s|wj|o
+Alcudia Garden Aparthotel|h|3||Avinguda de la Platja 1|07400||13k|zn|o
+Beach Garden Apartments|h|2||Avenida Reina Sofia 1|07400||138|zr|o
+Brisa Marina|mh|||Passeig Marítim 8|||137|11s|o
+Hotel BelleVue Lagomonte|h|3||Carrer de l'Estany Petit 8|07400||11e|tp|o
+La Cabaña|h|||Passeig Marítim 14|07400||136|11p|o
+Ona Garden Lago|h|||Carrer d'Amsterdam 3|07400||11x|u2|o
+Seaclub Alcudia|h|4||Avinguda de Mèxic|07400||11n|vl|o
+Siesta 1|h|||Avinguda de Pere Mas i Reus 23|07400||10c|tj|o
+Viva Golf|h|4|||||133|zg|o
+Your house|ch||||||13e|11u|mo

@@ -1,0 +1,22 @@
+@es_vendadescamariimigjorn|38.5|1.3|es|Vénda des Ca Marí i Migjorn
+Hostal Es Pi 2|h||19|Carrer de la Ratjada 28|||1fx|1a3|o
+Bungalows Es Pins|h||||||1gl|19l|o
+Hostal Aigua Clara|ah||||||1fe|1ab|o
+Hostal Ca Mari|h||||||1g2|19c|o
+Hostal Es Pi|ah|||Carrer de la Ratjada 25|||1g2|1a6|o
+Hostal Real Playa|h||||||1f2|1c0|o
+Hostal Sol i Mar|ah|||Carrer del Caçó 20|||1fj|19l|o
+Insotel Club Formentera Playa|h|4||Carrer de la Ratjada 51|07871||1fd|1al|o
+Aguamar|ch|||6997|07871||1fu|1bh|mo
+Apartamentos Laura|ap||||||1fq|19j|mo
+Apartmentos Stella Maris|ap|||Carrer de la Ratjada 29|||1fz|1ad|mo
+Appartement touristique (nom non renseigné)|ap|||3402|07871||1ej|1di|mo
+Barbaroja|ap||||||1g4|19x|mo
+Blaumar|ap|||Carrer de la Ratjada 11|||1g6|19n|mo
+Casa Catalina|ch|||3370|||1g9|1as|mo
+Casa Juan|ch|||7652|||1g9|1at|mo
+Chalet (nom non renseigné)|ch|||3369|||1gb|1aj|mo
+Chalet (nom non renseigné)|ch|||Carrer de la Ratjada 3|||1ga|19e|mo
+Chalet es Pins|ch|||2974|||1gp|19k|mo
+Meridium|ap||||||1fi|1a2|mo
+Vivienda Tourística Can Teuet de ses Roques|ch|||Carrer de la Mussola 36|||1gh|1a2|mo

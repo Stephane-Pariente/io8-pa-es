@@ -1,0 +1,8 @@
+@es_grandasdesalime|43.1|-7.1|es|Grandas de Salime
+Albergue de Peregrinos El Salvador|ah||14|Avenida de la Costa 20|33730||x6|1qw|o
+Hostal A Reigada|mh||12|Calle Pedro de Pedre 9|33730||wh|1qh|o
+Hotel La Barra|h|2|11|Av. de la Costa 4|33730||ws|1qb|o
+Albergue Porta de Grandas|ah||||||wf|1r0|o
+Apartamentos Rurales Casa San Julian|ap||5|Lugar San Julián|33737||sk|1f0|mo
+Casa Rural San Julián|ap||5|Lugar San Julián|33737||sj|1ey|mo
+Apartamentos Rurales Casa Sánchez|ap|||Calle el Carmen 5|33730||wt|1q1|mo

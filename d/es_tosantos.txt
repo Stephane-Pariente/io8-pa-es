@@ -1,0 +1,3 @@
+@es_tosantos|42.3|-3.4|es|Tosantos
+Hospital de Peregrinos Tosantos|ah||3|Calle Santa Marina|09258||vm|17r|o
+Albergue-Bar Los Arancones|ah||1|Calle de la Iglesia|09258||vt|17r|o

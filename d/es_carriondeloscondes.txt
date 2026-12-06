@@ -1,0 +1,20 @@
+@es_carriondeloscondes|42.2|-4.8|es|Carrión de los Condes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Casa de Espiritualidad Nuestra Señora de Belén|ah||74|Avenida Leopoldo de Castro 6|34120||13b|1i0|o
+Real Monasterio San Zoilo|h|4|52|Calle C/OBISPO SOUTO, S/N|34120||12w|1gi|o
+Albergue Espíritu Santo|ah||7|Plaza de San Juan 4|34120||11v|1is|o
+Albergue Parroquial de Santa María|ah||3|Calle Clérigo Pastor 2|34120||12a|1j3|o
+Albergue Cervera de Pisuerga|ah|||Calle Nuestra Señora del Castillo 30|34840||543|2bh|o
+Albergue Río Carrión|ah|||Plaza Marcelino Champagnat 1|34120||11p|1jh|o
+Albergue del Monasterio de Santa Clara|ah|||Calle Santa Clara 1|34120||120|1jw|o
+Comfort Suites|mh||||||126|1it|o
+El Camino|pe|||Calle SANTA MARIA 34|34120|||||8
+El Resbalon|pe|||Calle FERNAN GOMEZ, 19-2º|34120||53w|2bm||8
+Hospederia Albe|h|1||Calle ESTEBAN COLLANTES, 21|34120|||||8
+Hostal Confort Suites Sl|h|1||Calle SANTA MARÍA 22|34120|||||8
+Hostal Santiago|h|1||Plaza LOS REGENTES 8|34120||12e|1iu||8
+La Corte|h|1||Calle SANTA MARIA, 34|34120|||||8
+Plaza Mayor|h|1||Calle ADOLFO SUAREZ 2|34120|||||8
+Real Monasterio De Santa Clara|pe|||Calle SANTA CLARA, 1|34120|||||8
+Apartamentos Lux Carrión|ap||||||123|1ij|mo
+Casa Tia Paula|ap|||Calle Obispo Soto Vizoso 8|||12s|1h3|mo

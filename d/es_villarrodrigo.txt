@@ -1,0 +1,3 @@
+@es_villarrodrigo|0|0|es|Villarrodrigo
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albergue La Avenida|x||16|Carretera Bienservida Nº 1300|23393||||m|1

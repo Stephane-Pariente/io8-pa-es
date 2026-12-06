@@ -1,0 +1,6 @@
+@es_valledetobalina|0|0|es|Valle de Tobalina
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Colás|h|2||Calle MAYOR 5|09211|||||8
+Hotel Rural Valle De Tobalina|h|5||Carretera MIRANDA DE EBRO 22|09210|||||8
+La Sonrisa|h|3||Calle Iglesia, 1|09212|||||8
+Torre Los Templarios|h|3||Calle LAS PROVINCIAS 31|09212|||||8

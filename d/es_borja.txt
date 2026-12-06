@@ -1,0 +1,12 @@
+@es_borja|41.7|-1.8|es|Borja
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Gabas|h||26|Capuchinos, 2-1º|50540|||||7
+Ciudad De Borja|h|2|12|Ctra. Nacional 122, Km. 62|50540|||||7
+Borja|pe||8|Hermanos Catarecha, 29|50540|||||7
+Borja Peñas de Herrera|h||8|Calle Hermanos Catarecha 29|50540||10b|234|o
+Albergue Municipal de Bulbuente|ah||||||x1|1jb|o
+Albergue juvenil Santuario de Misericordia|ah||||||17b|1ql|o
+El Portal del Moncayo|h|3|||||109|2bm|o
+Hotel Tierra de Garnacha|h||||||10k|254|o
+Parentesis|ah||||||16x|1ph|o
+Hôtel (nom non renseigné)|h||||||10e|25x|mo

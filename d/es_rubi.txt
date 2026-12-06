@@ -1,0 +1,8 @@
+@es_rubi|41.3|1.9|es|Rubí
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Bb Barcelona Rubi|h|3|87|Carretera Molins de Rei 81|08191|||||3
+HLG City Park Terranova|h|2|39|Polígon Can Rosés-Handbol 1-9|08191|||||3
+Sant Pere II|h|3|18|Carrer Riu Segre 27-31|08191|||||3
+B&B Hotels Barcelona Rubí|h|3||Carretera de Molins de Rei 81|08191||1cl|10f|o
+Hotel Rossinyol|h||||||194|14x|o
+Park Sedó|ap|3|45|Carrer Països Catalans 13-15|08191||||m|3

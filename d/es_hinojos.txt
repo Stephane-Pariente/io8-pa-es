@@ -1,0 +1,3 @@
+@es_hinojos|0|0|es|Hinojos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Suites Puerta Doñana|pe||11|C/ramon Y Cajal, Nº. 4|21740|||||1

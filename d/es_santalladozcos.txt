@@ -1,0 +1,11 @@
+@es_santalladozcos|43.1|-7.2|es|Santalla d'Ozcos
+Casa Rodil|h||||||1ca|1b0|o
+Casa do Cabo|mh||||||15g|yc|o
+Casoa de Braña|mh||||||15n|yc|o
+Hotel Oscos|h|2|||||1mx|1nf|o
+Hotel Rural Casona Cantiga del Agüeira|h||||||18x|1a5|o
+Apartamento Villabajo|ap||||||17x|1dn|mo
+Cabeza de Villa|ch||||||1ah|1tm|mo
+Casa O Ventorrillo|ch||||||14e|11o|mo
+Casa Viduedo|ch||||||1c3|1ae|mo
+Chalet (nom non renseigné)|ch||||||1kg|1lt|mo

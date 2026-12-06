@@ -1,0 +1,4 @@
+@es_ribamontanalmar|43.3|-3.9|es|Ribamontán al Mar
+Hotel Costa Mar|h|1|||||190|1ed|o
+Hotel Torres de Somo|h|4||Calle de la Arna|||174|1av|o
+Plea Beach House|ah|||Barrio del Juncal 10|||19m|1ef|o

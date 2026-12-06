@@ -1,0 +1,26 @@
+@es_biescas|38.7|-7.1|es|Biescas
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Tierra De Biescas|h|4|51|C/ Del Canal, S/n|22630||ub3|1gbw||7
+La Rambla|h|1|30|C/ Rambla San Pedro, 7|22630||uay|1gac||7
+Casa Ruba|h|2|29|C/ Esperanza, 18|22630||ub6|1gb7||7
+Giral|h|2|25|Avda. Ordesa, 1|22630||ubs|1g9f||7
+Las Heras|pe||8|C/ Agustina De Aragón, 35|22630||1ct|zf||7
+Casa Ane|mh|||Calle Buenavista 7|22630||ubj|1gb8|o
+Casa Isabalé|mh|2||Calle de Oriente 2|22630||ubd|1gbl|o
+Casa Maza|mh|3||Calle Paraíso 3|22630||ubj|1gbl|o
+Casa Rural Basajarau|mh||||||u9i|1g32|o
+Casa Rural El Rincón de Andrea|mh|2||Calle Unión 6|22630||ubk|1gbw|o
+Casa Rural Ferrero|mh||||||ucc|1fz3|o
+Casa Rural Gabarda|mh||||||uc1|1fzf|o
+Casa Rural Peinón|mh|||Travesía Agustina de Aragón 2|22630||uba|1ga4|o
+Habitaciones Las Heras|mh|||Calle Agustina de Aragón 35|22630||ub6|1ga5|o
+Apartamentos Rincón de Biescas|ap|||Calle Doctor Fleming 25|22630||ubf|1gbf|mo
+Apartamentos Turísticos Tierra Boutique|ap|3||Calle Ramón y Cajal 16|22630||ubm|1gao|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Santa Elena 20|22630||ubr|1gb9|mo
+Casa Cirjuana|ch|||Calle San Roque 1|22630||ub9|1gai|mo
+Casa Matías|ap|||Calle San Roque 18A|22630||ubd|1gae|mo
+Casa Pedro Paula|ch|||Calle San Roque 27|22630||ubb|1gac|mo
+Casa Rios|ap|||Calle Santa Elena 18|22630||ubr|1gbb|mo
+El Capricho de Bego|ch|||Calle Paraíso 21|22630||ubk|1gbs|mo
+La Borda de Chema|ap|||Camino Las Eras 13|22630||ubl|1gbs|mo
+Pirineos Suites|ap||||||u9z|1g9g|mo

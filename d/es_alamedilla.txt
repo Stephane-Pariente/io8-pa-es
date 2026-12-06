@@ -1,0 +1,4 @@
+@es_alamedilla|37.4|-3.4|es|Alamedilla
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Meson Martinez|h|1|8|Calle Iglesia Nº 26|18520||1ej|17u||1
+Sol de Mágina|h|||Calle de la Palma 3|23550||2cj|vn|o

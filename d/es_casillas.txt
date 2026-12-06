@@ -1,0 +1,7 @@
+@es_casillas|40.2|-4.7|es|Casillas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Posada del Tiétar|mh||7|Calle del Huerto de los Guindos 10|||su|14e|o
+Hospederia De La Tia Maria|h|2||Calle AVILA 48|05428||yj|zo||8
+Hotel Eras del Poeta|h|3||Paraje Eras del Robellano S/N|05428|||||8
+Hotel y Retaurante Eras del Poeta|h|||Pasaje Eras del robellano|05428||w4|x6|o
+Las Candelas|h|4||Paraje PARAJE MARIXULIANA, parcela 238|28223|||||8

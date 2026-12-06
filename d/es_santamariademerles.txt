@@ -1,0 +1,4 @@
+@es_santamariademerles|39.3|3.0|es|Santa Maria de Merlès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sant Cristòfol|h||4|Carretera de Vic KM 37|08517||1a2|18k||3
+sa Posada d'Almallia|h||||||1e4|1k0|o

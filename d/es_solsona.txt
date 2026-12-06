@@ -1,0 +1,8 @@
+@es_solsona|41.8|1.4|es|Solsona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Gran Sol|h|3|55|Carretera Manresa s/n|25280|||||3
+Sant Roc|h|4|25|Plaça Sant Roc s/n|25280|||||3
+Crisami|h|2|23|Carretera Manresa 52|25280||1ht|yt||3
+Solsona Centre|h|2|15|Carrer Àngel Guimerà 3|25280|||||3
+Hotel La Freixera|h|4|10|Carrer Santa Llúcia 19|25280||1if|wu||3
+Hotel Solsona Central|h|2|||||1hf|w1|o

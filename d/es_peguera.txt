@@ -1,0 +1,30 @@
+@es_peguera|39.4|2.3|es|Peguera
+Universal Hotel Lido Park & Spa|h|4|266|carrer de José Guevara 4|07160||119|182|o
+HSM Linda Playa|h|3|161|carrer dels Tarongers 2|07160||12h|167|o
+HSM s'Olivera|h|4|154|carrer Eucaliptus 16|07160||12u|14z|o
+Valentin Somni Hotel & Suites|h|4|149|carrer del Peral 3|07160||12w|155|o
+Atalaya Bosque|h|||carrer del Bosc 18|07160||12u|13z|o
+Bon Aire|h|||carrer de la Talaia 3|07160||129|14d|o
+Bulevar Peguera|h|||carrer Eucaliptus 15|||12v|14q|o
+Casa Juanita|mo|||carrer de la Talaia 5|07160||12c|14d|o
+Cupido|h|3||carrer Eucaliptus 3|07160||12a|156|o
+Grupotel Nilo & Spa|h|4|||||12m|15h|o
+Hapimag|h||||||10w|18o|o
+Hostal Katya|h|||carrer de les Malgrats 2|07160||12c|15n|o
+Hotel ROC Oberoy Adults Only +16|h|4||carrer dels Ametllers 5|07160||123|189|o
+La Concha|h||||||12h|17c|o
+Los Tilos|h||||||12m|163|o
+Mar Hotels Paguera & Spa / Seramar Sunna Park|h|||carrer de les Gavines 19|07160||12a|17k|o
+Ona Palmira Paguera|h|||carrer dels Ametllers 7|07160||128|18b|o
+Paguera Treff|h||||||12a|15h|o
+Palmira Paradise|h|||carrer de les Gavines 24|07160||12g|184|o
+Peguera Beach|h||||||12j|14x|o
+Petit Blau|mh|||carrer Dragonera 6|07160||12h|15i|o
+Playas de Peguera|h|3||avinguda de Peguera 70|07160||11y|16z|o
+Ponent|h|4||carrer del Sebel·lí 4|||11t|175|o
+Valentin Grand Park Suite|h|3||carrer Eucaliptus 20|07160||13c|14v|o
+Venecia|h||||||12b|152|o
+Villa Ana|h|||carrer de les Gavines|07160||127|17j|o
+Villa Rosa|h||||||12q|15h|o
+Casa Flora Paguera|ch|||carrer Pou 27|07160||12i|12y|mo
+Morlans Appartments|ap|||carrer d'Orient 4|07160||125|182|mo

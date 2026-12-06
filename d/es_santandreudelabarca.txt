@@ -1,0 +1,5 @@
+@es_santandreudelabarca|41.3|1.8|es|Sant Andreu de la Barca
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ibis Budget Barcelona Sant Andreu de la Barca|h|2|72|Carrer Energía 1|08740|||||3
+Catalonia Bristol|h|3|57|Via de l'Esport 4|08740|||||3
+Hotel Bristol|h|||Via de l'Esport 4|08740||15n|1bi|o

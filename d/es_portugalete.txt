@@ -1,0 +1,12 @@
+@es_portugalete|43.2|-3.2|es|Portugalete
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Albergue Bide Ona|ah||3|Calle Julio Gutiérrez Lumbreras kalea 10|||x0|1d2|o
+Albergue de Peregrinos de Portugalete|ah|||Calle Pedro de la Heredia|48920||xz|1e7|o
+Bellmar|mh||||48920||y4|1cn|o
+Buena Vista|pe|||San Juán Bautista, 1|48920|||||11
+Buenavista|mh|||Calle San Juan Bautista kalea 1|||y3|1cj|o
+Hostel A un Paso|ah|||Calle Cristóbal Mello kalea|||y6|1e6|o
+Norte|pe|||Ortuño de Alango, 31|48920||yc|1ca||11
+Puente Colgante Boutique Hotel|h|4||María Diaz de Haro, 2|48920||xw|1ep||11
+Santa Maria|pe|||Salcedo, 1|48920|||||11
+Maison d'hôtes (nom non renseigné)|mh|||Calle Juan XXIII|||wk|1eq|mo

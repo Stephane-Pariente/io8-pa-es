@@ -1,0 +1,11 @@
+@es_arenysdemar|41.4|2.4|es|Arenys de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vila Arenys|h|4|16|Carrer Riera Bisbe Pol 89|08350|||||3
+Eurostage hostel|ah||13|Riera de Caldes|08350||1e0|xv|o
+L'Hostalet d'Arenys de Mar|h||12|Carrer Escolàpies 8|08350|||||3
+Hostal la Lluna|h||10|Carrer Avall 52|08350|||||3
+La Premsa|h||10|Carrer ESCOLÀPIES 4|08350|||||3
+Sa Voga|h|4|9|Carrer Rial Sa Clavella 10-12|08350|||||3
+Portofino|h||6|Carrer Josep Anselm Clavé 4|08350|||||3
+Dormsy|h||4|Carrer de l' Església 65|08350|||||3
+Portofino 2|h||4|Torrent Bisbe Pol 2-4|08350|||||3

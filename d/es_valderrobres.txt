@@ -1,0 +1,16 @@
+@es_valderrobres|40.7|0.0|es|Valderrobres
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Querol|h|2|23|Avda. Hispanidad, 14|44580||1c9|16q||7
+El Salt|h|2|21|C/ Elvira Hidalgo, 14|44580||1c4|17a||7
+Fuente Del Miro|h|3|20|Poligono 55, Parcela 60|44580||1bm|18q||7
+La Plaza|h|3|20|Pza. De La Iglesia, 8|44580|||||7
+Mas De La Costa|h|4|17|Poligono 43, Parcelas 35, 88 8|44580||19t|10t||7
+Somnifabrik|h|4|14|Polígono 60 - Parcela 21|44580|||||7
+El Castell|h|3|12|C/ Pilar, S/n Y C/ Codo, 13|44580|||||7
+Lastias|h||7|C/ La Paz, 35|44580|||||7
+La Casa De Sebastian|h||6|C/ Carmen, 26|44580|||||7
+Fonda Angeleta|pe||5|Avda. Hispanidad, 46|44580||1bx|16m||7
+Mas Del Bot|h||5|Partida Pla Dem Bot, Poligono|44580||18k|1cy||7
+Fonda La Plaza|h||||||1cl|170|o
+Mas de la Umbría|h||||||156|18i|o
+Lagaya Apartments & Spa|ap|||Calle de Barbastro 5|44580||1bt|15n|mo

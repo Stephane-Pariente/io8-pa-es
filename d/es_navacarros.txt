@@ -1,0 +1,3 @@
+@es_navacarros|0|0|es|Navacarros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Vistahermosa|h|3||Carretera PARAJE VISTAHERMOSA, Nº2, KM.6|37716|||||8

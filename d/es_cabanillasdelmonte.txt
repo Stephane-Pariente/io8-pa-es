@@ -1,0 +1,7 @@
+@es_cabanillasdelmonte|40.8|-4.2|es|Cabanillas del Monte
+Vivienda Turística La Dehesa de Cabanillas|h|4|10|Calle Dehesa 10|40160||1d6|1ah|o
+Casa Rural El Zaguán de Cabanillas|h|4|6|Plaza de San Miguel 8|40160||1d0|1aj|o
+Casa Rural El Mirador de la Cigüeña|h|4|5|Calle Cigüeña 6|40160||1cx|1aj|o
+Casa Rural Alquería de Segovia|h||||||1gq|13t|o
+Casa Rural El Sitio de la Hoyada|h||||||1go|13n|o
+Casa Rural La Fuente de Cabanillas|h|4||Calle de la Fuente 2A|40160||1d3|1ao|o

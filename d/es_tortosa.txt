@@ -1,0 +1,13 @@
+@es_tortosa|40.6|0.3|es|Tortosa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotels Sb Corona Tortosa|h|4|102|Plaça de la Corona d'Aragó 7|43500||1o6|1n4||3
+Tortosa Parc|h|2|84|Carrer Comte Bañuelos 11|43500||1ll|1pd||3
+Parador de Turismo de Tortosa|h|4|72|Carrer Castell de la Suda s/n|43500|||||3
+Berenguer IV|h|3|54|Carrer Cristòfol Despuig 36|43500||1lx|1px||3
+Cafeteria Virginia|h||19|Avinguda Generalitat 139|43500|||||3
+Del Port|h||14|Partida Regues Nous dels Ports de Tortosa-pol 94-95-parc 18|43500|||||3
+L'Ardiaca|h|1|9|Carretera Tortosa-Aldea KM 4,2|43500|||||3
+Panxampla|h|3|4|Carretera Alfara de Carles KM 7|43500|||||3
+Casa de Bello|mh||||||1e0|175|o
+Parador Nacional de Turisme de Tortosa|h|4|||43500||1nt|1qc|o
+Chalet (nom non renseigné)|ch||||||1nd|1ey|mo

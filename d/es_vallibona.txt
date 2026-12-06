@@ -1,0 +1,5 @@
+@es_vallibona|40.5|-0.1|es|Vallibona
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Hospederia Sant Domingo|h||11|Carretera Cv 111- Km 10, Vallibona-rossell, 10|12315|||||4
+Carbonera, La|h|1|7|Plaza San Antonio, S/n|12315||sr|14l||4
+Alberg Vall del Cervol|ah||||||sk|14t|o

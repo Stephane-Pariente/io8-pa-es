@@ -1,0 +1,8 @@
+@es_puertodebejar|35.9|-6.0|es|Puerto de Béjar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Peregrinos de Puerto de Béjar|ah|||Calle Estación 1|||ya8|16m|o
+Candela Y Plata|h|3||Calle HOSPITAL 12-6|37720|||||8
+Hotel Rural El Jardín del Conde|h|||Camino Real Vía de la Plata|||yan|16b|o
+Puerto|h|1||Carretera CTRA.N.630,-a, KM.423|37720||uo|31f||8
+Rural Musical|h|4||Calle SANTA BARBARA 5|37720|||||8
+Casas Rurales el Rincón de Castilla|ch||||||ybf|17o|mo

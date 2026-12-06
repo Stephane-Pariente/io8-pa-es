@@ -1,0 +1,5 @@
+@es_monsagro|40.4|-6.4|es|Monsagro
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural Valle Agadón|ch|||Calle Fuente 57|37532||sz|10j|o
+Valle Agadon|h|3||Calle LA FUENTE 25|37532|||||8
+Apartamentos Rurales La Pedriza S.L.|ch|||Calleja del Chorro 2|37532||sp|zw|mo

@@ -1,0 +1,5 @@
+@es_puertadesegurala|0|0|es|Puerta De Segura, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Don Juan|h|3|35|Ctra Cordoba-valencia Nº 226|23360|||||1
+Casa Paco|h|1|6|Av Andalucia 71|23360|||||1
+Pension La Magnolia|pe||6|Calle Pablo Iglesias Nº 16|23360|||||1

@@ -1,0 +1,5 @@
+@es_loscanosdemeca|36.0|-6.2|es|Los Canos de Meca
+Hotel-Boutique Guadalupe|h||||||1fl|1h1|o
+Apartamentos Turísticos Caños de Meca|ap|||Los Canos Barbate road|11159||1fu|1h4|mo
+Bungalows El Cañita|ch||||||1ff|1hh|mo
+Finca Ambrosio|ch||||||1nz|1i1|mo

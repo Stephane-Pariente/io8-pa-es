@@ -1,0 +1,4 @@
+@es_esgos|42.2|-7.9|es|Esgos
+Albergue de Vilar de Ordelles|ah||||||yi|1c5|o
+Casa Palacio de Esgos|h|||Estrada Ourense – Ponferrada, km. 45|32720||yo|1kq|o
+Hostal Alto do Couso|mh||||||v0|1qd|o

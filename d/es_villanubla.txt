@@ -1,0 +1,5 @@
+@es_villanubla|0|0|es|Villanubla
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alba|h|2||Carretera adanero gijon 201|47620|||||8
+El Apeadero|pe|||Calle PANADEROS 4.1|47620|||||8
+Venus|mo|3||Carretera ADANERO-GIJÓN, N 601, KM. 202,5|47620|||||8

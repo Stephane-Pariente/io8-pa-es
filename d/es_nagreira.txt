@@ -1,0 +1,5 @@
+@es_nagreira|42.8|-8.9|es|Nagreira
+Albergue El Carmen|ah||2|Rúa do Carme 2|15830||uf|19j|o
+Casa Néboa|mh||||||uh|184|o
+Hostal Albergue La Mezquita|mh||||||ug|19k|o
+Negreira no Camiño|ap||||||u8|199|mo

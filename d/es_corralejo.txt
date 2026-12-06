@@ -1,0 +1,38 @@
+@es_corralejo|28.6|-14.0|es|Corralejo
+Arena Beach Fuerteventura|h||136|Calle la Gomera 5|35660||yw|126|o
+Hotel Boutique Caleta Mar|h||44|Avenida Grandes Playas 125|35660||z3|15p|o
+Tao Caleta Playa|h||40|Avenida Grandes Playas 9|35660||10z|10w|o
+Hostel Moana Surfhouse|ah||4|Avenida Pedro Y Guy Vandaele 8|35660||ym|11s|o
+Aloe Club Resort|h|||Avenida Pedro Y Guy Vandaele|35660||ys|12l|o
+Apartamentos Los Delfines|h|3||Calle El Pozo 3|35660||zw|12x|o
+Appartamentos Las Marismas|h||||||z0|10i|o
+Atlantic Garden Resort|h|||Avenida Gran Canaria 7|35259||103|11a|o
+Bambú Hostel|ah||||||zf|11j|o
+Barcelo Corralejo Beach|h||||||10x|zw|o
+Buendía Corralejo nohotel|ap|||Calle la Atalaya 2|35660||13z|10m|o
+Dunas Club|h||||||13s|11j|o
+Estrella del Mar|h||||||104|11z|o
+Fuentepark Apartments|h|||Calle Anguila 1|35660||114|zw|o
+Galera Beach Villas Y Apartamentos|h|||Calle Poseidon 1|35660||10u|11b|o
+Garden & Relax|ah||||||13p|118|o
+Garden Bahía de Lobos|h|4||Calle Gran Canaria 2|35660||106|zh|o
+HD Lobos Natura|h|||Avenida Fuerteventura 3|||zn|115|o
+Hesperia Bristol Playa|h|3||Lago de Bristol 1|35660||13x|109|o
+Hostel Aloha Surfhouse|ah|||Avenida Pedro Y Guy Vandaele 14|35660||yl|11o|o
+Infiniti Fuerteventura|h|||Calle Los Matos 10|35660||z3|12v|o
+La Fresa|ah|||37|||zf|11e|o
+Oasis Duna|h|||Avenida Gran Canaria 3|35660||zx|10c|o
+Oasis Papagayo|h|3||Avenida Islas Canarias 19|35660||y0|zk|o
+Oasis Tamarindo|h|||Calle Guirre|35660||y3|10y|o
+Planet Surfcamp|mh||||||zh|118|o
+Surf Riders Hostel|h|||Calle Médano 14|||zc|118|o
+Villas Chemas|h|||Calle la Gomera|35660||zc|12k|o
+Neptuno Bungalows|ap||9|Calle Gran Canaria 7|35660||107|11f|mo
+Villa Los Remos|ap||3|Calle Gueldera 8|35660||z7|154|mo
+SeaHaus Fuerte|ap||2|Avenida Grandes Playas 21|35660||10q|11f|mo
+Billabong Surfcamp|ap|||Calle la Red 11|35660||118|10v|mo
+Galera Beach|ap||||||10y|11d|mo
+Hôtel (nom non renseigné)|h||||||xp|zm|mo
+La Concha del Mar|ap||||||10g|11n|mo
+Palm Springe Apartments|ap|||Avenida Fuerteventura|35660||zf|131|mo
+Villas Tara|ap||||||10f|11q|mo

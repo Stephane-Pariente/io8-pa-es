@@ -1,0 +1,11 @@
+@es_medinasidonia|36.3|-6.1|es|Medina-sidonia
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo Los Monteros|h|1|18|Crtra Medina Benalup Km 6,4|11179|||||1
+Villoría (la)|h|2|17|CARRETERA A-390 Km 3|11170|||||1
+Medina Sidonia|h|3|14|Calle Llanete De Herederos Nº 1|11170||183|1bx||1
+Duque (el)|h|1|9|Avenida Del Mar Nº S/n|11170|||||1
+Hospederia Amalia|pe||8|Plaza De España, 6|11170|||||1
+Castillo (el)|h|1|7|C/ Ducado De Medina Sidona|11170|||||1
+Pascual|h|1|7|Cr.jerez-algeciras, Km.32|11170|||||1
+Venta Pascual|h||||||1dy|1f4|o
+Posada Alegria|ap|2||CALLE Manso Nº 1|11170||17a|1c0|m|1

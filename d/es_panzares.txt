@@ -1,0 +1,7 @@
+@es_panzares|42.1|-2.8|es|Panzares
+Anahuaska - casa rural|ah||||||1gv|1sm|o
+Casa Rural Senderuela|mh||||||1h5|1sm|o
+Hostal La terraza II|h|2|||||17l|1c3|o
+Hostal Sagasta|h||||||17g|1aq|o
+Casa Rural Villa Liquidámbar|ch||||||16y|1bn|mo
+Casa rural La Central|ch||||||173|1ba|mo

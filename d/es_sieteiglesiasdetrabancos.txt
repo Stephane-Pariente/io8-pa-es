@@ -1,0 +1,8 @@
+@es_sieteiglesiasdetrabancos|41.2|-5.4|es|Siete Iglesias de Trabancos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Municipal de Peregrinos|ah||||||1fv|zv|o
+Albergue de Peregrinos|ah|||Plaza Mayor 1|||16b|1nh|o
+Casa Rural Calderón De Medina|h|||Calle Larga de los Fruteros 37|||16e|1o2|o
+El Volante|h|1||Ctra. Burgos-portugal, Km. 178|47511||bah|pzk||8
+Hotel Los Toreros De Trabancos|h|3||Calle AUTOVIA CASTILLA 177,50|47511||150|1ps||8
+Hôtel (nom non renseigné)|h||||||1mb|21p|mo

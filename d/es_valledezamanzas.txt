@@ -1,0 +1,6 @@
+@es_valledezamanzas|42.7|-3.9|es|Valle de Zamanzas
+Posada Molino del Canto|h|4|6|Molino del Canto s/n|09146||171|1fp|o
+Casa Rural Dondevilla|mh||||||12f|1nz|o
+Casa Rural los Dujos|mh||||||15v|140|o
+Caléndula|ch|||Calle Mayor 4|09572||1gr|zd|mo
+La Casa del Valle|ch|2|||||1a4|181|mo

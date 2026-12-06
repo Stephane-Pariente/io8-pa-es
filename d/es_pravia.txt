@@ -1,0 +1,9 @@
+@es_pravia|43.3|-6.3|es|Pravia
+Hotel Antiguo Casino|h|3|||||1gu|1fx|o
+Hotel El Cándano|h|2|||||1i8|1bx|o
+Hotel Los 14|h|2|||||1gf|1gt|o
+Hotel Pax Casona del Busto|h|3|||||1gl|1gl|o
+Hotel Rey Silo|h|3||Parque Sabino Moutas|||1gu|1ft|o
+Los 14|mo|||Calle Jovellanos 18|33120||1gx|1fu|o
+Apartamentos Riberas del Nalon|ap|||La Roza 6|33126||1jx|1t0|mo
+Hôtel (nom non renseigné)|h||||||15i|1pc|mo

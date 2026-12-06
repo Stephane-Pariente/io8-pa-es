@@ -1,0 +1,4 @@
+@es_firgas|28.0|-15.7|es|Firgas
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Melva Suite|h|4|8|Gardenia, 16|35432||sn|16c||2
+Brownie Apartment|ap||||||sm|13a|mo

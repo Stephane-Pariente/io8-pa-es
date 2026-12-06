@@ -1,0 +1,4 @@
+@es_villanuevadelrey|0|0|es|Villanueva Del Rey
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural Las Monteras|h|3|14|Carretera Co-5410 Nº S/n|14230|||||1
+La Laguna|h|2|13|Ctra. Provincial 16 Km. 1,7|14230|||||1

@@ -1,0 +1,16 @@
+@es_sacoma|39.4|3.2|es|Sa Coma
+Protur Sarafi Park|h|4|630|Carrer de les Liles|07560||1eg|1ct|o
+Hipotels Mediterráneo|h|4|399|Avinguda de les Savines|07560||1bo|1ce|o
+Protur Sa Coma Playa Hotel & Spa|h|4|320|carrer dels Xiprers|07560||1e9|1df|o
+Protur Palmeras Playa|h|4|210|Avinguda de les Savines|07560||1bc|1c4|o
+Hipotels Coma Gran|h|4|209|Carrer del Card 2|07560||1d5|1cs|o
+Apartamentos Julia|mh|||Carrer de les Dàlies 19B|07560||1cm|1bv|o
+Bluesea Gran Playa|h|3||Plaça de les Estepes 5|07560||1dd|1ck|o
+Europa|h|||Carrer de les Dàlies 30|07560||1cl|1c4|o
+Hipotels Mediterráneo Club|h|4||Avinguda de les Savines|07560||1c6|1cj|o
+Iris|mh||||||1ch|1bt|o
+Mediterráneo Club|h||||||1cg|1ca|o
+Mediterráneo Club blocs 14 a 20|h||||||1ci|1cr|o
+Safari Park|h||||||1ei|1co|o
+Appartement touristique (nom non renseigné)|ap||||||1co|1c2|mo
+Club Sa Coma|ap|||Carrer del Card 63|07687||1d4|1cb|mo

@@ -1,0 +1,7 @@
+@es_almassora|39.8|-0.3|es|Almassora
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Jendri|h|1|11|Calle Alcora, 231|12550||15b|1rn||4
+Miami|pe||8|Gran Vía Pio Xii, 1|12550|||||4
+Alberg|mh||||||18s|1f2|o
+Hotel Europa|h||||||142|1tz|o
+Auberge de jeunesse (nom non renseigné)|ah||||||18s|1f2|mo

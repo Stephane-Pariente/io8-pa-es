@@ -1,0 +1,5 @@
+@es_benamaurel|37.4|-2.8|es|Benamaurel
+Apartamentos Alhanda|h||||||1m3|s2|o
+Hostal Montecarlo|h||||||1g8|1n7|o
+Cueva Aventura|ap|||Barriada San Marcos 1|18817||1pf|sg|mo
+Hôtel (nom non renseigné)|h||||||16o|1h9|mo

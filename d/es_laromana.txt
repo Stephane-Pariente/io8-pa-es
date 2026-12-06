@@ -1,0 +1,4 @@
+@es_laromana|0|0|es|La Romana
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+La Romana & Spa|h|3|16|Calle Polsegueros, 2|03669|||||4
+Casa Pasamee B&b|pe||5|Partida El Reclot - Polígono 26, 51-52-91|03669|||||4

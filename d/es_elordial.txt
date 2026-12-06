@@ -1,0 +1,5 @@
+@es_elordial|41.0|-3.3|es|El Ordial
+Casa Rural La Melera|mh||5||||13k|25s|o
+Casa Rural, Pájaro Bobo|ah||||||124|1rg|o
+El Pajar de Benito|mh|||Calle de la Poza 1|19244||zx|1f8|o
+La Casa del Gamo|ah||||||121|1rk|o

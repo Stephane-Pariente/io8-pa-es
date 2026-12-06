@@ -1,0 +1,4 @@
+@es_sarinena|0|0|es|Sariñena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hostal Restaurante Boira|h||17|Avenida Fraga, 8|22200|||||7
+Sariñena|h|2|14|Plaza Constitución, 6|22200|||||7

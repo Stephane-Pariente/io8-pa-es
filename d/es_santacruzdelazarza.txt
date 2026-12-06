@@ -1,0 +1,3 @@
+@es_santacruzdelazarza|39.8|-3.3|es|Santa Cruz de la Zarza
+Casa Rural Cuatro de Oros|mh||6|Calle Cuatro de Oros 1|||1ef|uv|o
+Hostal Santa Cruz|ah||||||1d3|v7|o

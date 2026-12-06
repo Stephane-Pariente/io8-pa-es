@@ -1,0 +1,4 @@
+@es_bolvir|42.3|1.7|es|Bolvir
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Chalet del Golf|h|4|33|Carrer Devesa del Golf s/n|17539||vz|1jm||3
+Torre Del Remei|h|5|24|Camí del Remei 3|17539||xi|1h4||3

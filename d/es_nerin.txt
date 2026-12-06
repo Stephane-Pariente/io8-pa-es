@@ -1,0 +1,7 @@
+@es_nerin|42.4|-0.2|es|Nerin
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Palazio|h|2|15|C/ Única, S/n|22473||1c9|1p0||7
+El Turista|pe||5|C/ Única|22375|||||7
+Casa Cuadrau|mh||||||13h|1yq|o
+Casa Sestrales|h||||||1ab|1v2|o
+Casas Rurales Urmo|ch||||||1g8|1dj|mo

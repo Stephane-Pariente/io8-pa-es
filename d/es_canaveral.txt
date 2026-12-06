@@ -1,0 +1,5 @@
+@es_canaveral|39.6|-6.5|es|Cañaveral
+Posada La Campana|mh||8|Calle Real 21|10820||1gu|tb|o
+Albergue de peregrinos de Grimaldo|ah||||||1ui|15x|o
+Hostal Málaga|h|||Ctra. N-630|||1hj|uo|o
+Hostel Albergue Cañaveral|ah|||Avenida Doctor Luis Jiménez Boticario 12|10820||1gx|u1|o

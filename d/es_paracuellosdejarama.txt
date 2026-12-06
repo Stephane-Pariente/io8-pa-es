@@ -1,0 +1,8 @@
+@es_paracuellosdejarama|40.0|-4.0|es|Paracuellos de Jarama
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+El Rocio|pe|||CALLE del Mesón 20|28860||1c1|1b5||9
+Hostal El Cruce|h|||CALLE de Calderón de la Barca 4|28860|||||9
+Paracuellos|h|||CALLE de los Mártires de Paracuellos 36|28860||3w4|3mh||9
+Terminal 4|h|||CALLE de las Escombreras 2|28860|||||9
+Villa Paracuellos|h|||CALLE Real 17|28860||3w4|3mh||9
+Paracuellos|x|||CALLE Real 36|28860||3w4|3mh|m|9

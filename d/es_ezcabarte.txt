@@ -1,0 +1,4 @@
+@es_ezcabarte|42.7|-1.8|es|Ezcabarte
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Aguirre|pe|1||Irun km.8 0|31194|||||10
+Oricáin|pe|2||Irún km.5 0|31194||15k|1db||10

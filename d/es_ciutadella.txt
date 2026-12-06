@@ -1,0 +1,117 @@
+@es_ciutadella|28.8|-13.8|es|Ciutadella
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Club Hotel Almirante Farragut|h||493|Av. Dels Delfins, S/n - Cala En Forcat||||||6
+Sol Falcó|h||449|Gran Via, S/n.||||||6
+Minura Cala Galdana & Apartamentos D´aljandar|h||278|Pg. Des Riu S/n||||||6
+Prinsotel-la Caleta|h||245|C. Signe Lleó, S/n|||2e9k|3s3n||6
+Hotel Artiem Audax|h||240|Urb. Serpentona||||||6
+Princesa Playa|h||240|Gran Via Son Xoriguer, 17||||||6
+Marinda Garden|h||220|C. Llevant, S/n (parc. 18-c, 16-h, 8/ed)||||||6
+Mediterrani|h||219|Ub Cala Blanca Pol. B|||2szi|3n19||6
+Valentin Star|h||210|C/ Des Port S/n, Lago Cala En Bosc||||||6
+Club Turquesa Mar|h||192|Av. Son Xoriguer, S/n||||||6
+Globales Cala´n Bosch|h||188|Urb. Cala En Bosc|||2dur|3s2v||6
+Marsenses Paradise Club Hotel & Spa|h|4|188|Parc. Zei-2, Pol. 2|||2dvu|3s23||6
+Fergus Style Carema Beach|h||164|Via Circumval·lació, S/n||||||6
+Zafiro Hotels|h||164|C/ Llevant, S/n, Parc. Zei, Pol. 1||||||6
+Aparthotel Ferrer Skyline|h||163|Pg. Sant Nicolau, 171||||||6
+Globales Cala Blanca|h|4|163|Av. Ponent, S/n|||2e5m|3s37||6
+Rvhotels Sea Club Menorca|h||148|C/ De La Mar, S/n, Parc. Ua,10||||||6
+Casas Del Lago|h||143|Via Circumval·lació (parc. 5, Pol.2)|||2duw|3s2v||6
+Playa Club|h||140|Parc. D-6|||xf|15d||6
+Gran Sagitario/petit Sagitario|h||137|C/ Falsiot, Sn||||||6
+Blanc Palace|h||125|C/ Signe Aries, 2||||||6
+Ilunion Menorca|h|3|123|Parc. 18a||||||6
+Club Menorca|h||122|Urb. Son Xoriguer S/n||||||6
+Macarella|h||120|G. Via De Son Xoriguer (parc. Zei-3)||||||6
+Aldea Calan Bosch|h||114|C/ De La Península S/n||||||6
+Cala´n Blanes|h||103|Av. De Sa Torre De S´aigua, S/n||||||6
+Seth Port Ciutadella|h||94|Pg. Marítim, 36||||||6
+Suites Del Lago|h||91|Via De Circumval.lació, 6||||||6
+Globales Los Delfines|h|4|90|Passeig Marítim, S/n|||2efo|3rtq||6
+La Caleta|h|3|86|Signe Lleo S/n||||||6
+La Quinta Menorca By Portblue Boutique|h|5|80|Av. Son Xoriguer, S/n|||2dvi|3s3u||6
+Flora Mar|h|4|78|C. Costa Des Mirador, S/n|||2dyr|3t0m||6
+Hotel Spa Sagitario Playa|h||78|Av. De Sa Platja, 4|||2e6y|3s2q||6
+Club Andria|h||76|C. Des Rossinyol, 15( Parc. 102-108)||||||6
+Rivelian Grand Menorca|h||50|Carrer Dels Anglesos, 2||||||6
+Platja Gran|h||46|C. Obispo Juano, 2 (ap. Correus 552)|||2edo|3s2w||6
+Hotel Patricia Menorca|h||44|Pg. Sant Nicolau, 90-92||||||6
+Regata Villas|h||43|C/ Llevant S/n , Urb Cap D´artrux , Ciudadella De Menorca||||||6
+Santandria Playa|h||41|C/ De Sa Platja, S/n||||||6
+Alfons Iii|h||40|Cami De Mao, 53||||||6
+Geminis|h||30|C. De Josepa Rossinyol, 4|||2ef0|3s43||6
+Mar Blava|h||25|Av. De La Mar, 16, Son Oleo|||2czq|3vic||6
+Morvedra Nou|h||24|Cami Sant Joan De Missa, Km 7|||2e7p|3sl4||6
+Menurka|h||21|C/ Domingo Savio, 6|||2eg2|3s4p||6
+Sant Ignasi|h||20|Bifurcació Ctra. Cala Morell||||||6
+Ciutadella|h||17|C. De Sant Eloi, 10|||2vwm|3myy||6
+Apartamentos Mar Blanca|h||16|Avinguda de sa Platja 7|07760||2e6p|3s2n|o
+Balear|h||16|Cami De Mao, 178||||||6
+Cala Bona|h||16|Av. Del Mar, 14||||||6
+Madrid|h||14|C/ Madrid, 60||||||6
+Bahia|h|4|13|Platja Santandria||||||6
+Paris|h|1|13|Crta. Santandria, 4||||||6
+Oasis|h||12|C/ San Isidro, 33||||||6
+Voramar|h|3|11|Avda. Los Delfines Pol. Iii Núm. 13-14||||||6
+Persianas, Las|h||8|Pl. D´ARTRUTX, 2||||||6
+Hostal Sa Posada Set Cales|h||7|C/ Eivissa, 14||||||6
+Sa Prensa|h||7|C/ Madrid, 70||||||6
+Agroestancia Lloc Nou|mh||3||||2e3y|3siu|o
+120 Hotel Boutique|h|||Avinguda de Jaume I El Conqueridor 120|07760||2eev|3s3s|o
+Alberg Sa Vinyeta|ah||||||2efz|3s0w|o
+Alfons Hotel|h||||||2efz|3s4v|o
+Apartamentos Fayna & Flamingo|h|||Pedro Barba 5|||x6|15b|o
+Apartamentos Roc Lago Park|h||||||2dvj|3s28|o
+Apartamentos Ses Anneres|h|||Avinguda de Tramuntana 260|07760||2eg8|3rw4|o
+Apartaments Fiesta Park|h||||||2ef1|3rsb|o
+Aparthotel Calas de Ponent|h||||||2e8j|3s43|o
+Aparthotel Club Andria|h||||||2e83|3s3q|o
+Aparthotel Vibra Blanc Palace|h|||Carrer del Signe Àries 2|07769||2eak|3s31|o
+Artiem Audax Spa & Wellness Hotel|h||||||2dy8|3t0i|o
+Barranco Seco Aptos|h||||||xp|153|o
+Cala Bona y Mar Blava|h|2|||||2ed7|3s2f|o
+Cas Ferrer Monjo|h|||Avinguda de Jaume I El Conqueridor 1|07760||2efn|3s4d|o
+Ferrer Skyline/Caprice Skyline|h|4||Passeig de Sant Nicolau 171|07760||2ee2|3s0f|o
+Flamingo|h||||||xa|154|o
+Globales Almirante Farragut|h|4||Avinguda dels Delfins|07760||2eeq|3rss|o
+Globales Binimar|h|2||Avinguda des Pont d'en Gil|07769||2egp|3rsv|o
+Globales Mediterrani|h|4||Avinguda de sa Platja|07760||2e6h|3s33|o
+Grupotel Aldea Cala'n Bosch|h|4|||||2dun|3s3s|o
+Grupotel Playa Club|h|4|||||2dv0|3s63|o
+Grupotel Tamariscos|h||||||2duk|3s2v|o
+Holiday Village Menorca (Grupotel Club Turquesa Mar)|h|4|||||2dvl|3s4p|o
+Hostal Punta Prima|ah|||Carrer Major 20|07713||2cz6|3vi3|o
+Hostel Menorka|h||||||2eg2|3s4l|o
+Hotel Cala Galdana & Villas D’Aljandar|h||||||2dyn|3t1f|o
+Hotel Gran Sagitario|h|4||Carrer des Falciot|07769||2e8o|3s3i|o
+Hotel Petit Sagitario|h|4||Carrer des Falciot|07769||2e8n|3s3r|o
+Hotel Rural Sant Ignasi|h||||||2em8|3sb1|o
+La Cayena|h||||||2efp|3s4b|o
+La Concha I|h||||||xe|15b|o
+La Geria Aptos|h||||||x7|14t|o
+Los Arcos|h||||||x9|151|o
+Macarella Suites & Spa|h||||||2dvb|3s3b|o
+Menorca Binibeca|h|||Passeig de la Mar 26|07711||2d27|3v45|o
+Menorca Bonavista|h|||Carrer de la Ermita 4|07760||2dyx|3t19|o
+Murada Hotel|h||||||2eg6|3s43|o
+Occidental Menorca|h|||Carrer des Mestral 5|07713||2czq|3vh5|o
+Port Ciutadella|h||||||2edg|3s23|o
+Princessa Playa|h||||||2dva|3s5u|o
+San Francisco Park|h||||||xp|15s|o
+Sol Falcó All Inclusive|h|4|||||2dv9|3s51|o
+Velázquez Aptos|h||||||x7|156|o
+apartchalets villas Elvira|mh|||Carrer de sa Vinjolita 5|07769||2e81|3s4h|o
+El Claustre|x||18|C/ Castell Rupit, 9|||||m|6
+Apartamentos Alta Galdana|ap|||Carrer Costa del Mirador|07750||2dyl|3t0j|mo
+Apartamentos California|ap|||7|07769||2efy|3rvp|mo
+Apartamentos California II|ap|||27|07769||2efm|3rvu|mo
+Apartamentos Playa Blanca|ap|||Carrer de sa Muntanya del Toro 14|07760||2e6p|3s30|mo
+Appartement touristique (nom non renseigné)|ap||||||2ef3|3s15|mo
+Hôtel (nom non renseigné)|h||||||2e6h|3s34|mo
+Hôtel (nom non renseigné)|h||||||2czf|3vd4|mo
+Hôtel (nom non renseigné)|h||||||2e7e|3s2f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Carrer de Mestral 270 B|||2eg6|3rw1|mo
+Residencia Santa Agatha|ap||||||2syu|3n0w|mo
+Villa Linda|ch|||Costa de sa Platja 6|07713||2czu|3vi3|mo
+Windrose|ch||||||2duv|3s5h|mo

@@ -1,0 +1,10 @@
+@es_cornelladellobregat|41.2|1.9|es|Cornellà de Llobregat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Novotel Barcelona Cornella|h|4|153|Avinguda Maresme 78|08940|||||3
+Travelodge Barcelona Cornellá Fira|h|3|138|Avinguda MARESME 7|08940||156|1es||3
+Ibis Barcelona Fira de Cornellà|h|2|122|Carrer Albert Einstein 53-55|08940|||||3
+Hotel Sercotel Cornella|h|3|78|Avinguda de Can Corts 11-13|08940|||||3
+Balmes|h||18|Carrer Martí i Julià 32|08940|||||3
+Cornellà|h||16|Carretera Esplugues 135|08940||19f|1ci||3
+Ibis Cornella|h||||||15b|1el|o
+NH Cornellà|h|||Avinguda de Can Corts 11-13|08940||18a|1a6|o

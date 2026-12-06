@@ -1,0 +1,10 @@
+@es_sanmartindetrevejo|40.0|-7.0|es|San Martín de Trevejo
+El Duende del Chafaril|h||10|Calle Los Caños 29|||1n0|1l4|o
+Apartamentos Rurales A Fala|ah|4|2||||1c8|1pf|o
+Casa Rural El balcón de los Sueños|ah|3|1||||1c7|1pg|o
+Aqua et Oleum|h||||||18f|1le|o
+Boada|mh|||Calle el Chorlito|||1fi|1nk|o
+Casa Antolina|h||||||1ng|1kq|o
+Casa Rural El Corrillo|ah||||||1cb|1po|o
+Hospedería Conventual Sierra de Gata|h|4|||||1o6|1j1|o
+Hotel Rural El Sosiego|h||||||1dw|1iq|o

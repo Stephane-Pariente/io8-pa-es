@@ -1,0 +1,10 @@
+@es_carinena|41.2|-1.5|es|Cariñena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Marzo|h|3|32|Avda. Del Ejercito, S/n|50400||137|24r||7
+Cariñena|h|2|30|Crta. Valencia, S/n|50400||11f|25t||7
+Paco|pe||8|Mayor, 126 Esq Cernada, 1|50400|||||7
+Albergue de Aguarón|ah||||||10y|1fk|o
+Hostal Meson de Paco|h|||Calle Mayor 126|||11o|24n|o
+Casa rural El Hospital|ch||6||||12v|1si|mo
+Casa rural El Zaguán|ch||3||||12i|1ry|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||111|1fn|mo

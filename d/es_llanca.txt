@@ -1,0 +1,18 @@
+@es_llanca|42.2|3.0|es|Llançà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Grimar|h|3|45|Carretera N-260 KM 16,500|17490|||||3
+Hotel Gri-Mar|h|3|45|Carretera Nacional 260|||1b8|16n|o
+Grifeu|h|3|33|Carretera Port Bou 36|17490||1e4|173||3
+La Goleta|h|2|32|Carrer Pintor Torroella 12|17490||1be|19f||3
+Can Pau I|h||31|Carrer Puig d'Esquer 4|17490|||||3
+Sense especificar|h|2|31|Carrer Major 19|17490|||||3
+Beri|h|2|30|Carrer Creu 16|17490|||||3
+Hostal Empordà|h||24|Carrer Ametllers 2|17490|||||3
+Florida|h||18|Carrer Floridablanca 17|17490|||||3
+Gran Sol|h||17|Carrer Figueres 4|17490|||||3
+Llançà|h||17|Carretera Portbou s/n|17490|||||3
+Casa Narra|h||12|Carrer Castellà 37|17490|||||3
+Miramar|h|1|10|Passeig Marítim 7|17490|||||3
+Hostal Lara|h||9|Carrer Bernat Metge 2|17490|||||3
+Pacreu|h||9|Avinguda Europa 33|17490|||||3
+Alberg Costa Brava|ah|||Carrer Setcases 9|17490||1ad|15o|o

@@ -1,0 +1,4 @@
+@es_castanares|42.2|-3.8|es|Castañares
+Apartahotel Kronoguest|ap||19||||13u|1b7|o
+Hotel Versus|h|3|14|Carretera Logroño|09199||13x|1ce|o
+AT Caradenia|ch|||Calle la Encina 23|||zz|1dh|mo

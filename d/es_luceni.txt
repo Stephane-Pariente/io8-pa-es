@@ -1,0 +1,4 @@
+@es_luceni|41.7|-1.4|es|Luceni
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Alejandro|pe||3|Horno, S/n|50640||zz|18r||7
+La Imperial|h||||||sn|13v|o

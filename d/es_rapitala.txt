@@ -1,0 +1,16 @@
+@es_rapitala|40.4|0.4|es|Ràpita, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Ràpita|h|4|232|Plaça Lluís Companys s/n|43540||1nw|1gk||3
+Juanito|h|1|35|Passeig Marítim s/n|43540|||||3
+Miami Mar|h|4|30|Passeig Marítim 18-20|43540|||||3
+Hostal Agustí|h||27|Carrer Pilar 22-24|43540|||||3
+Llansola|h|2|21|Carrer Sant Isidre 98|43540|||||3
+Plaça Vella|h|2|19|Carrer Arsenal 31|43540|||||3
+Rocamar|h||18|Avinguda Constitució 8|43540|||||3
+Can Batiste|h|3|17|Carrer Sant Isidre 204|43540||1mz|1fi||3
+Casa Ramon|h|2|16|Carrer Arsenal 16|43540|||||3
+Del Port|h|3|16|Avinguda Constitució 6|43540|||||3
+Casa Albert|h||4|Carrer Sant Miquel 3|43540|||||3
+Apartaments Golden Beach|h||||||1mm|1f1|o
+Hotel Carlos III|h||||||1em|17d|o
+Hotel Montecarlo|h||||||1du|16k|o

@@ -1,0 +1,14 @@
+@es_mataro|41.4|2.3|es|Mataró
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Ibis Mataró|h|2|106|Carrer Tordera 2|08302||zf|113||3
+Castell de Mata|h|3|52|Carretera N-II KM 649|08304||14n|1ai||3
+New Hotel Colon|h|3|48|Carrer Colon 6|08301||127|15e||3
+Illa Cristina|h||12|Plaça Illa Cristina 1|08303|||||3
+Alberg Torre Ametller|ah||||||11l|sp|o
+ApartHotel Atenea|h||||||10a|13x|o
+B&B Hotel|h||||||zh|110|o
+Casa Rural Can Marc|mh||||||1fw|12h|o
+Hotel Masia Can Vive|h||||||11c|si|o
+URH Ciutat de Mataró|ap|4|123|Camí Ral 640-648|08302||10m|122|m|3
+Atenea Port de Mataró|ap|4|105|Passeig Marítim, 324|08302||||m|3
+Ateneu Fundació Iluro|ch||||||139|141|mo

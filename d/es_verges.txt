@@ -1,0 +1,3 @@
+@es_verges|0|0|es|Verges
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Alberana|h||21|Carrer de Girona 20|17142|||||3

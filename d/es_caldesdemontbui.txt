@@ -1,0 +1,8 @@
+@es_caldesdemontbui|41.5|2.0|es|Caldes de Montbui
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Balneari Broquetas|h|3|86|Plaça Font del Lleó 1|08140|||||3
+Balneari Termas Victoria|h|3|85|Carrer Barcelona 12|08140|||||3
+Broquetas Balneari|h||83|Plaça de la Font del Lleó 1|08140||11f|18x|o
+Vila de Caldes|h|4|30|Plaça Àngel 5|08140||10x|19d||3
+Hostal de Caldes|h||5|Carrer Major 56|08140|||||3
+Hotel Balneari Termes Victòria|h|||Carrer de Barcelona 12|08140||117|18w|o

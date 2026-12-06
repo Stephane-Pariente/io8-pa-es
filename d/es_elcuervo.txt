@@ -1,0 +1,8 @@
+@es_elcuervo|40.0|-1.6|es|El Cuervo
+Albergue El Abrigo de Tormón|ah||||||1jy|1w9|o
+Albergue Ronin|ah|||Liriazo|44134||16k|241|o
+Casa Moreno|ap||4|Calle Liriazo|44134||15w|23w|mo
+Casa Rural los Manantiales|ap||2|Pilón 10|||15z|24i|mo
+Casa Rural El Refugio del Toril|ch||||||1x7|vj|mo
+Chalet (nom non renseigné)|ch||||||1jz|1w9|mo
+Las Leyendas del Jabal|ch||||||1uv|1ho|mo

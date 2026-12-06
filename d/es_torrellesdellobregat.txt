@@ -1,0 +1,3 @@
+@es_torrellesdellobregat|0|0|es|Torrelles de Llobregat
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Petit Mirador|h|3|6|Carrer Cirerers 15-25|08629|||||3

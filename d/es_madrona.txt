@@ -1,0 +1,6 @@
+@es_madrona|40.7|-4.4|es|Madrona
+Sotopalacio HSR|h|2|12||||1iy|1rc|o
+Casa Rural El Rincón de Pilar|h||||||1cf|1bm|o
+Casa Rural Viento de la Ladera|h||||||1co|1c2|o
+Hostal Matías|mh||||||1nu|10p|o
+Las Margas|h||||||1fj|1pm|o

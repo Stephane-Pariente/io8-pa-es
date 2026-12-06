@@ -1,0 +1,3 @@
+@es_elburgodeosma|41.4|-3.2|es|El Burgo de Osma
+Hostal La Perdiz|mh|||Calle de la Universidad 33|||1fx|13n|o
+La Cañada de Osma|ap|||Calle las Cañadas 16|42300||1fy|11m|mo

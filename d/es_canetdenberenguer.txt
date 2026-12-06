@@ -1,0 +1,9 @@
+@es_canetdenberenguer|39.5|-0.4|es|Canet D'en Berenguer
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Agh Canet|h|4|147|Calle Mare Nostrum 75 - Playa Canet, 75|46529||1e6|1i2||4
+Playa Canet De Berenguer|h|3|39|Avenida Nueve De Octubre (frente Club Nautico), S/n|46529|||||4
+Chispa|h|2|14|Paseo 9 D'octubre, 27|46529||ny6|74d||4
+Hotel La Solana|h||||||nyk|743|o
+Hotel Playa Canet|h||||||1cg|1id|o
+Apartamentos Casa Pichuana|ch||||||nyv|74q|mo
+Maison d'hôtes (nom non renseigné)|mh||||||nyg|74j|mo

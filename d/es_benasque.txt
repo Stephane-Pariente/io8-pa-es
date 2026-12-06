@@ -1,0 +1,21 @@
+@es_benasque|42.5|0.4|es|Benasque
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Sommos Hotel Aneto|h|4|75|Ctra. De Francia, Nº 4|22440||sh|xu||7
+Sommos Hotel Benasque|h|3|69|Ctra. Anciles, 5|22440||s8|y7||7
+Hospital De Benasque|h|3|56|Plan Del Hospital|22440|||||7
+Hotel Llanos del Hospital|h|3|55|Camino Real de Francia|22400||1f5|1my|o
+El Pilar|h|1|52|Avenida De Francia, 55|22440|||||7
+Ciria|h|3|37|Avda. De Los Tilos, S/n|22440|||||7
+Aragüells|h|2|26|Avda. Los Tilos, 1|22440||so|xw||7
+Llibrada|h|2|25|Avda. De Francia, Nº 1|22440||sn|xs||7
+San Antón|h|3|17|Paseo Eriste, 6|22440||sh|xe||7
+Turpí|h|2|17|Ctra. De Francia, S/n Km. 69,5|22440|||||7
+Avenida|h|1|16|Avda. Los Tilos, 3|22440||sq|xw||7
+Parque Natural|h||14|Ctra. Francia, S/n|22440||z1|13m||7
+Solana Ii|h||14|Plaza Mayor, S/n|22440|||||7
+San Marsial|h|3|12|Ctra. Francia, S/n|22440|||||7
+La Neu|h|2|11|Villacampa, 6|22440|||||7
+Solana|h|1|10|Plaza Mayor, 5|22440|||||7
+Vallibierna|h|3|7|C/ Campalets, S/n|22440||sr|wr||7
+Hotel El Puente|h|1|||||sl|xs|o
+Maison d'hôtes (nom non renseigné)|mh||||||yo|13p|mo

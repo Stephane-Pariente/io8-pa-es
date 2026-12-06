@@ -1,0 +1,8 @@
+@es_noainvalledeelorznoainel|42.6|-1.8|es|Noáin (Valle de Elorz) / Noain (Elortzibar)
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Blu Pamplona|h|3|86|Europa 13|31119||10l|1ff|o
+Etxartenea Casa Rural Habitaciones|mh||5|Calle del Burgo 2|||t7|296|o
+Albergue de Peregrinos de Monreal|ah||||||t3|290|o
+Ibis StylesPamplona Noain|h|3||Real 0 S/N|31110|||||10
+Izaga|h|||Noain-Esquiroz. Calle O 7|31110|||||10
+Maisterretxi|mh||||||10l|28v|o

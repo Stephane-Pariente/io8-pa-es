@@ -1,0 +1,4 @@
+@es_calzadilladeloshermanill|42.3|-5.3|es|Calzadilla de los Hermanillos
+Albergue Municipal de Calzadilla de los Hermanillos|ah||6|Calle Mayor 28|24343||10z|14b|o
+Albergue Vía Trajana|ah|||Calle Mayor 55|24343||10z|14s|o
+Hotel rural Casa el Cura|ah||||||11f|13n|o

@@ -1,0 +1,5 @@
+@es_garriguella|42.2|2.9|es|Garriguella
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vilamon Hotel Spa|h|3|10|Plaça Església 5|17780|||||3
+La Plaça|h|3|9|Baixada Església 3|17780|||||3
+Naturaki Niu d'Albera|mh|||Carrer de la Font 21|17780||13l|1ap|o

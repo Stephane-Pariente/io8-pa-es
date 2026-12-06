@@ -1,0 +1,4 @@
+@es_torazo|43.2|-5.6|es|Torazo
+Hostería de Torazo|h|4|30|Plaza de la Sienra 1|33310||1i0|1io|o
+Casa Rural Los Llaureles|h||4|Camino de Miyangües 2|||1jh|1gy|o
+Casa Rural El Rincón de Torazo|ch||||||1i0|1ja|mo

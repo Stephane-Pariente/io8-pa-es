@@ -1,0 +1,4 @@
+@es_prioro|42.7|-5.1|es|Prioro
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Prioro|ah|||Calle las Fuentes 15|24885||1i0|11o|o
+El Molino|h|1||Calle REAL 106|24885|||||8

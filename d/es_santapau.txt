@@ -1,0 +1,10 @@
+@es_santapau|42.0|2.4|es|Santa Pau
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Sastre|h|2|10|Carrer Cases Noves 1|17811||143|1by||3
+Hotel La Fonda De Cal Sastre|h|3|8|Carrer PLACETA DELS VALLS 5-9|17811|||||3
+Can Mencio|h||7|Plaça Major 17|17811||141|1bk||3
+La Casa dels Poetes|h||4|Carrer Pont 27|17811|||||3
+Habitacions Pl.major|h||2|Plaça Major 5|17811|||||3
+Alberg Restaurant Bellavista|ah|||Carretera de Sant Martí 10|17811||14y|1b9|o
+Can Santa|ah||||||13r|130|o
+Casa de Colònies Els Arcs|mh|||Carretera dels Arcs 42|17811||139|1fc|o

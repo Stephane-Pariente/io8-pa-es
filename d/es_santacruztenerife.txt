@@ -1,0 +1,41 @@
+@es_santacruztenerife|28.3|-16.4|es|Santa Cruz Tenerife
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Mencey|h|5|261|C/. Dr. Jose Naveiras, 38|38001|||||2
+Taburiente|h|4|165|C/. Dr. Jose Navieras, 24-A|38001||1c3|14v||2
+Eurostars Atlántida|h|4|112|Avda. Tres De Mayo Esq. Aurea Diaz Flores ,|38005|||||2
+Adonis Plaza|h|3|95|Plaza De La Candelaria, 10|38002||1ag|163||2
+Ac Tenerife|h|4|83|C/ Doctor Allart, 12 Esq. C/ Candelaria, 31|38001|||||2
+Principe Paz|h|3|80|Valentin Sanz, 33-35, Esq. Adelantado,|38002||1av|15f||2
+Adonis La Suite|h|2|73|C/. Bethencourt Alfonso, 8|38002|||||2
+Escuela Santa Cruz|h|4|65|San Sebastian, 152,|38006||19k|131||2
+Nh Tenerife|h|3|64|C/. Candelaria Esq. Dr. Allart, S/N.,|38003||1a6|163||2
+Atlantico Centro|h|2|60|C/. Castillo, 12|38002||1af|15q||2
+Urban Anaga Hotel|h|4|50|C/. Imeldo Seris, 19 Esq. C/. Cruz Verde, 7,|38003|||||2
+Colon Rambla|h|3|49|C/. Viera Y Clavijo, 49|38004||1bl|13p||2
+Adonis Capital|h|2|45|C/. Cruz Verde, 24|38003||1ab|15y||2
+Horizonte|h|1|40|C/. Santa Rosa De Lima, 11|38027|||||2
+Nautico|h|2|40|Profesor Peraza De Ayala Avda.,13, 13|38001|||||2
+Padron|pe|2|33|General Mola, 114, 114|38007|||||2
+Eurostars Atlantida|h|4|32|Avda. Tres De Mayo, 71|38005|||||2
+Oceano Centro|h|1|28|Castillo, 6 ,|38002||1af|15s||2
+Mova|pe|2|21|San Martin, 33, 33|38001|||||2
+Ramos|pe|2|20|Rambla De Pulido, 91, 91|38006|||||2
+Casablanca Bed And Breakfast|pe|1|18|C/. Viera Y Clavijo, 15|38003|||||2
+Tanausu|h|3|18|Padre Anchieta, 8, 8|38005||19i|14p||2
+Milema|pe|1|16|Simon Bolivar, 3, 3|38007|||||2
+Hi Suites|h||13|C/ Emilio Calzadilla 40|38002|||||2
+Padilla|pe|1|11|General Mola, 16 3º - 2º Izda.,|38006|||||2
+Valverde|pe|1|10|Sabino Berthelot, 46, 46|38002|||||2
+Gijon|pe|1|4|Callao De Lima, 37-3.,|38002|||||2
+Bed & Breakfast Dorotea|h|3|2|C/. Jesus Y Maria, 40|38004|||||2
+Casa Armonia Bed & Breakfast|h|3|2|C/. Maria Cristina, 22|38004|||||2
+Casa Kilig|h|3|2|Rambla De Santa Cruz, 90|38004|||||2
+F24|h|||Calle San Vicente Ferrer|_U|||||2
+Hotel Adonis Pelinor|h|2||Calle Bethencourt Alfonso 8|||1aj|162|o
+Innside Tenerife Santa Cruz|h|4||C/ El Pilar|38001|||||2
+Occidental Santa Cruz Contemporáneo|h|3|||||1cb|14v|o
+Silken Atlántida|h|4|||||182|13m|o
+Taro Santa Cruz|h|4||Valentín Sanz|_U|||||2
+Tenerife Art Hostel|ah|||Calle Méndez Núñez 20|||1b5|14g|o
+Tenerife Experience Hostel|ah||||||192|139|o
+EDI Astoria|ap|||Calle Emilio Calzadilla 11|||1ax|15w|mo

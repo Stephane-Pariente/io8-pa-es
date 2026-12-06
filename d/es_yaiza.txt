@@ -1,0 +1,53 @@
+@es_yaiza|28.7|-14.0|es|Yaiza
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+H10 Rubicon Palace|h|5|584|Parcela 100 Urb. Montaña Roja|35570||18z|13l||2
+Grand Hyatt Lanzarote Playa Dorada Resort|h|5|438|Avda. Papagayo|35570||19a|1du||2
+Thb Tropical Island|h|4|414|Bonilla, S/N|35580||1bs|1ck||2
+H10 Lanzarote Princess|h|4|407|Maciot, 1|35570||19s|1ch||2
+Hotel Elba Lanzarote Royal Village Resort|h|4|360|Carretera Faro Pechiguera, S/N|35000||19v|18t||2
+Iberostar Selection Lanzarote Park|h|5|351|Avda. Canarias|35580||17j|18p||2
+Hotel Costa Calero|h|4|340|Urb. Costa Calero, Parc. 113, 114 Y 115, S/N|35570||1oz|29z||2
+Secrets Lanzarote|h|5|335|Puerto Calero S/N,|35570||1o8|28f||2
+Princesa Yaiza|h|5|330|Avenida Papagayo S/N,|35000||19n|1dd||2
+H10 Timanfaya Palace|h|4|305|Montaña Roja, Parc. S-28, S/N|35570|||||2
+Hl Paradise Island|h|4|290|Urb. Montaña Roja Pc 60, Calle Francia|35580|||||2
+Hipotels Natura Palace|h|4|269|Lanzarote, S/N|35580||192|155||2
+Volcan Lanzarote|h|5|255|El Castillo, 1|35580|||||2
+Mynd Yaiza|h|4|238|C/Janubio|35580|||||2
+Monea Royal Mónica|h|3|220|Irlanda, 1|35580|||||2
+Thb Royal|h|3|200|Calle Janubio|35580|||||2
+H10 White Suites|h|4|195|Janubio, 1|35570|||||2
+Cay Beach Sun|h|3|150|Las Breñas, S/N|35570||1ar|1ct||2
+Club Playa Blanca Hoteles López Hl|h|3|136|Sector 56, Montaña Roja,|35570|||||2
+Bluesea Alyssa Suite|h|4|120|Avenida Faro Pechiguera, Sector 40 ( Parcela Ab20 Montaña Roja)|_U|||||2
+Hotel Cordial Marina Blanca|h|4|96|La Cocinilla, 2-4|35580|||||2
+La Cala Suites Hotel|h|5|45|La Gaveta Y La Cómoda, S/N|35570|||||2
+Pueblo Marinero|h|4|43|Castillo Del Aguila, Parcela Pm,|35580|||||2
+Finca De Las Salinas|h||19|La Cuesta, 17|35570||1y1|1uh||2
+Embajador Del Atlantico, El|h||13|La Tegala, 30|_U|||||2
+Casona De Yaiza, La|h||8|C/Valle De Fenauso, 11|35570||1x3|1tz||2
+Hotelito Del Golfo|pe|1|5|Avda. Maritima, 4|35000|||||2
+Aparthotel Rubimar|h|4|||||18d|1g1|o
+Bahia Playa Blanca Caybeach|h||||||197|1jn|o
+Barcelo Playa Blanca|h|4||Parcela Ab1 De Urb. Castillo Del Aguila. Avda. Papagayo|35580||196|1es||2
+Canaryislandshost I Room|mh|||Calle La Breca|35580||19v|1bp|o
+Casa Alice|h|||Calle El Rechabal 17|35580||1ch|1d0|o
+Club Marmara|h|3||Calle Janubio 5|35580||1ay|1di|o
+H10 White Suite boutique Hotel|h|||Calle Janubio 1|35580||19y|1dg|o
+Hotel LIVVO Volcán Lanzarote|h|5|||||17q|1gg|o
+Hotelito El Campo|h|||Calle Vista de Yaiza 104|35570||1yo|1r6|o
+Hotelito La Era B&B|h|||Barranco De La Molina|_U||1xw|1tx||2
+Iberostar Premium La Bocayna Village Bungalows|h||||||19j|1jk|o
+Las Villas Coloradamar|h|||Calle Las Buganvillas 4|35570||190|1jj|o
+Royal Marina Suites Lanzarote|h|4||Calle Barranco Del Agua. Cortijo Viejo|_U|||||2
+Casa elasanna|ch||||35580||1ab|18u|mo
+El Cachazo|ap||||||184|18l|mo
+Las Margaritas|ap||||||196|18v|mo
+Las Terracitas|ap||||||182|193|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lp|21x|mo
+Maison d'hôtes (nom non renseigné)|mh|||8|||1xz|1sp|mo
+Sun Set|ap||||||17u|18s|mo
+Villa Susueta 5B|ap|||31|||1cz|1by|mo
+Villas Brisa Marina|ch||||||1aq|1ce|mo
+Villas Costa Papagayo|ch||||||1aq|1cd|mo
+Villas Nohara|ch||||||1aq|1cd|mo

@@ -1,0 +1,4 @@
+@es_castellar|0|0|es|Castellar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pension La Vega|pe||12|Cr Linares Orcera, Km. 58|23260|||||1
+Gabi|pe||9|Cl Colon 6|23260|||||1

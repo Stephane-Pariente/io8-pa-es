@@ -1,0 +1,4 @@
+@es_tardienta|0|0|es|Tardienta
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Cueva Tardienta Monegros|h|3|8|C/ Afueras, S/n|22240|||||7
+Rotonda|pe||8|C/. Fidel Y Mario Seral, 11|22240|||||7

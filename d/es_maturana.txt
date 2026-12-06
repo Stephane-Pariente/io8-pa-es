@@ -1,0 +1,3 @@
+@es_maturana|42.7|-2.7|es|Maturana
+Casa Rural Sagasti|ch|||Sagasti Zahar kalea 10|01206||1ii|1e2|mo
+La Casa Vieja|ch|||Beheko Etxe kalea 4Y|01206||1im|1ek|mo

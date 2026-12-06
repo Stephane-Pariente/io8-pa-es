@@ -1,0 +1,19 @@
+@es_medinadepomar|42.8|-3.7|es|Medina de Pomar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Casa Paula|mh||||||1gz|3i1|o
+Casa Rural San Vitores|mh||||||1lf|1lu|o
+Casa rural Ricarama|mh||||||14y|1j5|o
+El Amparo De Narcisa|h|4||Calle MOLINO 8|09512||1jo|2z1||8
+El Molino|pe|||Calle Velázquez 3 1 B|09500|||||8
+El Olvido|pe|||Plaza PZA/EL OLVIDO,S/N|09500|||||8
+Hostal Rural Villacobos|mh||||||105|1ou|o
+Hotel Puente Romano|h|3||Calle Cantabria 2|||1he|3hn|o
+Hotel Rural Granja San Julián|h|3||Calle Granja San Julián s/n|09500|||||8
+La Alhama|h|3||Avenida Valle de Losa, s/n|09500|||||8
+La Tizona|h|2||Avenida Santander, 52|09500||113|1l7||8
+Linaje|pe|||Plaza PZA/SOMOVILLA,4|09500||10m|1ni||8
+Posada Torrepalacio La Taxuela|h||||||11x|1eh|o
+Romanca|h|2||Calle CL/SAN ISIDRO, 41|09513||134|1pp||8
+Villacobos|h|2||Cl/san Miguel,19|09500|||||8
+Casa Cristeta|ch||12||||zu|1mt|mo
+Merindades Amazul|ap||||||11y|1nd|mo

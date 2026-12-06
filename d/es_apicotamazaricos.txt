@@ -1,0 +1,4 @@
+@es_apicotamazaricos|42.8|-9.1|es|A Picota - Mazaricos
+Hotel Casa Jurjo|h|2|11|Avenida Trece de Abril 91|15256||12i|ts|o
+Monte Aro|ah||||||194|yv|o
+O Curruncho dos López|h||||||s3|18w|o

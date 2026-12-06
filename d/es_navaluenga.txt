@@ -1,0 +1,17 @@
+@es_navaluenga|40.3|-4.9|es|Navaluenga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Hotelito|h|3|14|Colonia La Chinita|05100||sb|1df|o
+Albergue Sierra de Gredos|ah|||Calle de los Álamos 12|05100||w3|1to|o
+Alma Rosa|h|3||Calle ERMITA 24|05100|||||8
+El Rincón de Gredos|mh|||Calle de los Chopos 12|05100||um|1sg|o
+Nuria|pe|||Calle CRUZ DEL PRADILLO, Nº 4|05100|||||8
+Piedra Caballera|ah||||||tw|17k|o
+Venero Claro By Kerbest|h|3||Camino VENERO CLARO S/N|05100|||||8
+Casa La Peguera de Gredos|ch||||||uj|14e|mo
+Casa Rural La Encinilla|ch||||||ti|1ht|mo
+Casa Rural Las Pavas|ch||||||ve|13c|mo
+Casa Rural Río Alberche|ch||||||st|1f7|mo
+Casa rural La Cabaña de la Peguera|ch||||||tz|16b|mo
+El Cortijo de Gredos|ch||||||sr|1fb|mo
+Motel (nom non renseigné)|mo||||||1d5|1zm|mo
+Quinta Esmeralda|ch||||||sr|1fe|mo

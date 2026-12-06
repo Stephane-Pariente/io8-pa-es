@@ -1,0 +1,4 @@
+@es_pucol|0|0|es|Puçol
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Alba Plaza|h|3|42|Carretera Barcelona, 12|46530|||||4
+Sant Pere Apartment|ap|1|4|Calle Sant Pere, 4|46190||||m|4

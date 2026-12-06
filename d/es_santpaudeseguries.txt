@@ -1,0 +1,6 @@
+@es_santpaudeseguries|42.1|2.2|es|Sant Pau de Segúries
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Habitacions Aurora|h||11|Carrer Freixa 1|17864|||||3
+Can Baral·la|h||10|Plaça Generalitat 6|17864|||||3
+Can Peric|mh||||||1d2|1ca|o
+Els Roures|ap|1|7|Avinguda Mariner 34|17864||192|1b9|m|3

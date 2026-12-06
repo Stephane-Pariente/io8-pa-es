@@ -1,0 +1,20 @@
+@es_sanagustin|27.6|-15.7|es|San Agustin
+Abora Interclub Atlantic|h|3||Calle Los Jazmines 2|35100||1bn|19k|o
+Appartments Puerto O Chico|h|||Calle Las Tabaibas 6|35100||1aj|154|o
+Dunas Don Gregory|h|4|||||1am|15p|o
+Gloria Palace|h||||||1bv|16h|o
+Gloria Pallace San Agustín - Thalasso & Hotel|h||||||1bv|16b|o
+Green Ocean|h||||||1ac|14b|o
+Green Sea|h||||||1ap|13z|o
+Hotel New Folias|h|||Calle Las Retamas 17|35100||1az|16v|o
+Las Flores III|h||||||1ar|16d|o
+Los Caracoles|h|||Calle Los Jazmines 21|35100||1br|18n|o
+Norcopia|h||||||1av|150|o
+Nueva Suecia|h|||Calle Los Jazmines 19|35100||1bn|18x|o
+Paradisus by Meliá Gran Canaria|h|||Calle Las Retamas 3|35100||1bc|17p|o
+Petit Hotel Natura|h|||Calle Las Adelfas 6|||1ax|17r|o
+Sunsuites La Carolina|h|||Calle Los Cardones 3|||1al|166|o
+Tarahal|h|||Calle Las Adelfas 23|35100||1ay|170|o
+Apartamentos Buganvilla|ap|||Calle Los Jazmines 17|35100||1bf|196|mo
+Apartamentos Condor|ap|||Calle Las Ahulagas 7|||1ap|16w|mo
+Galea 2|ap||||||1be|15m|mo

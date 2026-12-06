@@ -1,0 +1,3 @@
+@es_viveda|43.2|-4.2|es|Viveda
+Hotel Restaurante Cueli|h|3||Barrio Puente La Barca|39314||1d4|15p|o
+Posada La Llosa de Viveda|h|||37|||1dj|137|o

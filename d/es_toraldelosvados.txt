@@ -1,0 +1,5 @@
+@es_toraldelosvados|42.4|-6.9|es|Toral de los Vados
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Canada|h|2||Calle EL LAGO 74|24560||13r|x8||8
+Lacelo|h|3||Calle LACELO 35|24530|||||8
+Regueiro Ii|h|1||Avda. Del Ferrocarril, 4|24560|||||8

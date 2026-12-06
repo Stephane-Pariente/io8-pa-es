@@ -1,0 +1,8 @@
+@es_laxe|43.0|-9.2|es|Laxe
+Hostal Bahía|mh|||Rúa Camiño da Besugueira 24|15117||1q8|1ia|o
+Hotel Casa do Arco|h|1||Praza Ramón Juega 1|15117||1pm|1hy|o
+Hotel Playa de Laxe|h|3||Avenida Cesáreo Pondal 27|15117||1o7|1in|o
+Hotel Rural A Torre de Laxe|h|3||Aldea da Torre 11|15117||1g7|1hf|o
+Hotel Vida Mar de Laxe|h|||Rúa Rosalía de Castro 62|15117||1ou|1i3|o
+O Náutico|h||||||1p2|1i0|o
+Cabanas Narea|ap||||||1o6|1j7|mo

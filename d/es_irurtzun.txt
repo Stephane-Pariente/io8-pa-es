@@ -1,0 +1,4 @@
+@es_irurtzun|42.8|-2.0|es|Irurtzun
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Machain|h|||Dos Hermanas 40|31860|||||10
+Plazaola|h|3||Aralar 8|31860||x3|1as||10

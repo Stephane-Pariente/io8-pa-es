@@ -1,0 +1,12 @@
+@es_nerva|37.5|-6.8|es|Nerva
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Vazquez Diaz|h|1|27|Cl/ Cañadilla, Nº 51|21670||1in|1wf||1
+Hacienda Buena Vista|h||||||25d|283|o
+Hostal Atalaya|h||||||1hk|1ku|o
+Hostal Restaurante Estación Nueva|h||||||1e6|14o|o
+La Caldera Vieja|h||||||1ay|17t|o
+El Malacate Del Tinto|x||14|Calle Cañadilla Nº 53|21670||||m|1
+El Romerito|ch||5||||1ae|11e|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||14c|28j|mo
+Chalet (nom non renseigné)|ch||||||1iv|1xg|mo
+Hôtel (nom non renseigné)|h||||||1j5|1w0|mo

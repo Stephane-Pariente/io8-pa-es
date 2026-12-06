@@ -1,0 +1,8 @@
+@es_losyebenes|39.3|-4.1|es|Los Yébenes
+Jardines El Artillero|h||25||||23r|1sn|o
+Albergue Dehesa Boyal|ah|||Carretera de los Cortijos|45470||1hl|1gk|o
+Hostal Agripino|h|||Plaza Príncipe de Asturias 7|||2yu|2jf|o
+Hostal Restaurante Casa Apelio|h|||Calle Real Arriba 1|45470||26c|1rs|o
+Hotel Montes de Toledo|h||||||28t|1uv|o
+Casa rural Cantarranas|ch||||||2pj|1pt|mo
+La Casona de Los Yébenes|ap|||Calle Pelayo 45|45470||26f|1tk|mo

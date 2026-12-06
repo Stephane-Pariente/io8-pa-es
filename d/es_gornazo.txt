@@ -1,0 +1,3 @@
+@es_gornazo|43.3|-4.1|es|Gornazo
+Hotel Mirador de Gornazo|h|3|||||tt|v2|o
+Lunada|h|||Calle el Alto 49|||ry|v4|o

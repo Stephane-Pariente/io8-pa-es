@@ -1,0 +1,5 @@
+@es_ventosa|42.3|-2.8|es|Ventosa
+Albergue San Saturnino|ah||6|Calle Mayor 33|26371||t0|1cg|o
+Hotel Casona de Las Águedas|h||4|Plaza Santa Coloma 11|26371||st|1c3|o
+Loft & Garden|mh||2|Callejón San Andrés 3|26371||sr|1bs|o
+Auberge de jeunesse (nom non renseigné)|ah||||||sw|1bt|mo

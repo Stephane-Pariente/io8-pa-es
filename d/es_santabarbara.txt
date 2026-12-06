@@ -1,0 +1,5 @@
+@es_santabarbara|0|0|es|Santa Bàrbara
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Venta de la Punta|h|2|22|Carrer Major 209|43570|||||3
+Diego Hotel-Restaurant|h|2|21|Carretera Sénia s/n|43570|||||3
+Arasa|h||8|Carrer Major 31|43570|||||3

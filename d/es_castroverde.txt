@@ -1,0 +1,9 @@
+@es_castroverde|42.8|-7.5|es|Castroverde
+Pensión Residencia Cortés|mh||9|Rúa da Feira 48|27120||1rg|1c1|o
+A Pociña de Muñiz|ah||3||27142||1oe|u8|o
+Albergue San Mateo|ah||3|Rúa da Feira 2|27130||1o0|1yo|o
+Albergue de Peregrinos de Castroverde|ah||3||27122||1rt|1e1|o
+Albergue de Peregrinos do Cádavo (Baleira)|ah||2||||1od|1yt|o
+Albergue Porta Santa|ah||||||1ny|1yn|o
+Hotel Prados|mh|1|||||yl|10r|o
+Lucio Rodinso|ap||||||1we|1hk|mo

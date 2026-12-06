@@ -1,0 +1,4 @@
+@es_tavernesblanques|0|0|es|Tavernes Blanques
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Estela|h|1|14|Avenida Cortes Valencianas, 120|46016|||||4
+Abelardo|h|1|13|Avenida Corts Valencianes, 60|46016|||||4

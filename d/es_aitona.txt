@@ -1,0 +1,6 @@
+@es_aitona|41.2|0.1|es|Aitona
+Albergue Camí de Sirga|ah||||||18t|1he|o
+Cal Marsal|ap||5|Carrer de Fraga 7|25182||29t|2ra|mo
+Torre Roca|ap||3||||23v|2la|mo
+Chalet (nom non renseigné)|ch|||Gebut 13|25170||28s|37v|mo
+Urlaub nach Mass Camp|ch||||||1az|1ok|mo

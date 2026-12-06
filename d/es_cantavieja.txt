@@ -1,0 +1,10 @@
+@es_cantavieja|40.3|-0.6|es|Cantavieja
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel&spa Balfagon-alto Maestrazgo|h|4|49|Avda. Maestrazgo, 20|44140||1q1|1i0||7
+La Posada|pe||9|C/ Garcia Valiño, 6|44140||1qs|1i4||7
+Alberg La Parreta|ah||||||13z|2fn|o
+Casa Rural El Portillo|mh|||Calle El Portillo 3|44140||1r9|1i6|o
+Hospedería Palacio Iglesuela del Cid|h|4||Calle Ondevilla 4|44142||1ef|265|o
+La Antigua Botiga|mh|||Calle Mayor 22|44142||1es|25y|o
+Muun|h||||||1y9|279|o
+Casa Sastre|ch||||||1et|25w|mo

@@ -1,0 +1,4 @@
+@es_asseixas|42.8|-8.0|es|As Seixas
+Albergue de peregrinos das Seixas|ah||3||27205||13x|wx|o
+Albergue Casa Goriños|ah||||27205||13k|wf|o
+Casa camiño|ah||||||13a|sk|o

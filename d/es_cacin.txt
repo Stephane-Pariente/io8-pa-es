@@ -1,0 +1,3 @@
+@es_cacin|0|0|es|Cacin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Bar El Almendro|h|1|5|Calle Nueva Nº 38|18129|||||1

@@ -1,0 +1,4 @@
+@es_campdevanol|42.1|2.0|es|Campdevànol
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Sèquia Molinar|h|3|21|Carrer Fulla 12|17530||y2|1bg||3
+Mas Pujol|ap||||||143|xn|mo

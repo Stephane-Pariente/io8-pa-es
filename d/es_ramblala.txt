@@ -1,0 +1,6 @@
+@es_ramblala|0|0|es|Rambla, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Atalaya De La Campiña|h|3|16|Autovia A45 Córdoba-málaga, Salida 27|14540|||||1
+Murgis|pe||13|Carrera Baja, Nº 1|14540|||||1
+Los Billares|h|1|12|Consolacion, Nº 7|14540|||||1
+Garlu|h|1|8|Calle Redonda Nº 29|14540|||||1

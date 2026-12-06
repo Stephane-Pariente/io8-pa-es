@@ -1,0 +1,5 @@
+@es_ciruena|42.2|-3.1|es|Cirueña
+Albergue Virgen de Guadalupe|ah||7|Calle Barrio Alto 1|26258||1n3|1l4|o
+Pensión Casa Victoria|mh||4|Plaza del Horno 8|26258||1md|1ko|o
+Albergue San Jorge|ah|||Calle Real 77|||1dh|14c|o
+Albergue Turístico Victoria|ah|||Calle Prado San Andrés 10|26258||1me|1l3|o

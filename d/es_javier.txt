@@ -1,0 +1,11 @@
+@es_javier|42.4|-1.4|es|Javier
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Xabier|h|3|45|de la Abadía 2|31411||1hl|1fc|o
+Albergue de Ruesta|ah||12||||1gg|2hw|o
+Albergue Juvenil|ah||||||19w|1s2|o
+Albergue Juvenil y de Grupos|ah|||Calle Mayor|||19z|1s5|o
+Albergue Sierra de Leyre|ah||||||1pa|1ie|o
+El Mesón|h|2||De la Abadía 14 S/N|31411||1h8|1fx||10
+Hostal Restaurante Arangoiti|h||||||1p5|1jc|o
+Señorío de Monjardín|h||||||1p0|1ja|o
+Chalet (nom non renseigné)|ch||||||1a0|1sa|mo

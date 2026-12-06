@@ -1,0 +1,49 @@
+@es_calp|38.5|-0.1|es|Calp
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Solymar Gran Hotel The One|h|4|330|Calle Benidorm, 3|03710|||||4
+Ar Diamante Beach|h|4|285|Avenida Juan Carlos I, 48|03710||15u|1c6||4
+BAHIA CALPE by Pierre & Vacances|h|4|277|Avenida Valencia, 24|03710|||||4
+Roca Esmeralda|h|3|212|Calle Ponent, 1|03710|||||4
+Rh Ifach|h|4|193|Avenida Juan Carlos I, S/n.|03710|||||4
+Porto Calpe|h|3|67|Avenida Avda Puerto, 7|03710||12x|1ba||4
+Aparthotel Carriosol|ap|2|17|Urbanización Carrio Park, 7 C|03710|||||4
+The Cook Book Gastro Boutique Hotel|h|4|16|Urbanización Marisol Park, 1-a|03710|||||4
+Calpe|h|2|14|Calle L'esport, 4|03710|||||4
+Rioka Calp|pe||12|Plaza Ifach, 5|03710|||||4
+Terra De Mar|h|1|12|Calle De La Justicia, 31|03710||14f|145||4
+El Parque|pe||11|Calle Portalet, 4|03710|||||4
+La Paloma Ii|h|1|11|Partida Benicolada, 6 F|03710||157|142||4
+Gran Sol|h|2|10|Urbanización Gran Sol, 6-b|03710|||||4
+El Hidalgo|pe||9|Avenida Rosa De Los Vientos, Complejo Santa Marta-bloque 1, 101|03710|||||4
+La Paloma|h||9|Carretera Calpe-moraira, Urb. Los Pinos, 23-g|03710|||||4
+Galeon Boutique|h||8|Calle Puchalt, 18|03710|||||4
+Maravillas Del Mundo|h|2|8|Calle Huelva, 4|03710|||||4
+Casa Dia Y Noche|h|2|7|Partida Benicolada, 4l|03710|||||4
+Crespo|pe||7|Calle La Pinta, 1|03710|||||4
+Casa Los Pinos|pe||6|Partida Los Pinos, 2c|03710||13d|151||4
+Casa La Diferencia|pe||5|Urbanización La Canuta De Ifach, 45 A|03710|||||4
+Casa Sardonix|pe||4|Urbanización Carrió 22 B, 49|03710|||||4
+Med Time|h|1|4|Calle De La Justicia, 11|03710|||||4
+Plaza Ifach|pe||4|Plaza Ifach, 1, Lc 1|03710|||||4
+4you|ah||||||13g|19k|o
+AR Galetamar|h|3|||||16f|1cx|o
+AR Imperial Park SPA Resorts|h||||||1au|1ab|o
+AR Roca Esmeralda - Wellness & Spa Hotel|h|||Calle del Ponent 1|03710||15o|1cn|o
+Albergue Abargues|ah||||||16d|1c1|o
+Apartotel Parques Casablanca|h||||||1b0|1da|o
+Bahia Calpe|h||||||13i|154|o
+Calpe Beach|h|||Avinguda de València 14|03710||13o|14s|o
+Hotel Apartamento Pueblo Mar|ap|||Carrer del Maestro Serrano 2|03710||145|157|o
+La Hidalgo|mh||||||18s|1eq|o
+Pension Centrica|mh||||||145|14x|o
+SH Ifach|h||||||13i|1b5|o
+Solymar Gran Hotel|h|4||Carrer de Benidorm 3|03710||13j|15i|o
+Sunsea Village|h|||Partida Maryvilla 33R|03710||127|yh|o
+Estimar Calpe Suitopia 3 & Three|ap|4|232|Avenida Europa, 2|03710||||m|4
+Port Europa|ap|3|144|Avenida Europa, 21|03710||||m|4
+Galetamar|ap|3|113|Urbanización La Caleta, 28|03710||||m|4
+Apolo XVIII|ap|||Carrer de l'Alfàs del Pi 2|03710||134|1b9|mo
+Girasoles V|ap|||Carrer Llevant 5-12|03710||11p|u7|mo
+Gran Sol Hills|ap|||Urbanizacion Gran Sol 24T|||1c2|1bw|mo
+Hôtel (nom non renseigné)|h||||||15b|12a|mo
+Villa Alium|ch|||Partida Carrio 16J|03710||19l|1c9|mo

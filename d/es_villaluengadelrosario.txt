@@ -1,0 +1,11 @@
+@es_villaluengadelrosario|36.5|-5.5|es|Villaluenga del Rosario
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Fonda Ana Mari|mh|||Calle Mártires 1|11611||1in|vr|o
+Rincón Scout Cura Carlos|ah|||Calle José Pérez 13|11611||1il|vy|o
+Casa Victoria|ap||||||1ik|vg|mo
+Casa de la Abuela|ap|||Calle Nuestra Sra. del Rosario 24|11611||1ip|vg|mo
+Casa del Anafe|ap|||Calle Real 26|11611||1il|vc|mo
+Casa del Coral|ap|||Calle Nuestra Sra. del Rosario 22|11611||1iq|vg|mo
+Casa del Municipal|ap|||Calle Poeta Pérez Clotet 8|11611||1io|vk|mo
+La Payoyía|ap|||Calle Carazola 1|11611||1ig|va|mo
+Posada (la)|ap|3||Calle Torre|11611||1ik|v8|m|1

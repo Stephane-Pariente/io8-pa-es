@@ -1,0 +1,4 @@
+@es_munana|0|0|es|Muñana
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Carrascal|h|3||Carretera NACIONAL 110, KM. 286|05540|||||8
+El Pentágono|h|2||Calle Carretera S/N|05540|||||8

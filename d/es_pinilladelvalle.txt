@@ -1,0 +1,15 @@
+@es_pinilladelvalle|43.3|-5.3|es|Pinilla del Valle
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue de peregrinos de San Esteban de Leces|ah||6||||19q|1gj|o
+Hotel El Carmen|h|2|||||16m|1he|o
+Hotel La Biesca|h||||||18f|1n2|o
+Hotel Ribadesella|h||||||165|1l1|o
+Hotel Tereñes Costa|h||||||1bx|1kh|o
+Hotel Villadesella|h||||||19d|1nn|o
+Hotel rural El Faro|h||||||1bt|1oi|o
+La Casa Del Cantero|h|||Avda Del Rio 35|28749||191|1os||9
+Apartamentos Rurales Los Picos de Tereñes|ch||||||1bg|1je|mo
+Casa Rural El Acebo|ch||||||18t|1n8|mo
+Casa Rural El Nozal|ch||||||18u|1n8|mo
+Chalet (nom non renseigné)|ch||||||18n|1mf|mo
+La Quintana de Ribadesella - Casas Rurales|ch||||||15s|1gt|mo

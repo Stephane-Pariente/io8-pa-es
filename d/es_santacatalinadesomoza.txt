@@ -1,0 +1,3 @@
+@es_santacatalinadesomoza|42.3|-6.3|es|Santa Catalina de Somoza
+Albergue Hospedería San Blas|ah||2|Calle Real 11|24718||174|136|o
+Albergue y Centro de turismo rural El Caminante|ah|||Calle Real|24718||174|13d|o

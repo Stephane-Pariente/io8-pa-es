@@ -1,0 +1,3 @@
+@es_pinarel|0|0|es|Pinar, El
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Pinar|pe||7|Cuartel, S/n|18658|||||1

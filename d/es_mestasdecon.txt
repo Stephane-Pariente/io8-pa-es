@@ -1,0 +1,21 @@
+@es_mestasdecon|43.2|-5.2|es|Mestas de Con
+Casa Lavin|mh||6||||13l|1fd|o
+Casa rural Canaima|mh||6||||13w|1fo|o
+Albergue Palacio de la Teyería|ah||||||12z|1e8|o
+Alojamiento rural el Bellucu|mh||||||13v|1fo|o
+Auseva|h|2|||||v7|12z|o
+Casa Rural La Heredad de la Cueste|h||||||17h|1ac|o
+Gran Hotel Pelayo|h|4|||||u2|14e|o
+Hotel Cerro La Nina|h|4|||||17e|1g1|o
+Hotel Corru San Pumés|h||||||13i|1fg|o
+Hotel Intrigado I & II|h||||||13l|18a|o
+Hotel La Ruta de Cabrales|h||||||13v|1ez|o
+Hotel Villa de Mestas|h||||||12p|1f8|o
+La Ercina|h||||||13r|17e|o
+Apartamentos rurales El Picoretu|ap||||||139|1fv|mo
+Apartamentos rurales La Candaliega|ap||||||13j|1fa|mo
+Casa Rural La Casina|ch||||||13r|17i|mo
+Casa Rural la Jae|ch||||||1hn|1ev|mo
+Casa Rural la Taberna|ch||||||1hy|1ee|mo
+Casa rural Priena|ch||||||ug|15d|mo
+Hôtel (nom non renseigné)|h|||Covadonga, 25, 25|33589||u6|15f|mo

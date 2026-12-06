@@ -1,0 +1,14 @@
+@es_zumaia|43.1|-2.4|es|Zumaia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Zumaia Hotela|h||16|Alai auzategia 12|20750||1h6|149|o
+Albergue Santa Klara|ah||||||1i8|10r|o
+Casa Flores|mh|||Artadi auzoa 1|20750||1ic|16d|o
+Casa Rural Jesuskoa|mh|||Oikia auzoa 45|20759||1eb|1br|o
+Flysch|h|2||San Telmo, 2|20750||1j2|136||11
+Hotel Talasoterapia Zelai|h|||Larretxo auzunea 16|20750||1jf|12y|o
+Karakas zar|mh|||Artadi auzoa 26|20750||1i1|18h|o
+San Jose komentua|ah|||Arritokieta kalea|20750||1in|136|o
+Santa Klara Nekazalturismoa|mh|||Andremarialdea sakabanatua 2|20750||1i9|10q|o
+Zelai|h|1||Larretxo, 16|20750|||||11
+Zumaia|h|1||Alai Auzoa 13|20750|||||11
+Apartamentos Tomás|ap|||12|20750||1ic|132|mo

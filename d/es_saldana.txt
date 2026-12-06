@@ -1,0 +1,7 @@
+@es_saldana|0|0|es|Saldaña
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Condado De Saldaña|h|1||Calle HOSPITAL 10|34100|||||8
+Hosteria Meson La Brasa|h|2||Calle LUIS VIVES 11|34100|||||8
+Hotel Rural El Marqués|h|3||Calle MARQUES DE VALDAVIA 1|34100|||||8
+La Ribera|h|1||Calle C/EXTRAMUROS, S/N|34100|||||8
+Salse|h|1||Avenida AVDA. DE LA CONSTITUCIÓN, Nº 21.|34100|||||8

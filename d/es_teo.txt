@@ -1,0 +1,7 @@
+@es_teo|42.6|-8.7|es|Teo
+Compostela Inn|ah||||||1tf|16w|o
+Hotel Congreso|h|4||Rúa das Mámoas de Montouto 4|||1tn|16k|o
+Hotel Los Tilos|h|||Rúa do Carballo 3|15894||1wh|189|o
+Motel Montecarlo|mo|||Travesía de Montouto 33|||1t7|171|o
+Pazo Cibrán|h||||||1nf|1g7|o
+Pensión María Castaña|mh||||||1j2|15x|o

@@ -1,0 +1,9 @@
+@es_bubion|36.8|-3.5|es|Bubión
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+"las Terrazas De La Alpujarra"|h|2|17|Pl Placeta Del Sol S/ 0|18412|||||1
+Apartementos|mh||||||15b|13z|o
+Hostal Las Terrazas|mh|||Plaza del Sol 12|||15a|145|o
+Hotel Villa de Bubión|h|3||Barrio Alto|18412||15t|14e|o
+La Sevillana|mh||||||15d|14d|o
+Casa Antonio|ch|||Calle Carril 11|18412||15f|148|mo
+Villa Turistica De Bubion|ap|3||Cl Barrio Alto S/ 0|18412||||m|1

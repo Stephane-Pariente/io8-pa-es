@@ -1,0 +1,3 @@
+@es_nuevaandaluciamarbella|36.4|-5.1|es|Nueva Andalucía, Marbella
+Hotel del Golf|h||||||uq|10h|o
+Los naranjos de Marbella|ap||2|Los naranjos de Marbella 75|29660||u4|15b|mo

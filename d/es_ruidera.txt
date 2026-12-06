@@ -1,0 +1,14 @@
+@es_ruidera|38.8|-3.0|es|Ruidera
+Doña Ruidera|h||16|Calle Peazo lo Alto 5|13249||1cg|w1|o
+Hostal La Mancha|h|2|15|Calle José María Aparicio 27|13249||1dk|wg|o
+Hotel Entrelagos|h|2|15|Carretera Lagunas de Ruidera|13249||19x|vz|o
+El Mirador de Ruidera|mh||10|Calle Encina 10|13249||1ca|wn|o
+Casa Rural Belén|ah||||||1dd|wg|o
+Casa Rural El Pajar de Puchero|mh|||Calle Tomilla 1|13249||1dk|x2|o
+Casa Rural La Torca|mh|||Nogal 3|13249||1dh|x7|o
+Hostal Guadiana|ah|||Calle José María Aparicio|13249||1ds|wp|o
+Hotel Matias|h|||Carretera Lagunas de Ruidera|13249||1aw|wr|o
+Casa Laureana|ap||3|Calle Coladilla 9|13249||1cu|w7|mo
+Chalet Bellavista|ch|||Calle Higuera|13249||1d5|x0|mo
+Los Panchos Turismo Rural|ap|||Calle Roble 1|13249||1cg|wx|mo
+Residencial Montes de Ruidera|ap|||Calle Nueva 20|13249||1db|x6|mo

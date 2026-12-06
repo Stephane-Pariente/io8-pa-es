@@ -1,0 +1,4 @@
+@es_bermellar|0|0|es|Bermellar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Bermellar|h|3||Calle LARGA 43|37291|||||8
+Orgullo Rural|h|4||Calle RECOBEROS 11|37291|||||8

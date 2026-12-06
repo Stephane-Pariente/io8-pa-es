@@ -1,0 +1,9 @@
+@es_sanmedel|42.1|-3.8|es|San Medel
+San Pedro de Cardeña|mh||24||||1kq|1hf|o
+Casa Rural El Cauce|mh||4|Calle Real 47|09199||1se|1kq|o
+Camino de Santiago|h||||||1sp|1u6|o
+Casa El Tomillo|h||||||1sf|1sv|o
+Casa Rural La Cerca de Doña Jimena|mh|||Calle del Rosario 86|||166|1n7|o
+Casa rural las Calendas|mh||||||1nm|1nc|o
+Los Braseros|h|3|||||1sr|1tb|o
+CR La Tenada|ch|||Calle Escuadra 2|||1fu|1d9|mo

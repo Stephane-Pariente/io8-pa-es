@@ -1,0 +1,6 @@
+@es_amarillagolf|27.9|-16.8|es|Amarilla Golf
+Apartamentos Parque Verde|h|||Avenida José Miguel Galván Bello|38639||102|1g7|o
+Apartment Gold del Sur Tenerife - Ocean View|h|||Av. Maria Los Angeles Ascanio Cullen 19|38639||zh|1g5|o
+Golf Plaza|h|4|||||zh|1gj|o
+Las Adelfas|h||||||zv|1gl|o
+Sunningdale Village|h||||||zn|1gw|o

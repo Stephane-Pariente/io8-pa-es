@@ -1,0 +1,7 @@
+@es_aljucen|38.9|-6.5|es|Aljucén
+Hotel rural Termas Aqua Libera|h||6|Calle Real 24|06894||13v|1ar|o
+Albergue "Río Aljucén"|ah||||||13x|1ax|o
+Albergue Annalena|ah||||||13o|1b7|o
+Casa Rural "La Bóveda"|mh|||Avda. Extremadura 25|06894||14c|1b2|o
+Hotel Balneario Fuentes del Trampal|h||||||21k|1fy|o
+Termas Aqua Libera|mh|||Calle Real 22|||13w|1ar|o

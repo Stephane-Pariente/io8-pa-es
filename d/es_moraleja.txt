@@ -1,0 +1,4 @@
+@es_moraleja|39.9|-6.8|es|Moraleja
+Hostal Delphos|h|||Avenida Pureza Canelo 19|10840||1b1|13x|o
+Hostal Restaurante El Volante|h||||||1ap|142|o
+La Pizarra|h|||Avenida de Lusitania 19|||1a5|140|o

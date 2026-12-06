@@ -1,0 +1,13 @@
+@es_carolinala|38.1|-3.9|es|Carolina, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel La Perdiz|h|4|89|AUTOPISTA AUTOVÍA DE ANDALUCÍA Km 268|23200|||||1
+Orellana Perdiz|h|2|18|Cr Madrid-cadiz, Km. 265 0|23200||1i8|2eh||1
+Los Jardineros|pe||13|Cl General Sanjurjo 1|23200|||||1
+Orellana Perdiz Nuevas Poblaciones|h|3|11|Autovia De Andalucia, Km. 266|23200|||||1
+Orellana Perdiz Ii|h|2|10|Cr Madrid-cadiz, Km. 265 0|23200|||||1
+El Retorno|pe||4|Cl General Sanjurjo 5|23200|||||1
+Casa Marchena|h||||||tb|30d|o
+La Gran Parada|h||||||1br|28e|o
+Casa Cuartel Centenillo|ch||||||1t8|1b6|mo
+Hôtel (nom non renseigné)|h||||||1ic|2ej|mo
+Hôtel (nom non renseigné)|h||||||1ef|2dr|mo

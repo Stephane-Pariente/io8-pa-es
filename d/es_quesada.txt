@@ -1,0 +1,10 @@
+@es_quesada|37.7|-3.2|es|Quesada
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Sierra De Quesada|h|2|28|Avda. De Ubeda, S/n|23480||14h|zk||1
+Casa Rural "Casa Adrián"|mh||||||14t|10t|o
+Casa Rural "La Casa del Sastre"|mh||||||14t|10n|o
+Hotel Turismo Rural " Amores" Casa 1|h||||||14u|11d|o
+Hotel Turismo Rural " Amores" Casa 2|h||||||14v|11d|o
+Los Arcos|h||||||14t|10q|o
+Casa Rural El Bache|ch|||Calle El Bache|23480||14n|11f|mo
+VTAR casa la loba|ch||||||14q|117|mo

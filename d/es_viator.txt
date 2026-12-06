@@ -1,0 +1,3 @@
+@es_viator|0|0|es|Viator
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Curra|h|2|7|Cl Garcia Moreno, 18|04240|||||1

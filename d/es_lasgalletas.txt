@@ -1,0 +1,4 @@
+@es_lasgalletas|27.9|-16.8|es|Las Galletas
+Aparthotel Westhaven Bay|h||||||t8|16n|o
+Duende del sur|ah||||||u4|15z|o
+Ona Alborada|h|||Avenida Fernando Salazar González|38631||ub|14s|o

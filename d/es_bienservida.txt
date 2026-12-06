@@ -1,0 +1,5 @@
+@es_bienservida|38.3|-2.8|es|Bienservida
+El Arbol Rojo|ah||||||1gd|190|o
+Hostal Paco|h||||||1od|1gm|o
+Hotel Florida|h|||Avenida Doctor Cuerda Menéndez 1|||1oe|1gq|o
+Casa rural Tio Emilio|ap|||Calle Arroyo 8|||1ny|1gq|mo

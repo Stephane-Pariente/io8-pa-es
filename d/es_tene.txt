@@ -1,0 +1,4 @@
+@es_tene|43.0|-6.2|es|Tene
+Albergue de Arrojo|ah||||||1cq|1lg|o
+Albergue de Escalada|ah||||||1kh|1fe|o
+Casa Rural El Quintanal|ch|3|||||1lw|1kn|mo

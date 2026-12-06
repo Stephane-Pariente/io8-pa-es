@@ -1,0 +1,7 @@
+@es_burgoraneroel|42.3|-5.4|es|Burgo Ranero (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Peregrino|h|1|10|Calle C/FRAY PEDRO DEL BURGO, 36|24343||y6|1eh|o
+Casa El Cura|h|3||Calle LA CARRETERA 13|24343|||||8
+Castillo Benavente|h|2||Calle PARCELA 89, POLIGONO 29|24343|||||8
+La Costa Del Adobe|pe|||Calle REAL 79|24343|||||8
+Piedras Blancas I|h|2||Calle FRAY PEDRO 32|24343|||||8

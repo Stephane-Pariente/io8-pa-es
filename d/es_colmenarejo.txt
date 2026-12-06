@@ -1,0 +1,4 @@
+@es_colmenarejo|0|0|es|Colmenarejo
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Ruben|h|1||CALLE Vistalegre 13|28270|||||9
+Yusta|h|||AVDA de Pablo Iglesias 12|28270|||||9

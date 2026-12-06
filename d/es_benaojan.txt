@@ -1,0 +1,7 @@
+@es_benaojan|36.6|-5.4|es|Benaojan
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Dehesilla|h|3|31|Ctra.ronda Benaojan|29370|||||1
+Molino Del Santo|h|2|18|Cl Barriada Estacion 0|29370||vc|15p||1
+Molino Cuatro Paradas|h|2|11|Avda. La Dehesilla Snº|29370||x3|18d||1
+Cueva Del Gato|h|2|7|Cl Cueva Del Gato 0|29370||z5|19f||1
+Hotel Rural Los Pintores|h||||||x7|14x|o

@@ -1,0 +1,5 @@
+@es_margalef|41.1|0.6|es|Margalef
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Els Tres Pins|h||8|Carrer Afores s/n|43371|||||3
+Ca Calbet|h|||Carrer Baix 12|43371||1f6|16t|o
+Refugi de Margalef - El Raco de la Finestra|ah||||||1f6|16o|o

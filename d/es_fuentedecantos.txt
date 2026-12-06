@@ -1,0 +1,19 @@
+@es_fuentedecantos|37.9|-6.6|es|Fuente de Cantos
+Albergue Juvenil|ah||||||34l|21d|o
+Albergue Municipal|h||||||1fp|1dm|o
+Albergue Municipal "Las Moreras"|ah|||Ronda de Segura de León 3|06260||1g2|2ha|o
+Albergue Público de Peregrinos - Calzadilla de los Barros|ah|||Calle Encarnación 3|06249||33o|25w|o
+Albergue Turístico Miramolín|ah||||||1yr|2zd|o
+Albergue Turístico Vía de la Plata|ah||||||2nm|27m|o
+Casa Rural El Aquila|h|||Carretera 32|||1yq|2zw|o
+Casa Rural Tentudía|h||||||1l9|20r|o
+Casa Vicenta|mh|||Calle Real 33|06240||2oj|2b4|o
+El Zaguán de la Plata|ah|||Calle de Lerena 40|06240||2oe|29o|o
+Fuentenueva|h|1|||||2u7|zp|o
+Hostal DP El Pilar|h||||||1fv|2ja|o
+Hostal El Rinconcillo|h||||||1h7|2is|o
+Hostal Extremadura|h||||||1h1|2it|o
+Hotel Rural La Fábrica|h||||||2pn|2ao|o
+Oikos|h||||||1gc|2iq|o
+Auberge de jeunesse (nom non renseigné)|ah||||||34m|21a|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle Real 36|06240||2om|2b3|mo

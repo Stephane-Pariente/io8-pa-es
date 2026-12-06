@@ -1,0 +1,5 @@
+@es_abiada|42.9|-4.5|es|Abiada
+Albergue Juvenil Alto Campoo|ah||||||11l|13l|o
+Albergue Nando Agosti|ah||||||12h|zu|o
+Albergue Picos de Europa-Alto campoo|ah||||||11d|13e|o
+La Corza Blanca|h|3|||||11g|13j|o

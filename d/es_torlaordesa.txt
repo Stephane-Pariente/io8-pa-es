@@ -1,0 +1,4 @@
+@es_torlaordesa|42.5|-0.3|es|Torla - Ordesa
+Hotel Ordesa|h|4||Carretera de Ordesa|||12s|1gx|o
+San Nicolás de Bujaruelo|ah||||||1i2|1hk|o
+Apartamentos Casa Matietas|ap||3|Plaza de Aragón 3|22376||zb|1g1|mo

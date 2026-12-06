@@ -1,0 +1,5 @@
+@es_ferrerasdearriba|41.7|-6.3|es|Ferreras de Arriba
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Guarida De La Lleira|h|2||Calle Cementerio 17|49335|||||8
+Casa rural La Lavadera|ch||||49335||1im|sm|mo
+El Zoela|ch||||||13v|v4|mo

@@ -1,0 +1,3 @@
+@es_priego|40.3|-2.6|es|Priego
+Albergue|ah||||||1w9|tt|o
+Casa Rural Finca Salto del Ciervo|h|||Carretera Priego - Albendea 21|16800||180|1vh|o

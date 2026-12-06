@@ -1,0 +1,3 @@
+@es_rocianadelcondado|0|0|es|Rociana Del Condado
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal Monteluna|h|1|6|Calle Alambique Nº 1|21720|||||1

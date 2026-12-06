@@ -1,0 +1,27 @@
+@es_portdepollenca|39.7|2.9|es|Port de Pollença
+Cabot Hobby Club Apartments|h|3|54|carrer del Roure 1|07470||1hw|1de|o
+Eolo Affiliated by FERGUS|h|3|50|Plaza del Ingeniero Gabriel Roca 2|07470||1ld|1eo|o
+Apartaments Coral|mh||2|carrer de Formentor|07470||1me|1fq|o
+Bahía de Pollença|h||||||1hr|1cp|o
+Bellavista|mh||||||1l6|1ec|o
+Cabot Las Velas Apartments|h|3||carrer del Falcó 14|07470||1ij|1c2|o
+Cabot Romantic|h|3||passeig de Londres 46|07470||1j0|1dj|o
+Cabot Siller Apartment|h|||Carrer del Bot 5|07470||1iw|1di|o
+Cabot Villa Can Borras|h|||carrer del Falcó|07470||1it|1c3|o
+Galeón|h||||||1hk|1de|o
+Habitat|h||||||1kc|1ap|o
+Hostal Borràs|mh||||||1lr|1ek|o
+Montelín|h||||||1jq|1da|o
+Villa Concha|h|||carrer de la Nansa|||1jo|1d3|o
+la Goleta|h|4||Passeig Saralegui 118|07470||1kh|1e3|o
+Anita apartments|ap||5|carrer de Formentor 26|07470||1lm|1ey|mo
+Apartamentos Can Denga|ap|||Carrer de l'Almirall Cervera 11|07470||1lu|1eu|mo
+Cabot Villa Sa Sini|ap|||Carrer de la Llimonera|07470||1hq|1d3|mo
+Can Coll|ch||||||1n0|1cn|mo
+Can Lluc|ch||||||1mz|1d7|mo
+Chalet (nom non renseigné)|ch||||||1mr|1cj|mo
+Falcó|ap||||||1iq|1ce|mo
+La Barraca|ch||||||1n3|1cw|mo
+Leo complex|ap||||||1jt|1b4|mo
+Villa Pelota|ch||||||1mi|1da|mo
+Villa Veloco - Cycling Villa|ch|||carrer del Pinsà 30|07470||1j9|1bp|mo

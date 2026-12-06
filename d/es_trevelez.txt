@@ -1,0 +1,11 @@
+@es_trevelez|36.8|-3.4|es|Trevelez
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Fragua|h|1|14|Cl San Antonio 4|18417|||||1
+Mulhacen|pe||14|Cr Carretera De Ugijar S/n|18417|||||1
+Hotel Rural Pepe Alvarez|h|1|10|Plaza Francisco Abellan, 16|18417|||||1
+La Fragua Ii|h|2|10|Posadas S/n|18417||1kd|11b||1
+Pepe Álvarez|h|1|10|Plaza Francisco Abellán 16|18417||1j5|11q|o
+" Regina "|h|2|8|Pl Francisco Abellan S/ 0|18417|||||1
+" Fernando "|h|1|5|Cl Pista Barrio Del Medio S/ 0|18417|||||1
+Hotel Nueva Alcazaba|h|||Carretera de Órgiva a Trevélez|||1c0|10c|o
+Apartamentos Sietes Lagunas|ap||||||1k8|10h|mo

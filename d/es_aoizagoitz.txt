@@ -1,0 +1,10 @@
+@es_aoizagoitz|42.6|-1.6|es|Aoiz / Agoitz
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Apartamento La Harinera|mh||||||1f7|1rl|o
+Beti-Jai|h|||Santa Agueda 2|31430||1fq|1sj||10
+Casa Rural Lore Etxea|mh||||||1ff|1s8|o
+Itxasoenea|h|||Las Eras 3|31430|||||10
+Juandecay|h||||||1ce|1nj|o
+Matxikok Enea|ah||||||1fm|1s0|o
+Muskilda|h||||||1dm|134|o
+Lolain House|ch||||||1cz|1ng|mo

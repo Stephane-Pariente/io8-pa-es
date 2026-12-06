@@ -1,0 +1,5 @@
+@es_laspresillas|43.2|-4.1|es|Las Presillas
+El Centro|mh||||||xp|12d|o
+Helguera Palacio Boutique Antique|h|5|||39679||wz|x7|o
+Posada El Crucero|mh|||Barrio El Crucero 16|39679||xv|125|o
+Posada Los Lienzos|ch|||Barrio El Acebal 1|39679||yc|12z|mo

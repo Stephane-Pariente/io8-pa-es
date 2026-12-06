@@ -1,0 +1,4 @@
+@es_lapobladesegur|42.1|0.8|es|la Pobla de Segur
+Bertran|h|1|||||uz|10r|o
+Fonda Can Fasersia|h|||Carrer Major 4|25500||14t|1am|o
+Angelina Appartements|ap||||||14y|1am|mo

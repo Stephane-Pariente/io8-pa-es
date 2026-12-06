@@ -1,0 +1,23 @@
+@es_baiona|42.0|-9.0|es|Baiona
+Hotel Bahía Baiona|h|3|89|Avenida de Santa Marta 13|36308||vm|195|o
+Pazo Pías|h||31|Camino da Cabreira 21|36370||x0|1gp|o
+Hotel Anunciada|h|2|28|Rúa de Ventura Misa 58|36300||xb|15x|o
+Albergue Playa de Sabaris|ah||2|Rúa da Porta do Sol 55|||um|1de|o
+Albergue Estela do Mar|ah||1||||xr|14y|o
+Cais|h|||Rúa do Alférez Barreiro 3|36300||x1|16a|o
+Casa Rural San Antón|mh|||Calle Santo Antón 32|36308||uq|12t|o
+Casa Soto|mh|||Rúa Laxe 7|36300||x4|15m|o
+El Mosquito|h|||Rúa de Ventura Misa 32|36300||x5|162|o
+Hostal Santa Marta|mh||||||vk|18v|o
+Hostel Albergue Baionamar|ah|||Rúa Venezuela 2a|||x1|14r|o
+Hotel Avenida|h|||Avenida de Xulián Valverde|36393||vh|1eq|o
+Hotel Baiona|h|2|||||x0|15u|o
+Hotel Carabela La Pinta|h||||||xd|15c|o
+Hotel Pazo de Mendoza|h|||Rúa Elduayen 1|36300||x3|165|o
+Hotel Pinzón|h||||||xd|15v|o
+Hotel Vasco da Gama|h|||Avenida de Xosé Pereira Troncoso 18|36393||uy|1e4|o
+Parador Nacional de Baiona|h|||Avenida Arquitecto Jesus Valverde 3|36300||yy|15k|o
+Tres Carabelas|h||||||xb|15t|o
+Apartamentos Turísticos Villa Zoila Baiona|ap||6|Tomás Mirambel 2|36300||xq|14i|mo
+Apartamentos Ababides|ap||||||wt|13o|mo
+Apartamentos turisticos Vila do Mar|ap||||||w6|14b|mo

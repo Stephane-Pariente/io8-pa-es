@@ -1,0 +1,5 @@
+@es_villaquirandelosinfantes|42.1|-4.2|es|Villaquirán de los Infantes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa rural Wambalore|mh||||||so|1mw|o
+La Palloza|h|1||Barrio BARRIO DE LA ESTACION, S/N|09226||wd|1iz||8
+El Nogal|ap||||||y3|1ki|mo

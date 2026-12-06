@@ -1,0 +1,6 @@
+@es_rodalquilar|36.7|-2.2|es|Rodalquilar
+Hotel Los Patios - Parque Natural|h|||Camino al Playazo|04115||17a|1du|o
+La Buena Estrella|ap||4|Calle Pólvora 3|04115||14t|184|mo
+Cortijo La Negrita|ap|||Calle Mimbre 2|04115||154|18q|mo
+El Jardín de los Sueños|ch||||04115||14t|1a8|mo
+casa La Reja|ap|||Calle Reja 6|04115||14p|18b|mo

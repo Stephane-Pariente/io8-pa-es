@@ -1,0 +1,5 @@
+@es_castrocontrigo|42.0|-6.3|es|Castrocontrigo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Edu Y Amaya|pe|||Calle ALLENDE, S/N|24734|||||8
+Henis|pe|||Plaza LA CONCORDIA 34|24735|||||8
+Valle Del Eria|h|4||Calle ANTONIO JUSTEL 11|24735||1fr|vp||8

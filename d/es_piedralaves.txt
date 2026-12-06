@@ -1,0 +1,11 @@
+@es_piedralaves|40.2|-4.9|es|Piedralaves
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Canela|h|3|3|Calle C/MAJALHORNO, S/N.|05440||yx|1m2|o
+ALMANZOR (Cierre Temporal)|h|2||Progreso, 2|05440|||||8
+Albergue Turístico Valle de la Salud|ah||||||xs|18b|o
+Campamento Valle del Tiétar|mh||||||z2|1kw|o
+Hospedería Trastámara|h|2||Avenida CASTILLA Y LEÓN 49|05440|||||8
+Mainz|h|1||Avenida CASTILLA Y LEON 27|05440|||||8
+Salesianos albergue|ah||||||rz|1zj|o
+San Roque|h|3||Paraje DE LOS GUIJUELOS S/N|05440|||||8
+Chalet (nom non renseigné)|ch||||||uf|1we|mo

@@ -1,0 +1,4 @@
+@es_moredasoberlugo|42.3|-7.8|es|Moreda, Sober, Lugo
+Casa Grande de Rosende|h|||Estrada Sober ‐ Lama dos Campos ‐ Rosende (LU‐P‐5902)|27460||17i|1e1|o
+Pazo Moreda|h|||Lugar Moreda 1|27466||1br|1ik|o
+Rectoral de Anllo|mh||||||12p|1ca|o

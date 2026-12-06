@@ -1,0 +1,29 @@
+@es_espinosadelosmonteros|42.9|-3.8|es|Espinosa de los Monteros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hotel Rural El Balcón de Montija|h||13||||15b|2f6|o
+Valgala|h|4|10|Calle Bajada de la Iglesia 1|||1ct|1wt|o
+Hotel Rural "La Casa del Montero"|h|3|8|Bajo la Iglesia 2|||1cu|1wr|o
+Acogida Peregrinos|ah||||||17t|1cf|o
+Albergue Juvenil|ah||||||1a6|21m|o
+Albergue Municipal de Peregrinos|ah||||||1cn|1vd|o
+Albergue de Cornejo|ah||||||yd|1c3|o
+Casa Rural Río de Lunada|mh||||||1ra|1gi|o
+El Rincón|h|2||Plaza Sancho García, 6|09560|||||8
+Hotel Rural El Hogar Del Ciclista|h|3||Calle BAJO LA IGLESIA 2|09560|||||8
+Hotel Rural La Casa Encanto|h|3||Calle PUENTE EL CANTO 16|09560||1ci|1wy||8
+Hotel Rural Valgala|h|4||Calle BAJADA DE LA IGLESIA 1|09560|||||8
+Posada Real El Prado Mayor|h|||53|||17p|1d1|o
+Posada Real Torre Berrueza|h||||||1d3|1xt|o
+Sancho Garcia|h|2||Plaza PL. SANCHO GARCIA, NUM. 4|09560||1d2|1wr||8
+Torre-Palacio de los Alvarado|h|3||Calle el Palacio 16|||12c|2fw|o
+Casa Rural Merindades|ch||3||||17z|2bk|mo
+Doña Aba|ch|3|3||||1dx|1vm|mo
+Albergue de Estacas de Trueba de los Escolapios|ch||||||1mh|wa|mo
+Casa Rural Camino El Bernacho|ch||||||1s3|1ep|mo
+Casa Rural El Cajigal|ch||||||1d1|282|mo
+Casa Rural El Jardín de la Estrella|ch|||Calle Mayor 4|||13l|25f|mo
+Casa Rural Las Machorras II|ch||||||1o7|1ln|mo
+Casa Rural Los Monteros|ch|||Calle del Progreso 38|||1cr|1ya|mo
+Casa Rural Rincón Pasiego|ch||||||1oz|14u|mo
+Casa Rural Salcedillo|ch||||||1qq|1gb|mo
+El Cagigal Espinosa|ap||||||1ea|1w5|mo

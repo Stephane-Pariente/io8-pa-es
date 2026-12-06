@@ -1,0 +1,5 @@
+@es_pedrosilloelralo|43.2|-5.1|es|Pedrosillo el Ralo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Carolina|h|2||Ermita, 4|37427||118|14x||8
+Olimpia|h|3||Carretera GOMECELLO, KM. 3,150|37427|||||8
+Portal De La Armuña|h|2||Carretera N-620 BURGOS-PORTUGAL KM 222,5|37427|||||8

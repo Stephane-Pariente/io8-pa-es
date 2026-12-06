@@ -1,0 +1,6 @@
+@es_lasolana|38.7|-3.4|es|La Solana
+Hostal Restaurante San Jorge|h|2|21|Carretera de Manzanares|13240||1vu|158|o
+Hospedería Santa Elena|h||9||||141|17z|o
+Albergue Juvenil Vallehermoso|ah||||||1a9|1to|o
+Apartamento Dulcinea|ap||||||13q|188|mo
+Los Pocicos|ch||||||152|184|mo

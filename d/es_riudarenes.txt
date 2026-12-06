@@ -1,0 +1,7 @@
+@es_riudarenes|41.7|2.6|es|Riudarenes
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Brasa|h|2|20|Carrer Santa Coloma de Farners 21|17421|||||3
+Motel L'Entrada|h|2|19|Carretera Santa Coloma s/n|17421|||||3
+Hostal Mallorquines|h||17|Carrer Les Mallorquines 13|17421||wv|10t||3
+Can Fané|h|2|8|Barri Mallorquines 17|17421|||||3
+Granja escola Can Masó|mh||||||11a|zp|o

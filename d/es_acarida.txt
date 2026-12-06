@@ -1,0 +1,5 @@
+@es_acarida|43.4|-7.0|es|A Caridá
+Albergue de Peregrinos A Caridá|ah||1||||15j|1ce|o
+Albergue La Xana|ah|||Avenida de Asturias 18|33750||15r|1c8|o
+Apartamentos Casa Josefina|h||||||15v|1bk|o
+Mesón Sayane|h|1||Avenida de Asturias 6|33750||15w|1bt|o

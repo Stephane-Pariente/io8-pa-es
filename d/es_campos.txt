@@ -1,0 +1,42 @@
+@es_campos|38.8|1.2|es|Campos
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Fontsanta Hotel-thermal, Spa & Wellines|h|5|37|CAMPOS- COLONIA SANT JORDI KM 8, S/N. 07630 CAMPOS, Mallorca|07630|||||5
+Hostal C´an Pep|h|1|21|Carrer CALAMAR, 8. 07639 Ràpita (La), CAMPOS, Mallorca|07639|||||5
+Es Lloquet-the Secret Place|h||17|Polígon 3, PARC. 72 I 729. 07630 CAMPOS, Mallorca|07630|||||5
+Es Mitjorn|h||10|477-1 DEL POLÍGON, 18. 07630 CAMPOS, Mallorca|07630||1ds|s0||5
+Son Cosmet|h||10|Carretera CAMPOS-SA RAPITA KM 2 PARCELA 289 POLIGONO 4, S/N. 07630 CAMPOS, Mallorca|07630||4t8|dv7||5
+Agroturisme Es Gallicant|h|||" " 535|||4mc|e8z|o
+Apartamentos Los Ángeles|h||||||1dv|rt|o
+Can Cantó de Marina|h|||Camí de Ses Covetes|||4d5|dq6|o
+Casa Padrina|h|||camí de sa Sorda|||4mp|dmx|o
+Es Lloquet|h||||||4mc|dps|o
+Hostal Ca'n Pep|mh|||Carrer Calamar 6|07639||4ch|dgp|o
+Petit Hotel Es Figueral|h|||camí d'es Figueral nou Petit Hotel es Figueral|||4of|ede|o
+Sant Blai|h||||||4m7|e5t|o
+Segles|h|||Carrer de Santanyí 4|07630||4uw|e1i|o
+Son Barceló Mas|mh|||Camí d'Es Clot de Sa Mata Son Barcelo Mas|||4pk|ect|o
+Son Marge|h||||||4e6|e2v|o
+Vibra Del Mar Aparthotel|ap||||||1ds|s8|o
+agroturisme d'Es Revellar|h||||07630||4tl|dpe|o
+es Palmer|h||||||4ei|e0j|o
+es Torrent|h||||||4m0|dqw|o
+sa Carrotja|h||||||4s1|eh6|o
+sa Creu nova|h||||||4w2|e17|o
+Alex Finca|ch||||||4jm|eiq|mo
+Appartement touristique (nom non renseigné)|ap||||||4ez|e0i|mo
+Can Dameto|ap||||||49o|dol|mo
+Can Punta|ch||||||4mj|egs|mo
+Chalet (nom non renseigné)|ch||||||4wn|e8a|mo
+Es Mateus|ch||||||4p1|duw|mo
+Finca "Na Pont"|ch||||||4pi|ebt|mo
+Finca Can Llop|ch|||Poligono 15, Parcela 361 361|07630||4nn|e8q|mo
+Finca Sa Sinia|ch||||||4gj|e0s|mo
+Hôtel (nom non renseigné)|h||||||4mw|dye|mo
+Hôtel (nom non renseigné)|h||||||4zf|dor|mo
+Hôtel (nom non renseigné)|h||||||4gm|dra|mo
+Hôtel (nom non renseigné)|h||||||4gz|dzi|mo
+Las Tortugas|ch||||||4tn|dsg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||4cc|dgu|mo
+Son Bieló|ch||||||4cq|dbg|mo
+S’ermita apartments|ap|||Camí de Sant Blai|07630||4o5|e60|mo
+Villa Sa Caseta|ch||||||4kr|egm|mo

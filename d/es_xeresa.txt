@@ -1,0 +1,4 @@
+@es_xeresa|38.9|-0.4|es|Xeresa
+Albergue Municipal "Massís del Mondúver"|ah|||Avinguda del Mar 24|46790||v9|1ey|o
+Casa Rural El Somni|ah||||||v1|ui|o
+Casa Rural Montdúver|mh|||Carrer d'Elies Frasquet 1|46758||sx|w7|o

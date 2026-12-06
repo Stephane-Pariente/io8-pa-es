@@ -1,0 +1,6 @@
+@es_sardondeduero|41.5|-4.6|es|Sardón de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Abadía Retuerta Le Domaine|h|5||Carretera NACIONAL 122, KM 332,5|47340||we|1gj||8
+Jac|pe|||Plaza PLAZA MAYOR 11|47340|||||8
+Sardon|h|2||Avenida AVDA. SORIA, KM. 335|47340|||||8
+Sardón Rural La Puerta De La Ribera|h|1||Avenida De Soria, S/n|47340|||||8

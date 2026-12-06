@@ -1,0 +1,7 @@
+@es_santestevesesrovires|41.3|1.7|es|Sant Esteve Sesrovires
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Dolce Barcelona Resort by Wyndham|h|4|150|Carretera Martorell a Capellades 19,5|08635|||||3
+DoubleTree by Hilton Barcelona Golf|h||150|Carretera de Martorell a Capellades|08635||1h8|15a|o
+Les Torres|h|3|40|Carrer Copernic s/n|08635|||||3
+Les Torres|h||22|Carrer Copernic s/n|08781|||||3
+Ortigosa|h||4|Carrer Montserrat 31|08635|||||3

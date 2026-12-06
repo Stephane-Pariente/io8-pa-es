@@ -1,0 +1,8 @@
+@es_alcaracejos|40.3|-5.0|es|Alcaracejos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Las Tres Jotas|h|1|17|C/ Rafael Aguirre, Nº 39|14480|||||1
+Miguel Angel|h|2|12|C/ San Isidro, 19|14480||z2|a1m||1
+El Parador|h|1|9|C/ José Ventura, 17|14480||atb|19t||1
+Hostal Restaurante La Dehesa De Los Pedroches, S.l.|h|1|9|Cta. El Viso, S/n|14480|||||1
+Venus|mo||||||aun|18c|o
+Rental Room Villanubla|ap|||Calle Panaderos 3|47620||as1|1bc|mo

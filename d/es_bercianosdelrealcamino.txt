@@ -1,0 +1,9 @@
+@es_bercianosdelrealcamino|42.2|-5.3|es|Bercianos del Real Camino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue La Perala|ah||20|Camino de Sahagún|24325||1gj|19b|o
+Albergue Santa Clara|ah||12|Travesía Comunión 2|24325||1gd|173|o
+Hostal-Restaurante Rivero|h||8|Calle Mayor 12|24325||1g9|17s|o
+Albergue Parroquial de Bercianos de Real Camino|ah||5|Calle Santa Rita 11|24325||1fs|16m|o
+Albergue El Sueve|ah||4|Calle la Iglesia 21|24325||1fw|16r|o
+Albergue Bercianos 1900|ah||2|Calle Mayor 49|24325||1ga|181|o
+Rivero|h|1||Calle MAYOR, 12|24325|||||8

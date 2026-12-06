@@ -1,0 +1,6 @@
+@es_alins|42.4|1.2|es|Alins
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vall Ferrera|h|2|17|Carrer Martí 1|25575||1gb|z7||3
+Salòria|h|2|16|Carrer Únic s/n|25574|||||3
+Montaña|h||12|Carrer Major 7|25574|||||3
+Habitacions Saloria|h||5|Plaça Major s/n|25574|||||3

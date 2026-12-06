@@ -1,0 +1,7 @@
+@es_arou|43.0|-9.3|es|Arou
+Apartamentos María de Lucía|ap||2||||1ex|1ht|mo
+Casa de Piedra|ap||2|Rúa Principal 6|15121||1f1|1hk|mo
+Villa O Curro De Arou|ap||2|Rúa de Abaixo 12|15121||1f8|1hf|mo
+Apartamento O Curro De Arou 1|ap||1|Rúa de Abaixo 14|15121||1f7|1he|mo
+O Cobijo de Elva|ch||||||1eu|1hl|mo
+Os Faros Pisos Turísticos|ap|||Rúa da Praia 3|15121||1f3|1ho|mo

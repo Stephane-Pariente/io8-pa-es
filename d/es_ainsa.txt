@@ -1,0 +1,21 @@
+@es_ainsa|42.3|0.0|es|Aínsa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mesón De Aínsa|h|3|60|C/ Sobrarbe, 12|22330||v6|130||7
+Apolo Xi|h||47|Avd. Sudiera, Nº 36|22330|||||7
+Sánchez|h|3|40|Avda. Sobrarbe, 10|22330||vn|12x||7
+Pirineos|h||38|Avda. De Sobrarbe. 7|22330|||||7
+Apolo|h|3|30|C/ Pineta, 4|22330|||||7
+Dos Rios Origen|h|2|20|Avda. Central, 2|22330|||||7
+Dos Rios Central|h|3|18|Avda. Central, 4|22330|||||7
+Villa Románica|h|3|17|C/ Santa Cruz, 21-23|22330||wb|12v||7
+Los Arcos|h|2|7|Plaza Mayor, 23|22330|||||7
+Los Siete Reyes|h|2|6|Plaza Mayor, S/n|22330||wn|12j||7
+Posada Real|h|2|6|C/ Escaleretas, 2-4-6|22330||wj|12h||7
+Albergue Mora de Nuei|ah||5|Calle Portal de Abajo 2|22330||w6|12t|o
+Hotel Apartamento Dos Rios Ainsa|h|2|5|Avda. Central, 4|22330|||||7
+Sanchez|h|3|5|Avenida Sobrarbe, Nº 10|22330||vn|12x||7
+Fonda Carrera|ah|||Plaza Mayor 1|22360||15q|11f|o
+Hotel Dos Ríos|h|||Avenida Central 4|22330||vt|136|o
+Restaurante Hotel Turmo|h||||||15h|117|o
+El Palacete de Aínsa|ap||2|Plaza Mayor 33|22330||wk|12m|mo
+Appartement touristique (nom non renseigné)|ap||||||11r|10r|mo

@@ -1,0 +1,4 @@
+@es_vinyolsielsarcs|0|0|es|Vinyols i els Arcs
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Futurotel Cambrils Paradise Resort|h|4|65|Travessera CARRETERA NACIONAL 340 1146|43850|||||3
+Olimar II|ap|3|56|Carrer Cristòfor Colom 3|43391||||m|3

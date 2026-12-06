@@ -1,0 +1,5 @@
+@es_villanuevadelaconcepcion|36.8|-4.7|es|Villanueva de la Concepción
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Posada Del Torcal|h|3|11|DISEMINADO 363, POLG. 164, PARC. 141 Nº - Calif.Nº 363|29230|||||1
+Albergue de Peregrinos|ah|||Calle Almería 2|||zw|1b7|o
+El Torcal|mh||||||10t|1bj|o

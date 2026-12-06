@@ -1,0 +1,5 @@
+@es_olmosdeatapuerca|42.2|-3.7|es|Olmos de Atapuerca
+Albergue Municipal de Olmos de Atapuerca|ah|||Calle La Iglesia|09199||1hb|1af|o
+Casa rural Casarrota|mh||||||1h0|1ac|o
+Casa rural La Serrezuela|mh||||||1h4|1ac|o
+Casa rural Los Olmos de Atapuerca|mh||||||1h8|1ag|o

@@ -1,0 +1,12 @@
+@es_lalin|42.4|-8.4|es|Lalín
+Albergue de Peregrinos de Bendoiro|ah||2||||24s|1to|o
+Albergue Municipal Vicente Agulló|ah||||||1ns|1ys|o
+Albergue de Peregrinos de Dozón|ah||||||1b3|2om|o
+Hotel Alda Lalín|h|||Rúa da Corredoira 84|36510||223|24c|o
+Hotel Palacio|h|||Rúa Matemático Rodríguez 10|36500||20x|27z|o
+Hotel Pontiñas|h|||Rúa Da Ponte 82|36500||21s|26l|o
+Hotel Residencia Naval do Espiño|h|||Lg Espiño-filgueira 21|36512||22z|20r|o
+Hotel Spa Norat Torre do Deza|h|||Autopista Central Gallega 2000|36500||23j|1xu|o
+Auberge de jeunesse (nom non renseigné)|ah||||||20i|27r|mo
+Casa Bubela|ap||||||1ad|2q4|mo
+Casa das Minas|ap||||||190|1bn|mo

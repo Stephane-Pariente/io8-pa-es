@@ -1,0 +1,11 @@
+@es_ponts|41.8|1.0|es|Ponts
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Boncompte|h|2|34|Plaça Sant Cristòfol 1|25740||w3|1fa||3
+Catalunya|h||23|Avinguda Font de Valldans 3|25740|||||3
+Pedra Negra|h|2|18|Carretera Seu d'Urgell 108|25740|||||3
+Cadí|h||9|Carretera Seu d'Urgell 34|25740|||||3
+Terra Nosa|h||6|Carretera Lleida s/n|25740|||||3
+Alberg de la Torre|ah||||||1bp|1jo|o
+Alberg de la Torre de Rialb|ah||||||1bp|1jq|o
+Hostal Jardí|ah|||Passatge del Pinyolar 1|25740||w1|1fp|o
+Hotel Restaurant Pedra Negra|h||||||y0|1i0|o

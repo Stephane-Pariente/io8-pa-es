@@ -1,0 +1,5 @@
+@es_esquiroll|41.9|2.2|es|Esquirol, l'
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cabrerés Hostal de Muntanya|h||10|Carrer Major 26|08511|||||3
+Collsacabra|h||10|Passeig Gorgues 8|08511||112|1b3||3
+L'Esquirol de l'Esquirol|ap||||||11r|1av|mo

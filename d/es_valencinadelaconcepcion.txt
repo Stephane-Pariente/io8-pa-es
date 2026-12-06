@@ -1,0 +1,4 @@
+@es_valencinadelaconcepcion|0|0|es|Valencina De La Concepcion
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Girasoles|h|2|57|Ctra. Se-184, Km. 4,04|41907|||||1
+Yit Vereda Real|h|4|55|CARRETERA GINES-VALENCINA Km 2 Compl.Dom. URBANIZACIÓN LAS BRISAS|41907|||||1

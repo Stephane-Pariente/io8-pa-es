@@ -1,0 +1,4 @@
+@es_cadalsodelosvidrios|0|0|es|Cadalso de los Vidrios
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Cadalso|h|2||CALLE Ronda de la Sangre 22|28640|||||9
+San Jose|h|||CALLE Doctor Menéndez 2|28640|||||9

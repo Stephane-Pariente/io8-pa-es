@@ -1,0 +1,3 @@
+@es_iterodelavega|42.1|-4.4|es|Itero de la Vega
+Hostal Puente Fitero|ah|2|8|Calle JUAN JOSÉ LÓPEZ 2|34468||1fu|143|o
+Albergue La Mochila|ah|||Calle Santa Ana 3|34468||1g1|13e|o

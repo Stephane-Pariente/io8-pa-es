@@ -1,0 +1,4 @@
+@es_serradilladelarroyo|40.4|-6.5|es|Serradilla del Arroyo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Milla Rural|h|1||Calle IGLESIA 20|37596|||||8
+La Casa del Médico|ch|||Calle las Suertes 18|37531||xr|11x|mo

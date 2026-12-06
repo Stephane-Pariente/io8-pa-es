@@ -1,0 +1,7 @@
+@es_huertaderey|41.6|-3.5|es|Huerta de Rey
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue|ah||||||1fh|18r|o
+Camino Del Cid|h|1||Calle Arias de Miranda, 89|09430||1ui|16o||8
+Casa rural la Casa de la Abuela Pilar|mh||||||209|v2|o
+Hostal Casa Vedrines|h|1||Calle Arias de Miranda 81|09430|||||8
+CR La Tejera|ch||7|Calle Arias de Miranda 32|||1tu|16q|mo

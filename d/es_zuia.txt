@@ -1,0 +1,5 @@
+@es_zuia|42.8|-3.0|es|Zuia
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+La Casa Del Patron|h|2|14|San Martin, 2|01130||17j|1e0|o
+As Hotel Express Altube|h|2||Area Servicio A-68, 4|01139|||||11
+Nagusi|h|3||Domingo de Sautu 32|01130||17h|1du||11

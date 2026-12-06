@@ -1,0 +1,5 @@
+@es_malagon|39.0|-4.0|es|Malagon
+Casa Rural Luciano|h|2|6|Calle Tercia 38|13420||1b7|14m|o
+Hotel Las Navas|h|2||Avenida del Santo 82|13420||19k|12y|o
+Los Molinos|mh||||||19u|140|o
+Hôtel (nom non renseigné)|h||||||1nk|t4|mo

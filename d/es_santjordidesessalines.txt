@@ -1,0 +1,7 @@
+@es_santjordidesessalines|38.7|1.3|es|Sant Jordi de ses Salines
+Bossamar|h|||Carrer de sa Pobla 1|07817||1fl|tj|o
+Grand Palladium Palace Ibiza Resort & Spa|h|||Carrer de la Ciutat de Palma|07817||1d8|rw|o
+Grand Palladium White Island Resort & Spa|h|||Carrer de la Ciutat de Palma|07817||1dl|sg|o
+The Site Hotel Ibiza|h|5||Carretera de Platja d'en Bossa|07817||1es|sw|o
+The Unexpected Ibiza Hotel|h|5||Carretera de Platja d'en Bossa|07817||1f5|t6|o
+Ushuaïa Club|h|5||Carretera de Platja d'en Bossa 10|07817||1fe|ta|o

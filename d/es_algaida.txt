@@ -1,0 +1,14 @@
+@es_algaida|39.4|2.7|es|Algaida
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Hostatgeria|h||33||||zc|1qt|o
+LJS Randa|h|4|25|Carrer FUENTE, 21. 07629 Randa, ALGAIDA, Mallorca|07629|||||5
+Son Xotano|h||16|Carretera PINA -SENCELLES, KM 1´5, S/N. 07220 Pina, ALGAIDA, Mallorca|07220|||||5
+AG Treurer|h||8|Ctra. Llucmajor-Algaida Km 5,7|07210||129|1mk|o
+Petit Algaida Hotel|h||8|carrer de la Ribera 1|07210||18q|1i9|o
+Finca Raïms|h||5|carrer de la Ribera 24|07210||18v|1ip|o
+Finca Cas Misser|h||||||1gi|1ez|o
+Santuari de Cura|x||33|Zona Santuari de Cura, 07210. 07210 ALGAIDA, Mallorca|07210||||m|5
+Caseta de Son Vidal|ch||||||11d|1q3|mo
+Finca Flor y Mar|ch|||Diseminado es Rafalet 21|07210||1ie|1co|mo
+Hôtel (nom non renseigné)|h||||||18r|1nk|mo
+Mark and Ellen|ch||||||1pt|1gm|mo

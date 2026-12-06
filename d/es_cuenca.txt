@@ -1,0 +1,40 @@
+@es_cuenca|39.8|-2.3|es|Cuenca
+Exe Cuenca|h|4|81|Avenida Juan Carlos I|16004||1yx|1cg|o
+NH Ciudad de Cuenca|h||74|Ronda de San José 1|16004||20t|1ak|o
+Hotel RC Ramón y Cajal|h|2|39|Calle Ramón y Cajal 49|||22s|19q|o
+Hotel Cueva del Fraile|h|3|36|Carretera de Buenache de la Sierra|||28q|1o9|o
+Pradaria|h||12||||1h9|1f8|o
+Green River Hostel|ah||8|Avenida de la Virgen de la Luz 15|16002||255|198|o
+Arcas de Agua|h||||||1g8|1fy|o
+Arévalo|h||||||238|19x|o
+Cabañas Rurales las Mendrosas|ah||||||2kl|29r|o
+Casa Rural Mirabueno|h||||||24k|1et|o
+El Pretil del Olmo|ah|||Calle Pretil 16|||2rm|21c|o
+Hospederia Ballesteros|h||||||1im|14g|o
+Hospedería Seminario Conciliar de San Julián|h||||||251|1az|o
+Hostal Cortés|h|||Calle Ramón y Cajal 45|16004||22u|19q|o
+Hostal Gaudí|h||||||23q|1ai|o
+Hostal Isis|h||||||1hg|1jh|o
+Hostal La Ribera del Júcar|h||||||257|19v|o
+Hostal Residencia Castilla|h||||||22x|19b|o
+Hostal Tabanqueta|h|||Calle Trabuco 13|16001||265|1bq|o
+Hotel Convento del Giraldo|h|4|||||25l|1bd|o
+Hotel El Tablazo|h|2|||||3cd|1nc|o
+Hotel Francabel|h|3|||||230|194|o
+Hotel LB Villa de Cuenca|h||||||1r0|1f3|o
+Hotel Leonor de Aquitania|h|3||Calle de San Pedro 30|||25z|1bl|o
+Hotel Pedro Torres|h||||||231|19j|o
+Hotel Plaza|h||||||218|1aq|o
+Hotel Valmar - Villar de Olalla|h||||||1ni|t1|o
+La Moraleja|h||||||34v|1hn|o
+Parador Nacional de Cuenca|h|4||Subida a San Pablo|16001||25k|1c8|o
+Posada San Martín|ah||||||24y|1b7|o
+Posada de San José|h||||||25m|1bg|o
+Alizaque Lodge|ap||||||267|1bu|mo
+Apartamentos turísticos Villacaramel|ch||||||337|1gt|mo
+Appartement touristique (nom non renseigné)|ap||||||253|1b3|mo
+Casa Garrote|ap||||||24y|1b5|mo
+Casa de Alfonso VIII|ap||||||255|1b7|mo
+Huerto de Mateo Arana|ap||||||24r|1b5|mo
+La Casita de Nerea|ap||||||253|1b8|mo
+Los Ojos de la Mora|ap||||||263|1bl|mo

@@ -1,0 +1,3 @@
+@es_granjuelala|0|0|es|Granjuela, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Madrid 2000|pe||4|C/gran Capitán, 22|14207|||||1

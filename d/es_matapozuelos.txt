@@ -1,0 +1,4 @@
+@es_matapozuelos|0|0|es|Matapozuelos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Lienzero|h|4||Plaza MAYOR 4|47230|||||8
+Los Tejares|h|3||Calle VENTOSA SN|47230|||||8

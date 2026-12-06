@@ -1,0 +1,4 @@
+@es_sanpedrodebedoya|43.0|-4.7|es|San Pedro de Bedoya
+Apartamentos La Casa del Maestro|ap||||||1dz|zo|mo
+Cabaña Los Tejos|ch||||||1dz|11f|mo
+Casa Rural El Puente|ch||||||1e1|11f|mo

@@ -1,0 +1,10 @@
+@es_palosdelafrontera|39.7|3.0|es|Palos De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Puerto De Palos|h|2|51|Plg. San Jorge, S/n|21810|||||1
+La Niña|pe||30|C/juan De La Cosa, Nº 37|21810|||||1
+La Pinta|h|2|30|Calle Rabida Nº 75|21810|||||1
+Santa Maria|h|2|18|Ctra/ Palos Frontera - La Rabida, S/n|21819|||||1
+Aliociopension|pe||13|Avenida Mazagon S/n Nº S/n|21810|||||1
+Pensión Los Principes|pe||13|C/brasil, Nº 4|21810||vt|w5||1
+Montecorto|pe||10|Ctrª.de Mazagon, S/n|21810|||||1
+Playa Mazagon|h|2|6|Avda De Los Conquistadores, 123|21130|||||1

@@ -1,0 +1,16 @@
+@es_elcotillo|28.5|-14.2|es|El Cotillo
+LACASA Apartments Cotillo|h||54|Calle El Águila 1|35650||1ga|1gj|o
+Balcon de los lagos|mh||||||1i7|1g9|o
+Casa Lily|mh||||||1h5|1gd|o
+Cotillo Lagos|h||||||1gx|1gh|o
+Cotillo sunset apartments|mh||||||1h0|1gd|o
+Juan Benitez Apartments|mh||||||1ee|1gi|o
+La Molina Apartments|mh||||||1i3|1h2|o
+La suerte|mh||||||1hs|1fn|o
+Maravilla apartments|mh||||||1hf|1g3|o
+Marfolin apartments|mh||||||1gg|1gi|o
+Promosur Atlantico Apartments|mh||||||1fy|1gb|o
+Tao|h|||Av. Hermanas del Castillo 4|||1ey|1hs|o
+SeaHaus Cotillo|ap||3|Calle Pinto de Oro 1A|35650||1eb|1gm|mo
+Casas de Antonio Padron|ap|||Calle Orquídea 1|35650||1i5|1eu|mo
+La Maxada|ap||||||18i|1m3|mo

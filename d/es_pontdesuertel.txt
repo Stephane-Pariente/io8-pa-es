@@ -1,0 +1,25 @@
+@es_pontdesuertel|41.3|0.5|es|Pont de Suert, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Costa|h|1|32|Carrer Camp de la Vila 8|25520|||||3
+Can Mestre|h|2|28|Plaça Major 8|25520|||||3
+Ribera|h||15|Carrer Sant Aventí 1|25520|||||3
+Isard|h||13|Carrer Sant Aventí 29|25520|||||3
+Cotori|h|3|12|Plaça Mercadal 8|25520||8jr|1um||3
+Hostal Canigo|h||11|Avinguda de Victoriano Muñoz 18|25520||w2|cxu||3
+Casa Modesto|h||9|Carrer Vall de Boí 8|25520|||||3
+Flor de Neu|h|2|8|Carrer Salencar 3|25520||8j3|1uv||3
+Casa Prades|h|2|6|Carretera N-230 KM 127|25520||8qf|1p8||3
+El Pedrís|h||4|Carrer Canaleta 9|25520||8jm|1uz||3
+Hotel EN|h|1|4|Carrer d'Aragó 5|25520|||||3
+Apartaments La Faiada|h||||||8j9|1vd|o
+Bonansa Country|h||||||8p4|1aa|o
+Ca del Roi|mh||||||8fg|1rb|o
+Casa Rural Casa Farrero|ah||||||8t3|1hg|o
+Habitacions Carrera|mh|2|||||8jv|1v7|o
+Hotel Mestre|h||||||8jo|1up|o
+El Tossalet|ap|2|5|Carrer DOCTOR SAURA 7|25520||||m|3
+Natura Apartaments|ap|3|5|Urbanització Barri dAragó 51|25520||||m|3
+La Faiada|ap|3|4|Camí Ventolà 1|25520||||m|3
+Appartement touristique (nom non renseigné)|ap|||Passatge de Flaugier 19|||vz|cxy|mo
+Castro|ap||||||wd|cxa|mo
+La Era de Navarri|ap||||||8p5|1ae|mo

@@ -1,0 +1,25 @@
+@es_archidona|36.9|-4.5|es|Archidona
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Escuela Santo Domingo|h|4|21|Santo Domingo, S/n|29300|||||1
+Carlos Astorga|h|3|18|Finca Los Borbollones|29300|||||1
+Meson Rural Escua|h|2|16|Ctra A7200 Km 1,5|29300|||||1
+Cortijo c&c|h||12||||22k|1ft|o
+Las Palomas|pe||12|Cr Jerez Cartagena K 177 0|29300|||||1
+Cortijo Hacienda Mendoza|pe||10|Cortijo Sustancias, Poligono 9, Parcela 154|29315|||||1
+Albergue Ciudad De Archidona|pe||7|Camino Camino Del Santuario Nº S/n|29300|||||1
+Hostal Asador Las Viñas|h|1|6|Diseminado 687 Nº 1|29300|||||1
+Megias|pe||6|Estacion,s/n|29300|||||1
+Cervera|pe||5|Av Pablo Picasso 38|29300|||||1
+Las Rejas|pe||5|CALLE HERREROS Nº 3 Compl.Dom. POL. INDUSTRIAL|29300||1438|74z||1
+Aljibe|h|1|4|Calle Pavia Nº 8|29300|||||1
+Albergue Municipal La Corneja|ah|||Calle Doña Urraca 33|||1432|75d|o
+Hacienda Mendoza|h|||Calle Coloda de Sustancias|29315||1qs|1ko|o
+Hotel Escua|h||||||1hj|st|o
+Hotel Escuela Convento Santo Domingo|h|||Calle Santo Domingo|29300||1io|tu|o
+Hotel Paneque|h||||||1ax|1bm|o
+La Bobadilla, a Royal Hideway Hotel|h|5|||||21i|1lp|o
+La Paloma|h||||||1yv|1cv|o
+Las Rejas Hostal Bar Restaurante|mh||||||1j2|10i|o
+Mejias|ah||||||1q3|1k6|o
+Cortijo Montepaloma|ch||||||1ng|1bo|mo
+Hôtel (nom non renseigné)|h||||||1ab|1c2|mo

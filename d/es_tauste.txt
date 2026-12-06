@@ -1,0 +1,5 @@
+@es_tauste|41.9|-1.5|es|Tauste
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Pepe|h||26|Santa Clara, 7|50660|||||7
+Santuario Sancho Abarca|h|2|14|C/ Plaza Santuario, S/n|50660||xg|1cp||7
+El Patiaz De La Reina Rana|h||8|Cadiz, 5|50660|||||7

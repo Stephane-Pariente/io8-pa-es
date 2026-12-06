@@ -1,0 +1,6 @@
+@es_losurrutias|37.5|-1.0|es|Los Urrutias
+Campomar|h||||||16r|um|o
+Hotel Restaurante Sol y Mar|h||||||1ed|1b9|o
+Occidental Mar Menor / Edificio principal|h|||Calle Ría de Noia|30368||1ba|1cv|o
+Occidental Mar Menor / edificio anexo|h|||Calle Ría de Noia|30368||1b4|1cf|o
+Apartamentos|ap|||Avenida de la Constitución|||15k|1o0|mo

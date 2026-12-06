@@ -1,0 +1,14 @@
+@es_sanleonardodeyague|41.6|-3.3|es|San Leonardo de Yagüe
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Chispo|h||||||1rq|1sn|o
+La Reserva de San Leonardo (en desuso)|h|4|||||1tg|202|o
+Manrique De Lara|h|3||Carretera BURGO DE OSMA S/N|42140||1r5|1ri||8
+Posada Real de Carreteros|h||||||1ic|22o|o
+Torres|h|2||Magdalena, 4|42140|||||8
+Casa Rural Laguna Negra 49|ch||||||1ru|1u1|mo
+Casa rural Fuente del Pino|ch|||Calle Navacastellanos 26|42140||1rt|1vw|mo
+Casa rural Mirador de Pinares|ch|||Calle Navacastellanos 32|42140||1ry|1w1|mo
+Chalet (nom non renseigné)|ch||||||1sa|1ty|mo
+Chalet (nom non renseigné)|ch||||||1st|1i8|mo
+La Puerta del Río Lobos|ch|5||Calle el Espino 55|42140||1rh|1tg|mo
+Villa de San Leonardo|ch||||||1rm|1sr|mo

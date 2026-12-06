@@ -1,0 +1,3 @@
+@es_hospitalsanxoan|42.6|-7.3|es|Hospital (San Xoan)
+Albergue Xunta Hospital da Condesa|ah||||27671||t4|1jy|o
+O Tear|mh||||||t4|1j4|o

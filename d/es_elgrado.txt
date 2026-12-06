@@ -1,0 +1,5 @@
+@es_elgrado|42.0|0.1|es|El Grado
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Las Acacias|h|1|8|Barrio Del Cinca, S/n|22390|||||7
+ApartaHotel Restaurante Tres Caminos|h|||Barrio del Cinca 27|22390||137|yr|o
+Las Acacias del Cinca S.L.|h|||Barrio del Cinca 16|22390||13u|z5|o

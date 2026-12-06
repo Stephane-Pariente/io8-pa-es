@@ -1,0 +1,4 @@
+@es_villaresdesorialos|40.9|-5.8|es|Villares de Soria (Los)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Pilon De Los Villares|h|2||Plaza FELIPE LAS HERAS 1|42180|||||8
+Los Villares|ap|2||Calle BARRIO NUEVO 2|42180||to|168|m|8

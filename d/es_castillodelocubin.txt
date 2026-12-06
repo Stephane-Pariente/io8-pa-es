@@ -1,0 +1,3 @@
+@es_castillodelocubin|41.9|-0.5|es|Castillo De Locubin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Batan Hotel & Spa|h|1||CALLE TRIANA Nº 30 Compl.Dom. info@elbatanhotelspa.com|23670||1hl|13t||1

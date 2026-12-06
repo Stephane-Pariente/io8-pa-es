@@ -1,0 +1,26 @@
+@es_cercedilla|40.6|-4.2|es|Cercedilla
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Acogida de Peregrino Cercedilla|ah||||||13b|167|o
+Albergue El Colladito|ah||||||11t|107|o
+Albergue Juvenil "Las Dehesas"|ah|||Carretera de las Dehesas|28470||18o|109|o
+Albergue Juvenil "Villa Castora"|ah|||Carretera de las Dehesas 29|28470||14r|10k|o
+Albergue Villa Marista|ah||||||vb|xd|o
+Alborada|ah||||||um|x1|o
+Casa Cirilo|h|||CTRA de Las Dehesas S/N|28479|||||9
+Casa Lafora|h|||CMNO de Majavilán 3|28479|||||9
+Casa Rural Los Castaños|mh|||Calle de Emilio Serrano 10|28470||12p|11n|o
+Casa Rural Peña Pintada|h|||Calle de Emilio Serrano 34|28470||127|10u|o
+Casona De Navalmedio|h|||Cmno 1,5|||14o|1a5||9
+El Alma de Colmenar|mh||||||10c|10l|o
+El Aribel|h|||CALLE de Emilio Serrano 71|28470|||||9
+El Corzo|h|||CTRA M-601 Villalba-Segovia 19,200|28470||czh|iyk||9
+Hostal Longinos El Aribel|ah|||Calle de Emilio Serrano 41|28470||12f|114|o
+La Maya|h|3||CALLE de la Carrera del Señor 2|28470|||||9
+Las Rozuelas|h|||CTRA de Las Dehesas 45|28479|||||9
+Los Frutales|h|||CTRA de Las Dehesas 41|28479|||||9
+Luces Del Poniente|h|||CALLE Lina de Ávila 4|28470||11e|14s||9
+Pasadoiro|h|1||CTRA M-601 Villalba-Segovia 20|28470||1gc|1ir||9
+Prado Chico|pe|||CMNO del Río 5||||||9
+Restaurante Hotel El Corzo|h|||Carretera de Collado Villalba a Navacerrada|28470||1f6|1j1|o
+Auberge de jeunesse (nom non renseigné)|ah||||||v8|xk|mo
+Mansión Longinos|ch||||||yk|z1|mo

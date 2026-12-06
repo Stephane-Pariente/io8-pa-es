@@ -1,0 +1,14 @@
+@es_simancas|41.4|-5.0|es|Simancas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Restaurante Casa del Arte|h||6||||1gw|1bm|o
+Albergue de Peregrinos|ah||||||1v1|13i|o
+Albergue del Peregrino Puente Duero|ah||||||168|1l9|o
+Casa Del Arte|h|2||Calle CAÑUELO 1|47130|||||8
+El Portalón|mh||||||1h3|1bw|o
+Hotel La Colina|h||||||17x|zw|o
+La Abuela|h|2||Carretera Nacional N-620, KM. 132,7|47130|||||8
+Las Tercias|pe|||Calle LAS TERCIAS 4|47130|||||8
+Motel Vista Alegre|mo||||||187|zs|o
+Pago Del Olivo|h|3||Calle C/ ROBLADILLO, 10|47130||1gr|1ad||8
+Simancas|h|1||Carretera CTRA. N-620, KM. 138,6|47130|||||8
+Simancas Hotel and Restaurante|h||||||1aa|12n|o

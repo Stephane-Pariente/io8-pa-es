@@ -1,0 +1,9 @@
+@es_picanya|39.2|-0.6|es|Picanya
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Checkin Ciscar|h|4|88|Avenida Alqueria De Moret, 31|46210|||||4
+AS Hotel|mo||||||1jk|tr|o
+Hostal Bonavista|h||||||1so|1fw|o
+Hostal Nova Picanya|h|||Carrer d'Oriola 15|46210||1sf|19d|o
+Hotel Checkin València Ciscar|h|||Avinguda de l'Alqueria de Moret 31|46210||1tn|1cf|o
+València Living Suites|ap||2|Carrer de José Martí Ros 16|46210||1to|190|mo
+Hôtel (nom non renseigné)|h||||||1x5|192|mo

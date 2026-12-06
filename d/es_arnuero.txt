@@ -1,0 +1,6 @@
+@es_arnuero|43.3|-3.7|es|Arnuero
+Hosteria de Arnuero|h|||Barrio Palacio 17|39195||1bc|10r|o
+La Robleda|h|||Barrio Rebijones 72-B|39195||1c5|zx|o
+Posada La Maza|h||||||1d7|10j|o
+Ría de Castellanos|h||||||1c4|wj|o
+Vibe Luxury Cabins|ch|||Barrio Sarranejo|||1cp|11k|mo

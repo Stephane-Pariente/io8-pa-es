@@ -1,0 +1,10 @@
+@es_mostoles|40.2|-4.1|es|Móstoles
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Ciudad De Mostoles|h|4||CALLE Carretera de Móstoles a Villaciciosa 0,200|28931||11g|1n1||9
+El Tejar|pe|||Plaza Del Tejar, Baja Local 2 4|28921|||||9
+Hotel Checkin Madrid Mostoles|h|4||Ctra De Villaviciosa De Odon A Pinto M-506 7,5|28931|||||9
+Juanito|h|||CALLE del Pilar 21|28934|||||9
+Motel Venus|h|||Calle Fresadores 43|||t0|1ix|o
+Plaza Postillon|pe|||CALLE Sitio de Zaragoza 1|28931|||||9
+Pradillo|pe|||CALLE de Antonio Hernández 2|28931||y4|1tg||9
+Miguelin|x|||AVDA de la Constitución 49|28931||||m|9

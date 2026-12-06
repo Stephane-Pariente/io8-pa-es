@@ -1,0 +1,4 @@
+@es_mosteiro|42.8|-8.0|es|Mosteiro
+Albergue Cruz Ferreira|ah||5||||15k|1hg|o
+Albergue A Nave de Ferreira|ah||||||15m|1ew|o
+Casa da Ponte|h||||27206||14q|1ew|o

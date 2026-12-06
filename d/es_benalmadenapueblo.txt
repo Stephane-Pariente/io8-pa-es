@@ -1,0 +1,6 @@
+@es_benalmadenapueblo|36.4|-4.7|es|Benalmadena Pueblo
+Los Rurales de Benalmádena|h||4|Carrettera de Mijas 1|29639||1hh|yv|o
+La Fonda|h|4||Calle Santo Domingo 7|||1hw|zh|o
+la Era true location|mh||||||1hb|zq|o
+Teetan asunto|ch||||||1hv|zq|mo
+Villa Skandia|ch||||||1g2|zb|mo

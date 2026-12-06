@@ -1,0 +1,5 @@
+@es_villalbilladeburgos|42.2|-3.9|es|Villalbilla de Burgos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Merendero De Burgos|h|1||Carretera RENUNCIO 19|09195|||||8
+La Posada Del Duque|h|2||Urbanización San Roque 55|09197||14i|xk||8
+Tomasa|pe|||CL/ESTACIÓN, nº 24|09196||153|x8||8

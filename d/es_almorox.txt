@@ -1,0 +1,6 @@
+@es_almorox|40.0|-4.6|es|Almorox
+Hostal Royal|h|2||Plaza de la Constitución|||1sv|1m3|o
+Hostal San José|h||||||2bf|18x|o
+Los Enebrales|h||||||1ul|1dy|o
+Posada Bemi|mo||||||1s3|1lt|o
+Escalona|ch||||||10v|1hz|mo

@@ -1,0 +1,14 @@
+@es_puertodelrosario|28.3|-14.0|es|Puerto Del Rosario
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Jm Puerto Del Rosario|h|3|88|Avenida Ruperto Gonzalez Negrin, 9|35600|||||2
+El Mirador De Fuerteventura|h|4|50|Playa Blanca, 45|35600|||||2
+Hotel Fuerteventura Playa Blanca|h|3|50||||1c9|11e|o
+Tamasite|h|2|18|León Y Castillo, 9|35600||1j6|135||2
+Valeron|h|2|16|C/ Candelaria Del Castillo, 10|35600|||||2
+Los Rugama|h||13|Sitio De Dª Isabel Rugama, S/N|35611|||||2
+Macario I|pe|1|12|C/ Almirante Fontan Lobe, 10|35600|||||2
+Roquemar|pe|2|10|C/ Ruperto Gonzalez Negrin, 1|35600||1j7|13e||2
+Finca Luz|h||7|C/ Lucas Méndez, Nº|_U|||||2
+Puerto Rosario|h||||||1jb|13k|o
+aibnd|h||||||1kr|15e|o
+Casa Sol|ap||||||1l6|167|mo

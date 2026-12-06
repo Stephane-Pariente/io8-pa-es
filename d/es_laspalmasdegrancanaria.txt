@@ -1,0 +1,149 @@
+@es_laspalmasdegrancanaria|27.6|-15.7|es|Las Palmas De Gran Canaria
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Hotel Cristina By Tigotan Las Palmas|h|5|312|Gomera, 6|35008|||||2
+Ac Hotel Iberia Las Palmas|h|4|281|Alcalde José Ramírez Bethencourt, 8|35003||3ya|26k||2
+Bull Reina Isabel & Spa|h|4|231|C/Alfredo L. Jones, 40|35008|||||2
+Ac Hotel Gran Canaria|h|4|227|Eduardo Benot, 3|35007||46l|22y||2
+Santa Catalina A Royal Hideaway Hotel|h|5|204|C/ Leon Y Castillo, 227|35005||40s|23i||2
+Nh Imperial Playa|h|4|162|Ferreras, 01|35008||48c|22t||2
+Bull Collection Canteras|h|4|158|Fernando Guanarteme, 054|35010||44m|20u||2
+Puerto De La Luz|h|3|144|Rosarito, 33, Esquina C/ Pérez Muñoz, 19, Esquina Juan Rejón, 42,|35008|||||2
+Sercotel Playa Canteras|h|4|125|Portugal, 68|35010|||||2
+Concorde|h|4|124|Tomás Miller, 85|35007||46g|21x||2
+Exe Las Palmas|h|4|114|Sagasta, 28|35008||472|22p||2
+Sercotel Hotel Parque|h|3|102|Calle Muelle De Las Palmas|35003|||||2
+Urbansea Bex|h|4|97|León Y Castillo, 330|35007||45q|22v||2
+Fataga|h|4|96|Nestor De La Torre, 21|35006||44b|222||2
+Hotel Lumm|h|4|88|Calle Simón Bolivar (Esq. C/ Nicolás Estévanez)|_U|||||2
+Hotel Occidental Las Canteras|h|4|79|C/ Bernardo De La Torre|35007|||||2
+Occidental Las Palmas|h|4|70|Calle León Y Castillo|35010||40r|244||2
+Alisios Canteras|h|3|67|Avenida Rafael Cabrera, 5 Portal 3, Loc. Derecha|35002|||||2
+Nh Playa De Las Canteras|h|3|67|Prudencio Morales, 41|35009||48j|22s||2
+Silken Saaj|h|4|64|Calle Leon Y Castillo, 329-331|35006|||||2
+Urbansea Atlanta|h|3|64|Alfredo L Jones, 37|35008||46j|223||2
+Faycan|h|3|61|Nicolas Estevanez, 61|35007|||||2
+Hotel Livvo La Escarlata|h|4|57|Calle Nicolás Estévanez|_U|||||2
+Sahara Playa|h|2|56|Alferez Provisional, 01|_U||17a|10f||2
+ART Las Palmas Viviendas Vacacionales|h||48|Calle El Salvador 79|35010||433|1zr|o
+Pujol|h|2|48|Salvador Cuyás, 5|35008|||||2
+Verol|h|3|48|Sagasta, 25|35008|||||2
+Aloe Canteras|h|3|45|Sagasta, 98|35008||486|231||2
+Hotel Catalina Plaza|h|1|45|Luis Morote, 16|35007||46f|22l||2
+Rosalia|h|3|45|Doctor Miguel Rosas, 52|35007|||||2
+Olympia|h|2|40|Doctor Grau Bassas, 01|35007|||||2
+Tamadaba|h|1|39|Pelayo, 10|35010|||||2
+Valencia|h|2|39|Valencia, 64|35006||446|22f||2
+Matilde|h|3|38|Juan Rejon|35008|||||2
+Doña Luisa|h|3|35|Alfredo L. Jones, 29|35008|||||2
+Idafe|h|2|34|Nicolas Estevanez, 49|35007|||||2
+Majorica|h|2|34|Ripoche, 22|35007|||||2
+Madrid|h|1|33|De Cairasco, 4|35002|||||2
+Hotel La Peregrina|h||28|Calle Peregrina|_U||36v3|1wz6||2
+Moraluz Los Helechos Sl|h|2|27|Benecharo, 13-15|35009|||||2
+Hotel Boutique Gurea|h|2|26|C/ Princesa Guayarmina|35008|||||2
+La Maresía|h|3|24|León Tolstoi, 1|35010||3f5q|21pq||2
+Hotel Tusity Catalina|h||23|Calle General Vives|35007|||||2
+Sea Of Clouds|pe|1|22|Nicolas Estevanez, 31|35007||45t|21x||2
+Hd Acuario Lifestyle|h||21|General Vives, 82, 84, 86,|35000||466|22m||2
+La Vega De Ciudad Jardín Suites|h|2|21|Calle Fortuny, 3 Y Calle Brasil, 15|_U|||||2
+Alcaravaneras|h|2|20|Luis Antunez, 22|35006||43e|22w||2
+Perez|pe|2|20|Tecén, 26|35009|||||2
+Bajamar|h|2|19|Venezuela, 34|35010|||||2
+Falow|pe|1|19|Alfredo Calderon, 25|35006||43c|22o||2
+España|pe|1|18|Domingo J Navarro, 34|35002|||||2
+Hotel Kasa|h|1|17|General Vives, 75 1º|35007|||||2
+Las Dunas De Santa Catalina Boutique House|h|2|17|Calle Maestro Valle|_U|||||2
+Veintiuno·Emblematic Hotels|h||16|Calle Espíritu Santo|35001|||||2
+Ciudad Del Mar|h|3|15|La Naval, 38|35008||48i|23a||2
+Las Palmas Center|h|2|12|Valencia, 4|35006|||||2
+Maipez|h||10|Ctra. De La Calzada, 104|35017|||||2
+Mondalon (El)|h||10|Carretera Los Hoyos, 124|35000|||||2
+Wavia Hotel|h|3|10|Pajonales, 19|35009|||||2
+Miraflor|pe|1|9|Buenos Aires, 43|35002|||||2
+La Palmera Hotel Boutique|h|1|7|Rafael Dávila, 12|35005|||||2
+Salea Urban Canteras|h|3|7|Franchy Y Roca, 37|35010|||||2
+Tropical House|ah||6|Calle Buenos Aires 22|35002||3wz|261|o
+Turquesa|pe|1|6|Secretario Artiles, 69|35008|||||2
+Casa Mozart|h|3|5|Mozart, 2|35005|||||2
+Hotel The Cathedral|h|2|5|Espíritu Santo, 6|35001||2852|34fe||2
+Little Surf House|ah||4|Calle Covadonga 78|35010||42l|1yw|o
+Bellasombra Suites|h|3|3|Musico Juan Reyes De Armas, 4|35017|||||2
+Albergue La Concha|ah||||||3f5i|21p8|o
+Apartamentos La Goleta|ah||||||45b|210|o
+Apartamentos Luz Playa|ah||||||47p|22y|o
+Apartamentos Marsin Playa|ah||||||46f|21p|o
+Apartamentos Maype Canteras|ah||||||45c|214|o
+Apartamentos Playa Dorada|ah||||||46b|21k|o
+Apartamentos Presidente Playa|h||||||45u|218|o
+Apartamentos Sagasta Playa|ah||||||481|230|o
+Apartamentos Spania|ah||||||45t|21b|o
+Apartamientos Cudillero|mh||||||3f1e|21tm|o
+Aparthotel Miami|h||||||46c|22l|o
+Asociación Destino Pura Vida|ah|||Calle Simancas 54|35010||43c|1z8|o
+Atlantic Canarias S.A.|h||||||45w|22h|o
+Avocado Surf Hostel|ah|||Calle El Salvador 7|||43m|1z6|o
+Bex Deluxe Suites|h||||||45r|22s|o
+Big Fish Hostel|h|||Calle Sargento Llagas 34|35007||466|21i|o
+Bora Bora the Hotel|h||||||48t|247|o
+Boutique Hotel Cordial Galdós Jardín|h|||Calle Pérez Galdós|_U|||||2
+Boutique Hotel Cordial Malteses|h|||Calle Malteses|_U|||||2
+Bull Hotels Hotel Astoria|h|||Calle Fernando Guanarteme 54|||44m|20u|o
+Cartagena De Indias|h|3||Calle Colombia|_U|||||2
+Casa Doramas B&B|h||||||40b|234|o
+Casona De La Paca|h||||||3f3u|21qb|o
+Catetana Manrique 58|mh||||||42x|1za|o
+Compass House|ah||||||3w9|26g|o
+Cordial Plaza Mayor De Santa Ana|h|||Plaza De Santa Ana, Nº 5 Y C/ Espíritu Santo, Nº 28|_U|||||2
+Crisol Alisios Canteras|h|3||Calle Colombia 12|35010||44p|20g|o
+Crisol Faycán|h|3||Calle Nicolás Estévanez 61|35007||45s|21c|o
+Downtown House|ah|||Calle Domingo J. Navarro 10|35002||3ww|26g|o
+Doña Rose Co-living|ah||||||3x3|26j|o
+Doña Rose Surf Hostel|ah|||Calle Secretario Padilla 132|||43c|1z0|o
+El Warung Beach Hostel|h|||Calle Portugal 69|35010||44s|20h|o
+Fahana Triana 54|h|||Calle Triana|_U|||||2
+Getaway|h||||||48o|244|o
+Hostal 7 Soles|h||||||48k|23i|o
+Hotel Bed&Chic|h||||||462|22m|o
+Hotel Blanca Paloma|h|||Calle Princesa Guayarmina 2|35008||48g|23g|o
+Hotel Cordial Vista Acuario|h||||||48g|23v|o
+Hotel Emeté|h|3||Calle Arístides Briand, 29|_U|||||2
+Hotel LIVVO Lumm|h||||||45v|22z|o
+Hotel La Huertanica|h||||||284x|34fq|o
+Hotel Maipe|h||||||457|20y|o
+Hotel Puerto Canteras|h||||||48v|24o|o
+Hotel Puerto de la Luz by Pierre & Vacances|h|||Calle Juan Rejón 44|||48h|23x|o
+Hotel Rural Cornatel Médulas|mh||||||36wm|1x8p|o
+Hotel Urbano City Port|h|3||Calle Doctor Antonio Jorge Aguiar, Esquina Avenida Juan Rodrígeuz Doreste|_U|||||2
+Hotel VBA|h||||||440|21w|o
+Hotel Veintiuno|h|||Calle Espíritu Santo 21|||3v1|27h|o
+Hotel Álvaro|ah|1|||||3f2o|21rz|o
+Hotell Chrisina|h||||||47f|22x|o
+Isabel|h||||||3f5u|21pq|o
+La Fábrica Urban Hostel|ah|||Calle Luis Antúnez 51|35006||43y|22t|o
+La Niña De Vegueta|h|||Calle Doctor Chil, 13|_U|||||2
+Las Lanzas|h||||||466|21o|o
+Masanet Emblematic Hotels|h|||Calle Obispo Codina|_U|||||2
+Mg Poniente|h|3||Calle Nicolás Estévanez, 48 (Esq. C/ Bernardo De La Torre, 59-61)|_U|||||2
+Náutica Atlantis|h||||||44n|222|o
+Ok Las Canteras Beach by CanariasGetaway|h|||Calle Doctor Gráu Bassas 44|35007||45v|21g|o
+Pensión Campillo|mh||||||3f5o|21pb|o
+Pensión Navarro|ah||||||48y|25w|o
+Pensión Perojo|h|1||1|||3xa|263|o
+Pura Vida|ah|||Calle Simancas 54|||43b|1z9|o
+Reina Isabel|h|4||Calle Alfredo L. Jones 40|35008||46o|225|o
+Ruralmédulas|mh||||||371h|1wsa|o
+Servotel Playa Canteras|h|4||Calle Portugal 68|||44x|20l|o
+Sol de la Blanca|h|1|||||3f5r|21pc|o
+Surf Hostel|ah|||Paseo Las Canteras 53|||45g|213|o
+Surf house Gran Canaria|ah|||Paseo Las Canteras 57|||45c|211|o
+Tamarán House|ah||||35007||466|21i|o
+Beach Penthouse Las Canteras with 20m Rooftop Pool|ap||4|Calle Ripoche 4|35007||467|22g|mo
+Daniela's, Las Canteras living!|ap||1|Calle Veintinueve de Abril 51|35007||460|22a|mo
+Apartamentos C/ Mary Sánchez 33|ap||||||48q|22o|mo
+Apartamentos Castillo Playa|ap||||||470|22m|mo
+Apartamentos El Pradón|ch||||||3f2n|21m1|mo
+Appartement touristique (nom non renseigné)|ap||||||2853|34fw|mo
+Hôtel (nom non renseigné)|h||||||463|22m|mo
+Maison d'hôtes (nom non renseigné)|mh||||||3zp|20e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||370g|1ws2|mo
+TocToc Suites Olof Palme|ap|||Calle Olof Palme 28|35010||44l|215|mo

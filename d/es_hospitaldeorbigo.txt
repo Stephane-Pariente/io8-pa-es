@@ -1,0 +1,13 @@
+@es_hospitaldeorbigo|42.3|-6.0|es|Hospital de Órbigo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Parroquial Karl Leisner|ah||10|Calle Álvarez Vega 32|24286||19i|wa|o
+Albergue San Miguel|ah||2|Calle Álvarez Vega 35|24286||19d|w5|o
+Albergue La Encina|ah|||Avenida de Suero de Quiñones|24286||19x|x7|o
+Albergue Verde|ah|||Avenida Fueros de León 76|||18b|w0|o
+Don Suero De Quiñones|h|2||Calle ALVAREZ VEGA,1 (PTE PASO HONROSO)|24286||19g|x1||8
+El Kanguro Australiano|h|2||Carretera CTRA. LEON-ASTORGA, KM. 31|24286|||||8
+Hostal Canton Plaza|h|2||Calle DOCTOR SANTOS OLIVERA 27|24286|||||8
+Hostal El Kanguro|h|||Ctra. León-Astorga km 31|24286||181|vq|o
+Hotel Rural "Nuestra Senora de Lourdes"|h|||Calle Sierra Pambley 40|24286||18q|wz|o
+Nuestra Señora De Lourdes|h|2||Calle SIERRA PAMBLEY 40|24286|||||8
+Paso Honroso|h|3||Calle CTRA. NACIONAL, 120,KM. 335|24286|||||8

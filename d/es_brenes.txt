@@ -1,0 +1,7 @@
+@es_brenes|37.4|-6.1|es|Brenes
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel El Juncal|h|3|12|Avda. De Sevilla S/n|41310||13n|1pc||1
+Espino|h|1|11|Carretera De Villaverde, 5|41310|||||1
+Hostal El Niño|ah||||||16b|1s8|o
+Hotel Esquivel|h||||||14c|16x|o
+Hotel Los Postigos|h||||||148|16y|o

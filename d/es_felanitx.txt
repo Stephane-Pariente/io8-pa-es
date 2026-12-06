@@ -1,0 +1,36 @@
+@es_felanitx|39.2|3.0|es|Felanitx
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Barceló Ponent Beach|h|4|417|Avinguda FELANITX, 1. 07669 Cala Ferrera, FELANITX, Mallorca|07669|||||5
+Club Cala Marsal|h|4|347|Carrer CALA MARÇAL, 11. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Robinson Club Cala Serena|h|4|172|CALO PETIT, 1. 07669 Cala Serena, FELANITX, Mallorca|07669||1e3|1v2||5
+Cabot Cala Ferrera|h|4|160|Avinguda FELANITX, SN. 07200 Cala Ferrera, FELANITX, Mallorca|07200||1dj|1ud||5
+Smy Vistamar Portocolom|h|4|147|Carrer GERMANS PINZON, S/N. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Cape Colom Hotel|h|3|119|Carrer ASSUMPCIÓ, 14. 07670 Portocolom, FELANITX, Mallorca|07670||1mr|214||5
+Hotel JS Porto Colom Suites|h|4|112|Carrer L´ORADA, S/N. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Monsuau Hotel|h|4|109|CALA D´OR, 2. 07669 Cala Ferrera, FELANITX, Mallorca|07669||1eu|1ub||5
+Bv Belsana|h|3|76|Carrer CHURRUCA, S/N. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Barefoot Hotel Mallorca Ii|h|5|45|Carrer LA PINTA, 34. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Sa Posada D´aumallia|h||25|SON PROHENS (1ª VOLTA) - 1027-POLIGON 26, S/N. 07200 FELANITX, Mallorca|07200|||||5
+San Francisco|h|1|24|ORADA, 3. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Sa Galera|h||20|POLÍGON 37, PARCEL·LA 277, S/N. 07200 FELANITX, Mallorca|07200|||||5
+Porto Colom|h|1|16|Carrer CAPITÀ BARCELÓ, 26. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Barefoot Hotel Mallorca I|h|5|15|Carrer PINTA, 34. 07670 Portocolom, FELANITX, Mallorca|07670|||||5
+Bahia Azul|h|4|14|RONDA CRUCERO BALEARES, 78, S/N. 07670 Portocolom, FELANITX, Mallorca|07670||1nn|212||5
+Son Terrassa|h||9|31. POLIGONO 36, S/N. 07200 FELANITX, Mallorca|07200||1pz|15n||5
+Barefoot|h|||34|||1ov|1zu|o
+Cala Azul Park|h||||||1d8|1u6|o
+Es Pla de Llodrà|mh||||||2kf|1gi|o
+Hpc|mh||||||1p3|20m|o
+Marsenses Ferrera Blanca Hotel & Apartamentos|ap|4||Polígon 29, PARCEL·LA A, C (URB. CALA FERRERA). Cala Ferrera, FELANITX, Mallorca||||||5
+Ponent Playa|h||||||1dp|1ua|o
+Son Vent|h||||||1kg|187|o
+Vistamar|h||||||1nl|212|o
+es Pla Nou|h||||||2km|15o|o
+escola de Son Proenç|ah||||||29u|1eh|o
+sa Vall|h||||||2fi|1ma|o
+Puig de Sant Salvador|x||22|Zona Puig de Sant Salvador, s/n. 07200 FELANITX, Mallorca|07200||||m|5
+Mar Senses Natura Olea|ap|4||Carrer DES FORN, 75. 07669 Cala Ferrera, FELANITX, Mallorca|07669||||m|5
+Mar i vent|ap||||||1mu|219|mo
+Portomar apartments|ap|4||Assumpció, 6. -, -|||1mz|20n|m|5
+So n'Artigues|ch||||||2i0|1ci|mo
+Villa Puigverd|ap|||carrer de Santa Catalina Tomàs 83|07200||24q|16c|mo

@@ -1,0 +1,9 @@
+@es_ordes|42.9|-8.7|es|Ordes
+Albergue de Peregrinos Reitoral de Poulo|ah||42||||1dc|2gp|o
+Casal Dezaoito|mh|||Casal 18|15680||1dt|26b|o
+Hostal Louro|mh||||||1cz|28t|o
+Hotel Alda Camiño Inglés|h|||Rúa Alfonso Senra 110|15680||1cv|293|o
+Hotel Barreiro|h||||||1o8|2bu|o
+Hotel Santa Cruz|h||||||11e|247|o
+Casa Rural Antón Veiras|ch|||Outeiro de Abaixo 2|15680||1dc|2gh|mo
+Chalet (nom non renseigné)|ch|||Seixan 53|15183||1ev|15i|mo

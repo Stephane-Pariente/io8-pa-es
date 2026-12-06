@@ -1,0 +1,18 @@
+@es_lanjaron|36.8|-3.7|es|Lanjaron
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Balneario De Lanjaron|h|4|122|Avda. Madrid, 1|18420||xm|1lr||1
+Andalucia|h|3|57|Av Alpujarra 15|18420||wq|1n6||1
+Miramar|h|3|57|Avda. Las Alpujarras, 10|18420|||||1
+Alcadima|h|3|50|Cl Francisco Tarrega 3|18420||wm|1mz||1
+Paraiso|h|2|49|Avenida Alpujarra Nº 18|18420|||||1
+El Sol|h|2|47|Av Alpujarra 30|18420||wy|1mt||1
+Lanjaron|h|2|37|Calle Perez Chavez Nº 7|18420|||||1
+Central|h|2|35|Av Alpujarra 21|18420|||||1
+España|h|2|33|Av Alpujarra 42|18420||x2|1ml||1
+Castillo Lanjaron|h|3|31|Cl Granada 1|18420||wo|1mw||1
+Hotel Nuevo Palas|h|3|30|Avenida Alpujarra 24|18420||wz|1my||1
+Paris|h|1|30|Av Alpujarra 23|18420|||||1
+Hostal Manolete|h|2|26|Cl San Sebastian 3|18420||wq|1nx||1
+Hotel Terraza Lanjarón|h|2||Calle Manuel Pérez Chávez 7|18420||wn|1nd|o
+Griffin House|ap|||Calle Parra 10|||zh|184|mo
+La casa del viento|ap||||||xp|1ta|mo

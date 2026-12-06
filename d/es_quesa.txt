@@ -1,0 +1,12 @@
+@es_quesa|38.9|-1.0|es|Quesa
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Albergue Municipal de Millares|ah||10||||2lk|1s8|o
+La Rocha|h|2|10|Calle La Paz, 25|46824|||||4
+Dos Olivos|h|2|8|Calle Canalejas, 11|46824|||||4
+Casa Rural Benali|mh||||||t9|1aw|o
+Casa de la Cañada del Flaco|mh||||||ws|1kq|o
+Hotel boutique Estancia Dos Olivos|h|2||Calle Canalejas 11|46824||1p4|202|o
+Totestiu|h||||||1i7|2v6|o
+Casa Rural La Terraza, Valencia|ap||||||1hb|2v8|mo
+Las Peñetas|ap||||||18t|2ie|mo
+Rural Bicorp|ch||||||1ss|1m0|mo

@@ -1,0 +1,5 @@
+@es_morondelafrontera|0|0|es|Moron De La Frontera
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Gran Hotel Moron|h|1|23|Cr Moron-sevilla, Km.1,3 0|41530|||||1
+Hostal Moron|h|1|11|Cl Suarez Trasierra 6|41530|||||1
+Posada El Gallo|h|2|8|Calle San Sebastian Nº 2|41530|||||1

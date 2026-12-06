@@ -1,0 +1,3 @@
+@es_villacanas|39.5|-3.5|es|Villacañas
+Hotel Mirasierra|h|3|9|Carretera de Tembleque 15|45860||w9|16z|o
+Hospedería El Convento|mh||||||1qq|1i5|o

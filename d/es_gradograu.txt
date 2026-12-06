@@ -1,0 +1,5 @@
+@es_gradograu|43.2|-6.2|es|Grado/Grau
+Albergue La Quintana|ah|||Calle Eulogio Diaz Miranda 30|33820||1gh|zh|o
+Albergue municipal de peregrinos Villa de Grado|ah|||Calle Maestra Benicia 1|33820||1h2|zx|o
+Hotel Restaurante Auto-Bar|mo|||Avenida Flórez Estrada 29|33820||1fr|yo|o
+Apartmentos Los 5 Sentidos|ap|||Calle Eduardo Sierra 5|33820||1gb|10j|mo

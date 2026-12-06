@@ -1,0 +1,5 @@
+@es_miramar|38.8|-0.3|es|Miramar
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Playa Miramar|h|3|102|Calle Cabilona, 5|46711||183|1bt||4
+Alberg Juvenil Mar i Vent|ah||||||14l|1gb|o
+Apartamento de Cris y Jose|ap||||||14j|1f2|mo

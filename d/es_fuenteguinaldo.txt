@@ -1,0 +1,5 @@
+@es_fuenteguinaldo|40.3|-7.0|es|Fuenteguinaldo
+Casa Rural La Lancha|ch|||Calle Lancha 3|37540||zl|2if|mo
+Casa Rural La Tarihuela I|ch|||Calle Torre de Arriba 38|37540||100|2iz|mo
+Casa Rural La Tarihuela II|ch|||Calle Nuestra Señora 25|37540||101|2iz|mo
+Casa rural La Aduana|ch|||Plaza Mayor 2|37555||v4|1fj|mo

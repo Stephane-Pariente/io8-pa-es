@@ -1,0 +1,11 @@
+@es_formigal|42.6|-0.5|es|Formigal
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Hotel Aragón Hills|h|4|157|C/ San Sebastián, S/n - Urb. F|22640|||||7
+Hotel Spa Hills Aragón|h|4|157|Calle de San Sebastián|22640||1co|12s|o
+Nievesol|h|3|143|Urbanización Formigal|22640||1cc|12l||7
+Hotel Abba Formigal|h|4|107|Plaza Corona de Aragón|22640||1cc|13f|o
+Snö Villa De Sallent 3*|h|3|41|Av. Pirineos, S/n-urbanización|22640|||||7
+Snö Villa De Sallent 4*|h|4|41|Av. Pirineos, S/n-urbanización|22640|||||7
+Tirol|h|2|31|Urbanización Formigal S/n|22640||1c4|12r||7
+Horel HG Alto Aragón|h|4|||||1dn|13a|o
+Hotel Villa de Sallent|h|4|||22640||1cr|12i|o

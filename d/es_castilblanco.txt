@@ -1,0 +1,12 @@
+@es_castilblanco|39.0|-5.3|es|Castilblanco
+Albergue "San Matías"|ah||||06680||25v|1j7|o
+Casa Rural "El Portezuelo"|ah||||||wm|2o7|o
+Casa Rural "Las Abuelas"|ah||||||2dv|31r|o
+Casa Rural "Los Huertos"|mh||||||27s|1nh|o
+Casa Rural "Los Montes"|ah||||||2ex|305|o
+El Ahijón de Ayuso|h||||||2dq|31d|o
+Hostal Carlos I|h||||||1bb|1xl|o
+Hostal-Restaurante Paco's|h||||||1bg|1xo|o
+Hotel Rural "Finca Serena"|h||||||2su|1oo|o
+La Paloma|h||||||2es|307|o
+Casa rural Carmen|ch|||Calle Sevilla 2|06680||279|1ly|mo

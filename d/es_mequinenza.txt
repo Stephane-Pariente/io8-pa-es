@@ -1,0 +1,5 @@
+@es_mequinenza|0|0|es|Mequinenza
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Zaytun|h|1|16|Crta.fraga, S/n|50170|||||7
+Mequinenza|h||12|Camino Monegre Esquina C/c|50170|||||7
+Rodes|h||9|C/ H, 1|50170|||||7

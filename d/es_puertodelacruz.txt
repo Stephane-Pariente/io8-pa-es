@@ -1,0 +1,153 @@
+@es_puertodelacruz|28.3|-16.7|es|Puerto De La Cruz
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Alua Tenerife|h|4|372|C/. Antonio Ruiz Alvarez (Urb. Turquesa Playa), 7|38400||ul|13e||2
+Tenerife Playa|h|4|340|Colon, 12 Avda.,|38400||wx|17n||2
+Be Live Tenerife|h|4|318|Avda. Blas Perez Gonzalez , 11|38400|||||2
+Puerto Palace|h|4|315|C/. Dr. Cobiella Zaera, S/N. (Urb.San Antonio),|38400||tz|15k||2
+Fergus Puerto De La Cruz|h|4|300|Avda. Marques Villanueva Del Prado, S/N. ,|38400||vq|17y||2
+Bahia Principe San Felipe|h|4|293|Avda. Cristobal Colon, 22|38400|||||2
+Semiramis|h|5|291|C/. Leopoldo Cologan Zuleta, 12,|38400||wa|19r||2
+Sol Costa Atlantis Tenerife|h|4|286|Avda. Venezuela, 15|38400|||||2
+Botanico|h|5|282|C/. Richard J. Yeoward, 1 (Urb. El Botanico),|38400|||||2
+Bahia Principe Sunlight San Felipe|h|4|261|Avenida Cristóbal Colón 22|38400||wa|17x|o
+Catalonia Las Vegas|h|4|261|Colon, 2 Avda.,|38400||wk|175||2
+Interpalace|h|4|250|C/. Aceviño (Urb. La Paz) , 21|38400|||||2
+Costa Jardin & Spa|h|4|238|C/. Guerrero, 14|38400|||||2
+Concordia Playa|h|4|236|Avda. Bethencourt Y Molina, 32|38400||wp|17p||2
+BLUESEA Interpalace|h|4|234|Calle Aceviño 21|38400||w5|19o|o
+Atlantic El Tope|h|4|229|C/. Calzada De Martianez, 2|38400|||||2
+Elegance Dania Park|h|4|225|C/. Cupido, 12|38400|||||2
+La Niña|h|4|225|Avda. Aguilar Y Quesada, 3|38400|||||2
+Las Aguilas|h|4|220|C/. Dr. Barajas, 19|38400||rz|16u||2
+Canarife Palace|h|4|215|C/. Aceviño (Urb. La Paz) , 10|38400|||||2
+Hotel Valle Orotova|h|4|215|Calle Cupido 12|38400||vw|153|o
+Parque San Antonio|h|4|210|Ctra. General De Las Arenas, S/N.,|38400|||||2
+Bonanza Palace|h|4|206|C/. Aceviño (Urb.La Paz), 8|38400|||||2
+Aluasoul Orotava Valley|h|4|202|C/. Manuel Yanes Barreto (Playa Jardin), 13|38400|||||2
+Gran Hotel Riu Garoe|h|4|190|C/. Dr. Celestino Gonzalez Padron, 3 (Urb. La Paz),|38400|||||2
+Hc Hotel Magec|h|4|187|C/. Cupido , 11|38400|||||2
+Atlantic Mirage Suites & Spa|h|4|184|C/. Eucaliptus, 4, 4|38400|||||2
+Sol Puerto De La Cruz|h|4|183|Avda. Jose Del Campo Llarena, 2|38400||vx|13s||2
+Taoro Garden|h|4|182|C/. Dinamarca, 3|38400|||||2
+O7 Tenerife|h|4|165|C/. La Haya (Urb. La Paz) , 4|38400|||||2
+Valle Mar|h|4|161|Avda. Colon, 4|38400|||||2
+Atlantic Hills|h|4|135|C/. Parque Taoro, 23|38400||v2|16h||2
+Pez Azul|h|4|135|C/. Rector Benito Rodriguez Rios, 1|38400||v9|17p||2
+Magec Park|h|3|132|C/ Pérez Zamora, S/N, 2|38400|||||2
+Perla Tenerife|h|3|130|C/. Isla De La Gomera (Urb. Guacimara), 3|38400|||||2
+Discovering Puerto De La Cruz|h|3|108|C/. Valois, 28|38400|||||2
+San Borondon|h|4|104|C/. Agustin De Espinosa, 2|38400||vy|144||2
+Monopol|h|3|100|Quintana, 15, 15|38400||wl|163||2
+Marte|h|3|95|C/. Dr. Ingram, 20|38400|||||2
+Marquesa|h|3|91|C/. Quintana, 11|38400|||||2
+Silken Saaj Maar|h|3|91|Paseo San Telmo|38400||wj|16n||2
+H.A.S.-80 Tenerife|h|3|89|C/. Puerto Viejo, 40|38400|||||2
+Hotel Tigaiga|h|4|83|C/. Parque Taoro, 28|38400||up|15v||2
+Don Manolito|h|3|79|Dr. Madan, 6 (Los Guirres),|38400||w6|144||2
+Apartamentos La Carabela|h||76||||vk|18k|o
+4 Dreams Hotel|h|3|62|C/. Agustin De Bethencourt, 14|38400|||||2
+Casa Del Sol|h|3|52|C/. Finlandia (Urb. San Fernando) , 4|38400|||||2
+Dwo Nopal|h|3|51|San Juan, 15, 17|38400||w7|15t||2
+Apartamentos Park Plaza|h||49|Calle José de Arroyo 4|||w8|15a|o
+Gema Puerto|h|3|48|C/. Blanco, 13|38400|||||2
+Condesa|h|3|46|Quintana, 11, 15|38400|||||2
+Tropical|h|3|43|Puerto Viejo, 1,|38400|||||2
+Principes, Los|h|3|35|Dr. Victor Perez, S/N. Pza.,|38400|||||2
+Astoria|h|3|33|La Hoya, 60,|38400|||||2
+Acuario|h|2|31|C/. Parque Las Flores, 36|38400||2h54|4h1y||2
+Chinyero|h||29||||vd|17f|o
+Puerto Azul|h|2|27|El Lomo, 24, 24|38400|||||2
+Sun Holidays|h|1|25|C/. La Peñita, 6|38400||wg|14m||2
+Arosa|pe|2|24|Iriarte, 21, 21|38400|||||2
+Maga|h|1|24|Iriarte, 11-San Juan, 24,|38400|||||2
+Pinocho|h|2|24|Esquilon, 32 (Las Arenas),|38400|||||2
+Tejuma|h|2|20|Perez Zamora, 49, 51|38400||vi|15d||2
+Don Cándido|h|1|19|Portugal (San Fernando)|38000||un|16s||2
+Villa Rosalva|h||14||||th|13x|o
+Casa Alta|pe|2|13|Calzada De Martianez, 9, 9|38400|||||2
+Rosamary|pe|2|11|San Felipe, 14, 16|38400|||||2
+Geranios, Los|pe|2|10|El Lomo, 14, 14|38400|||||2
+Angeles|pe|1|9|Mequinez, 98, 98|38400||1t7d|2qqh||2
+Refugio Dilani|pe|2|9|Blanco, 29, 29|38400|||||2
+Loly|pe|2|7|Salas, 4, 4|38000|||||2
+4Dreams Chimisay|h|3||Calle Augustín de Betancourt 14|38400||wd|15v|o
+Anatolia|h||||||v5|13t|o
+Apartamentos Casablanca|h||||||vk|17n|o
+Apartamentos Florida|h|2|||||vf|13t|o
+Apartamentos Florida Plaza|h|||Calle Puerto Viejo 30|38400||w8|14p|o
+Apartamentos Masaru|h||||||vu|192|o
+Astoria-Bambi|h|3|||||wd|16z|o
+Atypicap Capsule Hostel|h||||||w8|15x|o
+BLEASEA Puerto Resort Bonanza Palace|h|4||Calle Aceviño 14|38400||vw|19m|o
+Be Life Hotel Tenerife|h|||Avenida Blas Pérez Gonzalez 11|38400||v0|13z|o
+Blue Sea Canarife Palace|h|4||Calle Aceviño 8|38400||vw|19x|o
+Canaima|h|||Calle Augustín Espinosa 15-17|38400||vs|140|o
+Carmencita|mh|||Calle San Felipe 9|||wg|154|o
+Catrin|h||||||w7|16s|o
+Dilani|h||||||vl|15j|o
+El Tope|h|4|||||vs|17g|o
+Finca Casa-Vieja|h||||||ur|1iv|o
+Globales Acuario|h|2||Calle Parque de Las Flores 36|38400||t0|155|o
+Gran Hotel Taoro|h|5||Parque Del Taoro|38400||v7|166||2
+Hotel Atlantic Mirage|h|||Calle Eucaliptus 4|||wc|19b|o
+Hotel Internacional|h||||||sl|15q|o
+Hotel Orotava Palace|h|4|||||wb|17h|o
+Hotel Riu Garoe|h|4||Calle Doctor Celestino Gonzàlez Padrón 3|38400||vh|1ap|o
+Ikarus|h||||||w8|18o|o
+La Casa del Burro|h||||||1t9u|2qmu|o
+La Paz (closed)|h||||||vp|18j|o
+Libra|mh||||||2h53|4h22|o
+Los Dragos del Norte|h|3||Avenida 8 de Marzo 4|||tn|155|o
+Los Geranios|h|||Calle Del Lomo 14|38400||wk|14y|o
+Maga Boutique|h||||||w4|15s|o
+Molino Blanco|h||||||vd|19b|o
+My City|h|||Calle Blanco 13|38400||w0|15n|o
+Noelia Playa|h||||||v6|145|o
+O7|h|4||Calle Haya 3|||vs|18m|o
+Parque Vacacional Eden|h|4||C/. Francia, (San Fernando)|_U|||||2
+Perla|h||||||u2|185|o
+Puerto Nest Hostel|ah|||Calle Víctor Machado 12|||ur|11d|o
+Radisson Resort & Residences Tenerife|h|5||Carretera General Puerto Cruz Arenas 51|38400||u0|161|o
+Santo Domingo|h||||||wq|15w|o
+Sefora Park Hotel|h||||||sr|15o|o
+Seguro de Sol|h||||||vb|145|o
+Skyview|h|3||Hermanos Fernandez Perdigon|_U|||||2
+Skyview (Tenerife Ving)|h||||||v9|13y|o
+Sol Costa Atlantis|h||||||wn|17u|o
+TRH Taoro Garden|h|4||Calle de Dinamarca 3|38400||uu|16o|o
+Tajinaste II|h|3|||||v4|1a3|o
+Tarahal|h|2||Calle Aceviño 49|38400||w5|1ao|o
+Teide Mar|h|3|||||vw|19c|o
+Teneguia|h||||||vk|13t|o
+Trovador|h|3||Calle Puerto Viejo 40|38400||w5|14f|o
+Valle Orotava|h|4||C/. Cupido|_U|||||2
+Xibana Park|h|||Calle Valois 22|38400||vy|16t|o
+Apartamento Bahía Playa II|ap||||||uv|134|mo
+Apartamentos Bahía Playa I|ap||||||ux|13e|mo
+Appartement touristique (nom non renseigné)|ap||||||w0|16o|mo
+Appartements Ambassador|ap||||||vf|15n|mo
+Casa Flamenca Casa Rural|ch||||||1t7s|2qn5|mo
+Casa Maria|ap|||Plaza Manuel Ballesteros 13|38400||v2|11j|mo
+Casita Del Barranco|ch||||||u5|1e1|mo
+Cortijo Maria Gomez|ch||||||1t9x|2qqk|mo
+Cortijo Mediterraneo Casa Rural|ch|||3057|||1t7o|2qla|mo
+El Zorro Fugaz|ch||||||1t7r|2qnb|mo
+Finca Romera|ch||||||vv|1di|mo
+Finca Vista Teide|ap||||||vt|1ei|mo
+Finca el Rincón|ap||||||w4|1fa|mo
+Hôtel (nom non renseigné)|h||||||tz|16d|mo
+North Coast|ap||||||w5|168|mo
+Villa Alcahuey Casa Rural|ch||||||1t7x|2qn9|mo
+Villa Alegria|ch||||||1t80|2qnz|mo
+Villa Alminares|ch||||||1t6t|2qp7|mo
+Villa Buenavida Solmar|ch||||||1t81|2qnd|mo
+Villa El Crucero|ch||||||1t86|2qr6|mo
+Villa Elisa|ch||||||1t7r|2qqf|mo
+Villa Garrove|ap||||||2h50|4h19|mo
+Villa La Sueca|ch||||||1t7p|2qob|mo
+Villa Los Girasoles|ch||||||1t6q|2qoz|mo
+Villa Los Naranjos|ch||||||1t9w|2qqj|mo
+Villa Monica|ch||||||1t8e|2qrw|mo
+Villa Natalia|ch||||||1t8j|2qos|mo
+Villa Sanchez y Rico|ch||||||1tab|2qpn|mo
+Villa la Imaroga|ch||||||1t9d|2qte|mo

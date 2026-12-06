@@ -1,0 +1,5 @@
+@es_olerdola|42.1|1.6|es|Olèrdola
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Basic Hotel|h|2|72|Polígon Clot de Moja-Trepat 5|08734|||||3
+Cal Roig|h||4|Carrer de la Germandat 13|08734||zc|1ba||3
+Cal Peró|h||||||16e|1fz|o

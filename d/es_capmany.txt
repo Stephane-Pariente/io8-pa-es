@@ -1,0 +1,4 @@
+@es_capmany|42.2|2.7|es|Capmany
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Casa Holly|mh||6|Mas Cullell S/N|17750||1d2|1ao|o
+Hostal Can Xicu|h||3|Plaça Font 12|17750|||||3

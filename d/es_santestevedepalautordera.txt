@@ -1,0 +1,4 @@
+@es_santestevedepalautordera|0|0|es|Sant Esteve de Palautordera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Somlom Salut|h|3|8|Carrer Oratge 11|08461|||||3
+Can Vila|h|3|7|Carretera Montseny KM 7,5|08461|||||3

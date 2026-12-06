@@ -1,0 +1,7 @@
+@es_ultzama|42.8|-1.8|es|Ultzama
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+El Mirador de Ulzama|h|4||La Asunción 0 s/n|31799||1ac|13h||10
+Juan Simón|h|1||La Asunción(Bº Ventas de Arrai 11|31797|||||10
+Olagueko erromesen aterpetxea|ah||||||198|1er|o
+Venta Ulzama|h|2||Pamplona-Francia, Km 31 0|31797|||||10
+Bordaberri landetxea|ch||||||zj|19c|mo

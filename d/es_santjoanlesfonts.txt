@@ -1,0 +1,7 @@
+@es_santjoanlesfonts|42.1|2.3|es|Sant Joan les Fonts
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+L'Estada|h||5|Carrer Josep Ballvé 3|17857|||||3
+DNA Design, Nature, Art|h||||||11y|18m|o
+Mont Rock|h||||||xt|1y0|o
+Pensió l'Estada|mh|||Carrer de Josep Bellver 3|17857||v5|1nq|o
+Mas Molera|ap|||Barri Molera|17857||t9|1sf|mo

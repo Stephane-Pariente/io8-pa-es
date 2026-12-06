@@ -1,0 +1,4 @@
+@es_navasdesanantonio|42.1|-1.9|es|Navas de San Antonio
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Corzo|h|1||Carretera CORUÑA, KM 78,5|40408||1et|17o||8
+Ruma|h|1||Travesía Pedro Nuñez Morgades 20|40408|||||8

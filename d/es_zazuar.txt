@@ -1,0 +1,9 @@
+@es_zazuar|41.5|-3.7|es|Zazuar
+Casa Rural Ribera del Duero|mh||||||1k0|z3|o
+Casa rural San Juan|mh||||||1et|1da|o
+Casa rural el Mirador de la Ribera|mh||||||1jp|yj|o
+Casa rural la Garrancha|mh||||||1jx|yf|o
+Casa Rural Los Tulipanes|ch||6|Calle Pedro Bartolomé 39|09490||1i3|14i|mo
+Casa Rural El Lagar de Uriarte|ch||4|Calle Tercios 19|09490||1ij|14h|mo
+Casa Rural Maribella|ch|4|4|Calle Río 9|09490||1i6|14d|mo
+Casa Rural Puerto Sanz|ch|||Calle Pedro Bartolomé 29|09490||1i4|14p|mo

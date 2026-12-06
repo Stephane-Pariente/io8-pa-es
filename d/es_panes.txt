@@ -1,0 +1,4 @@
+@es_panes|43.2|-4.7|es|Panes
+Hotel Covadonga|h|||Calle de Pío Virgilio Linares|33570||y9|wc|o
+Hotel Rural Villa Elena|h|||Travesía de Panes 95|33570||xy|vv|o
+Casona d'Alevia|ch||||||11h|sp|mo

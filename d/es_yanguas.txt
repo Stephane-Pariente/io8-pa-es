@@ -1,0 +1,5 @@
+@es_yanguas|0|0|es|Yanguas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+El Rimero De La Quintina|h|3||Calle LA IGLESIA 4|42177|||||8
+El Rincon De Marta|h|3||Calle MAYOR 7|42172|||||8
+Los Cerezos De Yanguas|h|4||Paseo SAN SEBASTIAN 6|42172|||||8

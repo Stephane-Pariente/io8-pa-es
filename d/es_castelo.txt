@@ -1,0 +1,4 @@
+@es_castelo|42.7|-8.8|es|Castelo
+Albergue A Casa do Boi|ah||3||15229||1fn|1a9|o
+Casa Riamonte|ah||1|Aldea de Castelo|||1hi|194|o
+Hotel Balneario de Compostela|h||||||172|11u|o

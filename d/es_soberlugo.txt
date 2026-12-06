@@ -1,0 +1,4 @@
+@es_soberlugo|42.3|-7.7|es|Sober, Lugo
+Áurea Palacio de Sober|h|4|25|camiño do pazo|27460||199|xv|o
+Albergue Municipal Barbagelata|ah||||||18o|v1|o
+Casa dos Arcos|mh||||||1bw|yf|o

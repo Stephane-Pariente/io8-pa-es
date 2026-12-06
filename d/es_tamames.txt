@@ -1,0 +1,4 @@
+@es_tamames|40.5|-6.3|es|Tamames
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+La Bombilla|h|1||Avenida DE ABUSEJO,7|37600||18i|1fn||8
+Casa Rural Loreto|ch|||Calle Río Huebra 12|37600||176|1in|mo

@@ -1,0 +1,4 @@
+@es_elejido|36.5|-2.9|es|El Ejido
+Hotel AR Almerimar|h|4|278|Calle Arquitecto Julián Laguna 1|04711||1kd|si|o
+Almerimar Golf Hotel|h|4||Avenida de Almerimar 2|||1jm|v1|o
+Apartamentos Turísticos Spiritmar|ap||||||1hl|x0|mo

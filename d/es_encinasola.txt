@@ -1,0 +1,4 @@
+@es_encinasola|38.0|-7.2|es|Encinasola
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Rincon Del Abade|h|2|21|C/llano De San Juan, S/n|21390||12w|2il||1
+Complejo Rural La Venta|ch||||||1te|15s|mo

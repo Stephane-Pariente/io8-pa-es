@@ -1,0 +1,5 @@
+@es_iscar|41.2|-4.7|es|Íscar
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Camino Real|h||||||12o|w5|o
+Mayoral|h||||||135|x9|o
+San Antonio|h|2||C/ Primitivo Aguado, 39|47420||18w|1bt||8

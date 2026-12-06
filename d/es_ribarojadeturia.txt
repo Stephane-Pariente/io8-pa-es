@@ -1,0 +1,15 @@
+@es_ribarojadeturia|39.2|-0.9|es|Riba-roja De Túria
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Motel Valle Del Nilo""|h|3|41|Parcela 18-a, Fase Ii Pgno. Del Oliveral|46120|||||4
+Hospedarte|h|2|19|Calle Mistral, 1 A|46394|||||4
+Maison Muralleta|h|3|13|Calle Cisterna, 31-33|46190||2or|2l2||4
+Pepe|pe||8|Carretera Vilamarxante, 118|46190|||||4
+Albergue Rural Actio|ah||||||1je|xj|o
+Albergue Torre de Alborache|ah||||||1i1|wr|o
+Araceli|mh||||||2nd|2qt|o
+Hotel Restaurante Venta del Pilar|h||||||1qj|u9|o
+Ignacio|h||||||20v|1c7|o
+La Traviata|h||||||1ol|ud|o
+La'Orza de Angel|h||||||249|1gu|o
+Molino Galán|ah||||||1ki|zr|o
+Salon la Cartuja|h||||||1nw|v9|o

@@ -1,0 +1,6 @@
+@es_villaespasa|41.9|-3.6|es|Villaespasa
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Bernabé Pérez de Ontañón|ah||||||2fs|2bs|o
+Casa Julita|pe|||Cl/san José, 10|09650||1j2|1i8||8
+Casa Rural El Hayedo|mh||||||2g5|2bq|o
+Casa de la Villa|ah||||||2fn|2c3|o

@@ -1,0 +1,4 @@
+@es_navasdeoro|41.0|-4.7|es|Navas de Oro
+casa rural el almacén|h||16|Calle Zurdo y Giráldez 10|40470||1i4|20h|o
+Albergue Juvenil|ah||||||180|1nb|o
+Albergue de Peregrinos Coca|ah||||||1ow|1e6|o

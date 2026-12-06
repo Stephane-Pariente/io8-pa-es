@@ -1,0 +1,10 @@
+@es_alcaladeljucar|39.0|-1.6|es|Alcalá del Júcar
+Hotel Spa Eliá|h|4|21||||1iw|1d1|o
+Hostal d'Ernes|h|2|10||||1ix|1c7|o
+Alojamientos Rurales Jucr|ah||||||1j2|1co|o
+Cañitas Maite|h||||||27u|109|o
+Hostal Alcalá del Júcar|ah||||||1hb|1by|o
+Hostal Los Olivos|ah||||||1iy|1c9|o
+Hostal-Restaurante El Júcar|h|3|||02210||1gz|1c2|o
+Hotel Pelayo|h|3||Avenida Constitución 4|02210||1h5|1bz|o
+Casas rurales Hoz del Jucar|ap|||Calle Las Tedas|||1gc|1b7|mo

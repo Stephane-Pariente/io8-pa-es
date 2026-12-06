@@ -1,0 +1,6 @@
+@es_llagostala|0|0|es|Llagosta, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Llagotel|h||8|Carrer Anselm Clavé 15|08120|||||3
+Llagotel Iv|h||6|Carrer de Sant Josep 31|08120|||||3
+Llagotel II|h||3|Carrer Sant Josep 33|08120|||||3
+Llagotel III|ap|1|20|Carrer Anselm Clavé 11|08120||||m|3

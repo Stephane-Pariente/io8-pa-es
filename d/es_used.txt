@@ -1,0 +1,3 @@
+@es_used|0|0|es|Used
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Palacio La Lozana|h|3|14|Plazade La Obra, 5|50374|||||7

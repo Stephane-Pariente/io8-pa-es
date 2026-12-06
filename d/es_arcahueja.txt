@@ -1,0 +1,3 @@
+@es_arcahueja|42.4|-5.7|es|Arcahueja
+Camino Real|h|3|44|Carretera Arcahueja-León Km 320|24227||1a7|1iq|o
+Albergue La Torre|ah|||Calle la Torre 1|24227||1a8|1kc|o

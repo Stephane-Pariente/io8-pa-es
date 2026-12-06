@@ -1,0 +1,3 @@
+@es_montalbandecordoba|0|0|es|Montalban De Cordoba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal La Fuente|h|1|6|CARRETERA La Rambla Km 3 Compl.Dom. Kilómetro 3,2|14548|||||1

@@ -1,0 +1,8 @@
+@es_almarza|41.8|-2.7|es|Almarza
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue de Valdeavellano de Tera|ah||||||13s|yj|o
+Casona Santa Coloma|h|4||Calle REAL 1|42167|||||8
+Eaqo|h|4||Plaza AYUNTAMIENTO 3D-5-7|42169|||||8
+El Morendal|h||||||153|1rm|o
+Hostal Cebollera|h|||Calle Nueva 18|42165||13f|za|o
+Hotel El valle|h|||Carretera Logroño-Soria|42164||sn|1tf|o

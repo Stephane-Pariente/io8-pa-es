@@ -1,0 +1,4 @@
+@es_hueneja|0|0|es|Hueneja
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Molino De Enmedio|h|4|12|PARAJE CASTAÑAR PARCELA 363 Y 384 DEL POLIGONO 25 Km 1|18512|||||1
+Gonzalez|pe||10|Carretera De Almeria, S/n|18512|||||1

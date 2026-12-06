@@ -1,0 +1,5 @@
+@es_cabacoel|40.4|-6.3|es|Cabaco (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Las Cavenes Del Cabaco|h|2|7|Calle PEÑA DE FRANCIA 5|37621||19y|1bp|o
+El Final|h|1||Peña De Francia, 53|37620||19g|1bq||8
+Hospederia Del Santuario Peña De Francia|h|3||Calle SANTUARIO PEÑA DE FRANCIA|37620||vb|10f||8

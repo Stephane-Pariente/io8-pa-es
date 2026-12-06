@@ -1,0 +1,15 @@
+@es_empuriabrava|42.1|3.0|es|Empuriabrava
+Comte d’Empuries tourist Apartments|h||||||135|yk|o
+Hotel Portofino|h||||||153|xe|o
+Hotel Xon's Platja|h|||Avinguda de Pompeu Fabra|17486||12x|ya|o
+holiday villa carmanso 80|mh|||Sector Quermanço 80|17487||14j|xr|o
+holiday villa ebre 28|mh|||Sector Ebre 28 - 1 + 2|17487||15y|wd|o
+Casa Azul|ch|||Sector Sant Maurici B 53A|17487||175|sx|mo
+Casa Bernardo|ch|||Sector Montgrí 185|17487||13n|w0|mo
+Casa Blanca|ch|||Sector Francolí 12B|17487||16c|tq|mo
+Casa Capitan|ch|||23a|17487||15t|y0|mo
+Casa Majo|ch|||95a|17487||14w|x6|mo
+Casa Serenity|ch||||||17w|wo|mo
+Chalet (nom non renseigné)|ch||||||13x|v0|mo
+FeWo17|ap||||||12k|ye|mo
+Villa Cap Ras|ch|||Sector Cap Ras 28H|17487||15n|wx|mo

@@ -1,0 +1,3 @@
+@es_fondales|36.8|-3.5|es|Fondales
+Casa del Pozo|mh||2|Calle Barranco Agrio 17|18414||yz|1dv|o
+Valle de la Calma Apartamentos|mh||||||102|1db|o

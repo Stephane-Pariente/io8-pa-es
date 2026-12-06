@@ -1,0 +1,5 @@
+@es_muniaindeguesalaz|42.6|-2.0|es|Muniáin de Guesálaz
+Casa Rural Hilaris|h|||Calle Santa Catalina 1|31175||1i4|12m|o
+Etxarrienea|mh||||||1cq|ui|o
+Txipertxenekoa|mh||||||1cd|ul|o
+Chalet (nom non renseigné)|ch||||||18d|17e|mo

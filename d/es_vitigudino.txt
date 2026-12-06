@@ -1,0 +1,8 @@
+@es_vitigudino|39.4|-6.6|es|Vitigudino
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Cuartón de Inés Luna|h|5|12||||c59|1q8|o
+Complejo El Quijote|mh|||Avenida de Salamanca 11|37210||cey|1bx|o
+El Quijote|h|1||Avda. Salamanca, 13|37210||vm|rtw||8
+La Viña|h|1||C/ San Roque, 19, Bajo|37210||cf4|19u||8
+Pensión El Trinquete|mh|||Calle del Trinquete 3|37120||cez|19q|o
+Casa Rural La Tórtola|ch||||||ch9|19n|mo

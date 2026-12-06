@@ -1,0 +1,13 @@
+@es_santamartadetormes|40.8|-5.8|es|Santa Marta de Tormes
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Alda Rio Tormes|h|3||Avenida AVDA. SALAMANCA, 1|37900||15x|16c||8
+Crisol Regio|h|4||Carretera Madrid km 4 4|37900|||||8
+El Caseron|h|1||Calle DR. TORRES VILLARROEL 2|37900|||||8
+El Caseron Ii|pe|||Calle BAJADA DEL RIO,28|37900|||||8
+El Nuevo Paraiso|h|1||Ctra. Madrid, 35|37900|||||8
+Emperatriz|h|4||Avenida Padres Paúles 2|37900||15z|14h|o
+Emperatriz Iii|h|4||Avenida AVDA. PADRES PAULES, 2|37900|||||8
+Hotel Regio Salamanca|h||||||15e|1fi|o
+Las Flores|h|2||Bajada Del Rio, 18-20|37900|||||8
+Santa Marta Ii|pe|||Calle BAJADA DEL RIO, 24-2º B|37900|||||8
+Casablanca|ap|2||Carretera Ctrª de Madrid, 117|37900||||m|8

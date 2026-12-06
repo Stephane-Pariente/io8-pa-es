@@ -1,0 +1,8 @@
+@es_camarasa|41.7|0.7|es|Camarasa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vagons d'Àger|ah||12||||2d7|15x|o
+Casiano|h||6|Plaça Major 4|25613|||||3
+Casa Sarral|h||3|Afores|25692||2dz|10t|o
+Alberg de la Cova|ah|||Carrer de la Betllé 2|25613||1ap|133|o
+Bar Hostal Casiano|ah|||Plaça Major 4|25613||1cn|1dg|o
+Hostal del Doll|h||||25615||2aj|14t|o

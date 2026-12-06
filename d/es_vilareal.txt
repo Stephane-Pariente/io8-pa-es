@@ -1,0 +1,8 @@
+@es_vilareal|0|0|es|Vila-real
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Vila-real Palace|h|4|77|Calle Arcadi Garcia Sanz, 1|12540|||||4
+Vila-real Marina Azul|h|2|34|Calle Arcadi Garcia Sanz-pasaje|12540|||||4
+Hello Villareal - Sant Joan|pe||23|Calle Juan Bautista Llorens, 161|12540|||||4
+La Masia|h|1|21|Avenida Italia, 50|12540|||||4
+Los Domingos|h|1|16|Calle Borriol, 75|12540|||||4
+Cortes|pe||8|Calle Vicente Sanchis, 51|12540|||||4

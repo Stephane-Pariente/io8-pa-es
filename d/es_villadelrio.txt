@@ -1,0 +1,5 @@
+@es_villadelrio|0|0|es|Villa Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Sol|h|1|34|Ctra. Madrid-cadiz, Km. 351,3|14640|||||1
+Cuatro Caminos|pe|1|10|Ctra. Madrid-cadiz, Km.348|14640|||||1
+Forum|h|1|10|Pablo Picasso, 23|14640|||||1

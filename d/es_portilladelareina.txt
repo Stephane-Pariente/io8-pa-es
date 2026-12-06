@@ -1,0 +1,3 @@
+@es_portilladelareina|42.9|-5.0|es|Portilla de la Reina
+Albergue Portilla|ah||||||12r|15m|o
+El Invernal de Picos|ch||||||13k|158|mo

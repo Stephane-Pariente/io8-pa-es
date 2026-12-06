@@ -1,0 +1,3 @@
+@es_villadeotura|0|0|es|Villa De Otura
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Boabdil|h|3|28|Carretera Cr Bailen-motril, Km. 143 0|18630|||||1

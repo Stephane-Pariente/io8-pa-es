@@ -1,0 +1,10 @@
+@es_cortegana|37.8|-7.2|es|Cortegana
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Posada De Cortegana|h|2|40|CTRª./ EL REPILADO-LA CORTE, Km. 3|21230|||||1
+Sierra Luz|h|3|15|Urb. Sierra De La Luz|21230||to|2vs||1
+Cervantes|pe||10|C/cervantes, Nº 27|21230|||||1
+El Aceiton|pe||8|Avdª. De Portugal, Nº 9|21230|||||1
+El Pico de Aroche|mh||||||1ar|2mh|o
+Puerto Peñas|h||||||148|13l|o
+El Rincón del Palomar|ch|||Carretera de La Corte|||xj|2wf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calle San Mamés 2|||1ak|2mu|mo

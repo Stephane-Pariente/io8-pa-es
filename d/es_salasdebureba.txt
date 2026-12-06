@@ -1,0 +1,16 @@
+@es_salasdebureba|36.6|-3.7|es|Salas de Bureba
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Mary Tere|h|1||Calle Carretera de la Playa 7|||13c|vm|o
+Hotel Avenida|h|3|||||12w|vz|o
+Las Tres Hermanas|pe|||Calle CARDENAL SEGURA 8|09593||13g|v8||8
+Stop|pe|||Calle CARDENAL SEGURA, S/N|09593|||||8
+Casa Alfar|ch|||Calle Bóveda 23|||13i|uv|mo
+Casa Antiguo Estanco|ch|||Calle Bóveda 14|||13m|ut|mo
+Casa El Corralón|ch|||Calle Gemelas Primera 3|||13i|us|mo
+Casa El Limonar|ch|||Calle Fuente B 8|||137|vf|mo
+Casa de los Sueños|ch|||Calle Brocal 13|||13n|vc|mo
+La Almusara|ch|||Calle Estación 9|||13l|us|mo
+La Casa con Encanto|ch|||Calle Cartero Manuel Montilla 6|||13b|v8|mo
+La Casita del Brocal|ch|||Calle Suspiro 6|||13o|va|mo
+La Salamandra Azul|ch|||Calle Estación 4|||13r|uu|mo
+Zak Azul|ch|||Calle Brocal 5|||13o|vc|mo

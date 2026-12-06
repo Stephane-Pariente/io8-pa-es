@@ -1,0 +1,3 @@
+@es_agallas|40.3|-6.6|es|Agallas
+Casa Rural Irene|ch|||Calle Almendros 3|37510||15h|17r|mo
+Casa Rural la Canchera|ch|||Calle Salamanca 12|37510||15f|17r|mo

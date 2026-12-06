@@ -1,0 +1,5 @@
+@es_gamoneu|43.2|-5.2|es|Gamonéu
+Hotel rural el Quesar de Gamoneo|h|3|9||||vj|1he|o
+Apartamentos rurales Gamonedo|ap||||||uo|1km|mo
+La Llastria|ap||||||um|1kv|mo
+La Terrentosa|ap||||||un|1lx|mo

@@ -1,0 +1,15 @@
+@es_xalo|38.6|-0.2|es|Xaló
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Casa Rural Llíber|h||6||||13t|1kz|o
+Casa de pozo|mh||4|Carrer Sant Rafel 20|03727||13e|1gr|o
+Casa Con Destino|pe||3|Calle Canonge Pedro Mauri, 40|03727||12o|1gd||4
+Buena Idea|mh||||||114|1iw|o
+Ca la Vall|mh||||||13v|1ky|o
+Casa Mistela|mh||||||12j|1g3|o
+Puurnatuur|mh|||Camí del Riurau 6|03727||14u|1ew|o
+Caserio Del Mirador|ap|3|7|Partida Les Murtes" Camino Barranco Murtas, 13"|03727||||m|4
+Villa Jalon|ap||4|Carretera de Bérnia 29|03727||10e|1fq|mo
+Pla de la Séquia|ch||2||||13i|1fu|mo
+Cabaña de Búho|ch|||Camino Deposito|||yi|1kj|mo
+Maison d'hôtes (nom non renseigné)|mh||||03727||14u|1ew|mo
+lliber|ch|||Camí Jardí 4|||14w|1ot|mo

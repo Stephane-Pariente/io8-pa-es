@@ -1,0 +1,26 @@
+@es_getafe|38.2|-3.9|es|Getafe
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+B&B Hotel|h||||||gc1|19y|o
+ByB HOTEL Madrid Getafe|h|4||CALLE Torroja 13|28904|||||9
+Carlos Iii|h|||CALLE Velasco 7|28901|||||9
+Casa de andres|mh||||||gd1|1wl|o
+Colon|h|||CALLE de Fernando Barrachina 24|28904||ga3|190||9
+Dinastia|h|3||CALLE Becquerel 6|28907||gc4|17r||9
+Exe Getafe|h|4||CALLE Chamberlain 1|28907||gc1|183||9
+Formule 1|h|||CTRA Andalucía 16,200|28906||149|pxs||9
+Gran Hotel Los Angeles|h|4||CTRA Andalucía 14,200|28906||g69|1m9||9
+Holiday Inn Express Madrid Getafe|h|3||CALLE Río Guadalquivir 17|28906||fzq|1ln||9
+Hotel Ibis Madrid Getafe|h|2||CALLE del Alcalde Ángel Arroyo 8|28904||gbv|19s||9
+Ibis Budget Madrid Getafe|h|1||CALLE Río Bembezar 16A|28906||g0q|1kv||9
+La Parada|h|||CALLE Eratóstenes 15|28906|||||9
+Los Olivos|h|3||Carretera de Andalucía Km. 12,7|||gbh|1ma|o
+Los Olivos-motel|h|3||CTRA Andalucía 12,700|28906|||||9
+Ramada Getafe By Wyndham|h|4||AVDA Ada Lovelace 23|28906|||||9
+Ramada by Wyndham Madrid Getafe|h||||||g4l|1kp|o
+Residencia Gregorio Peces Barba|mh||||||gcu|1bq|o
+Residencia de Estudiantes Fernando de los Ríos|mh||||||gcu|1cd|o
+Residencia de estudiantes Livensa Living|mh|||Calle Cipriano Díaz El Herrero 4|28904||gd5|1b1|o
+Sara|h|||Calle Doña Romera 15|||g7f|1aw|o
+Tres Hermanos|pe|||CALLE Ciempozuelos 12|28901|||||9
+Essential Stays Madrid Getafe|x|||CALLE Río Bembezar 8|28906||||m|9
+Livenext Getafe|x|||TRVA de los Depósitos 2|28902||||m|9

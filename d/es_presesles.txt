@@ -1,0 +1,4 @@
+@es_presesles|42.0|2.3|es|Preses, les
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Vertisol|h||22|Carretera Santa Coloma 41|17178||14t|18e||3
+la Cantina|mh||||||154|19k|o

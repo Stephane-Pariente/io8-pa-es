@@ -1,0 +1,4 @@
+@es_gumieldemercado|41.6|-4.0|es|Gumiel de Mercado
+Bodegas Pradorey|h||||||sm|1md|o
+La Posada de Pradorey|h|||Carretera CL 619|09443||w8|1dl|o
+La Senda del Gromejón|ch|||Calle Cercado 8|09370||10p|1rg|mo

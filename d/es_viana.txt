@@ -1,0 +1,11 @@
+@es_viana|42.4|-2.5|es|Viana
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Palacio de Pujadas|h|3|28|Navarro Villoslada 24|31230||vx|z6|o
+Albergue Izar|ah||6|Calle el Cristo 6|31230||w0|10k|o
+Albergue Parroquial de Viana|ah||4|Plaza de los Fueros|31230||w2|zo|o
+Alberguería Andrés Muñoz|ah||4|Calle El Portillo (Ruinas de San Pedro)|31230||vt|z6|o
+Casa Armendáriz|pe|2||Navarro Villoslada 19|31230|||||10
+Casa Doña Leocadia|h|||San Felices 5|31230|||||10
+Logroño Las Cañas|h|3||Parque Comercial Las Cañas NA- 0|31230|||||10
+San Pedro|pe|2||Medio de San Pedro 13|31230||vv|zf||10
+Apartamento turístico Ana|ap||3|Calle Juan Cruz Labeaga Mendiola 19|31230||wc|z1|mo

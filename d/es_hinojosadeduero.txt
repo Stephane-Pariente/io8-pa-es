@@ -1,0 +1,4 @@
+@es_hinojosadeduero|0|0|es|Hinojosa de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Hostal Casa Hinojosa|h|1||Calle ESCUELAS S/N|37230|||||8
+Quinta De La Concepcion|h|4||Carretera SALTO DE SAUCELLE, KM.9,700|37230|||||8

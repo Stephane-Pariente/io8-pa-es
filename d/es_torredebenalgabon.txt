@@ -1,0 +1,7 @@
+@es_torredebenalgabon|36.6|-4.4|es|Torre de Benalgabon
+Costa del Golf|ap||||||x3|175|mo
+Maison d'hôtes (nom non renseigné)|mh|||Дом|||vb|16q|mo
+Malaga Beach&Golf|ch||||||vb|173|mo
+Niña Sureña Home|ap|||Calle Albatros|29738||x2|173|mo
+Residencial Anoreta|ap||||||x2|177|mo
+Villa Los Rubios|ch||||||vk|186|mo

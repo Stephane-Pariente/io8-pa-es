@@ -1,0 +1,4 @@
+@es_callaosalvaje|28.0|-16.9|es|Callao Salvaje
+BLUESEA Callao Garden|h|3|219|Calle El Jable 39|38678||10h|xs|o
+Grand Hotel Callao|h|4|||||113|zt|o
+Maison d'hôtes (nom non renseigné)|mh||||||103|yi|mo

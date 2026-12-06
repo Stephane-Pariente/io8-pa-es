@@ -1,0 +1,4 @@
+@es_pratsisansor|0|0|es|Prats i Sansor
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Moixero|h|2|39|Carretera ALP A BELLVER KM 6.6 KM 6.6|25721|||||3
+Pla del Pi|h|1|9|Urbanització El Pla, parc. 338 B|25721|||||3

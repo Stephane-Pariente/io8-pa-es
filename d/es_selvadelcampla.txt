@@ -1,0 +1,4 @@
+@es_selvadelcampla|0|0|es|Selva del Camp, la
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Nou|h|3|74|Carrer Molins 10|43470|||||3
+Mas Passamaner|h|5|26|Camí La Serra 52|43470|||||3

@@ -1,0 +1,10 @@
+@es_laalmuniadedonagodina|41.3|-1.6|es|La Almunia De Doña Godina
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+La Bodega|h|3|44|Ctra A-121, Km.41,800|50100||1er|1oy||7
+Hotel - Restaurante El Patio|h|3|41|Avenida de Madrid 6|50100||1dc|1pw|o
+26labrador.es|h||||||1q8|26v|o
+Albergue Residencia Juvenil Ramón y Cajal|ah||||||1cj|1qt|o
+Apartamentos San Pedro I|mo||||||1ju|1j2|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1oo|1y6|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1lh|27y|mo
+Hôtel (nom non renseigné)|h||||||2ay|2fs|mo

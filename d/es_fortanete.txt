@@ -1,0 +1,4 @@
+@es_fortanete|0|0|es|Fortanete
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mercadales|h|2|11|C/ Loreto, S/n|44143|||||7
+La Muralla|h||5|C/ Barrio Alto, 12|44143|||||7

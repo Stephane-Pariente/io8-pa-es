@@ -1,0 +1,3 @@
+@es_samoslugo|42.6|-7.5|es|Samos (Lugo)
+Hotel A Veiga|h||15|Calle Compostela 61|27620||100|1aw|o
+Casa de Díaz|h||||||12u|139|o

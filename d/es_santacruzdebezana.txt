@@ -1,0 +1,7 @@
+@es_santacruzdebezana|43.3|-4.1|es|Santa Cruz de Bezana
+Albergue Santa Cruz de Bezana|ah|||Avenida de la Santa Cruz 22|39100||11y|1hy|o
+Complejo Copacapana|h|3|||||192|1ek|o
+Hotel Costa San Juan|h||||||1al|1jv|o
+La Marina Sunset|ap|||Avenida de San Juan de la Canal 37B|39110||1c0|1kg|mo
+Playa Arnía|ch||||||1bw|1ev|mo
+Residencia Las Higueras|ap||||||196|1hr|mo

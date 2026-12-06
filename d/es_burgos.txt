@@ -1,0 +1,135 @@
+@es_burgos|39.0|-3.9|es|Burgos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Silken Gran Teatro|h|4|117|Avenida AVDA/ARLANZÓN,8|09004||ps2|1kc|o
+Abba Burgos|h|4|114|Calle Fernán González 72|09003||ps4|1h3|o
+Hotel NH Palacio de la Merced|h|4|110|Calle de la Merced 13|09002||prb|1if|o
+Sercotel Corona de Castilla|h|4|87|Calle Madrid 15|09002||pqv|1je|o
+Rice Bulevar|h|3|80|Calle CL/ BONIFACIO ZAMORA DE USABEL, 1 A|09001||pqd|1iw|o
+Las Vegas|h|2|78|Calle CL/VITORIA, 319 (BARRIO DE VILLAFRIA)|09007||pyd|23p|o
+AC Burgos by Marriott|h|4|70|Paseo de la Audiencia 7|09003||pri|1i4|o
+Rice Palacio De Los Blasones|h|4|64|Calle Fernán González 6-10|09003||psn|1is|o
+Centro Los Braseros|h|3|59|Avenida AVDA/DEL CID,2 BIS|09003||psm|1jv|o
+Crisol Mesón del Cid|h|3|55|Calle Fernán González 64|09003||prv|1hy|o
+Rey Arturo|h|3|52||||pij|1aw|o
+Hotel Rice Avenida Reyes Católicos|h|4|50|Avenida Reyes Católicos 30|09005||pty|1ln|o
+Norte Y Londres|h|2|50|Plaza ALONSO MARTINEZ, PLAZA, 10|09003||pso|1jc|o
+Maria Luisa|h|3|46|Avenida Cid Campeador 42|09005||ptp|1kc|o
+Hotel Tizona Los Braseros|h|3|43|Calle Severo Ochoa 7|09006||pvc|1p4|o
+Hostal Miraflores|mh||41|Carretera de la Cartuja, km. 3|09080||pro|1tz|o
+Cordon|h|3|35|Calle LA PUEBLA 6|09004||psa|1jx|o
+Iruñako|ah|2|31|Carretera CTRa/ N-I, KM. 245,5|09192||pym|251|o
+Acuarela|ah|2|30|Cl/guardia Civil,7|09004||pt6|1l0|o
+Acanto|ah|2|28|Cl/esteban Saez Alvarado, 3|09007||pw2|1tk|o
+Hotel Cardeña|h||27|Calle San Pedro Cardeña 50|09002||prk|1ms|o
+La Buena Villa|h|1|24|Calle Los Corrales 15|09001||pxl|z5|o
+Francisco Salinas|ah|2|23|Calle FRANCISCO SALINAS 91|09001||pue|1g3|o
+Hostel Catedral Burgos|ah||23|Calle Huerto del Rey 5|09003||psb|1it|o
+Hotel Puerto Seco|h|2|22|Calle Vitoria 286|09007||pxq|237|o
+Vía Láctea|ah|2|20|Calle Villadiego 16|09001||psj|1ad|o
+Cuéntame La Puebla|h|3|19|Calle La Puebla, 20|09004||psd|1k3|o
+Forum Evolución|h|3|19|Calle CL/SANTA CLARA,8|09002||pr8|1k9|o
+Vía Gótica|h|3|17|Plaza Vega, 3|09002||pri|1is|o
+Puerta Romeros|h|2|16|Cl/san Amaro, 2|09001||ps8|1bw|o
+Happy Hostal Carrales|h|2|15|Calle PUENTE GASSET, 4 1º Derecha|09004||ps9|1l0|o
+Hotel Alda Entrearcos|h|3|14|Calle la Paloma 4|09003||ps7|1iq|o
+Arlanzon|ah|2|13|Calle VITORIA, 242 1º|09007||pvt|1tj|o
+El Hotel Jacobeo|h|1|13|Calle San Juan, 24|09004||psj|1k1|o
+Averroes|h|1|11|Cl/averroes,6 Bj|09006||pw4|1q6|o
+Cuéntame Evolución|ah|2|11|Calle Santa Clara 28|09002||pr3|1kx|o
+Hilton|ah|2|11|Cl/vitoria, 165-1º|09007||pv6|1ri|o
+Hostal Manjón|ah||10|Calle Gran Teatro 1-7|09004||ps6|1ki|o
+Boreal Viento Norte|h|2|9|Calle Cardenal Benlloch 7|09004||psg|1kr|o
+Urbán Hostal Rimbombín|h|2|8|Calle Sombrerería 6|09003||ps0|1ir|o
+Cuéntame|h|2|7|Calle CONDES DE CASTILFALÉ 1-3|09001||pra|1cg|o
+El Hostalito Del Cuentame|h|1|7|Calle ARCO DEL AMPARO 13 0|09001||pqm|1eu|o
+Albergue Municipal Casa del Cubo|ah||6|Calle Fernán González 28|09003||psg|1ig|o
+La Pensión Del Camino|ah|2|6|Cl/san Juan,23-1º|09004||psn|1jz|o
+Temiño|mh|1|6|Calle CL/CONCEPCIÓN,14-ESC.DCHA. 1º IZDA.|09002||pr1|1is|o
+Albergue Casa de Peregrinos de Emaús|ah||4|Calle San Pedro Cardeña 32|09002||prl|1ml|o
+Sedano|ah||3|Avenida Cid Campeador 45|09005||pu5|1kf|o
+Albergue Divina Pastora|ah||1|Calle Laín Calvo 10|09003||ps9|1j0|o
+Abadesa|h|3|||||pin|1io|o
+Abadia Camino Santiago|h|3||Calle C/ VILLADIEGO, Nº 10|09001||psi|1an||8
+Ac Hotel Burgos|h|4||Paseo de la Audiencia 7|09003|||||8
+Albergue Hostel Burgos|ah||||||pra|1ja|o
+Albergue Hostel Gil de Siloé|ah|||Avenida Cantabria|09006||pv3|1mh|o
+Albergue Miraflores|ah|||Carretera de la Cartuja, km. 3|09080||prg|1u9|o
+Aljama|h|1||Calle BOFORDO 1-3|09003|||||8
+Almirante Bonifaz|h|4||Calle VITORIA, 22|09004|||||8
+Art Burgos|h||||||psh|1ip|o
+Art Burgos 1|pe|||Calle Fernando III El Santo, 1 1 izda.|09003|||||8
+Art Burgos 2|pe|||Calle Fernando III El Santo, 1 1 drcha.|09003|||||8
+Bb Puerta De Burgos|h|4||Calle VITORIA, 69|09006|||||8
+Bella Vista|pe|||Cl/villadiego, S/n|09001|||||8
+Bezana|h|2||CL/PUENTE GASSET,4-4º Dcha.|09004||psa|1l0||8
+Boutique Museo|h|3||Cl/ramón Y Cajal, 10|09002||pro|1ky||8
+Burgos Rooms Catedral|pe|||Calle Cardenal Segura 15 E EN DI|09003|||||8
+Burgosuites|h|1||Calle LAÍN CALVO 10|09003|||||8
+Calima|pe|||Calle Doctor Aurelio Alemán, 1 1º izda.|09004|||||8
+Campus Tavern|h|2||Calle C/LAS INFANTAS, Nº 2-4|09001|||||8
+Casa Azofra|h|3||Calle CL/ DON JUAN DE AUSTRIA, 22|09001||prw|1bf||8
+Casa Marista Miraflores|h|1||Carretera de la Cartuja, km. 3 (Fuente Prior)|09193|||||8
+Crisol Almirante Bonifaz|h|||Calle Vitoria 22|09004||ps7|1kj|o
+Dioni|pe|||Cl/arzobispo De Castro, 2-1º|09007|||||8
+El Pesquero|pe|||Avenida AVDA/DE LA CONSTITUCIÓN,21-1º|09007||pu3|1qy||8
+El Santo Hostel|h|||Calle Don Juan de Austria 6|09001||ps4|1bi|o
+Entrearcos|h|1||Calle CL/VIRGEN DE LA PALOMA,4|09003|||||8
+Evolucion|h|2||Calle Santa Clara, 28|09002|||||8
+Habitaciones Pardo|ah||||||pv9|1q6|o
+Home San Gil|h||||||psr|1ix|o
+Hospedaje Parque Europa|pe|||Calle EUROPA 11 BAJO|09001|||||8
+Hospedería Monasterio Santa María la Real de las Huelgas|mh||||||pqq|1dq|o
+Hostal Atuaire Home|h|2||Calle GRAN TEATRO 1 7|09004|||||8
+Hostal Hidalgo|ah||||||pse|1je|o
+Hostal Olalla|h|1||Calle JOSE MARIA CODÓN 43|09007||1d2|54p||8
+Hotel Alda Puerto Seco|h|2||Calle VITORIA 286|09007|||||8
+Hotel Buenos Aires|h|2||Calle VITORIA 349|09007|||||8
+Hotel Cardeña By Gaiarooms|h|3||Calle SAN PEDRO CARDEÑA 50|09002|||||8
+Hotel Confort Braseros|h|3||Calle LUIS CERNUDA 4|09006|||||8
+Hotel Corona De Castilla Burgos|h|4||Calle MADRID, 15|09002|||||8
+Hotel rural Tierras del Cid|h||||||q4m|19s|o
+Ibeas|pe|||Pedro Alfaro, 2, 5º|09007|||||8
+Juan Xxiii|pe|||Lavaderos, 21|09007|||||8
+Kronoguest|h|2||Calle Isla de Tidore 8|09199|||||8
+La Casa De Los Inventos|pe|||Plaza DE LA TESLA 2 BIS|09003|||||8
+La Urraca Negra|pe|||Calle SAN GIL 16 1 B|09003|||||8
+Landa Palace|h|5||Carretera N-1 km 235 Villagonzalo Pedernales|09195||pjv|1ii||8
+Lar Dos|pe|||Cl/cardenal Benlloch, Nº 1-7º|09004||pse|1kk||8
+Las Terrazas|h|3||Avenida La Industria, 10|09001|||||8
+Meson Del Cid|h|3||Calle FERNÁN GONZÁLEZ, 29|09003|||||8
+Meson Del Cid Ii|h|3||Calle Fernán González, 64|09003|||||8
+Miami|ah|||Calle Vitoria 53|||psv|1n4|o
+Micampus Burgos Centro|h|2||Calle CALERA 17|09002|||||8
+Mistral|h|2||Calle Doctor Aurelio Alemán 1 1º|09004||2vx|1j0m||8
+Nh Collection Palacio De Burgos|h|4||Calle C/ MERCED, Nº 13|09002|||||8
+Numancia Iii|pe|||C/ Maria Moliner, Nº 10|09007|||||8
+Pensión Boreal Calima|mh||||||psg|1kt|o
+Pensión Numancia|ah|||Calle María Moliner 10|09007||pyg|1v9|o
+Peña|pe|||Cl/la Puebla, 18|09004|||||8
+Rice Reyes Catolicos|h|4||Avenida Reyes Católicos 30|09005|||||8
+Rimbombín|h|2||Calle SOMBRERERÍA 6|09003|||||8
+Santiago|pe|||Calle Santiago 8 BIS|09007|||||8
+Santiago 2|h|2||Calle Vicente Aleixandre 6|09007||pw0|1q1||8
+Solano|pe|||Calle Cardenal Benlloch, 3 407 4º|09004|||||8
+Torres|h|1||Cl/vitoria, 178, 1º|09007|||||8
+Urban Burgos|pe|||Calle Miranda, 12 1º izda|09002|||||8
+Viento Norte|h|2||Calle Doctor Aurelio Alemán 1 bajo|09004|||||8
+Hôtel (nom non renseigné)|h|4|64|Calle Fernán González 6|09003||psn|1is|mo
+María Salomé|ap|1|8|Cl/san Lorenzo,24|09003||psc|1j6|mo
+Apartamento Turístico La Muralla|ap||||||prw|1gl|mo
+Apartamentos Barrantes|ap||||||pro|1hg|mo
+Apartamentos El Cid|ap|||Calle Cabestreros 2A|09003||pry|1hq|mo
+Apartamentos María Luisa|ap||||||prr|1g6|mo
+Apartamentos Plaza Mayor|ap||||09003||ps5|1j9|mo
+Apartamentos Turísticos Pueri Cantores|ap||||||pro|1i8|mo
+Appartement touristique (nom non renseigné)|ap||||||psl|1im|mo
+Burgos Suites|ap|||Calle Laín Calvo 10|09003||ps8|1j0|mo
+Centro Zen|ap|||Calle San Pedro Cardeña 44B|||pri|1mo|mo
+El Jardín de María Luisa Suites|ap||||||ptt|1k0|mo
+Eleven Rooms|ap|||Llana de Afuera 11|09003||ps7|1ik|mo
+Lolo|ap||||||pt3|1ig|mo
+Los Castaños de Burgos|ap||||||psj|1ip|mo
+Maison d'hôtes (nom non renseigné)|mh||||||pqz|1s5|mo
+Mía Suites|ap|||Plaza de La Libertad 11|||ps9|1jo|mo
+Quinta la Plaza|ap||||||q49|19v|mo
+Unique Rooms|ap|||Plaza Rey San Fernando|09003||prw|1ij|mo

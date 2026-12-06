@@ -1,0 +1,9 @@
+@es_pilardelahoradada|37.7|-1.0|es|Pilar De La Horadada
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Congra|h|1|26|Calle Del Carmen, 20|03190|||||4
+Lo Monte|h|1|20|Carretera Nacional 332, Km. 42,5|03190||1cy|1rh||4
+Vistamar|h|1|10|Calle Los Ángeles (torre Horadada), 2|03191|||||4
+Apartamentos Jessica Beach|h||||||1ex|1wb|o
+Casas de Amelio y María|ch||||||1be|1h1|mo
+Feel Good Apartment / Seaside Deluxe|ap|||Calle Helecho|03191||176|1ta|mo
+Riomar 13|ap|||Calle Rio Elsa 5 B|||1gl|1sv|mo

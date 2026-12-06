@@ -1,0 +1,5 @@
+@es_alcaladelrio|27.6|-15.7|es|Alcala Del Rio
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hostal El Ancla|h|2|18|PLAZA DE LOS PESCADORES 1 Plta/Piso 1|41200|||||1
+El Chaparral|h|1|15|C/ Paseo Juan Carlos I, S/n|41200||18r|11n||1
+Venta El Santo|pe||11|Av Andalucia 113|41200|||||1

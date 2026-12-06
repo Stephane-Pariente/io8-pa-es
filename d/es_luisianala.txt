@@ -1,0 +1,4 @@
+@es_luisianala|42.5|-2.2|es|Luisiana, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Volante|pe||18|Av De Andalucia 129|41430||19d|1ao||1
+Los Naranjos|pe||15|Cr N-iv,km.470,avda. De La Cult 1|41430|||||1

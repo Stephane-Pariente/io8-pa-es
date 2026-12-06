@@ -1,0 +1,8 @@
+@es_cebreros|40.3|-4.6|es|Cebreros
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue La Pizarra|ah||||||19c|12b|o
+Cielo De Cebreros|h|2||Calle CASTILLEJOS 10|05260|||||8
+Draco's|h|3||Calle SERRALLO, 51|05260||16p|119||8
+El Castrejón|h|2||Calle C/ LOS CAÑOS, Nº 10|05260||16m|11m||8
+El Rondon|h|4||Carretera CTRA. DE VILLACASTIN, 6|05260||19g|132||8
+Tierras de Cebreros|h|5||Carretera AV-504 km 3|05260|||||8

@@ -1,0 +1,3 @@
+@es_marzan|42.5|-7.7|es|Marzan
+Casa Albergue Molino de Marzán|ah||1|Km 103|27616||23n|1op|o
+Casa Rural Penacoba|ch||||||1au|1gw|mo

@@ -1,0 +1,5 @@
+@es_cabrils|39.7|2.2|es|Cabrils
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal de la Plaça|h|3|9|Plaça Esglesia 32|08348|||||3
+Mas de Baix|h|4|9|Passeig Tolrà 1|08348||e2y|1ax||3
+L'Hostalet|h||4|Carrer de la Maria Teresa 5|08348||17o|6fn||3

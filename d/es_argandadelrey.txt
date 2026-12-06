@@ -1,0 +1,10 @@
+@es_argandadelrey|40.1|-3.7|es|Arganda del Rey
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Arganda|h|1||PLAZA de la Constitución 7|28500|||||9
+Arkanta|h|||CALLE del Pilar 9|28500|||||9
+B Y B Madrid Arganda|h|3||AVDA de Madrid 105|28500||1m8|1os||9
+Complejo La Cigüeña|h||||||1h3|1fk|o
+Hotel Sercotel Ab Arganda|h|4||Avda De Madrid 47|28500||1ld|1sf||9
+La Hipica|h|||CALLE Real 32|28500|||||9
+Macias|pe|||CALLE Real 30|28500|||||9
+Trebol|pe|||AVDA de Madrid 147|28500|||||9

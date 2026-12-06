@@ -1,0 +1,18 @@
+@es_oporrino|42.0|-8.8|es|O Porriño
+Casucho da peregrina|ah||4||||18j|1f7|o
+Albergue Camino a Santiago|ah||2|Rúa Servando Ramilo 17|36400||199|1do|o
+Albergue Senda Sur|ah||2|Rúa da Foz 3|36400||18y|1d6|o
+Rincón del peregrino|ah||2||||188|1dj|o
+Albergue El Cristo|ah||||||17w|1e2|o
+Albergue Fonte dos Aloques|ah||||||18t|1ed|o
+Albergue de Pelegrins|ah||||||191|1cp|o
+Alojamiento Camino Portugués|ah||||||196|1cf|o
+Hostal Bo Camiño|h||||||172|1e2|o
+Hostal Expo|mh||||||129|158|o
+Hostal Louro|h|2||Avenida de Buenos Aires 6|36400||197|1d6|o
+Hotel Azul|h|1||Rúa Ramiranes 38|36400||19r|1dt|o
+Maracaibo|h|||Rúa Manuel Rodríguez 50|36400||181|1dr|o
+Pensión Cando|mh||||||193|1e2|o
+Pensión Puente|mh|2|||||16m|1dv|o
+Auberge de jeunesse (nom non renseigné)|ah||||||192|1dr|mo
+NovaLar|ap|2|||||177|1dv|mo

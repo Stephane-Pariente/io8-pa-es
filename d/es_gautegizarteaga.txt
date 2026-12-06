@@ -1,0 +1,6 @@
+@es_gautegizarteaga|43.2|-2.8|es|Gautegiz Arteaga
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Castillo De Arteaga|h|4||Gaztelubide, 7|48314||168|14h||11
+Casa Rural Txopebenta|ch||6||||1a9|18e|mo
+Aberasturi|ch||||||15t|142|mo
+Etxelaia|ch||||||143|14n|mo

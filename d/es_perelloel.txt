@@ -1,0 +1,8 @@
+@es_perelloel|0|0|es|Perelló, el
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Les Oliveres Beach Resort Spa|h|4|137|Urbanització Les Oliveres-Garbí s/n|43519|||||3
+Mestral Hotel|h|2|8|Carrer Major 25|43519|||||3
+Hostal La Panavera|h||6|Plaça Forn 25|43519|||||3
+Rosa dels Vents|h||5|Plaça Jaume II 14|43519|||||3
+Subirats|h||5|Carrer Lluís Companys 12|43519|||||3
+Resort El Perello|h|2|4|Disseminat Polígon 109, parcel·les 10 i 59. Partida El Burgà 10-59|43519|||||3

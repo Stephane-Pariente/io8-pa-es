@@ -1,0 +1,4 @@
+@es_lazubia|37.0|-3.7|es|La Zubia
+Alhambra Nevada|h|||Calle Everest 18|18140||v4|th|o
+La Casa con Libros|ah|||Calle Real 19|18140||xj|vv|o
+Senderos de La Alhambra|h||||||v1|u5|o

@@ -1,0 +1,4 @@
+@es_villafrancadecordoba|0|0|es|Villafranca De Cordoba
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Rocio|h|2|16|Barroso Esquina Puerta Aduana|14420|||||1
+Albergue Fuente Agria|x||16|Camino Camino De La Fuente Agria S/n|14420||||m|1

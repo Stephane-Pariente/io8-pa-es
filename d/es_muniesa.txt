@@ -1,0 +1,4 @@
+@es_muniesa|40.9|-1.0|es|Muniesa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Rosa Mari|h||8|C/ Mayor, 74|44780||11i|1go||7
+Blesamemucho Casa Rural|h||||||15p|vv|o

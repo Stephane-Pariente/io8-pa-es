@@ -1,0 +1,5 @@
+@es_pampaneira|0|0|es|Pampaneira
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Estrella De Las Nieves|h|3|21|Cl Real Y Huertos, S/n|18411|||||1
+Pampaneira|h|2|15|Cl Jose Antonio 1|18411|||||1
+Barranco Del Poqueira|pe||8|Cl Cercado, 10|18411|||||1

@@ -1,0 +1,3 @@
+@es_santpedor|0|0|es|Santpedor
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Restaurant Ramon Park Hotel|h|4|32|Camí Juncadella s/n|08251|||||3

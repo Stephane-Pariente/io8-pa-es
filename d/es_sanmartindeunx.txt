@@ -1,0 +1,6 @@
+@es_sanmartindeunx|42.4|-1.7|es|San Martín de Unx
+Casa Rural La Posadica Casa Aldave|ah||10|Calle Los Fueros 22|31495||yh|12s|o
+Casa Rural Luyando I y II|ah|||Calle Sales Muruzabal 5|31495||y0|11u|o
+Edificio Municipal|ah||||||y7|123|o
+El Chófer|mh||||||te|1jk|o
+Casa Rural Pilarraña|ch||||||t1|1k7|mo

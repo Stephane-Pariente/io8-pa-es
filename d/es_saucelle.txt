@@ -1,0 +1,5 @@
+@es_saucelle|0|0|es|Saucelle
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Aldeaduero|h|4||Poblado POBLADO DE SAUCELLE, S/N|37257|||||8
+Aldeaduero Hotel Rural|h|3||Poblado SALTO DE SAUCELLE SN|37257|||||8
+Hospederia Municipal|h|1||Carretera BARRUECOPARDO 6|37257|||||8

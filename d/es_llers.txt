@@ -1,0 +1,4 @@
+@es_llers|0|0|es|Llers
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Oliveres|h|3|7|Camí Mas Oliveres s/n|17730|||||3
+Racó d'en Caso|h|3|5|Disseminat Estela s/n|17730|||||3

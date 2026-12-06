@@ -1,0 +1,4 @@
+@es_fuenteheridos|0|0|es|Fuenteheridos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Rural 1 Estrella Villa Onuba|h|1|32|FINCA VILLA ONUBA Compl.Dom. POLIGONO 11 PARCELA 12|21292|||||1
+Pensión El Barrio|pe||5|Calle Esperanza Bermúdez Nº 25|21292|||||1

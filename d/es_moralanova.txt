@@ -1,0 +1,5 @@
+@es_moralanova|0|0|es|Móra la Nova
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fontdemora|h||36|Carrer Major 114|43770|||||3
+Mora Park|h|2|18|Carretera C-230 Hospitalet s/n|43770|||||3
+Mas Subirats|h||16|Camí Vell de Garcia s/n|43770|||||3

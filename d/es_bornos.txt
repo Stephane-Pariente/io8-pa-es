@@ -1,0 +1,3 @@
+@es_bornos|0|0|es|Bornos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Parada (la)|h|1|9|CARRETERA CRTRA.JEREZ-CARTAGENA Km 38|11640|||||1

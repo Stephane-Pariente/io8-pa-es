@@ -1,0 +1,3 @@
+@es_aria|0|0|es|Aria
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Casa Xauri|pe|1||San Andrés 7|31671|||||10

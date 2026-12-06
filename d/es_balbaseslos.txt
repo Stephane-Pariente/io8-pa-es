@@ -1,0 +1,8 @@
+@es_balbaseslos|42.0|-4.2|es|Balbases (Los)
+Mirador Del Arlanzón|h|2|27|Autovia AUTOVÍA CASTILLA,A-62, SALIDA 40|09119||1dh|132|o
+La Casona de Villodrigo|mh||6||||143|t8|o
+Apartamentos rurales Ancasela|mh||||||10a|1qm|o
+Casa Rural La Fragua|mh||||||10f|1r5|o
+Casa Rural Villa Gómez|mh||||||116|1sa|o
+Sandino|ah||||||15s|vc|o
+Casa Rural La Plaza|ch||||||xb|1zs|mo

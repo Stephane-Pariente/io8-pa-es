@@ -1,0 +1,3 @@
+@es_martinamor|40.7|-5.8|es|Martinamor
+Cuatro Calzadas|h|2|26|Carretera CTRA. SALAMANCA-CACERES, KM. 17|37893||uq|1ax|o
+Mesón Viejo del Jamón|h||26||||ur|1al|o

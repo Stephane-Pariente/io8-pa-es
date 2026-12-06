@@ -1,0 +1,10 @@
+@es_valdecuenca|39.7|-3.7|es|Valdecuenca
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+El Zorzal|h|1|6|C/ El Horno, 27|44122||1au|1q2||7
+La Posada Del Horno|h||5|C/ Horno, Nº 2|44122|||||7
+Habitación en Ocaña|mh||||||209|1ky|o
+Hospedería del Comendador|mh||||||1yz|1ii|o
+Hotel Puerta de Ocaña|h|3|||||1yz|1ii|o
+Hotel Real Castillo|h||||||x0|1p4|o
+Los Arcos|h|3|||||1gt|1qz|o
+Los Hermanos|h||||||1z2|1if|o

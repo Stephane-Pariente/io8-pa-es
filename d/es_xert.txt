@@ -1,0 +1,10 @@
+@es_xert|40.3|-0.2|es|Xert
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Maestrazgo|h|2|7|Carretera N-232, Km 30, S/n|12360|||||4
+Art Rustic|ah|||Aldea Anroig 28-32|||1n6|2gw|o
+Casa La Glorieta|mh||||||1jn|1j5|o
+Casa de Banys|h||||||1jz|1jt|o
+Fonda l'Avellà|ah||||||1jx|1jx|o
+Habitacions El Prigó|h||||||1co|1q3|o
+Venta El Maestrazgo|h||||||1nv|2mz|o
+Chalet (nom non renseigné)|ch||||||1jq|1j5|mo

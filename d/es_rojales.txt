@@ -1,0 +1,7 @@
+@es_rojales|37.9|-0.9|es|Rojales
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+La Laguna Spa & Golf|h|4|94|Carretera Guardamar-montesinos. Avda. Antonio Quesada, 53|03170||15i|1gh||4
+Hotel La Torre|h|3||Calle Bigastro 1|||103|1bj|o
+Scandia Holiday Centre|mh||||||18h|1fc|o
+Costa Blanca Resort|ap|1|21|Calle Júpiter Esq. C/apolo, 2|03170||||m|4
+Hôtel (nom non renseigné)|h||||||vj|12w|mo

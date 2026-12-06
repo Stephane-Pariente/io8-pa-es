@@ -1,0 +1,4 @@
+@es_sanmigueldevalero|40.4|-6.1|es|San Miguel de Valero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Sierra Quilama|h|3||Calle PARAJE LOS PERALES,S/N|37763||139|1ea||8
+Casa Rural Corral del Toro I|ch||||||1f6|1ye|mo

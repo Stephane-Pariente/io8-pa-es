@@ -1,0 +1,35 @@
+@es_teguise|28.8|-13.8|es|Teguise
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Barcelo Lanzarote Active Resort Ii|h|4|442|Avenida Del Mar, Nº 5|35509|||||2
+Barceló Lanzarote Active Resort I|h|4|372|Avda. Del Mar , Nº 6|35508|||||2
+Sands Beach Resort|h|4|360|Avda. Islas Canarias , 18|35530||1kp|2gi||2
+Beatriz Costa & Spa|h|4|349|Atalaya, 3|35508||1ml|2ef||2
+Barcelo Teguise Beach|h|4|305|Paseo Marítimo, Parcela 4115.6.7, S/N|35508||1ie|2e9||2
+Alexandre Teguise Playa|h|4|300|Avenida El Jablillo Nº 1|35508|||||2
+Paradisus Salinas Lanzarote|h|5|282|Avda. Islas Canarias|35508|||||2
+H10 Suites Lanzarote Gardens|h|4|241|Avda. Islas Canarias|35508|||||2
+Los Zocos Impressive Lanzarote|h|4|237|Islas Canarias, 1|35530|||||2
+Thb Lanzarote Beach|h|4|237|Janubio, 2|35530|||||2
+Radisson Blu Resort, Lanzarote|h|4|208|Avda. Del Mar, 26|_U|||||2
+Blue Sea Costa Bastian|h|4|195|Avda. De Las Palmeras 20,|35509|||||2
+Hd Beach Resort|h|4|177|Avenida Islas Canarias, S/N|35508||1kb|2g5||2
+Hotel Club Siroco|h|3|166|Islas Canarias, 7|35508||1kv|2fz||2
+Tabaiba|h|3|56|Piteras, 20|35530|||||2
+Palacio Ico|h||9|El Rayo, 2|35530|||||2
+Casa De Las Flores - Hotel Boutique Lanzarote|h||5|C/De Las Flores|35530|||||2
+Albatros Club Resort|h|4||Avda Jablilllo|_U|||||2
+Albatros Club Resort|h|4||Avda Jablilllo|_U|||||2
+Apartaments Caleta Caballo|h|||Hermanos Pinzones 117|||2gk|186|o
+Club La Santa|h||||||2gu|15p|o
+Finca Las Laderas|h|||Las Laderas 2|||26a|1ro|o
+Finca Luna|mh||||||1yh|24u|o
+Galeón Playa|h|4||Avda Jablilllo|_U||1hy|2ep||2
+Hotel Start|h||||||1ia|2ec|o
+La Casa Marrón|mh|||Calle Siemprevivas 28|35530||1yg|1t8|o
+Nomadsland|ah|||Calle El Rayo|||20g|1uh|o
+Alojamiento Los Remos La Graciosa|ap|||Calle Chapaleta 24|35540||3cs|2bt|mo
+Alojamiento Santa Rosa La Graciosa|ap|||Calle El Bajio|35540||3co|2bs|mo
+Apartamentos Herederos|ap|||Calle Calima 85|35540||3cs|2br|mo
+Boutique apartment MariCel|ch||||||20u|2m8|mo
+Eco Dome Experience|ap|||Calle Malvarosa 87-97|35530||216|1qc|mo
+Finca Malvarrosa|ch|||Calle Malvarrosa 41|||20i|1rw|mo

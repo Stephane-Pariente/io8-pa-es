@@ -1,0 +1,5 @@
+@es_olite|42.3|-1.8|es|Olite
+Hostal Rural Villa Vieja|h|||Rúa Villavieja 11|31390||1ea|15z|o
+La Joyosa Guarda|h|||Rúa de Medios 21|31390||1e1|158|o
+Parador de Olite|h|3||Plaza Teobaldos 2|31390||1el|15l|o
+Hôtel (nom non renseigné)|h||||||1en|15j|mo

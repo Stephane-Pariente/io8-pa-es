@@ -1,0 +1,5 @@
+@es_anguix|41.6|-4.2|es|Anguix
+El Monasterio Escondido|h||||||1p0|1df|o
+Palacio de Guzmán|h||||||17a|1k9|o
+Casa Rural Amalia|ch|||Calle Los Caídos 16|09312||1ny|1dd|mo
+Casa Rural la Verdevilla|ch|||Carretera Quintanamanvirgo 14|09313||16r|21b|mo

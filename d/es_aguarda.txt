@@ -1,0 +1,14 @@
+@es_aguarda|41.7|-9.0|es|A Guarda
+Hotel El Molino|h||54|Costa dos Soldados|||1c4|10c|o
+Hotel Convento de San Benito|h||30||||1jk|z5|o
+Alda Santa Trega|h||27||||1g9|zv|o
+Hotel Vila da Guarda|h||26|Rúa Tomiño 8|36780||1k1|10d|o
+Hotel Eli-mar|h|2|18|Rúa Vicente Sobrino 12|36780||1k4|zk|o
+La Casita - Aguarda|mh||3|Rúa Hernán Cortés 9|36780||1jt|ys|o
+Albergue de Peregrinos|ah||||||1kf|yu|o
+Aparthotel Marouco|ap|||Rúa O Castro|36780||1n0|120|o
+Hostal del Mar|h|2||Rúa da Baixada á Praia|||1me|yh|o
+La Casa de la Abuela|h|||Rúa Calvario 69|||1kq|ye|o
+Novo Muíño|h|||Costa dos Soldados|||1cn|104|o
+O Peirao|ah||||||1k1|yb|o
+Bungalows O Forte|ch||||||1cc|10o|mo

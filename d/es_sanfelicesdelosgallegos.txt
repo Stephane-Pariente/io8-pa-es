@@ -1,0 +1,8 @@
+@es_sanfelicesdelosgallegos|40.7|-6.9|es|San Felices de los Gallegos
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural "El Corral de las Arribes I"|mh|||Calle Roque Amador 8|37270||15u|1h0|o
+Casa Rural "El Corral de las Arribes II"|mh|||Calle Roque Amador 8|37270||15v|1h0|o
+Casa Rural "El Corral de las Arribes III"|mh|||Calle Roque Amador 8|37270||15x|1h1|o
+Casa Rural "El Granero de los Duques"|mh|||Calle Comandante Toribio 6|37270||15c|1hl|o
+Hotel Rural Mesa del Conde|h|||Calle Lavaderos 18|37270||15o|1if|o
+Mesa Del Conde|h|4||Calle LAVADEROS 18|37270|||||8

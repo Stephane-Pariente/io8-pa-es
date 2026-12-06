@@ -1,0 +1,16 @@
+@es_cabrerala|40.7|-3.8|es|Cabrera, La
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Albergue Juvenil La Cabrera|ah||||||15d|1oi|o
+CR El Huertar de Valentín|mh||||||1ch|11o|o
+El Cancho Del Aguila|h|||Ctra A-1 60,300|28751||1ct|1im||9
+Huerto De San Antonio|h|||CALLE Subida al Convento S/N|28751||1ai|1ao||9
+La Posada De Mari|h|||AVDA de la Cabrera 1|28751|||||9
+Mavi|h|2||AVDA de la Cabrera 8|28751|||||9
+Sara De Ur|h|1||CALLE del Corcho 28|28751||184|1fi||9
+Alojamiento Botica Rural La Cabrera|ch||||||19w|1fo|mo
+Alojamiento rural|ap||||||1g3|1um|mo
+Alojamiento rural|ap||||||1gk|1v3|mo
+Alojamientos La Dehesa|ap||||||1fx|1uz|mo
+Casa Rural La Pérgola|ch|||Calle de las Azucenas 2|||1a3|1gg|mo
+Chalet (nom non renseigné)|ch|||Calle Iglesia 9|28729||yc|yk|mo
+La Casona de la Dehesa Alojamiento Rural|ap||||||1g2|1tz|mo

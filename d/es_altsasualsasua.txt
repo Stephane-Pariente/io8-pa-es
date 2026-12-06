@@ -1,0 +1,15 @@
+@es_altsasualsasua|42.5|-2.3|es|Altsasu / Alsasua
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue San Martín|ah||1||||17m|6q6|o
+Albergue juvenil Santo Cristo de Otadia|ah|||Zelai 87|||32y|z8|o
+Bidea|h|||Pamplona 24|31800|||||10
+Erota Zar|mh||||||30t|110|o
+Hotel Urbasa - Grupo Valcarce|h||||||2yn|xf|o
+Iru Bide|h|1||Vitoria 3|31800||15x|7mq||10
+Izelai|h|||Pamplona 20|31800||30p|120||10
+Latxanea|h|||Iortia 5|31800|||||10
+Lemik|h|2||de los Fueros 12|31800|||||10
+Valcarce Olazti|h||||||2yj|xf|o
+Auberge de jeunesse (nom non renseigné)|ah||||||31b|xu|mo
+Imaz Etxea - Urbasa|ap||||||2wi|sd|mo
+Urrizti|ap||||||328|zx|mo

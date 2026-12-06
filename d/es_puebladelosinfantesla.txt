@@ -1,0 +1,4 @@
+@es_puebladelosinfantesla|0|0|es|Puebla De Los Infantes, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Infantes|h|1|7|C/ Cánovas Del Castillo, Nº 51|41479|||||1
+Las Palomas|ap|2||Ctra. Lora-puebla De Los Infantes, Km. 16|41479||||m|1

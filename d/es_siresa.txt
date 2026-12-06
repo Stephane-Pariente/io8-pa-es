@@ -1,0 +1,6 @@
+@es_siresa|42.6|-0.9|es|Siresa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Castillo De Acher|h|1|31|Plaza Mayor, S/n|22790||17b|147||7
+Albergue Siresa|ah||||||17h|14b|o
+Borda Bisaltico|ah||||||1fs|1be|o
+Chalet (nom non renseigné)|ch||||||1fv|1b3|mo

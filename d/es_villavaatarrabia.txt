@@ -1,0 +1,5 @@
+@es_villavaatarrabia|42.7|-1.8|es|Villava / Atarrabia
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Albergue Municipal de Villava|ah||5|Calle Pedro de Atarrabia 17|31610||10o|1hz|o
+Obel|pe|1||Las Eras 5 2º|31610|||||10
+Villava|h|3||Pamplona 0 S/N|31610|||||10

@@ -1,0 +1,13 @@
+@es_barracoel|40.3|-4.7|es|Barraco (El)
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Castillo de la Isla del Burguillo|h|||Calle de Arroyo de la Parra 32|05278||zw|11r|o
+Christine Boutique|h|2||Calle REAL DE ABAJO 1|05110|||||8
+El Chato|h|1||Calle SANTA TERESA, 87|05110|||||8
+El Mirador De La Cebrera|h|3||Calle CHORRO VAQUERO 1|05110|||||8
+El Segoviano|pe|||Plaza Constitucion, 10|05110|||||8
+Hotel rural Posada Del Agua|h||||||zt|14l|o
+Isla Centinela|h|3||Paraje EMBALSE EL BURGUILLO|05110||zz|12x||8
+La Lonarda|h|1||Carretera N-403, KM. 102 102|05110|||||8
+Las Cruceras|h|2||Poblado LAS CRUCERAS 5|05278|||||8
+Maury|h|1||C/ Pilón De Luis, Nº 97|05110|||||8
+Núcleo de Turismo Rural Valle de Iruelas|h||||||x5|126|o

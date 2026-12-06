@@ -1,0 +1,12 @@
+@es_cardona|41.7|1.5|es|Cardona
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+El Vilar De La Duquessa|h|3|99|Camí DE LOURDES (Barri Tresserres) 1|08261|||||3
+Parador de Cardona|h|4|54|Carrer Castell de Cardona s/n|08261||1ni|1fk||3
+Bremon|h|3|18|Carrer Cambres 15|08261|||||3
+Cal Violí|h||7|Carretera Manresa 12|08261|||||3
+Cardener|h||7|Carretera Solsona KM 64,300|08261|||||3
+Cal Cabreta|mh||||||1pw|1jq|o
+Hostal El Violí|ah||||||1ke|1jr|o
+Hotel Rural La Premsa|h||||||1m4|1ib|o
+Vilar Rural de Cardona|h|3|||||1kw|1ad|o
+Chalet (nom non renseigné)|ch||||||14x|12k|mo

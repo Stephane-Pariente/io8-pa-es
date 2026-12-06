@@ -1,0 +1,12 @@
+@es_siero|43.2|-6.0|es|Siero
+Villa Birdie Asturias|mh||8|Aldea Barganiza 5|33192||1uu|1ur|o
+Albergue Municipal de Robledo|ah||||||1ze|1i8|o
+Hostal Jarana|mh||||||1f3|1v5|o
+Hotel San Miguel de la Barreda|h||||||1gn|1yc|o
+Hotel Viella Asturias|h||||||1fd|1o2|o
+Hotel Zalle Don Fernando|h||||||1eq|1yw|o
+Hotel restaurante B&B Oviedo|h||||||1l7|1md|o
+Motel Cancún|mo||||||1tt|1i8|o
+Motel Latino|mo||||||1vh|1m0|o
+Apartamentos Rurales Antojanes|ap|||10|33199||1ea|1oy|mo
+Hôtel (nom non renseigné)|h||||||1j4|1pv|mo

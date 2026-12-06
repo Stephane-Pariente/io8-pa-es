@@ -1,0 +1,4 @@
+@es_lesalqueriesalqueriasdel|39.7|-0.3|es|les Alqueries / Alquerías del Niño Perdido
+Hotel Palace|h||||||1r9|1i2|o
+Sercotel Plana Parc|h|3||Carrer Oroval 8|12539||1k5|1cs|o
+Ticasa|mo|2|||||1it|1dt|o

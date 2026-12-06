@@ -1,0 +1,6 @@
+@es_sanluisdesabinillas|36.2|-5.4|es|San Luis de Sabinillas
+Duquesa Golf Club Hotel & Restaurante|h||25|N-340 3|29691||16b|19l|o
+Hotel Duquesa Golf|h||||||16b|19l|o
+Residencial Chullera|ap||||||12x|18y|mo
+Residencial La Borboleta|ap||||||12i|18x|mo
+Urbanización Jardin Tropical|ap||||||12r|190|mo

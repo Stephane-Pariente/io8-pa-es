@@ -1,0 +1,7 @@
+@es_samos|42.6|-7.5|es|Samos
+Pensión Domus Itineris|mh||15|Rúa San Salvador 3|27620||10v|1ck|o
+Casa Licerio|mh||5|Avenida de Compostela 44|27620||zy|1bu|o
+Albergue Tras do Convento|ah||1|Rúa San Salvador 1|27620||10t|1ci|o
+A Casa da Botica|mh||||||10a|1cd|o
+Albergue Val de Samos|ah|||Avenida Compostela 16|27620||10d|1c2|o
+Albergue do Mosteiro de Samos|ah|||Avenida de Compostela 1|27620||10t|1cg|o

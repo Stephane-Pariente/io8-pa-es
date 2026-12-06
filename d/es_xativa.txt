@@ -1,0 +1,22 @@
+@es_xativa|38.8|-0.8|es|Xàtiva
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Vernisa|h|2|39|Calle Academico Maravall, 1|46800||1h4|25v||4
+Murta|h|3|30|Calle Catedratico Angel Lacalle, S/n|46800|||||4
+Hotel Restaurante Montsant|h|4|24|Carretera Subida Al Castillo, S/n|46800|||||4
+Bienvenidos Rooms|pe||11|Calle Bajada Estacion, 33|46800|||||4
+La Maga Rooms|pe||6|Calle Almas, 56|46800|||||4
+Casa Rosetta Boutique|pe||5|Calle Sant Agusti, 17|46800|||||4
+Gomez Rooms|pe||5|Calle San Pascual, 14|46800|||||4
+Alberg-aula De Natura La Bastida|ah||||||1fn|39l|o
+Albergue turistico "El Palau"|ah||||||1g2|265|o
+Casa Aldomar|h||||||1gf|26r|o
+Casa Camino al Castillo|mh||||||1g2|25g|o
+Granja-Escola Casablanca|ah||||||1f1|20d|o
+L'Assut de Antella|ah||||||26j|1kr|o
+Naturjove Torreta del Marqués|ah||||||15n|2w7|o
+Apartamentos Rurales Fuente de Marzo|ap||||||1jr|13u|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||26e|1ky|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1u1|22q|mo
+Casa Espanyoleto|ap||||||1ga|24s|mo
+Casa del Nero|ap||||||1pb|180|mo
+Hôtel (nom non renseigné)|h||||||146|2qx|mo

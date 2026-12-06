@@ -1,0 +1,5 @@
+@es_colera|42.3|3.0|es|Colera
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+La Gambina|h|2|20|Passeig Maritim 5|17496||sz|17d||3
+Mont-Mercè|h||12|Lloc Carrea del Mar 107|17496|||||3
+Hostal Totsompops|h||4|Avinguda Onze de Setembre 7|17496|||||3

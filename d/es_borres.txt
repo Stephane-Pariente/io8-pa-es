@@ -1,0 +1,6 @@
+@es_borres|43.2|-6.7|es|Borres
+Albergue Santa María de Borres|ah||1||33878||11s|14o|o
+Albergue La Montera|mh||||||11n|13u|o
+Casa Pascual n°8|ah||||||115|18e|o
+Samblismo Albergue Peregrinos|ah||||33878||zh|10r|o
+Casa Rural Ca Lulón|ch||||||1ct|13m|mo

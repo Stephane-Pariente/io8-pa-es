@@ -1,0 +1,9 @@
+@es_playasdechacon|41.1|-0.2|es|Playas de Chacón
+Catfishingcaspe|mh||||||1an|ss|o
+Cerca Del Lago Fishing Camp II.|mh||||||1ab|sq|o
+Ebro Whoppers|mh|||Calle del Gral. Castaños 56|50700||1bu|v8|o
+Fishing Planet|mh|||Calle del Abedul 193-196|50700||1ay|to|o
+Sumebro|mh||||||1b8|ty|o
+Apartamentos Cerca del Lago|ap|||Ronda Aragón y Cataluña 418|50700||19x|si|mo
+Caspe Fishing|ap|||Ronda Aragón y Cataluña|50700||19q|sl|mo
+Ebro Total Fishing|ap|||Ronda del Embarcadero 345|50700||1bc|tn|mo

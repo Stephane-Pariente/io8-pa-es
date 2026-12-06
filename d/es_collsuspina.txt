@@ -1,0 +1,4 @@
+@es_collsuspina|41.7|2.0|es|Collsuspina
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Toll|h|1|16|Carrer Raval Picanyol 28|08178|||||3
+Can Vilafort|ap||7|Carrer Major 33|08178||yy|1cq|mo

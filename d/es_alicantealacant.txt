@@ -1,0 +1,10 @@
+@es_alicantealacant|38.2|-0.6|es|Alicante/Alacant
+INNSiDE Alicante Porta Maris|h||100|Plaça de la Porta de la Mar 3|03002||13g|xq|o
+Amelia Habitaciones|mh|||Carrer de Miguel Soler 10|03002||14d|wi|o
+DormirDCine (DDC)|h|||Carrer de Gravina 5|03002||14b|xa|o
+Odyssey Rooms|h|||Carrer de Gravina 9|03002||14d|xe|o
+Rambla|h||||||148|wb|o
+San Francisco|h||||||141|w3|o
+Appartement touristique (nom non renseigné)|ap|||Carrer de Girona 5|||147|w3|mo
+Pinzon Studios|ap|||Carrer de Bazán 8|03001||147|vr|mo
+Tandem Pórtico Alicante Suites|ap|||Carrer de Sant Nicolau 1|03002||145|wa|mo

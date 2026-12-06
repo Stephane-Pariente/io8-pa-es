@@ -1,0 +1,70 @@
+@es_nijar|27.6|-15.7|es|Nijar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Don Ignacio|h|4|45|Cl. Del Puerto - San Jose|04118||1ypi|2wvu||1
+Las Negras Olivencia Natural|h|2|44|C/ Navegante, S/n - Las Negras|04116||1zm6|2xns||1
+El Santuario De San Jose|h|2|42|Cl. Cala Higuera, S/n|04118|||||1
+Las Gaviotas Del Cabo|h|2|38|Cl. Entrada (san Jose) Nº 8|04118|||||1
+Hotel Alove|h|4|36|Avenida San Jose Nº 34|04118|||||1
+Mc San Jose|h|4|35|Calle Ctra. Del Faro Nº 2|04118||1ypv|2wun||1
+Venta Del Pobre|h|2|30|Autovia Almeria - Murcia|04100|||||1
+Cala Chica Arrecife De Las Sirenas|h|3|29|Cl. Helice, S/n|04116|||||1
+El Sotillo|h|4|27|Ctra. San José, S/n|04118|||||1
+El Tio Kiko|h|4|27|Calle Embarque- Aguamarga Nº 12|04149|||||1
+Naturaleza Rodalquilar Spa Cabo De Gata|h|4|26|Paraje Los Albacetes, S/n|04115||1zdi|2xgz||1
+Agades|h|1|25|Cl Sidi Bel Abbes, 1 - San Jose|04118|||||1
+Atalaya|h|2|25|Cl Correo - San Jose|04118|||||1
+El Dorado|h|2|25|C/ Aguamarina, S/n - San Jose|04118|||||1
+Hostal Bajio|h|1|24|Pozo De Los Frailes|04117|||||1
+Los Escullos|h|1|23|Bda. Los Escullos, S/n (los Escullos)|04118||1z0n|2x7z||1
+Sol Bahía|h|1|23|Avda. San José, Nº 30 - San Jose|04118|||||1
+Doña Pakyta|h|4|21|C/ Correos, 51 - San Jose|04118|||||1
+Cortijo El Paraiso|h|4|20|Los Escullos|04118||1z4p|2x72||1
+La Posada De Paco|h|2|20|Avenida San Jose Nº 12|04118||1ypf|2wuz||1
+Aloha|pe||18|Calle Calahiguera Nº S/n|04118|||||1
+Bahia Plaza|h|1|18|Avda. San José, S/n - San Jose|04118|||||1
+Mikasa Aguamarga & Spa|h|1|18|Cl Carboneras Nº 20|04149|||||1
+Puerto Genoves|h|2|18|Cl Arrastre (san Jose)|04118||1yq4|2wv5||1
+Balisa|h|2|17|Autov. E-15 - Nac. 340, Km.487 - Campohermoso|04110||206o|2wpy||1
+Senderos|h|3|17|Calle Pueblecico, Nº 1 (aguamarga)|04149||202p|2y7q||1
+Brisamar|h|1|15|C/ El Ancla, Nº 9 - San Jose|04118|||||1
+Hospederia Rural Los Palmitos|h|2|15|Ctra. Los Escullos, Km. 10,800|04118|||||1
+Cortijo Los Malenos|pe||14|Paraje La Joya-agua Amarga|04149|||||1
+Agadir|pe||12|Cl Sidi Bel Abbes, 2|04118|||||1
+Costa Rica|h|1|12|Cl. Correo - San Jose|04118||168|zh||1
+Hotel Cala Arena|h|1|12|Calle Correo Esquina Placeta Enrique Moreno Nº S/n|04118||1yot|2wvh||1
+La Joya De Aguamarga|h|1|12|Paraje Los Moralicos Nº S/n|04149|||||1
+Asensio|h|1|11|Cl El Parque, 2|04100|||||1
+Hospederia Montes|pe||11|Avda. Federico García Lorca, Nº 50|04100|||||1
+Alba|h|1|10|Cl Los Martinez - Albaricoques|04116|||||1
+Arrecife|h|1|10|C/ Bahía, Nº 14 (las Negras)|04116|||||1
+Isleta Del Moro|pe||10|Isleta Del Moro|04100||1z3c|2xb7||1
+La Palmera|h|1|10|Cl. La Palmera, S/n-aguamarga|04149|||||1
+Las Calas|h|2|10|Cl Desague - Aguamarga|04149|||||1
+Family Agua Amarga|pe||9|Cl La Lomilla, 42 (agua Amarga)|04149|||||1
+Casa Emilio|h|1|8|Bda. Los Escullos|04118|||||1
+Cortijo La Loma|h|2|8|CARRETERA CORTIJO LA LOMA Nº 0 Compl.Dom. CORTIJO LA LOMA, POLÍGONO 243 PARCELA 25, LA ISLETA DEL MORO|04118|||||1
+Hostal Del Cabo|h|1|8|C/ Las Olas, 11|04118|||||1
+Hotel Los Patios|h|3|8|Camino Del Playazo, S/n|04115||27bi|2c9a||1
+Omega|h|1|8|Ctra. Irida|04110|||||1
+Oro Y Luz|h|1|7|Ds. Los Albacetes, S/n|04115||1zdj|2xh6||1
+Las Olas|h|1|4|Cl. Las Olas - San Jose|04118|||||1
+Cuartel Viejo - espacio de arte|mh||2|Plaza del Mercado 8|||209v|2w4h|o
+Alojamiento Mar y Montaña|mh||||||1yzm|2x5n|o
+Apartahotel Vistamar San José|h||||||1yn3|2wur|o
+Cortijo El Castaño|mh|||Camino de Huebro|04100||20bv|2w1w|o
+Hostal Montes|mo||||||208s|2w42|o
+Hotel Family|h|||Calle La Lomilla 6|||202f|2y6w|o
+Hotel Museo|h||||||20ui|2w6e|o
+Hotel Real Agua Amarga La Joya|h||||||204e|2y4e|o
+MiKasa Agua Amarga|h||||||202v|2y80|o
+Albergue De San Jose|x||18|Calle Montemar Nº 7|04118||1yq8|2ww9|m|1
+Apartamento La Isleta del Moro|ch||||||1z3r|2xa6|mo
+Appartement touristique (nom non renseigné)|ap|||Calle Congrio 10|||1zly|2xo5|mo
+Bitacora|ap|2||C/ Bitacora, Nº 1 - Las Negras|04116||||m|1
+Carolina Y Vanessa|ap|2||C/correos|04118||||m|1
+Finca Maltes Del Fraile|ap|2||Paraje El Maltes. Cerro Pistolas|04117||||m|1
+Hôtel (nom non renseigné)|h||||||1z4l|2x70|mo
+Hôtel (nom non renseigné)|h||||||1zm8|2xnw|mo
+Isleta apartamento con terraza, vistas y WIFI|ap||||||1z3w|2xae|mo
+Vistamar|ap|3||Cl. Cuevas - San Jose|04118||||m|1
+Vivienda Rural Cortijo el Molino|ap||||||20dn|2w0q|mo

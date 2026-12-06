@@ -1,0 +1,5 @@
+@es_almoradi|38.0|-1.0|es|Almoradí
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+El Retiro|h|1|22|Avenida Dr.marañon, 11|03160|||||4
+Almoradi|h|3|12|Avenida Orihuela, 3|03160||t9|1kk||4
+La Laguna de Catral|ch||||||16h|1if|mo

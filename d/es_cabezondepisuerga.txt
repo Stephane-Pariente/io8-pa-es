@@ -1,0 +1,5 @@
+@es_cabezondepisuerga|41.6|-4.8|es|Cabezón de Pisuerga
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Emporio Mij|mo|3||Calle AUTOVÍA VALLADOLID-PALENCIA, SALIDA 112|47260|||||8
+Motel Emporio|mo|||Autovía de Castilla|47260||13q|11t|o
+Casa rural “Pico El Águila”:|ch||4|Calle Altamira|||11d|17h|mo

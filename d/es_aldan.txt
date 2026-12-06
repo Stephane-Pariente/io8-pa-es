@@ -1,0 +1,11 @@
+@es_aldan|42.1|-9.0|es|Aldán
+Apartamentos Ría de Aldán|h||||36945||1gp|1gk|o
+Capitán|mh||||||1i1|1eb|o
+Casa Rural Cova da Balea|mh||||||1ec|1e4|o
+Casa de Aldán|mh||||||1ef|1dt|o
+Hotel-Restaurante Doade|h||||||1c5|1av|o
+Pensión Caracola de Cabo Home|mh||||||1bh|12v|o
+Areal de Barra|ch||||||19t|171|mo
+Areal de Viñó|ch||||||19v|16z|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1o6|1n1|mo
+Chalet (nom non renseigné)|ch||||||1lj|14f|mo

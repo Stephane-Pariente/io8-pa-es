@@ -1,0 +1,6 @@
+@es_llano|42.8|-4.1|es|Llano
+Hotel Araz|h||9||39213||1ga|wh|o
+Albergue de Arija|ah||||||1gh|156|o
+Casa Rural Druna|mh||||||17l|15r|o
+Casa Rural El Naútico|mh||||||1gq|15d|o
+Chalet (nom non renseigné)|ch||||||1gi|15b|mo

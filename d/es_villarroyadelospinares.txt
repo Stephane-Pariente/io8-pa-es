@@ -1,0 +1,5 @@
+@es_villarroyadelospinares|40.4|-0.8|es|Villarroya de los Pinares
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Isabel|pe||8|C/ Montaña, S/n|44144|||||7
+Masia Rural El Cabrero|mh||3|Carretera A-223 Puerto|44144||u5|1bi|o
+Casa Amadeo|mo||||||104|10e|o

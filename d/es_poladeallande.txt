@@ -1,0 +1,8 @@
+@es_poladeallande|43.0|-6.8|es|Pola de Allande
+Albergue de Peregrinos de Pola de Allande|ah|||Avenida de América 46|33880||23v|1hy|o
+ApartaHotel Rosendo|ap||||||1dc|1x1|o
+Parador Nacional de Corias|h|4|||||1i4|1z7|o
+Apartamentos Monasterio|ch||||||1hq|1yy|mo
+Apartamentos Rurales Acebo|ch||||||1if|1z0|mo
+Apartamentos rurales Chacalín|ch||||||1gc|1vt|mo
+La Puntada de Lines (Casa de Aldea)|ch||||||163|219|mo

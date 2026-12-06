@@ -1,0 +1,12 @@
+@es_torrelavega|43.2|-4.2|es|Torrelavega
+Albergue municipal La Montaña|ah|||La Montaña 20A|39300||yf|1fd|o
+Besaya|h|||Calle de Hermilio Alcalde del Río 32|39300||162|15q|o
+Hostal Boutique Puerta del Sol|h|||Calle de Martinez y Ramón 6|||15j|163|o
+Hotel Marqués de Santillana|h|3||Calle del Marqués de Santillana 8|39300||14u|15h|o
+Hotel Montedobra|h|3||Paseo de Fernández Vallejo 21|39300||14b|16s|o
+Hotel Regio|h||||||16s|16g|o
+Hotel Torresport Spa|h|4||Avenida de Bilbao 694|39300||12x|1aj|o
+Saja|h|||Calle de Hermilio Alcalde del Río 22|39300||15x|15k|o
+Torrelavega|h|2|||||15x|13t|o
+Casa Marte Doble|ch||||||11n|16x|mo
+La Terraza de Susi|ch||||||11i|170|mo

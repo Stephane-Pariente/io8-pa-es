@@ -1,0 +1,9 @@
+@es_gumieldeizan|41.6|-3.8|es|Gumiel de Izán
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Aldonza|h|1||Calle REAL 54|09370|||||8
+Centro de turismo rural Aldonza|mh||||||1c0|ux|o
+Gomellano|h|1||Carretera Madrid-Irún, Km, 171|09370||1e9|t1||8
+Hotel Nabal|h|3||Carretera Villanueva de Gumiel s/n|09370|||||8
+Casa Rural la Pacheca|ch||||||1lc|1ca|mo
+Casa rural el Molino de Manolo|ch||||||1cc|t8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c9|v9|mo

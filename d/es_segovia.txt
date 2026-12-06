@@ -1,0 +1,69 @@
+@es_segovia|36.6|-6.9|es|Segovia
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Eurostars Plaza Acueducto|h|4|72|Avenida PADRE CLARET 2-4|40001||xjs|lh8|o
+Corregidor|h|2|62|Calle DEL 3 DE ABRIL, 1|40002||xin|lfp|o
+Hotel AR Los Arcos|h|4|60||||xim|lg0|o
+Häb Urban Hostel|ah||13|Calle CERVANTES 16|40001||xjq|lgc|o
+Hotel Apartamentos Aralso (centro)|ap||10||||xjd|lff|o
+Albergue Juvenil Emperador Teodosio|ah||||||xhq|lh1|o
+Aqueduct Residence Hall|h|2||Calle MARQUÉS DE MONDEJAR 4|40001|||||8
+Aralso|h|1||Calle SANTA ISABEL, 21|40005||xnh|ln5||8
+Aurea Convento Capuchinos|h|5||Plaza CAPUCHINOS 2|40001|||||8
+Candido|h|4||Avenida GERARDO DIEGO, S/N|40004||xgg|llh||8
+Casa Bellavista|h||||||xl4|llz|o
+Casa Mariano|pe|||Ctra. De San Rafael, Nº 3|40195||9sh|gct||8
+Cetina Palacio Ayala Berganza|h|4||Calle CARRETAS 5|40001||xjc|lg0||8
+Costa Del Trigo|h|4||Finca TAJUÑA S/N|40153|||||8
+Don Felipe|h|3||Calle DAOIZ 7|40003|||||8
+Don Jaime|h|1||Calle OCHOA ONDATEGUI 8|40001||xjm|lhb||8
+Don Jaime Ii|h|1||Calle OCHOA ONDATEGUi 11|40002|||||8
+El Gato|pe|||Plaza EL SALVADOR 10|40001||vl|ka2||8
+El Hidalgo-dos|h|1||Calle JUAN BRAVO, 21|40001|||||8
+El Silencio Boutique Room|pe|||Calle ARQUITECTO ESCOBEDO 10|40001|||||8
+Ele Acueducto|h|3||Avenida PADRE CLARET, 10|40001||xjv|lhi||8
+Finca Lasmargas|h|3||Carretera -4,178177|40154|||||8
+Fornos|h|2||Calle INFANTA ISABEL, 13 1 A|40003||xk9|lfh||8
+Fornos|pe|||Calle INFANTA ISABEL, 13 2 DCHA|40001||xk9|lfh||8
+Hospedaje Bar El Gato|ah||||||xje|lhx|o
+Hospedaje Cervantes 17|pe|||Calle CERVANTES 17|40001|||||8
+Hospedaje La Judería|pe|||Calle ALMUZARA, Nº 1|40003|||||8
+Hospedaje San Francisco|pe|||Calle SAN FRANCISCO, 11|40001|||||8
+Hospedaje Victoria|pe|||C/ Santa Teresa De Jesus, Nº 11|40004|||||8
+Hotel Condes de Castilla|h|||Calle de José Canalejas 5|40001||xk5|lfo|o
+Hotel Eurostars Convento Capuchinos|h|||Plazuela de los Capuchinos 2|40001||xkx|lfd|o
+Hotel Exe Casa De Los Linajes|h|3||Calle DOCTOR VELASCO 9|40003||xl1|les||8
+Hotel Real Segovia|h|4||Calle JUAN BRAVO 30|40001||xjz|lfp||8
+Hotel San Antonio El Real|h|4||Calle SAN ANTONIO EL REAL S/N|40004||xii|liw||8
+Housing Puente De San Lorenzo|h|1||Calle PUENTE DE SAN LORENZO 12|40003|||||8
+Infanta Isabel|h|3||Plaza MAYOR 12|40001||xkc|lf5||8
+Juan Bravo|h|1||Calle JUAN BRAVO 12|40001|||||8
+La Casa Mudejar|h|3||Calle ISABEL LA CATOLICA 6|40001||xk9|lf5||8
+La Hosteria Natura|h|1||Calle COLON, 5|40001|||||8
+Las Casitas Del Canal|h|2||Calle DEPOSITOS 6|40001|||||8
+Los Arcos|h|4||Paseo EZEQUIEL GONZALEZ, 26|40002|||||8
+Matilda's|h|1||Calle CUÉLLAR 9|40003|||||8
+Montero|pe|||Ctra. Villacastin,2 2ºd|40006||v3v|1j6||8
+Natura Plaza|pe|||Calle ESCUDEROS 10|40001|||||8
+Palacio De La Floresta|h|2||Calle SAN AGUSTÍN 21|40001|||||8
+Palacio San Facundo|h|2||Plaza DE SAN FACUNDO, 4|40001|||||8
+Parador De Segovia|h|4||Carretera DE VALLADOLID S/N|40003||xn7|liz||8
+Plaza|h|1||Calle CRONISTA LECEA 11|40001|||||8
+Plaza Suites|pe|||Calle SAN AGUSTÍN 3 0 A|40001|||||8
+Ruta De Castilla|h|2||Ctra. Riaza, 25|40003||xms|lkj||8
+San Miguel|h|2||Calle INFANTA ISABEL 6|40001|||||8
+Segovia|h|1||Calle SAN FRANCISCO, 5|40001||xjm|lgs||8
+Sol Cristina|h|1||Avda. Obispo Quesada, 40-42|40006|||||8
+Sol Cristina Dos|h|1||CTRA. DE VILLACASTIN, Nº 6-2ºL y 8, 2ºP|40006|||||8
+Sotopalacio|h|2||Calle C/ SEGOVIA, 15|40154|||||8
+Taray|h|1||Calle CUESTA DE SAN BARTOLOME, S/N|40001|||||8
+The Factory Residence Hall|h|2||Calle LOS VARGAS 17|40003|||||8
+Vadama|h|1||Calle SANTA CATALINA 8 LOCAL DCHA.|40003|||||8
+Vizcainos Garden|h|1||Plaza CONDE ALPUENTE 1|40001|||||8
+Vizcainos Home Away|h|1||Travesía DOCTOR SANCHO 7|40001|||||8
+Vizcaínos Palacio|h|2||Calle JOSE CANALEJAS 5|40001|||||8
+Apartamento Aralso Santa Isabel|ap|||Calle de Santa Isabel 21|40001||xiq|lhz|mo
+Aralso Ii|ap|2||Calle TENIENTE OCHOA, 8|40002||||m|8
+Casa de Adriana|ap|||Travesía del Patín 4|||xkb|lfe|mo
+Chalet (nom non renseigné)|ch||||||x4|kbz|mo
+El Hogar del Fresno|ch|||Calle Egido s/n Cañicosa 8|40163||yre|o63|mo
+El Nogal|ap|2||Calle PRADO DE LA MANCHA 3|40154||||m|8

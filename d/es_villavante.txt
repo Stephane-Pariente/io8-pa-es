@@ -1,0 +1,3 @@
+@es_villavante|42.3|-6.0|es|Villavante
+Albergue Santa Lucía|ah|||Calle Doctor Vélez 17|24393||190|19v|o
+Casa Rural Molino Galocha|mh||||24393||18w|173|o

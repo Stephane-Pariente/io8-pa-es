@@ -1,0 +1,4 @@
+@es_pau|0|0|es|Pau
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Lazuli|h|4|16|Disseminat Els Frares 12|17494|||||3
+Paó Blau Pensió|h||4|Carretera Roses a Vilajuiga (GI-610) 7 kilometros) S/N|17494|||||3

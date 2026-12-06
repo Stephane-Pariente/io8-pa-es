@@ -1,0 +1,23 @@
+@es_tejeda|27.8|-15.8|es|Tejeda
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Parador Cruz De Tejeda|h|4|43|Cruz De Tejeda, S/N|35328||1lh|1ji||2
+Hotel Fonda De La Tea|h|3|9|C/ Ezequiel Sanchez, 21|35360||1ih|1fe||2
+Tejeda|pe|1|7|Doctor Domingo Hernández Guerra, 19|35360||2ma|2t9||2
+Cottage, rural house, Hütte, casa rural, pepita, la de las flores, tejeda, Gran Canaria, Canarias, España|mh||3|Lugar Diseminado Los Manantiales 13|||1ee|1k8|o
+casa rural, pepita, la de las flores tejeda, Gran Canaria, Canarias, España|mh||3|Lugar Diseminado Los Manantiales 13|35368||1ef|1k6|o
+Casa Rural Pepita la de las flores entrada|mh||2|acceso coche Casa rural Pepita|||1ef|1k6|o
+Alojamiento Rural La Montaña|mh||||||1hx|1d6|o
+Alojamientos Nicasio|mh|||Calle Luchador Abel Cárdenes 4|||1il|1fa|o
+Apartamentos el Almendro|mh||||||1hu|1fk|o
+Casa Palmés|mh||||||1as|13a|o
+Casa Rual en Tejeda Casco|mh||||||1cx|1jm|o
+Casa Rural Las Cáscaras|mo||||||1ib|1f3|o
+Casa Rural Majadal|mh||||||1mm|1my|o
+Casa Santana Segura|mh||||||1in|1fh|o
+Finca La Isa|mh|||Caserío la Isa 3|||1ii|1ii|o
+Hostal Texeda|ah|||Calle Doctor Domingo Hernández Guerra 19|||1hz|1fg|o
+Hotel Rural Serafín|h||||||1ia|1e8|o
+Appartement touristique (nom non renseigné)|ap|||72|||1i8|1e9|mo
+Appartement touristique (nom non renseigné)|ap||||||1i3|1fb|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1az|1n1|mo
+Chalet (nom non renseigné)|ch||||||1ai|1p3|mo

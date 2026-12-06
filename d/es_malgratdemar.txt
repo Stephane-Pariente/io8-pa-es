@@ -1,0 +1,33 @@
+@es_malgratdemar|41.5|2.6|es|Malgrat de Mar
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Aqua Hotel Silhouette Spa|h|4|301|Carrer Roger de Flor s/n|08380||13b|11o||3
+Ibersol Sorra D'or|h|2|254|Passeig del Llevant 1|08380||13i|13c||3
+Hotel Sorra Daurada Splash|h|4|245|Passeig Maritim 6|08380||131|123||3
+Reymar|h|3|222|Passeig Marítim s/n|08380||11y|z7||3
+Hotel Alegria Cartago Nova|h|3|214|Passeig Marítim 92|08380|||||3
+Rey-Mar Playa|h|3|210|Passeig Marítim s/n|08380||12k|10i||3
+Alegria Maripins|h|4|205|Passeig Marítim 20|08380||12v|11j||3
+Tròpic Park|h|4|204|Passeig Marítim 68|08380||12b|109||3
+Monteplaya|h|4|168|Passeig Marítim 50-52|08380|||||3
+Sumus Hotel Monteplaya|h||168|Passeig Marítim 52|08380||12m|10o|o
+Planamar|h|3|156|Passeig Marítim 10-12|08380||2fd|3lx||3
+htop Planamar|h|3|156|Passeig Marítim 10|08380||12y|11y|o
+Luna Park|h|3|144|Carrer Cristobal Colon 12|08380||12m|ys||3
+Rosa Nàutica|h|3|142|Passeig Marítim 1|08380||133|129||3
+Europa Splash|h|4|137|Passeig Marítim 76|08380||128|zw||3
+Hotel Papi|h|3|132|Passeig Marítim 30|08380|||||3
+Luna Club|h|4|128|Avinguda Cristobal Colon 12|08380||12g|yy||3
+Hotel Papi Blau|h|4|92|Passeig Marítim 30|08380|||||3
+Amaraigua|h|4|88|Passeig Pins 7|08380||12e|113||3
+Pensió Vallés|h||33|Avinguda Barcelona (Darrera Hotel Tròpic Park) s/n|08380|||||3
+Malgrat|h||24|Carretera N-II KM 674,2|08380||13k|yu||3
+My Habitual, Sl|h||24|Carrer de Mallorca 39|08380|||||3
+Serrats|h||10|Carrer Manuel de Falla 3|08380|||||3
+Mallorca II|h||7|Carrer Mallorca 81|08380|||||3
+H·TOP Cartago Nova|h||||||121|zd|o
+Pensió Mallorca|mh||||||13q|13t|o
+Rey Mar|h||||||11x|za|o
+Quintasol|ap|1|24|Passeig Marítim s/n|08380||||m|3
+Iris|ap|1|12|Carrer Sant Esteve 84|08380||||m|3
+Hôtel (nom non renseigné)|h||||||13g|13g|mo
+Quinta Sol|ap||||||133|12b|mo

@@ -1,0 +1,5 @@
+@es_huesa|37.6|-3.2|es|Huesa
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Sierra De Huesa|h|2|15|Calle Juan Jiménez Nº 2|23487||19r|xo||1
+El Emigrante|pe||4|Ctra. De Ubeda, Nº 14|23487|||||1
+Hostal Villasol|h||||||19t|xk|o

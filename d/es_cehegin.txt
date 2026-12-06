@@ -1,0 +1,24 @@
+@es_cehegin|37.8|-2.1|es|Cehegín
+#12|Instituto de Turismo de la Región de Murcia, Hotel (04/01/2024)
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+Albergue Coto Real|ah||5|Cruce de la carretera de La Paca|30430||1uh|2np|o
+Albergue Casa Grande|ah||||||14t|27u|o
+Albergue La Luz - Mula|ah||||||1y3|41t|o
+Albergue de Bullas|ah||||||1t9|3bk|o
+Albergue de Caravaca de la Cruz|ah||||||2c4|1wi|o
+Albergue de Cehegín|ah||||||27i|2dq|o
+Albergue de Las Fuentes del Marqués|ah||||||2bu|1pk|o
+Apartamentos El Corralazo|h||||||3b6|33b|o
+Argos|h|||Ctra. Calasparra-Caravaca, RM-714, kM 10.80|30430|||||12
+Casa Europa|ah|||Calle Pérez Villanueva 20|30430||29y|2c4|o
+Casas Rurales Los Cuatro Vientos|mh||||||35a|1jm|o
+El Retiro|h||||||33a|1i4|o
+España|pe|||Carretera de Murcia, 55|30430||28v|2c8||14
+Hotel Central|h|2|||||2cy|1uk|o
+Hotel Constitución|h||||||3bq|34j|o
+Hotel Primavera|h||||||3a6|2yo|o
+La Casa del Huerto|h|||Calle Rafael Tejeo 19|||2co|1u7|o
+La Muralla|h|||de la Constitución|30430||2as|2b6||12
+Olmitos 3|pe|||Olmitos|30430|||||14
+Apartamentos Begastri|ap||||||29s|2fg|mo
+Casa Rural Los Guindos|ch||||||2yr|1mj|mo

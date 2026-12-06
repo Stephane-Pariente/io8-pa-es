@@ -1,0 +1,4 @@
+@es_arasdelosolmos|39.8|-1.3|es|Aras De Los Olmos
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Aras Rural|h|2|15|Partida De La Nevera, Parcela A 10 Polígono 13|46179||xs|19a||4
+Hôtel (nom non renseigné)|h||||||1hs|1zc|mo

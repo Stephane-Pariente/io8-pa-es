@@ -1,0 +1,9 @@
+@es_valdespino|41.9|-6.8|es|Valdespino
+Casa del Cura|h||||||1mf|1e1|o
+C.R. "Los Castaños" 1|ch||2|Carretera Rozas km.3 1|||1j4|1co|mo
+C.R. "Los Castaños" 2|ch||2|Carretera Rozas km.3 2|||1j4|1cq|mo
+C.R. "Los Castaños" 3|ch||2|Carretera Rozas km.3 3|||1j4|1cr|mo
+Casa Rural "El Nogal"|ch||2|Barrio La Iglesia 81|||1jc|1eb|mo
+Casa Rural El Sauce|ch||2|Carretera Rozas km.2|||1ie|1c6|mo
+Casas Rurales Los Castaños|ch|||Carretera Rozas km.3|||1j4|1cq|mo
+Luz de Hadas|ch|||Calle Barrio Bajo Sampil 44|||1dt|1fa|mo

@@ -1,0 +1,3 @@
+@es_gorafe|0|0|es|Gorafe
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Los Guilos|h|2|9|CALLE Granada Nº 29|18007|||||1

@@ -1,0 +1,4 @@
+@es_cheste|0|0|es|Cheste
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Casa Torrijos|h|2|60|Polígono Castilla Area De Servicios", 2-6"|46380|||||4
+Puerta Del Sol|pe||5|Calle Chiva, 2|46380|||||4

@@ -1,0 +1,6 @@
+@es_griegos|40.3|-2.1|es|Griegos
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Muela De San Juan|h||8|C/ La Fuente, 21|44114||z5|2zs||7
+Albergue de Griegos|ah||||||yj|305|o
+El Paladar de Aragón|h||||||zk|2vp|o
+Hotel Rio Cuervo|h|2|||||10q|1bd|o

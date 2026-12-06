@@ -1,0 +1,7 @@
+@es_sahun|42.4|0.3|es|Sahun
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casa Chuldian|h|3|15|Ctra. 139, Km. 54,6|22468|||||7
+Casa Lacreu|h||13|Plaza Mayor, S/n|22468|||||7
+Casa Secretario|h||10|Carretera Benasque, S/n|22468||1cb|1aj||7
+Apartamentos Casa Chuanon|ap||||||1d1|19r|mo
+Hôtel (nom non renseigné)|h||||||1dg|1b6|mo

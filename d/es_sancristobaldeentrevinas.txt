@@ -1,0 +1,4 @@
+@es_sancristobaldeentrevinas|41.9|-5.8|es|San Cristóbal de Entreviñas
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Asber|h|1||Carretera GIJON SEVILLA 21|49690|||||8
+Hostal Castilla|h|||Carretera Gijón Sevilla 21|49690||15a|18t|o

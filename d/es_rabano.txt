@@ -1,0 +1,5 @@
+@es_rabano|41.4|-4.2|es|Rábano
+Casa Rural Regidor I|ch|||Calle del Recreo 8|47319||111|12l|mo
+Casa Rural Regidor II|ch|||Calle de la Rinconada 3|47319||116|12o|mo
+La Abuela Chicharra|ch||||||1cm|1fl|mo
+La Casa del Pradillo|ch|||Calle Imperial 1|47319||10u|12f|mo

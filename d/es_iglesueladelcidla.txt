@@ -1,0 +1,5 @@
+@es_iglesueladelcidla|0|0|es|Iglesuela Del Cid, La
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Palacio Matutano- Daudén|h|4|36|C/ Ondevilla, 4|44142|||||7
+Casa Amada|h||12|C/ Fuente Nueva, 10|44142|||||7
+El Convento|h||8|C/ Raballa, 31|44142|||||7

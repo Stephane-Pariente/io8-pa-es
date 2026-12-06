@@ -1,0 +1,15 @@
+@es_albolote|37.1|-3.8|es|Albolote
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Reyes Ziries|h|3|168|Carretera Autovía A-92 Nº 239|18220||10f|106||1
+Bs Principe Felipe|h|3|150|Av Jacobo Camarero S/n|18220||z9|154||1
+Villa Blanca|h|3|70|Cr Bailen-motril Km. 120|18220|||||1
+Philadelfia|h|2|51|Cl Plgo.juncaril.c/a.parc.122 0|18220||ys|18o||1
+Hotel YIT Conquista de Granada|h|4|38|Avenida Reina Sofía|||100|19k|o
+Ns Albolut|h|3|31|Calle Loja Esq, Calle Montefrio Nº S/n|18220|||||1
+La Curva|h|1|26|Cl Paseo Colon 38|18220|||||1
+Las Terrazas|h|2|19|Cr Ctra. Bailen-motril, Km. 120|18220|||||1
+Las Terrazas I|h|3|19|Autovia A-44 De Sierra Nevada, Km. 118|18220|||||1
+Cortijo Del Marqués|h|4|15|Camino Cortijo Del Marqués, Apartado De Correos Nº 125|18220|||||1
+El Nogal|h||||||zg|1bg|o
+HG Gaona|h|3||Calle Córdoba|||zd|1bh|o
+Las Terrazas Suites|h|3||Avenida de las Acacias|18220||14f|14q|o

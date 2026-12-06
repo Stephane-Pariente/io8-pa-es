@@ -1,0 +1,12 @@
+@es_casabermeja|36.7|-4.6|es|Casabermeja
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+El Corte|h|2|22|Cr Las Pedrizas K. 538 0|29160|||||1
+Hotel Rural El Corte|h|2|22||||1dl|1bz|o
+Los Gallos|h|1|13|Bicevendido 16|29160|||||1
+Casabermeja|h|1|11|Cr Malaga-madrid Km.535 0|29160|||||1
+Pedro|h|2|7|Carretera Arroyo Coche Nº 23|29160|||||1
+El Taxi|pe||6|Cl Puerto De La Horca 11|29160|||||1
+El Lagar De Pepe|h|1|5|Ctra Casabermeja A Villanueva De La Concepcion, Km. 2,4|29160|||||1
+La Posada|pe||5|Cl Real 5|29160|||||1
+Hostal Rincon De La Higuera|h|1|4|Avenida De La Constitucion 1|29160|||||1
+Casa Los Baenas|mh|||Carril de la Mesa|29160||1gu|1is|o

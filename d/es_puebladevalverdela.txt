@@ -1,0 +1,8 @@
+@es_puebladevalverdela|40.0|-1.1|es|Puebla De Valverde (la)
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Puerta De Javalambre|h|3|20|Autovía A-23, Km 89|44450||1hm|1ge||7
+La Fonda De La Estacion|h|3|14|Ctra. De La Estacion, S/n|44450|||||7
+Masia Pelarda|h||6|Masia Pelarda, S/n|44450|||||7
+El Horno|h|1|5|C/ Doctor Izquierdo, 12|44450|||||7
+Javalambre|h||||||1oj|18e|o
+La Fondica de la Estación|h||||||1nl|178|o

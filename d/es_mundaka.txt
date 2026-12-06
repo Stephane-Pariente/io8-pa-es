@@ -1,0 +1,12 @@
+@es_mundaka|43.3|-2.9|es|Mundaka
+#11|Hoteles de Euskadi (Gobierno Vasco, signatura du Registro de Empresas y Actividades Turísticas) (14/11/2026)
+Atalaya|h|2||Itxaropen, 1|48360|||||11
+Aterpetxea|ah||||||uk|1jx|o
+Branka|h|1||Kurtzio, 1|48360||u3|1jl||11
+Caserío Basterretxea|h|||7|||tg|1r9|o
+El Puerto|h|1||Portu, 1|48360||tz|1k2||11
+Larrinaga Jauregia|h|||Goiko 39|48360||tv|1jl|o
+Luruna Palacio Larrinaga|h|4||Goiko kalea, 39|48360|||||11
+Mundaka|h|1||Florentino Larrinaga, 9|48360||t8|1jh||11
+Maison d'hôtes (nom non renseigné)|mh||||||tx|1k0|mo
+Mundaka Sea Apartment|ap|||Talaiako 2|48360||tm|1kd|mo

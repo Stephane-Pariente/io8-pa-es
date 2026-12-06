@@ -1,0 +1,18 @@
+@es_cerdanyoladelvalles|41.3|-3.9|es|Cerdanyola del Vallès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Bellaterra|h|3|116|Carretera AP 7 Àrea de Bellaterra KM 151|08290|||||3
+Holiday Inn Express Barcelona-Sant Cugat|h|3|110|Avinguda Can Fatjó dels Aurons- Parc Empresarial A7|08290||1gr|1a5l||3
+Campus|h|4|104|Grup Campus Universitat Autònoma de Barcelona-Ed.Blanc s/n|08290||80e|1cp||3
+Eurostars Parc del Vallès|h|4|82|Carrer Artesans 2-8|08290|||||3
+Torre Vermella|h|1|28|Carrer Santa Marcel·lina 13|08290||1h5|1al0||3
+Xarau|h||28|Carrer Santa Anna 73|08290|||||3
+Heyrooms|h||12|Avinguda d'Adam i Eva 9A|08290|||||3
+Sant Pancraç|h|1|12|Plaça Pi-Bellaterra 2|08193||1jq|1a7s||3
+San Francisco|h||10|Carrer Cordelles 36|08290|||||3
+Bar Pensió Cerdanyola|h||9|Carrer Nord 3|08290|||||3
+CRAE Llar Les Vinyes|ah||||||1g8|1alk|o
+Cerdanyola del Vallès|mh|||Carrer de Castella 31|08290||1ia|1ai2|o
+Exe Parc del Vallés|h|4||Carrer dels Artesans 2|08290||1g6|1ahn|o
+Hostel Trovadores|h||||||80g|1co|o
+ibis|h|||Can Masachs 18-20|||1ib|1apl|o
+Can Cordelles|ap|||Carrer del Cadí 3|08290||1j3|1aka|mo

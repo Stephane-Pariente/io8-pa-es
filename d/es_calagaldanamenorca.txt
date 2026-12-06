@@ -1,0 +1,4 @@
+@es_calagaldanamenorca|39.8|3.8|es|Cala Galdana (Menorca)
+Hotel ILUNION Menorca|h|3|213|Carrer de Serpentona 18A|07760||13n|17m|o
+Binisai|h||||||169|1e6|o
+Villa Galdana|ch|||Carrer de Serpentona 3a|||13k|189|mo

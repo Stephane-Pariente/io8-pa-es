@@ -1,0 +1,6 @@
+@es_daganzodearriba|0|0|es|Daganzo de Arriba
+#9|Alojamientos turísticos de la Comunidad de Madrid (Registro de Empresas Turísticas) (23/11/2026)
+Banderas|pe|||CMNO Ancho 17|28814|||||9
+Cervantes|h|||CALLE de la Constitución 58|28814|||||9
+Daganzo|pe|||CMNO Ancho 9|28814|||||9
+La Posada De Montse|pe|||CALLE del Príncipe Felipe 19|28814|||||9

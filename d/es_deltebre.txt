@@ -1,0 +1,19 @@
+@es_deltebre|40.6|0.6|es|Deltebre
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Rull|h|3|47|Avinguda Esportiva 155|43580|||||3
+Delta Hotel|h|3|24|Avinguda Canal-Camí Illeta s/n|43580||xn|151||3
+El Faro|h||12|Avinguda Goles Ebre 357|43580|||||3
+Mascatxina Hotel Boutique|h|4|10|Carretera TV-3454 8,5|43540|||||3
+Hostal Paca|h||7|Urbanització Riumar-Flamenc 9|43580|||||3
+Hostal Cling43|h||6|Avinguda del Colom 43|43580|||||3
+L'hotelet Del Delta|h|1|6|Carrer RIU EBRE 31|43580|||||3
+Mas Prades|h|3|5|Carretera T-340, km 8 s/n|43580|||||3
+Castro|h||3|Carrer Segre 13|43580|||||3
+Deltebre Xanascat|ah|||Avinguda de les Goles de l'Ebre 1|||yn|yr|o
+Mas Illa de Riu|mh||||||rx|195|o
+Las Dunas|ap|3|125|Urbanització Riumar-Coll Verd s/n|43580||||m|3
+Hôtel (nom non renseigné)|h|||Carrer de Sant Miquel 201|||x9|yy|mo
+Hôtel (nom non renseigné)|h|||Avinguda de Francesc Robert Graupera 33|||wu|zy|mo
+Hôtel (nom non renseigné)|h|||Avinguda de les Goles de l'Ebre 171|||wp|119|mo
+Hôtel (nom non renseigné)|h|||Avinguda de les Goles de l'Ebre 273|||wh|12m|mo
+lo Fangar|ch||||43580||14m|158|mo

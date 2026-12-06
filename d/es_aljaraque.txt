@@ -1,0 +1,6 @@
+@es_aljaraque|37.1|-7.2|es|Aljaraque
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Ignacio|pe||19|C/nueva, Nº 37 - 1º|21110|||||1
+Muriel|pe||13|Calle Sanchez Ortiz Nº 1|21110||1bm|1d0||1
+Hostal Santa Ana|h|1|10|Calle Aserradero Nº 1|21120|||||1
+Auberge de jeunesse (nom non renseigné)|ah||||||1d0|1m7|mo

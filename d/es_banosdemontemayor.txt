@@ -1,0 +1,8 @@
+@es_banosdemontemayor|40.2|-6.0|es|Baños de Montemayor
+Albergue Turístico Vía de la Plata|ah|||Calle Castañar 40|||wf|13n|o
+Casa Rural con Encanto "Los Postigos"|mh|||Calle Vía de la Plata 35|10750||wo|13c|o
+Gran Hotel Balneario|h||||||xc|13o|o
+Hotel Alegría|h||||||wq|138|o
+Hotel Eloy|h||||||xg|13j|o
+Hotel Galicia|h||||||xv|13n|o
+La Pacheca chica|mh||||||u6|11r|o

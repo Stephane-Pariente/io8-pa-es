@@ -1,0 +1,12 @@
+@es_vic|41.7|2.1|es|Vic
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Balmes Vic|h|3|50|Carrer Francesc Pla el Vigatà 6|08500|||||3
+Can Pamplona|h|3|34|Carrer Eix Onze de Setembre 10|08500||1r3|14h||3
+Up Rooms Vic|h|4|33|Passatge Can Mastrot s/n|08500||1sn|16y||3
+Hotel Les Clarisses|h|4|24|Plaça de Malla 1|08500||1ri|17i||3
+Hostal Osona|h||15|Carrer Remei 3|08500|||||3
+Estació del Nord|h|3|14|Plaça de l'Estació 4|08500||1s8|15d||3
+Alberg Canonge Collell|ah|||Avinguda d'Olímpia 4|08500||1sx|12s|o
+Hostalet del Bolló|mh||||||1jd|1by|o
+Hotel J. Balmes Vic|h|3||Carrer d'en Francesc Pla "El Vigatà" 6|08500||1tm|18o|o
+Seminari Vic Allotjaments|h||||||1tj|17l|o

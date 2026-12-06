@@ -1,0 +1,4 @@
+@es_montmesa|42.0|-1.0|es|Montmesa
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Mirador Las Grullas|h|2|6|Urb. Viña Del Romero, Nº 24, A|22811||13i|2ml||7
+Casa Laste|ap|||Calle de Valpalmas 5|50614||1b2|1ig|mo

@@ -1,0 +1,5 @@
+@es_castejon|42.0|-1.8|es|Castejón
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Europa|h|||Padre Ubillos 26|31590||1ae|up||10
+Hotel ElVilla Castejón|h|3|||||11d|s9|o
+el Villa Castejon|h|3||N-232 km. 83.400 0|31590|||||10

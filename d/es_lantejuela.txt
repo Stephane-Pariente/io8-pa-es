@@ -1,0 +1,3 @@
+@es_lantejuela|0|0|es|Lantejuela
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Albanta|ap|2||C/ Blas Infante, Nº 25|41630||||m|1

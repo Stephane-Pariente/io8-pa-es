@@ -1,0 +1,4 @@
+@es_arico|28.0|-16.6|es|Arico
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Viña Vieja|h|2|9|La Luz, 8, 8|38589|||||2
+Kora Nivaria Beach|h||||38588||13b|17e|o

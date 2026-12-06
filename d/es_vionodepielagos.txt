@@ -1,0 +1,3 @@
+@es_vionodepielagos|43.2|-4.1|es|Vioño de Pielagos
+Hostería El Capricho|h|2|13|Calle la Ventilla,24|||17l|119|o
+Apartamentos Sopalacio|ap||||||160|vb|mo

@@ -1,0 +1,7 @@
+@es_belerda|37.6|-5.5|es|Belerda
+Casa Rural 'El balcón de Cazorla'|mh|||Calle Los Picones|||18g|j1d|o
+Casa rural 'Las Zagalas'|mh|||Calle Los Picones 78|||18g|j1d|o
+Restaurante del Vadillo|mo||||||1c5|j3s|o
+Casa Rural Los Riegos|ch|||Carretera Soto - Belerda 24|33996||16ws|1ft|mo
+Chalet (nom non renseigné)|ch|||Calle Cueva del Agua 26 casa del agua|||18l|j1y|mo
+Chalet (nom non renseigné)|ch||||||16ws|1fv|mo

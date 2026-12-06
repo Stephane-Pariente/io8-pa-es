@@ -1,0 +1,4 @@
+@es_cofinal|42.9|-5.4|es|Cofiñal
+Hostal Casa La Picota|h||7|Ctrl. Soñar - Puerto de Tarna 35|||10o|10b|o
+Casa Hostal Olga|mh|||Carretera Puerto de Tarna 38|24857||101|10j|o
+Hôtel (nom non renseigné)|h||||||104|10m|mo

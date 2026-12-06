@@ -1,0 +1,13 @@
+@es_santjoandalacant|38.2|-1.5|es|Sant Joan D'alacant
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Villa San Juan|h|3|52|Plaza Constitucion, 6|03550|||||4
+Abril|h|3|48|Avenida Miguel Hernández, 102|03550|||||4
+Santa Faz|h|2|35|Plaza Santa Faz, 2|03550||2l9|ak6||4
+Torre Sant Joan|h|2|26|Calle Horta, 1|03550||1gt|890||4
+Colon|pe||21|Calle Colon, 10|03550|||||4
+Monreal|h||20|Manuel Amoros, S.n|03550||23s|1b2||4
+Clinton|pe||8|Avenida Benidorm, 7|03550|||||4
+Complejo San Juan|h||||||1hx|87k|o
+Motel Abril|h||||||1mu|8bq|o
+Residencial Belvedere|h||||||1j1|8fo|o
+Auberge de jeunesse (nom non renseigné)|ah|||Carrer del Mercat 1|||1jb|87m|mo

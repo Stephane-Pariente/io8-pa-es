@@ -1,0 +1,11 @@
+@es_santjoandevilatorrada|41.6|1.5|es|Sant Joan de Vilatorrada
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Soler|h||17|Carrer Major 87|08250|||||3
+Cal Trisco|mh||||||193|1d1|o
+Casa Alex Dani|mh||||||13z|2cl|o
+Gorg Negre|mh||||||19p|1s7|o
+Masia Caselles|mh||||||1aj|1eb|o
+OYO Hostal Soler|ah|||carrer Major 87|08250||14d|2ct|o
+Sant Andreu|mh||||||1fm|1m6|o
+Sant Ramon|h||||||1ds|2k3|o
+Tina de Betlem|mh||||||1de|1nk|o

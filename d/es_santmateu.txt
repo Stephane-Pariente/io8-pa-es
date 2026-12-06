@@ -1,0 +1,7 @@
+@es_santmateu|40.3|0.0|es|Sant Mateu
+#4|Registro de Turismo de la Comunitat Valenciana, hoteles último período (17/03/2026)
+Montesa|h|2|24|Avenida Constitucion, 21|12170|||||4
+Meson Kubano|pe||10|Calle Historiador Beti, 26|12170|||||4
+La Perdi|h|1|5|Calle Historiador Beti, 9|12170|||||4
+Mesón Kubana B & B|h||||||1a6|1dw|o
+Complex Rural Turimaestrat|ap|||Carrer de l'Historiador Betí 37|12170||1aa|1dp|mo

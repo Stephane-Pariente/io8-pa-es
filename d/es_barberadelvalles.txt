@@ -1,0 +1,7 @@
+@es_barberadelvalles|41.4|2.0|es|Barberà del Vallès
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Campanile|h|3|212|Carretera Barcelona,8-parc B4|08210|||||3
+Eurostars Barberà Parc|h|4|120|Carretera N-150, km 6,7-Sector Baricentro SOLAR B-1|08210||to|11s||3
+Eurostars Executive|h|4|118|Carrer Marie Curie 2|08210||v3|10c||3
+Hotel Travelodge BCN|h|3|||||u2|11k|o
+Maison d'hôtes (nom non renseigné)|mh||||||w6|y6|mo

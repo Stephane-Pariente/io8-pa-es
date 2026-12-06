@@ -1,0 +1,4 @@
+@es_corca|0|0|es|Corçà
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Mas Vilosa Bed and Breakfast|h||5|Carrer Sant Sebastia 2|17121|||||3
+Casa Matilda|h||4|Carrer Major 31|17121|||||3

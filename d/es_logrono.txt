@@ -1,0 +1,46 @@
+@es_logrono|42.3|-2.6|es|Logroño
+Hotel Murrieta|h||104|Calle Marqués de Murrieta 1|26005||1a2|156|o
+Hotel Gran Vía|h|4|91|Avda Gran Vía Rey Juan Carlos I 71|26005||19t|14f|o
+Hotel Logroño NH Herencia Rioja|h||83|Calle Marqués de Murrieta 14|26005||1a2|14v|o
+F&G Logroño|h||72|Avenida de Viana 2-6|26001||1at|17k|o
+Hotel AA Bracos|h||71|Calle Bretón de los Herreros 29|26001||19y|15q|o
+Eurostars Marqués de Vallejo|h||50|Calle Marqués de Vallejo 8|26001||1a2|16v|o
+Hotel Condes De Haro|h|3|44|Calle Saturnino Ulargui 6|26001||19y|157|o
+Áurea Palacio de Correos|h|5|41|Plaza de San Agustín 1|26001||1a5|15z|o
+Hostal La Cortijana|h||22|Calle Beatos Mena y Navarrete 16|26004||19s|1aq|o
+Pension Daniel|h||14|Calle de San Juan 21|26001||1a3|176|o
+Albergue Santiago Apóstol|ah||7|Calle Ruavieja 42|||1au|17f|o
+Pensión El Camino|h||6|Calle Industria 2|26005||19u|13w|o
+Winederful Bar And Hostel|ah||6|Calle Herrerías 14|26001||1ah|174|o
+Pensión Parque del Ebro|h||4|Avenida de la Constitución 24|26001||1at|18w|o
+Albergue de Peregrinos Municipal de Logroño|ah||3|Rua Vieja 32|26001||1aq|175|o
+Albergue de Peregrinos|ah||2||||11s|2ok|o
+Albergue Albas|ah||1|Plaza Martínez Flamarique 4|26004||1ao|19j|o
+Albergue Check-in Rioja|ah|||Calle de los Baños 2|26001||1ai|17q|o
+Albergue Logroño|ah|||Calle Capitán Gallarza 10|26001||1a7|16c|o
+Albergue Parroquial de Santiago|h|||Calle Barriocepo 8, 1º|26001||1al|168|o
+Albergue de peregrinos San Nicolás|ah|||calle Marqués de san Nicolás  102 102|||1ag|16b|o
+Albergue exclusivo para peregrinos : alaia rooms|h|||Calle Sagasta 23|26001||1al|16j|o
+Apartahotel Sagasta|h|||Calle de Sagasta 17|||1ad|16k|o
+Casa Blanco y Tierra|h||||||112|2os|o
+Eurostars Fuerte Ruavieja|h|||Calle Ruavieja 22-28|26001||1aq|170|o
+Finca el Cónsul|h|||Camino del Cónsul 2|26006||18x|1s0|o
+Hostal Residencia La Numantina|ah|||Calle de Sagasta 4|||1a6|16n|o
+Hostel Entresueños|ah|||Calle Portales 12|26001||1a9|177|o
+Hotel AC Logroño|h|4||Calle Madre de Dios 21|26004||1b0|1aj|o
+Hotel Iraipe|h||||||16g|169|o
+Hotel Las Cañas|h||||||1d4|1kl|o
+Hotel Zenit Logroño|h|3||Avenida de Mendavia 5|26006||1c2|1et|o
+Ibis Budget Logroño Centro|h||||||1ad|166|o
+NH Logroño|h|4||Avenida Club Deportivo 98|26007||185|11i|o
+Pension Daniel II|ah|||Calle de San Juan 21|26001||1a3|177|o
+Pension Sebastian|h|||Calle San Juan 21|26001||1a3|177|o
+Pensión Belchite|mh|||Calle Belchite 2, 7-1|26003||18z|17i|o
+Pensión La Redonda|h||||||1a6|172|o
+Pensión San Juan|ah|||Calle San Juan 2|||1a3|176|o
+Sercotel Portales|h|||Calle de los Portales 85|26001||1a6|15j|o
+Atico Portales|ap||1|Calle Portales 17|26001||1a6|175|mo
+Apartamentos Laurel|ap||||||1a0|169|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1de|196|mo
+Casa del Inquisidor|ap|||Calle de Barriocepo 10|||1ak|166|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d8|193|mo

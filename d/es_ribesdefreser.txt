@@ -1,0 +1,16 @@
+@es_ribesdefreser|42.2|2.0|es|Ribes de Freser
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Sant Antoni|h|1|48|Carrer Sant Quintí 55|17534|||||3
+Catalunya Park Hotel|h|2|41|Passeig Salvador Mauri 9|17534||sp|1ao||3
+Prats|h|1|28|Carrer Sant Quintí 30|17534|||||3
+Els Caçadors|h|3|22|Carrer Balandrau 24|17534|||||3
+Hostal Porta de Núria|h||22|Carrer Nostra Senyora de Gràcia 3|17534||u9|1bg||3
+Catalunya|h|1|19|Carrer Sant Quintí 37|17534|||||3
+Resguard dels Vents|h|4|17|Carrer Ventaiola s/n|17534||vs|1bi||3
+Vilalta|h||15|Carrer Cerdanya 6|17534|||||3
+9 Sant Antoni|h|3|14|Carretera Puigcerdà 11|17534|||||3
+Els Caçadors Petit|h|3|14|Carrer Balandrau 26|17534|||||3
+Moliné|h||9|Barri Bruguera s/n|17533|||||3
+Hotel Apartament El Pomer|ap|2|7|Carrer de la Nostra Senyora dels Desemparats 9|17534|||||3
+Alberg Roques Blanques|ah||||||v7|14j|o
+Fonda Vilalta|mh||||||ti|1ai|o

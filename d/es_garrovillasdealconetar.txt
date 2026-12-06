@@ -1,0 +1,13 @@
+@es_garrovillasdealconetar|39.5|-7.0|es|Garrovillas de Alconétar
+Hospedería Puente de Alconétar|h|4|35|Plaza de la Constitución 18|||1nb|3h8|o
+Albergue Turístico Vía de la Plata Embalse de Alcántara|ah||5||||1ru|47p|o
+Albergue Rural La Higuera|ah||||||1mx|3g3|o
+Apartamentos rurales Arco de Trajano|mh||||||1o2|wo|o
+Casa Rural La Casina de Susi|mh||||||1p5|vh|o
+Casa Rural La Nacencia|mh||||||1oy|vu|o
+Casa Rural San Antonio|mh||||||1og|wg|o
+Hospedería Conventual de Alcántara|h||||||1p7|xj|o
+Hostal Kantara Al-Saif|h||||||1ni|wf|o
+Hotel Apartamento Kantara Al-Saif|h||||||1mv|vr|o
+Hotel Río Convento de la Luz|h||||||te|1n1|o
+La Venta|mo||||||xk|2n2|o

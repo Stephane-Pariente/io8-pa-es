@@ -1,0 +1,10 @@
+@es_costadelsilencio|27.9|-16.8|es|Costa del Silencio
+Alondras Park|h|2|||||um|189|o
+Marino Tenerife|h||||||ty|187|o
+Palia Don Pedro|h||||||ts|16w|o
+Villa 8|h||||||vm|158|o
+Villa One Tenerife|h|||Calle Trébol 25|38630||vg|160|o
+Dreaming The Sun|ap||||||ty|17q|mo
+Hôtel (nom non renseigné)|h|||Calle Minerva 2|||tm|18e|mo
+Parque Carolina|ap|2|||||tr|185|mo
+Tagoro Park|ap|||Calle Ulises|||tt|178|mo

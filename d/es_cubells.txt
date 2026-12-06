@@ -1,0 +1,4 @@
+@es_cubells|41.7|0.8|es|Cubells
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Roma|h||7|Carretera C-26 KM 40|25737|||||3
+Hostal Restaurant Roma|h|2||Carretera C-26 21|25737||16l|17p|o

@@ -1,0 +1,3 @@
+@es_huercaldealmeria|0|0|es|Huercal De Almeria
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Skada|h|1|7|Calle Madame Curie Nº 2|04230|||||1

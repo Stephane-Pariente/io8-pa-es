@@ -1,0 +1,4 @@
+@es_puebladecazallala|0|0|es|Puebla De Cazalla, La
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Los Angeles|pe||18|CARRETERA SEVILLA-MALAGA, (N.334) Km 67|41540|||||1
+Hospederia Casa Molino La Cilla|pe||14|Plaza Del Arquillo Nº 2|41540|||||1

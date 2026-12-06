@@ -1,0 +1,59 @@
+@es_eivissa|38.7|1.3|es|Eivissa
+Hotel Simbad|h|4|111||||1on|18l|o
+The Standard Ibiza|h|5|67|Carrer de Bartomeu Vicente Ramon 9|07800||1me|116|o
+Ocean Drive|h||40||||1n4|15p|o
+Mikasa Boutique Hotel|h||16||||1mw|15x|o
+Apartamentos Lux Mar|h|||Carrer de Ramon Muntaner 77;79;81|07800||1ks|zx|o
+Apartamentos Mar y Playa|h|||Carrer de Tarragona|||1ks|xs|o
+Aparthotel Vibra Jabeque Soul|ap|||Carrer de Carles Roman Ferrer 25|07800||1jh|x0|o
+Argos|h|||Carrer de la Mola 1|07800||1n4|167|o
+Casa Puget|h|||Carrer de Joan Roman 1|07800||1lm|11o|o
+Costa Blanca|h|||Carrer de Ramon Muntaner 75;77|07800||1ku|zt|o
+Eurostars Ibiza|h|||Carrer de Ramon Muntaner 25;29;31;33|07800||1l3|yp|o
+Figuretes|h||||||1kz|y4|o
+Giramundo Hostel|ah|||Carrer Ramon Montaner|||1l0|zb|o
+Hostal Costa|mh||||||1lj|v3|o
+Hotel Can Bossa|h|||Carrer de les Alzines 22|07800||1i4|tb|o
+Hotel Cenit|h|||Carrer de l'Arxiduc Lluís Salvador 7|||1l8|yy|o
+Hotel Lux Isla|h|||Carrer de Josep Pla 1|07800||1ow|17v|o
+Ibiza Corso Hotel & SPA|h||||||1mq|15x|o
+Ibiza Gran Hotel|h|5||Passeig de Joan Carles I 13|07800||1oc|13d|o
+Ibiza Playa|h|||Carrer de Tarragona|||1kt|xx|o
+La Torre del Canónigo|h|||Carrer Major 8|07800||1lj|11p|o
+La Ventana|h|||Carrer de sa Carrossa 13|07800||1lp|126|o
+Marblau|ah||||||1kq|10p|o
+Marigna|h|||Carrer d'Al-Sabini 18|07800||1lb|yp|o
+Maritimo|h|||Carrer de Ramon Muntaner 52;54;56;58|07800||1kw|zi|o
+MiM|h|||Carrer de Carles Roman Ferrer 8|||1k0|x7|o
+Nautico Ebeso|h|4||Carrer de Ramon Muntaner 44;46;48|07800||1kx|z9|o
+Nobu Hotel Ibiza Bay|h|||Carrer de ses Feixes 52|07800||1on|17j|o
+Ocean Drive Talamanca|h|5||Carrer de Jesús 28|||1oo|193|o
+Pacha|h||||||1oe|13x|o
+Panoramic|h|||Carrer de Ramon Muntaner 83;85;87;89;91|07800||1kp|104|o
+Parador de Ibiza|h||||||1lb|11o|o
+Play Hotel|h|||Carrer d'Al-Sabini 18|||1la|yo|o
+Ryans Apartments|h|||Carrer de Carles Roman Ferrer 24|07800||1jp|wz|o
+Sir Joan Hotel|h|||Passeig de Joan Carles I 1|07800||1od|12e|o
+THB Los Molinos|h|4||Carrer de Ramon Muntaner 60;62;64;66;68|07800||1kr|zr|o
+The Ibiza Twins|h|4||Avinguda de Pere Matutes Noguera|07800||1it|w3|o
+Torre del Mar|h|||Carrer de Carles Roman Ferrer|07800||1iz|wl|o
+Tropical Garden|h||||||1kr|106|o
+Vibra Algarb|h||||||1hj|uk|o
+Vistamar II|h|||Carrer de Manuel de Falla 4|07800||1hv|u5|o
+vibra mare nostrum|h|3||Avinguda de Pere Matutes Noguera 92|07800||1im|v3|o
+vibra vila|h|||Carrer de Galícia 12|07800||1la|yb|o
+Apartamentos Llevant|ap|||Carrer de Carles Roman Ferrer 5|07800||1jz|xc|mo
+Apartamentos Vibra Jabeque Blue|ap|||Carrer de Carles Roman Ferrer 30|07800||1ji|wv|mo
+Arlanza|ap||||||1hw|u1|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ma|10t|mo
+Bossa Bay|ap|||Carrer de Carles Roman Ferrer 12|07800||1jy|x6|mo
+Es Cantó|ap|||Carrer de Federico Garcia Lorca 22|07800||1i8|ti|mo
+Hôtel (nom non renseigné)|h|||Carrer de Carles Roman Ferrer 24|07800||1jq|x1|mo
+Hôtel (nom non renseigné)|h|||Avinguda de Sant Jordi 55;57|07800||1jm|va|mo
+Ibiza Royal Beach|ap|||Avinguda de Pere Matutes Noguera 89|07800||1ij|vl|mo
+One Ibiza Beach Suites|ap||||||1kp|xk|mo
+Sud Ibiza Suites|ap||||||1ky|yz|mo
+Tabbu|ap|||Carrer de Josep Lluis Sert 2|07800||1hp|uc|mo
+Vibra Jabeque Dreams Apartments|ap|||Carrer de Carles Roman Ferrer 27|07800||1jb|wx|mo
+White Apartments|ap|||Carrer de Carles Roman Ferrer 38|07800||1ja|wp|mo
+vibra tivoli|ap|||Carrer de Manuel de Falla 1|07800||1hy|uh|mo

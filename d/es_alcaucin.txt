@@ -1,0 +1,9 @@
+@es_alcaucin|36.8|-4.3|es|Alcaucin
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo De Salia|h|2|11|Pago Castillo De Salia 14|29711|||||1
+Sin Cobertura|pe||8|Puente Don Manuel|29711|||||1
+Sierra Tejeda|h|2|7|Plaza De La Fuente ,s/n|29711||sh|1fe||1
+El Refugion|mh|||Carril de las Alberquillas 14|29711||vw|1ib|o
+Maravilla Bonita|mh|||Vereda del camino de viejo de Granada 4|29711||10r|1cn|o
+Hôtel (nom non renseigné)|h||||||sg|1fe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16m|1d9|mo

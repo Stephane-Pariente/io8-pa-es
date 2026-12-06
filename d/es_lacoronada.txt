@@ -1,0 +1,4 @@
+@es_lacoronada|38.1|-5.7|es|La Coronada
+Hotel Restaurante Romero Torres|h||||||1cw|292|o
+Hotel-Resort Hacienda Don Manuel|h||||||1jr|tc|o
+Casa rural los Miraderos de Cristina|ap|||Carretera de Badajoz a Granada|14298||1ax|1gw|mo

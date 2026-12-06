@@ -1,0 +1,4 @@
+@es_taurito|27.7|-15.9|es|Taurito
+Paradise Lago Taurito|h|3|260||35138||w5|158|o
+Hotel Paradise Costa Taurito|h|4|||||wp|15j|o
+Club Cala Blanca|ap||||||w3|15j|mo

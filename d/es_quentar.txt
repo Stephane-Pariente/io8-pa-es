@@ -1,0 +1,4 @@
+@es_quentar|0|0|es|Quentar
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Quentarhotel|h|2|15|Cl San Sebastian, 15|18192|||||1
+Quéntar Hotel Rural|h|||Calle San Sebastián 15|18192||||o

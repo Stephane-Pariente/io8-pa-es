@@ -1,0 +1,5 @@
+@es_somaen|40.9|-2.5|es|Somaén
+Casa Rural El Cid|mh||||||151|29k|o
+Casa Rural El Rincón de la Fuente Vieja|mh||||||14r|2a8|o
+Hostal Numancia|h|||Calle Gerardo Diego 4|42257||2fm|1pv|o
+Posada Real de Santa Quiteria|h|||Calle Alto Castillo 8|42257||29g|1fb|o

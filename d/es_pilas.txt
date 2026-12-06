@@ -1,0 +1,7 @@
+@es_pilas|37.1|-6.4|es|Pilas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Complejo Rural Lantana Garden|h|2|114|Cl Pio Xii, Nº 85|41840|||||1
+Alcarayon|h|1|12|Santa Fe, 9|41840|||||1
+Ardea Purpurea|h||||||13f|ts|o
+Lantana Garden|h|2||Avenida Alcalde Jesús Calderón Moreno 87|41840||1ie|sp|o
+Hôtel (nom non renseigné)|h||||||13p|th|mo

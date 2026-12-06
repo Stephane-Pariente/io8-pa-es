@@ -1,0 +1,4 @@
+@es_gelida|0|0|es|Gelida
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel Can Panyella|h|3|7|Camí de Can Valls 0|08790|||||3
+Mas Barceló|h||2|Camí DEL CASTELL 24|08790|||||3

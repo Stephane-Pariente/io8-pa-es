@@ -1,0 +1,10 @@
+@es_cee|42.8|-9.4|es|Cee
+Liresca|mh||8|Lires 31|15138||1iz|176|o
+Pensión Beiramar|h|2|8|Avenida de Fisterra 220|15270||15x|1lt|o
+Albergue O Camiño das Estrelas|ah||2|Avenida Finisterre 78|15270||17l|1le|o
+Albergue O Bordón|ah||1|Caminos Chans-Brens|15299||15b|1pe|o
+Albergue A Casa da Fonte|ah|||Rúa de Arriba 36|15270||16x|1mv|o
+Albergue Moreira|ah|||Calle Rosalía de Castro 75|15270||169|1n6|o
+Albergue Tequerón|ah|||Rúa de Arriba 31|15270||16y|1mw|o
+Hostal Pereiriña|mh|||101|15138||1i5|1lk|o
+Hotel de Naturaleza AV|h||||||zr|1tu|o

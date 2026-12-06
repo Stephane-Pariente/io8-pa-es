@@ -1,0 +1,6 @@
+@es_tavertet|41.8|2.2|es|Tavertet
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Can Nogué|h||6|Passeig Diputació 1|08511|||||3
+Casa de Colònies les Tallades|ah||||||18i|1if|o
+l'Avenc|h|||Camí dels Avencs de Tavertet|||1l4|1v5|o
+L'Avenc de Tavertet|ap|3|17|Camí L'Avenc de Tavertet s/n|08511||||m|3

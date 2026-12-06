@@ -1,0 +1,12 @@
+@es_lapalma|28.4|-18.1|es|La Palma
+Apartments Atlantico Playa|h||||||1fm|1gt|o
+Apartments Costa Gris|h||||||1g8|1gi|o
+Apartments La Palma|h|4||Puerto Naos|||1er|1h9|o
+Apartments Lajones|h||||||1gc|1gh|o
+Apartments Martin|h||||||1fi|1gx|o
+Apartments Playa Delphin|h||||||1fv|1go|o
+Apartments Roque|h||||||1gb|1gb|o
+Meliá|h|||Puerto Naos|||1ex|1h6|o
+Meliá La Palma|h|4||Puerto Naos|||1eo|1h1|o
+Apartments Atalaya Mar|ap||||||1g1|1gc|mo
+Apartments Nautilus|ap||||||1g4|1gc|mo

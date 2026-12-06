@@ -1,0 +1,19 @@
+@es_ribadesellaribeseya|43.3|-5.2|es|Ribadesella / Ribeseya
+Albergue Juvenil Roberto Frassinelli|ah|||Calle de Ricardo Cangas 1|||19w|112|o
+Don Pepe|h|3|||||19u|10c|o
+Don Pepe Ria|h|2|||||19q|107|o
+El Jardín de Eugenia|h|3|||||184|12g|o
+Gran Hotel del Sella|h|||Calle de Ricardo Cangas 17|33560||1a6|11u|o
+Hostal Puente del Pilar|mh||||||19o|yo|o
+Hotel Derli Sella|h|2|||||19j|113|o
+Hotel Ribadesella Playa|h|3||Calle de Ricardo Cangas 3|||19x|115|o
+Hotel Verdemar|h||||||19u|11k|o
+Hotel Villa Rosario|h|||Calle de Dionisio Ruisánchez 6|33560||19v|10o|o
+Hotel Villa Rosario Edificio moderno|h|||Calle de Dionisio Ruisánchez 3|33560||19p|10m|o
+La Casuca|mh||||||19v|11z|o
+Apartamentos  la Marina|ap|||Calle de Jesús Delgado 11|33560||19k|10g|mo
+Apartamentos La Atalaya|ap|||Plaza del Mercado de Ganado 8|||19c|13w|mo
+Apartamentos Las Vegas|ap||||||19e|13u|mo
+Casa Rural Surf|ch||||||19w|z0|mo
+El Picu 7|ap|||Calle El Picu 7|33560||19c|11b|mo
+La Casona de la Mesana|ch||||||17t|12d|mo

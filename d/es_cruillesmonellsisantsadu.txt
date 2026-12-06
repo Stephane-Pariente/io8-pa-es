@@ -1,0 +1,6 @@
+@es_cruillesmonellsisantsadu|41.8|2.9|es|Cruïlles, Monells i Sant Sadurní de l'Heura
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Arcs de Monells|h|4|23|Carrer Vilanova 1|17121||1cp|rw||3
+Mas Gran Cruilles|h|1|9|Carrer VEÏNAT DEL DARÓ 8|17116|||||3
+Hotel Boutique Summum|h|1|5|Carrer de Vilanova 11|17121|||||3
+Casa de colònies L'Ocell|ah||||||1i3|wf|o

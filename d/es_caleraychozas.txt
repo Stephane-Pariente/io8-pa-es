@@ -1,0 +1,4 @@
+@es_caleraychozas|39.6|-5.2|es|Calera y Chozas
+Gran Vía|h||||||2gq|x8|o
+Hostal Cuatro Caminos|h|||Avenida Benito Alcalde Sánchez 84|45686||26u|1of|o
+Casa Rural Baños de Vivaque|ch||||||15k|27e|mo

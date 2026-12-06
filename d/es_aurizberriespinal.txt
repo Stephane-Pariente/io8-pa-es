@@ -1,0 +1,5 @@
+@es_aurizberriespinal|42.8|-1.5|es|Aurizberri/Espinal
+Apartamentos Irati|h||8|San Bartolome karrika 80A|31694||1dl|102|o
+Irugoienea|ah||5|Oianilun auzunea 2|31694||1d8|11j|o
+Gertxadako Basajauna|ah||4|Martinputzu bidea|31694||1ef|zq|o
+Irugoi Sl|mh||||||1d5|11m|o

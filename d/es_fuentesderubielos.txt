@@ -1,0 +1,3 @@
+@es_fuentesderubielos|40.0|-0.8|es|Fuentes de Rubielos
+Masía de La Randa|mh||12||44415||16r|1e9|o
+Mas la Mateba Valle de la Humbria|ah||||||142|1uz|o

@@ -1,0 +1,4 @@
+@es_rodadeter|0|0|es|Roda de Ter
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Fonda Urgell|h||13|Carrer Bac de Roda 44|08510|||||3
+Hostal Sant Jordi|h||7|Carrer Ramon Martí 9|08510|||||3

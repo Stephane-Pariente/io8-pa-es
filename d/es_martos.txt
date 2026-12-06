@@ -1,0 +1,7 @@
+@es_martos|37.5|-4.2|es|Martos
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hotel Hidalgo|h|3|30|Parque Manuel Carrasco, S/n|23600|||||1
+Fernando Iv|pe||28|Cl Lope De Vega 19|23600||1pz|1qx||1
+Hotel Ciudad De Martos|h|1|12|Calle Molino Medel Nº 93|23600||1mx|1sj||1
+Casa San Amador|mh||1|Calle La Fuente 60|23600||1qc|1tn|o
+Abzweig Alcaudete 5km|ch||||||y3|t7|mo

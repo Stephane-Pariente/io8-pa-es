@@ -1,0 +1,9 @@
+@es_tapiadecasariego|43.4|-7.1|es|Tapia de Casariego
+Albergue de Peregrinos|ah||1||||1b6|18n|o
+Apartamentos Turísticos Playa de Tapia|h||||||1ax|16k|o
+Casa Agueda|h|2|||||198|1cn|o
+Casa del Mar|h||||||1bn|177|o
+Hotel Puente de los Santos|h|1||Avenida General Primo de Rivera 31|33740||1ar|179|o
+San Antón|h|||Plaza de San Blas 2|33740||1bf|16g|o
+Apartamentos Rurales Navalín|ap||||||16n|146|mo
+esteiro|ap||||||169|131|mo

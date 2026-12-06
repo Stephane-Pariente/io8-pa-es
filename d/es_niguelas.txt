@@ -1,0 +1,11 @@
+@es_niguelas|36.8|-3.8|es|Nigüelas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Alqueria de los lentos|h|2|15|CAMINO de durcal Nº 4 Compl.Dom. Alqueria de los lentos|18659|||||1
+La Fuente Retreat B&B|mh||11||||16g|25v|o
+Hotel Rural Alquería de los Lentos|h||10||18657||1el|1yz|o
+Alojamiento Rural Molino del Puente|h||7|Puente de Durcal|||1j3|1r3|o
+Casa Rural Molino de Franchi|h|||Los Romerales 24|18657||1el|1yo|o
+La Finca del Castillo Árabe|h||||||15b|1qp|o
+Señorío de Nevada|h||||||1eh|1hq|o
+Casa Rural La Huerta del Cura|ch|||Calle Alta 16|||1do|20i|mo
+El Secreto del Olivo|ch|||Calle del Agua 2|18657||1d9|20e|mo

@@ -1,0 +1,4 @@
+@es_mahora|39.1|-1.9|es|Mahora
+Hotel Cervantes Mahora|h|||Paseo Cervantes 19|02240||us|1dj|o
+Pension Bar Maxi|h||||02240||uo|1d9|o
+La Casona de Mahora|ch||||||v7|1cr|mo

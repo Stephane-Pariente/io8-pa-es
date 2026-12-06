@@ -1,0 +1,4 @@
+@es_mave|42.6|-4.5|es|Mave
+Hostal La Llave|h||4|Cinturon de Ronda|34492||11j|1qq|o
+Casa Rural El Fresno|mh||||||w9|1ie|o
+El Convento|h||||||y7|1qp|o

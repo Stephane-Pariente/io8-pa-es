@@ -1,0 +1,20 @@
+@es_escastell|39.7|4.1|es|Es Castell
+#6|Allotjaments turístics de Menorca (Consell Insular de Menorca) (API datastore resource 5efc9e07-89dd-4181-98d5-fdf0214f6111) (07/11/2026)
+Hamilton|h||166|Pg. Sta. Agueda, 6||||||6
+Sol Del Este Mar|h||150|C. Lepanto S/n||||||6
+Hotel Artiem Carlos|h||85|C. Carlos Iii, 2-4||||||6
+Seth Agamenon|h||75|C. Agamenon, 16||||||6
+Del Almirante|h||39|Ctra. Mahon-es Castell||||||6
+Miramar|h|2|27|Moll De Fonduco, 45||||||6
+Victori|h||24|C. Victori, 60||||||6
+Rocamar|h|1|21|Moll De Fonduco, 34||||||6
+Horizonte|h||16|Pl. Son Vilar, 5 (parc. 9c-10c)||||||6
+Pardela Menorca|h||9|C. Castell De Sant Felip, 3||||||6
+Son Granot|h||9|Camí De Sant Josep De Bellamirada, 2||||||6
+Barcelo Hamilton|h|4|||||1ea|1hq|o
+Carlos III|h|||Carrer Carles III 4|07720||1eq|1gp|o
+Hotel Agamenon|h|||Carrer Agamenon 16|07720||1er|1fs|o
+Hotel Almirante Collinwood House|h|1||Maó - es Castell 83|07720||1f9|1dr|o
+Sa Casa|h||||||1e9|1hn|o
+Hôtel (nom non renseigné)|h||||||1e9|1hp|mo
+Hôtel (nom non renseigné)|h|||1104|||1i4|1in|mo

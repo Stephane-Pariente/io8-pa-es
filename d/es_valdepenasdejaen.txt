@@ -1,0 +1,4 @@
+@es_valdepenasdejaen|37.4|-4.0|es|Valdepeñas De Jaen
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Pensión Restaurante La Molina|pe||8|Avenida Granada Nº 28|23150||1g7|1e0||1
+Alojamiento Rural "Ropón"|h||||||1ft|1hg|o

@@ -1,0 +1,5 @@
+@es_brinas|42.5|-3.0|es|Briñas
+Casa Legarda|ah||||||s5|1an|o
+El Portal de la Rioja|h|||s/n|26290||t0|18z|o
+Hospedería Señorío De Briñas|h|||Calle Señorío de Briñas 5|||s4|1ad|o
+Hotel Palacio Tondón|h|4|||||s4|1b6|o

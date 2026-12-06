@@ -1,0 +1,5 @@
+@es_cuevasdesanclemente|42.0|-3.7|es|Cuevas de San Clemente
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Casa Rural Roblejimeno|mh||6|Calle Real 4|||162|18q|o
+La Venta Del Jamon|pe|||Carretera SORIA 3 BJ|09261||10n|102||8
+Casa Rural La Hornera|ch|||Calle Burgos 11|||106|10d|mo

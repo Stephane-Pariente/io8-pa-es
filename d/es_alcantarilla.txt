@@ -1,0 +1,7 @@
+@es_alcantarilla|37.8|-1.4|es|Alcantarilla
+#14|Instituto de Turismo de la Región de Murcia, Pensión (14/02/2024)
+#15|Instituto de Turismo de la Región de Murcia, Hostal (14/02/2024)
+Casa Franco|pe|||Ramón y Cajal|30820||1bv|1f9||14
+Hotel-Restaurante Entresierras|h||||||xr|u5|o
+Vicente|h|||Avenida Martínez Campos, 1|30820|||||15
+Hôtel (nom non renseigné)|h||||||14z|140|mo

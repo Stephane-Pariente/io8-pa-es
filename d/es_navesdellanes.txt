@@ -1,0 +1,7 @@
+@es_navesdellanes|43.3|-5.0|es|Naves de Llanes
+Albergue Casa Rural Punta Pestana|ah||||||12t|rt|o
+Hotel La Fonte|h|2||Plaza de Santa Ana|33549||132|uu|o
+Hotel Villa Marrón|h||||||13i|tp|o
+Apartamentos La Pica|ch||||||12g|tv|mo
+Casa Rural Grau|ch||||||13f|tt|mo
+Casa Rural Gulpiyuri Playa|ch||||||13f|t9|mo

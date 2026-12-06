@@ -1,0 +1,8 @@
+@es_barres|43.4|-7.2|es|Barres
+Hostal Paraje|mh|2|6||||16e|1jy|o
+Casa Enrique|mo||||||12b|1kr|o
+Chiquin|h||||||13k|1ob|o
+Hotel Casa Cachó|h||||||10w|1vj|o
+Apartamentos Casa Cristo|ch||||||15q|1hw|mo
+Apartamentos El Forno|ch|||Ctra. CP-2|||12e|1j9|mo
+Hôtel (nom non renseigné)|h||||||15q|1ik|mo

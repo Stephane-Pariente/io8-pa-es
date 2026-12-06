@@ -1,0 +1,4 @@
+@es_lagunadeduero|41.4|-4.9|es|Laguna de Duero
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Duero Hotel|h|3||Avenida AVDA. MADRID, Nº 57|47140|||||8
+Virgen Del Villar|h|2||Calle SOL 11|47140||1eh|1de||8

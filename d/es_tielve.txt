@@ -1,0 +1,10 @@
+@es_tielve|43.1|-4.9|es|Tielve
+Casa San Antonio|mh||6||||19a|yg|o
+Casa de aldea el Colladín|mh||5||||199|yp|o
+La calle del Medio|mh||5||||199|yj|o
+El Güelín de Cabrales|mh||4||||19c|ys|o
+Casa rural Naranjo de Bulnes|mh||3||||19a|yq|o
+Casa rural el Duje|mh||3||||199|ym|o
+Casa rural Ruta del Cares II|mh||2||||19b|yo|o
+Hostal El Duje|mh|2|||||194|z3|o
+Hostal la Plaza|mh||||||19e|yl|o

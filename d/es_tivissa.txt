@@ -1,0 +1,6 @@
+@es_tivissa|40.8|0.6|es|Tivissa
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hostal Braseria Missamaroi|h||10|Passeig de Sant Isidre 2|43746|||||3
+Hotel Rural Mas de l'Illa|h|2|6|Carretera c-12 km 58 58|43746|||||3
+Mas de Mingall - Farmstay and Campsite|mh|||Camí Llorell|43746||15b|15o|o
+Torre de la Calma|ap||||||10q|165|mo

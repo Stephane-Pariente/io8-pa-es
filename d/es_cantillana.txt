@@ -1,0 +1,3 @@
+@es_cantillana|0|0|es|Cantillana
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Hermanos Moyano|h|1|16|Cr Lora Rio Con Cruce Ctra Est|41320|||||1

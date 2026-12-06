@@ -1,0 +1,8 @@
+@es_sanpelayo|43.0|-4.8|es|San Pelayo
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Restaurante La Vargona|ah||||39587||171|wz|o
+Albergue Turístico Valdebaró|ah||||||16j|wv|o
+Posada La Casona de Baró|h|||Baró|||16g|wx|o
+San Pelayo|h|4||Calle REAL 6|47129||16t|x7||8
+La Casa de Adriana|ap||||||16f|wz|mo
+Posada San Pelayo|ch|||San Pelayo|39587||17f|wg|mo

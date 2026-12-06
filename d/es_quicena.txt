@@ -1,0 +1,6 @@
+@es_quicena|42.0|-0.5|es|Quicena
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Asador Esperanza|h||46|Ctra. N-240, Km. 206|22191|||||7
+Montearagón|h|3|27|Ctra. N-240, T-ss, Km. 206|22191||131|yr||7
+El Pajar|ah||||||1j4|1i3|o
+Hostal Nuevo Esperanza|mo|1|||||130|yh|o

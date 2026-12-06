@@ -1,0 +1,135 @@
+@es_santiagodecompostela|42.7|-8.8|es|Santiago de Compostela
+Hotel OCA Puerta del Camino|h||160|Rúa de Miguel Ferro Caaveiro|15703||1f3|27p|o
+NH Collection Hotels|h|5|159|Avenida Burgo das Nacions|15705||1gn|1zd|o
+Gran Hotel Los Abetos|h||150|San Lázaro|15820||1fd|29y|o
+Parador Hostal dos Reis Católicos|h||137|Praza do Obradoiro 1|15705||1ee|1yl|o
+Eurostars San Lázaro|h||132|Avenida de Fernando de Casas Novoa|15703||1ex|27t|o
+Hesperia Gelmírez|h||132|Rúa do Hórreo 92|15702||1cc|1yv|o
+Eurostars Gran Hotel Santiago|h||115|Avenida do Mestre Mateo 27|15706||1bv|1ve|o
+Hotel Santiago Apóstol|h||100|Costa de San Marcos 1|15820||1gk|2ao|o
+Hotel Eurostars Araguaney|h|5|81|Rúa de Alfredo Brañas 5|15705||1co|1y5|o
+Hotel San Lorenzo|h||54|Rúa de San Lourenzo 2|15705||1dv|1wn|o
+Hotel Spa Relais & Châteaux A Quinta da Auga|h|4|44|Paseo da Amaía 23B|15706||1b7|1of|o
+SIXTOS Hostel|ah||42|Rúa da Fonte dos Concheiros 2A|15703||1fd|224|o
+Hotel Windsor|h||38|Rúa da República de El Salvador 16|15705||1ci|1ya|o
+Albergue Monterrey|ah||36|Rúa das Fontiñas 65A|15703||1fr|23e|o
+Hotel San Lázaro|h||31|Rúa do Valiño 1|15703||1fz|242|o
+Motel Punta Cana|mo||31|Pista de Marantes|15884||1wn|2l8|o
+Hotel Ciudad de Compostela|h|3|30|Avenida de Lugo 213|15703||1ea|222|o
+Hotel Sarela Natura|h||25|Rúa da Codeseira de Vidán 1|15706||1b5|1s4|o
+Miradoiro de Belvís|h||21|Rúa das Trompas 5|15703||1dr|20a|o
+Rosa Rosae|h|3|21|Calle La Rosa 7|15702||1bx|1yf|o
+Alameda Rooms Santiago|h|2|20|San Clemente 32|15705||1dj|1y3|o
+Albergue Blanco|ah||20|Rúa das Galeras 30|15705||1ei|1xs|o
+Capitol Boutique Hotel|h|3|19|Rúa de Concepción Arenal 7|||1d3|1zd|o
+Hotel Fonte de San Roque|h||15|Rúa do Hospitaliño 8|15704||1ex|1zi|o
+A Tafona do Peregrino|h||14|Rúa da Virxe da Cerca 7|15703||1e8|206|o
+Hospedaje San Pelayo|ah||14|Rúa de San Paio de Antealtares 2|15705||1ea|1zd|o
+Hostal Tambre|mh||14|Rúa de Vista Alegre 129|15705||1h7|1y3|o
+Hotel San Jacobo|h||14|Rúa de San Lázaro 101-103|15703||1fu|27b|o
+Pombal Rooms|h|3|14|Rúa do Pombal 12|15705||1dz|1xn|o
+Hotel Akelarre|h||12|Avenida de San Marcos 37B|15890||1hj|2ee|o
+Hotel Hórreo|h||12|Rúa do Hórreo 40|15702||1cs|1z2|o
+Albergue Basquiños 45|ah||10|Rúa dos Basquiños 45|||1g0|20f|o
+Hostal A Nosa Casa|h||9|Rúa de Entremurallas 9|15702||1d6|1yz|o
+Albergue Fin del Camino|ah||8|Rúa de Moscova|15707||1fk|24t|o
+Albergue The Last Stamp|ah||8|Rúa do Preguntoiro 10|15704||1e8|1zj|o
+Hostal Giadas PR***|mh||8|Praza do Matadoiro 2|15703||1ef|209|o
+Pensión Badalada|h||7|Rúa da Fonte Sequelo 30|15704||1dx|1zj|o
+ArArAt|ah||6|Rúa da República de El Salvador 32|15701||1ci|1xs|o
+Meiga Backpackers|ah||5|Rúa dos Basquiños 67|15704||1g2|20j|o
+Albergue La Estación|ah||2|Rúa de Xoana Nogueira 14|15702||1au|1yo|o
+A Fonte de Compostela|ah||1|11|||1fv|243|o
+A Casa da Torre Branca|h|||Rúa de Senandes 45|||1ao|28s|o
+A Casa do Peregrino|mh|||Rúa da Acibechería 2|15703||1ed|1ze|o
+ADMERA Pensión Boutique|h|||Rúa de Sempre en Galiza 7|15706||1b4|1ts|o
+Acibeche|h||||||1ec|1z5|o
+Albergue Acuario|ah|||Rúa de Estocolmo 2|15707||1fv|245|o
+Albergue Azabache|ah|||Rúa da Acibechería 15|15704||1ec|1z9|o
+Albergue Compostela|ah|||Rúa de San Pedro de Mezonzo 28|||1bu|1y0|o
+Albergue La Estrella de Santiago|ah|||Rúa dos Concheiros 36-38|15703||1ew|21v|o
+Albergue Mundoalbergue|ah|||Rúa de San Clemente 26|15705||1dm|1y4|o
+Albergue O Fogar de Teodomiro|ah|||Praciña da Algalia de Arriba 3|15704||1eq|1zn|o
+Albergue Porta Real|ah|||Rúa dos Concheiros 10|15703||1el|21r|o
+Albergue Roots & Boots|ah|||Rúa do Campo do Cruceiro do Gaio 7|15705||1dw|1xf|o
+Albergue Santiago KM-0|ah|||Rúa das Carretas 11|||1ed|1yb|o
+Albergue Santo Santiago|ah|||Rúa do Valiño 3|15707||1g0|246|o
+Albergue Santos|ah||||||1f0|21w|o
+Albergue de Peregrinos Residencia San Lázaro|ah||||||1g3|27l|o
+Albergue do Monte do Gozo|ah|||Rua do Gozo (Camino de Santiago Km 4 1|15703||1g2|2bq|o
+Albergue do Seminario Menor da Asunción|ah|||Avenida de Quiroga Palacios|15703||1d2|211|o
+Albergue para Peregrinos e Xente sen Recursos Xoán XXIII|ah||||||1f6|1yv|o
+Altaïr Hotel|h||||15704||1f3|1zi|o
+Artilleiro|mh|||Rúa de Vista Alegre 46|||1gj|1yc|o
+Autograph Collection Palacio del Carmen|h|||Rúa das Oblatas|15703||1e7|1wg|o
+Avío Apartamentos|mh|||Rúa do Avío 41|15705||1io|1y6|o
+Carrís Hoteles Casa de la Troya|h|||Rúa da Acibechería 14|||1ee|1z9|o
+Casa Barbantes|h|||Rúa do Franco 3|15702||1dt|1yu|o
+Casa Diocesana Via Lucis|mh|||Rúa de Xosé María Suárez Núñez|15705||1cn|1vn|o
+Casa Lois|mh||||||1gi|201|o
+Casa de Costoia|mh||||||18f|1h5|o
+Casas Reais|h|3||Rúa das Casas Reais 29|||1ej|204|o
+Centro Europeo de Peregrinación e Pastoral Xuvenil Xoán Paulo II|ah|||Rúa das Estrelas - O Monte do Gozo 80|15820||1fv|2d4|o
+Costa Vella|h|||Rúa da Porta da Pena 17|15704||1ew|1za|o
+Deniké|mh|||Rúa da Porta da Pena 4|15704||1es|1zc|o
+Dream in Santiago|ah|||Rúa de San Lázaro 81|15707||1fu|26u|o
+El Camino|h||||||1c7|1wl|o
+Habitaciones Oxford|ah|||Rúa de San Francisco 8|||1ek|1yr|o
+Hospedaje Mera|mh|||Rúa da Porta da Pena 15|||1ev|1z9|o
+Hospedaje Sofía|mh|||Rúa do Cardeal Payá 16|||1df|1zg|o
+Hospedería San Martín Pinario|ah|||Praza da Inmaculada|||1ee|1yw|o
+Hospedería Tarela|mh|||Praza da Pescadería Vella 1|||1e7|1zr|o
+Hostal Airas Nunes|ah||||||1dr|1z1|o
+Hostal Costa Azul|ah||||||1ea|1xo|o
+Hostal Mapoula|mh|||Rúa de Entremurallas 10|||1d7|1z1|o
+Hostel SCQ|ah|||Rúa da Fonte dos Concheiros 2c|15703||1fg|228|o
+Hostel SP 55|ah||||||1ee|20u|o
+Hotel Alda San Bieito|h|||Rúa de San Bieito 1|15704||1ea|1zt|o
+Hotel Arco de Mazarelos|h|||Tránsito dos Gramáticos 1|15703||1df|1zj|o
+Hotel Capital de Galicia|h|||Rúa do Monte dos Postes 29|||1g3|23b|o
+Hotel Castro|h||||||1ow|2cq|o
+Hotel Compostela|h|4||Rúa do Hórreo 1|15701||1d3|1z6|o
+Hotel Concheiros|h|||Rúa dos Concheiros 46|||1ez|21w|o
+Hotel Exe Peregrino|h|||Avenida de Rosalía de Castro|15706||1bn|1vy|o
+Hotel Herradura|h|||Avenida das Casas de Compostela 1|||1cy|1xq|o
+Hotel Monte do Gozo|h|||Carretera del Aeropuerto, km 2|15820||1fs|2b3|o
+Hotel Montenegro|h|||Rúa de Xelmírez 18|15704||1dw|1zf|o
+Hotel O Desvío|h||||||1d2|1h6|o
+Hotel Rúa Villar|h|||Rúa do Vilar 8-10|15705||1dw|1z0|o
+Hotel San Clemente|h|||Rúa de San Clemente 28|||1dl|1y4|o
+Hotel Santa Clara|h|||Rúa de Santa Clara 12|15704||1fl|1zx|o
+Hotel Santiago Plaza Affiliated By Meliá|h|4||C/ Restollal 24|||19s|1z6|o
+Hotel Virxe de Cerca|h|||Rúa da Virxe da Cerca 27|15703||1du|200|o
+La Credencial|ah|||Rúa da Fonte dos Concheiros 13|||1fh|22f|o
+Libredón|ah|||Praza de Fonseca 5|15705||1dw|1yv|o
+Loop INN Santiago de Compostela|ah|||Rúa de Tras Santa Clara 2|15704||1fa|204|o
+Lux|h|3|||||1ct|1yt|o
+Lux|h||||||1c8|1wn|o
+Moure|h|||Rúa dos Loureiros 6|15704||1f0|1zf|o
+Nest Style Santiago|h|3||Rúa do Doutor Teixeiro 15|||1co|1yu|o
+O Patrón|ah|||Rúa das Carretas 15|||1ee|1yb|o
+Pazo de Altamira|h|||Rúa de Altamira 18|||1e5|1zt|o
+Pension Pazo de Agra|mh|||Rúa da Caldeirería 37|15703||1dl|1zg|o
+Pensión Campanas de San Juan|mh|||Rúa das Campás de San Xoán 6|15704||1eh|1z7|o
+Pensión Mafer|mh|||Rúa do Hórreo 22|15702||1cx|1z2|o
+Pensión Rúa Nova|mh||||||1dw|1za|o
+Pensión San Martiño Pinario|h||||||1ei|1za|o
+Pensión San Roque|mh||||||1ew|1zg|o
+Pensión Vía-Stella|mh|||Praza de Mazarelos 12|15703||1di|1zi|o
+Pico Sacro|h|2||Rúa de San Francisco 20|15704||1en|1ys|o
+Praza Quintana Hotel|h|||Rúa da Conga 9|||1dz|1z8|o
+Residencia Fornos|mh|||Rúa do Hórreo 7|||1d0|1z5|o
+Residencia Hedrass|mh|||Rúa da Fonte de Santo Antonio|||1d7|1z6|o
+San Vicente|h|3||12|||1uy|2k0|o
+Santa Filomera|h||||||1e6|205|o
+Sete Artes Hotel|h|||Travesa das Dúas Portas 2|||1ei|1ys|o
+Stellae Luscofusco|ah||||||1ek|21q|o
+Thostel Albergue|ah|||Rúa de Boiro 3|15705||1ht|1yd|o
+Vía Aetcal|h||||||1eh|1zu|o
+Auberge de jeunesse (nom non renseigné)|ah|||Rúa de San Francisco 22|||1eo|1ys|mo
+Cabañas Compostela|ch|||Rúa de Casal de Horta 32|||1it|1x6|mo
+Domus Stellae|ap|||Rúa de San Francisco 4|||1ej|1yr|mo
+Hôtel (nom non renseigné)|h||||||1e6|206|mo
+Hôtel (nom non renseigné)|h||||||1ei|20n|mo
+Inferniño|ap|||Avenida de Raxoi 4|15705||1dy|1yl|mo
+Seis Aldabas|ap|||Rúa do Home Santo 16|||1f4|21s|mo

@@ -1,0 +1,11 @@
+@es_alhaurindelatorre|36.5|-4.8|es|Alhaurin De La Torre
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Cortijo Chico|h|4|41|Avda. De Las Americas, S/n|29130|||||1
+El Patio|h|1|20|Cl Alamos,45 0|29130||18n|1tw||1
+El Cordero|pe||12|Av.reyes Catolicos, 5|29130|||||1
+Alojamiento rural Maravilla|mh||||||17e|1pg|o
+Hotel Restaurante Cortijo Chico|h||||||1d1|1yr|o
+Sol Andalusi|h||||||1co|1jt|o
+CasAntillas|ch||||||1b2|1id|mo
+Hôtel (nom non renseigné)|h||||||1a0|24s|mo
+Miguel Sánchez|ap|1||CALLE SANTA MÓNICA Nº 60 Compl.Dom. URB. SANTA CLARA|29130||||m|1

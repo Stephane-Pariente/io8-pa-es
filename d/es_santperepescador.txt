@@ -1,0 +1,14 @@
+@es_santperepescador|42.0|2.9|es|Sant Pere Pescador
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Hotel El Molí|h|1|26|Carretera DE LA PLATJA 3|17470||1fx|1gc||3
+Hotel Els Pescadors|h|1|20|Carrer Sant Pere 11|17470|||||3
+La Masia|h|1|19|Carrer Sant Sebastià s/n|17470|||||3
+Boutique Hotel Atelier|h|2|10|Carrer Doctor J. Vidal (Carrer Major) 9|17470|||||3
+Can Ceret|h|3|10|Carrer del Mar 1|17470|||||3
+Hotel Raquel|h||10|Carrer Delícies 48|17470||1gv|1eg|o
+L' Hort de Sant Cebrià|mh|4|6||||1cd|14e|o
+Mas del Joncar|h||5|Camí del Joncar 15|17470||1hv|1h7|o
+Can Fores|mh||||||1cc|13w|o
+Casa Rilk|ch|||Carrer de Garbí 8|||1es|1ki|mo
+Chalet (nom non renseigné)|ch||||||1e4|1ki|mo
+Mas del Mar, antic mas Martinet|ch||||||1hr|1kl|mo

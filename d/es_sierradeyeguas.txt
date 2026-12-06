@@ -1,0 +1,4 @@
+@es_sierradeyeguas|0|0|es|Sierra De Yeguas
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+Rural Andalucia|h|2|8|Camino Almargen, S/n|29328|||||1
+Posada Ana Ponce|h|1|7|Malaga, S/n|29328|||||1

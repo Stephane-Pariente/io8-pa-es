@@ -1,0 +1,126 @@
+@es_salou|37.6|-1.0|es|Salou
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Jaime I|h|3|770|Carrer Logronyo 16-20|43840|||||3
+Hotel Calypso|h|4|521|Carrer POMPEU FABRA 54-62|43840|||||3
+Hotel Caribe by PortAventura World|h|4|503|Rambla Parc s/n|43840|||||3
+Hotel El Paso by PortAventura World|h|4|501|Rambla Parc s/n|43840|||||3
+California Garden|h|3|469|Carretera Tarragona-Salou s/n|43840||qtv|gkc||3
+Cap Salou|h|3|465|Carrer Cala de la Font 1|43840|||||3
+Vil·la Romana|h|4|430|Avinguda Països Catalans 9|43840|||||3
+Belvedere|h|3|396|Carrer Terrer 7|43840|||||3
+Oasis Park|h|4|384|Avinguda Carles Buïgas 46-48|43840|||||3
+H10 Salauris Palace|h|4|351|Carrer Països Catalans 1|43840||quu|gju||3
+Golden Port Salou|h|4|348|Carrer Pompeu Fabra 32|43840||qt0|glo||3
+Alannia Salou|h|4|346|Avinguda POMPEU FABRA 37|43840|||||3
+Hotel Best Sol D'or|h|4|338|Camí del Racó s/n|43840||qqp|gsn||3
+Salou Princess|h|4|327|Avinguda Andorra 15|43840|||||3
+H10 Vintage Salou|h|4|323|Carrer Ciutat de Birmingham 3|43840|||||3
+Playa Park|h|3|315|Carrer Vendrell 1-3|43840||qr2|glf||3
+Cala Font|h|4|312|Carrer Les Dunes 2|43840||qp7|gon||3
+Negresco|h|4|307|Carrer Replanells 12-14|43840|||||3
+Sol Costa Daurada|h|4|300|Avinguda Països Catalans 11|43840||qvb|gje||3
+Hotel Eurosalou|h|4|294|Carrer de la Ciutat de Reus 5|43840|||||3
+Regina Gran Hotel|h|4|294|Carrer Joan Fuster 3|43840||qum|gii||3
+Las Vegas|h|4|282|Carrer Alfons V 7|43840|||||3
+Mediterráneo|h|3|267|Carrer Vendrell 23|43840|||||3
+Los Ángeles|h|4|265|Carrer Falset 9-17|43840|||||3
+Blaumar|h|4|250|Carrer Joan Miarnau Ciurana 12|43840|||||3
+San Diego|h|4|250|Carrer Penedès 23-27|43840||129|157||3
+Villa Dorada|h|3|250|Carrer Vendrell 11|43840|||||3
+H Top Molinos Park|h|3|246|Carrer Bosc del Quec 1-9|43840|||||3
+htop Molinos Park|h|3|246|Carrer del Bosc del Quebec 1-9|43840||qpq|gp5|o
+Olympus Palace|h|4|245|Carrer Navarra 6|43840||qtf|gkb||3
+H10 Delfín Park|h|4|242|Carrer Rioja 4-6|43840||qtc|gk2||3
+Ponient Pirámide Salou|h|4|230|Carrer Viladomat 9|43840|||||3
+San Francisco|h|4|229|Carrer Amposta 5|43840|||||3
+Ponient Marinada|h|4|220|Carrer Frà. Juníper Serra 3|43840|||||3
+4R Salou Park Resort I|h|4|218|Carrer d' Amposta 2|43840|||||3
+Santa Mónica|h|3|210|Carrer Falset 3-7|43840|||||3
+4r Salou Park Resort Ii|h|3|199|Carrer Amposta 4|43840|||||3
+Hotel Villamarina|h|3|187|Carrer CIUTAT DE REUS 42|43840|||||3
+Salou Sunset By Pierre Vacances|h|3|175|Carrer del Vendrell 9|43840||qrc|glr||3
+California Palace|h|4|163|Carrer Ciutat de Reus 7-9|43840||quy|gfk||3
+Golden Costa Salou|h|4|163|Carrer del Vaporet 2|43840|||||3
+Rentalmar Salou Beach Hotel|h|4|106|Carrer de Valls 16|43840|||||3
+Best Punta Dorada|h|4|100|Carrer Replanells 10|43840|||||3
+Hotel Sunclub Calavinya|h|4|100|Carrer de les Pedres Fogueres 0|43840|||||3
+Planas|h|3|98|Plaça Bonet 3|43840||qtj|gg4||3
+Hotel Golden Acqua Salou|h|4|95|Carrer d' Alfons V el Magnànim 9|43840|||||3
+Ponient Aparthotel Marinada|ap|2|81|Carrer de Fra Juníper Serra 4|43840|||||3
+Regente Aragón|h|4|80|Carrer Llevant 5|43840|||||3
+Magnolia|h|4|72|Carrer Madrid 8|43840|||||3
+4r Casablanca Playa Hotel|h|4|65|Passeig de Miramar 12|43840|||||3
+President|h|3|56|Carrer Ponent 1|43840|||||3
+Hostal Salou|h||46|Carrer Aragó 2-4|43840|||||3
+Tahiti|h||45|Avinguda de Carles Buïgas 9|43840|||||3
+Tolosa|h|2|40|Via Augusta 18|43840||quk|ggj||3
+Hotel Mansión de Lucy by PortAventura World|h|5|31|Avinguda Alcalde Pere Molas s/n|43840|||||3
+Seaborn Salou (hostal La Colina)|h||31|Carrer Alfons V el Magnànim 21|43840|||||3
+El Recó|h|1|30|Carrer Vaporet 8|43840|||||3
+Residencia Torre Mar|h||30|Carrer Arzobispo Pere de Cardona 9|43840|||||3
+Aparthotel Terra Àurea|ap|3|27|Carrer de Ponent 24|43840|||||3
+Hostal Porto Mar|h||22|Carrer de Cambrils 15|43840||qu1|gel||3
+Casablanca Suites|h|3|20|Plaça de Mossèn Muntanyola 4|43840|||||3
+Niza|h|1|16|Carrer Barcelona 23|43840|||||3
+Hostal La Cabaña|h||12|Carrer València 46|43840|||||3
+Venecia|h||11|Carrer Carril 5|43840|||||3
+Albatros|h|||Carrer de Brussel·les 60-62|43840||qr2|gl4|o
+Alboran Apartamentos|h||||||qti|gj8|o
+Alojamiento Villa Moles|mh||||||qq9|grh|o
+Apartamentos Arquus|h||||||qs6|glf|o
+Apartamentos CYE|h||||||qtn|gjs|o
+Apartamentos Zahara|h||||||qtl|gk2|o
+Atrio del Mar|h||||||12i|15a|o
+Bahia Dorada Apartaments|h||||||qt1|gk5|o
+Best Cap Salou|h||||||qp0|gox|o
+Best Da Vinci Royal|h|3||Carrer Major 53-55|43840||qtl|gir|o
+Best Hotel San Diego|h|3||carrer Penedes 23-27|||qrt|gln|o
+Best Michelangelo|h|3|||||qtm|giy|o
+CYE Holiday Center Aparthotel|h|4||Carrer de París 21|43840||qu6|gh9|o
+California Aptos|h||||||qtm|gkf|o
+Caribe Resort|h||||||qvb|gkg|o
+Caspel|h|3|||||qs5|gkf|o
+Costa Caribe|h||||||qve|gk2|o
+Cye Holiday Center|h|3|||||qu7|gh8|o
+Córdoba Apartamentos|h||||||qtk|gj4|o
+Decathlon|h|4|||||qsl|gl1|o
+Dorada Palace|h|4||Camí de les Pasquales 6|||qtz|gkt|o
+H10 Salou Princess|h|4||Avinguda del Principat d'Andorra 15|43840||qti|gji|o
+H10 Vintage|h||||||qu3|gja|o
+Hotel Best Negresco|h|||Carrer dels Replanells 12-14|43840||qpy|gno|o
+Hotel CalaFont|h||||||qp5|gon|o
+Hotel Casablanca Playa|h|||Passeig de Miramar 12|||qth|gfg|o
+Hotel Port Aventura|h|4|||||qvs|gmh|o
+Hotel Restaurante La Encarnación|h|||Calle Condesa 6|||12l|160|o
+International 2 Apartments|h||||||qrj|gm9|o
+Larimar APT|h||||||qt8|gla|o
+Los Peces|h|3|||||qte|gju|o
+Mediterranean Suites|h||||||qsn|glc|o
+Miramar Nauti|h||||||qth|gft|o
+Ona Jardines Paraisol|h|||Carrer de la Ciutat de Reus 19|43840||qvk|gfk|o
+Ona Suites Salou|h|||Carrer de Berlín 11|43840||qtm|ghm|o
+Playa Margarita|h|3|||||qrz|gl5|o
+Rentalmar Blue Beach Apartments|h|||Carrer de Montblanc 4-6|||qsd|gkc|o
+Rentalmar Salou Pacific Apartments|h||||||qrh|gm5|o
+Residencial Spa Aqquaria|h||||||qu9|gki|o
+Royal Salou|h|5|||||qtw|gjr|o
+Salou Park|h|4||Carrer de d'Amposta 2|43840||qrv|gl4|o
+Salou Suite Apartament Hotel|h||||||qs4|glp|o
+Santa Monica Playa|h|3|||||qs9|gkg|o
+Sol Piramides Salou|h|4|||||qtc|gkw|o
+Suites Salou|h|||Plaça Mossèn Muntanyola 4|||qtk|gfe|o
+Terra Àurea Apartahotel|ap|||Carrer de Ponent 24|43840||qtn|gfd|o
+Vila sides|mh||||||qoh|gr4|o
+Villamarina Club|h||||||qvw|gfx|o
+H10 Mediterranean Village|ap|4|372|Carrer Ginesta s/n|43840||qpu|got|m|3
+Ponient Dorada Palace|ap|4|360|Camí de les Pasquales 4-6|43840||||m|3
+Da Vinci|ap|4|227|Carrer Major 53-55|43840||||m|3
+Golden Avenida Family Suites|ap|4|180|Avinguda de Pompeu Fabra 26|43840||qt4|glj|m|3
+Apolo Suites Rentalmar|ap|4|166|Carrer de la Torre Alta 15|43840||||m|3
+Cye Holiday Centre|ap|3|145|Carrer París 21|43840||||m|3
+Sunclub Calavinya|ap|4|113|Carrer Ginesta 3|43840||||m|3
+Aduana Suites|ap|4|108|Carrer Barcelona 2-4 (Llevant, 2; Major, 4) .|43840||||m|3
+Apartamento turístico Novelty I|ap||||||qte|ghn|mo
+Apartamentos Corcega Palmyra|ap||||||qtp|ghw|mo
+Hôtel (nom non renseigné)|h||||||qoy|gox|mo
+Hôtel (nom non renseigné)|h||||||qpw|gnu|mo

@@ -1,0 +1,51 @@
+@es_muro|39.6|2.9|es|Muro
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Iberostar Waves Playa de Muro|h|4|446|Avinguda de s'Albufera 8|07458||1lm|1oi|o
+Iberostar Playa De Muro|h|4|396|Carretera PORT ALCÚDIA-ARTÀ. S/N, S/N. 07458 Platja De Muro, MURO, Mallorca|07458|||||5
+Iberostar Albufera Playa|h|4|348|PLATJA DE MURO, S/N. 07458 MURO, Mallorca|07458|||||5
+Eden Playa|h|4|298|Carretera PTO ALCUDIA-ARTÀ KM 7, S/N. 07458 Platja De Muro, MURO, Mallorca|07458|||||5
+Rei Del Mediterrani|h|4|242|Carrer CREUER, 14. Platja De Muro, MURO, Mallorca|||1nf|1m2||5
+Los Principes & Spa|h|4|221|Galio, 31|||1nl|1nx||5
+Js Hotel Alcudi-mar|h|4|210|URBANITZACIÓ LAS GAVIOTAS. CTRA ALCUDIA - ARTÀ, S/N. 07458 MURO, Mallorca|07458|||||5
+Iberostar Playa De Muro Village|h|5|190|Avinguda L´ALBUFERA, S/N. 07440 Platja De Muro, MURO, Mallorca|07440|||||5
+Sarena de Muro Resort Mallorca|h|5|184|Avinguda PLATGES DE MURO, 2. 07458 Platja De Muro, MURO, Mallorca|07458||1j0|1ph||5
+Las Gaviotas Suites Hotel & Spa|h|4|164|De La Albufera, 51|||1n0|1ni||5
+AluaSun Continental Park Hotel|h|4|160|Carrer IOLA, 4. 07440 Platja De Muro, MURO, Mallorca|07440||1nc|1ne||5
+Amapola|h|3|156|Circuit Del Lago, 49||||||5
+Parc Natural & Spa|h|5|141|ARTA- PORT D´ALCUDIA, S/N. 07458 MURO, Mallorca|07458||1ji|1pb||5
+Garden Saladina|h|4|132|CIRCUIT DEL LLAC, S/N, S/N. 07458 Platja De Muro, MURO, Mallorca|07458||1n5|1l9||5
+Valentin Playa de Muro|h|4|130|Ctra. Artà-Alcúdia|07458||1c3|1u6|o
+Bq Alcudia Sun Village|h|3|42|CIRCUIT DEL LLAC, 87-93. 07440 MURO, Mallorca|07440|||||5
+Can Ribera|h|4|21|COMTAT, 1. 07440 MURO, Mallorca|07440|||||5
+Finca Son Serra Hotel|h|3|15|Carretera Muro-Can Picafort Km 7|07440||178|1jt|o
+Predio Son Serra|h||15|SON SERRA. (MURO - CAN PICAFORT), S/N. 07440 MURO, Mallorca|07440|||||5
+Alcudi Mar|h|||Avinguda de s'Albufera|||1mw|1nn|o
+Can Ribera by Zafiro|h|4||carrer del Comtat 1|07440||125|188|o
+Mar Hotels Playa De Muro Suites|ap|4||LOS TRONCOS, S/N, S/N. 07440 Platja De Muro, MURO, Mallorca|07440||1kh|1oa||5
+Playa Garden Selection Hotel & Spa|h|4||Avinguda de les Platges de Muro 25.9|07458||1gx|1qq|o
+Sa Capella|mh||||||uq|1mj|o
+allsun Eden Playa|h|||Avinguda de Platges de Muro|07458||1h8|1qi|o
+Zafiro Bahia|ap|4|289|Carretera ARTA - PORT D´ALCUDIA, KM 25,7, S/N. 07458 Platja De Muro, MURO, Mallorca|07458||1ge|1r6|mo
+Alcudia Pins|ap|3||Carretera ARTA - PORT ALCUDIA.KM.25,4, KM.25,4. 07458 Platja De Muro, MURO, Mallorca|07458||1gn|1qy|m|5
+Alcudia Suite|ap|4||Elsa Hetzel, Sn|||||m|5
+Can Butxet|ch||||||1bd|1pb|mo
+Can Corritx|ch||||||168|1ne|mo
+Can Trinques|ch||||||x0|17x|mo
+Can Vilàs|ch||||||11x|16w|mo
+Cas Coco|ch||||||106|171|mo
+Chalet (nom non renseigné)|ch||||||19l|1q6|mo
+Chalet (nom non renseigné)|ch||||||10y|11a|mo
+Chalet (nom non renseigné)|ch||||||11r|1cc|mo
+Elisa|ap|4||Carrer LAS GAVIOTAS. CIRUCUIT DEL LLAC, 4. 07440 Platja De Muro, MURO, Mallorca|07440||||m|5
+Hôtel (nom non renseigné)|h||||||y8|1gn|mo
+Iberostar Albufera Park|ap|4||Avinguda PLATJA DE MURO, S/N. 07440 MURO, Mallorca|07440||||m|5
+Iberostar Alcudia Park|ap|4||ALBUFERA S/N URB LAS GAVIOTAS, S/N. 07458 MURO, Mallorca|07458||||m|5
+La Dorada|ap|4||ALCUDIA - ARTA, KM. 5,5, S/N. 07440 MURO, Mallorca|07440||||m|5
+Lago Park|ap|3||YOLA, S/N. 07440 MURO, Mallorca|07440||||m|5
+Lagotel Club|ap|4||LAS GAVIOTAS, S/N. 07440 Platja De Muro, MURO, Mallorca|07440||||m|5
+Maison d'hôtes (nom non renseigné)|mh||||||1hv|1qc|mo
+Natura Playa|ap|4||PLATGES DE MURO, 5. 07440 MURO, Mallorca|07440||1jb|1pd|m|5
+Playa Esperanza Resort|ap|4||Avinguda S´ALBUFERA, 4. 07458 Platja De Muro, MURO, Mallorca|07458||1kc|1ow|m|5
+Playa Garden|ap|4||Carretera ALCUDIA - ARTA, KM 25.9, S/N. 07458 Platja De Muro, MURO, Mallorca|07458||||m|5
+Ses Fotges|ap|4||Avinguda S´ALBUFERA, 14. 07440 Platja De Muro, MURO, Mallorca|07440||1m2|1oc|m|5
+Viva Blue|ap|4||Passeig DE BATEMAN S/N, S/N. 07440 Platja De Muro, MURO, Mallorca|07440||1lf|1nw|m|5

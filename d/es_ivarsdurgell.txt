@@ -1,0 +1,5 @@
+@es_ivarsdurgell|41.5|0.8|es|Ivars d'Urgell
+#3|Registre de Turisme de Catalunya (tipus Hotels) (24/11/2026)
+Cal Modest|h|1|12|Avinguda Catalunya 7|25260||1e8|1fu||3
+El Galliner|ah||||||1zq|19z|o
+Hotel Stop|h|2|||||113|1ha|o

@@ -1,0 +1,46 @@
+@es_laoliva|28.5|-14.2|es|La Oliva
+#2|Registro General Turístico de Canarias, establecimientos hoteleros (29/11/2026)
+Alua Suites Fuerteventura|h|4|382|C/ Las Dunas, Nº 1|35660|||||2
+Riu Palace Tres Islas|h|4|375|Grandes Playas,|35660||1mw|2si||2
+Labranda Bahia De Lobos|h|4|288|Gran Canaria, Nº 2|35660|||||2
+Hd Lobos Natura Fuerteventura|h|4|267|Avda. Fuerteventura|_U|||||2
+Secrets Bahia Real Resort & Spa|h|5|250|Avenida Grandes Playas, S/N|35660|||||2
+Riu Oliva Beach|h|4|243|Avda. Grandes Playas De Corralejo, S/N|35660||1lv|2ro||2
+Barcelo Corralejo Bay|h|4|241|Avenida Grandes Playas, 12|35660||1si|2kd||2
+H10 Ocean Suites|h|4|200|Las Palmeras, Nº 1|35660||1sd|2j3||2
+Playa Park Zensation|h|4|173|Lanzarote, Nº 4|35660||1r2|2ll||2
+Surfing Colors|h|1|166|C/ Pejin,, 2|35660||1vc|2jl||2
+Barcelo Corralejo Sands|h|4|156|Acacia, Nº 1|35660|||||2
+Coral Cotillo Beach|h|4|124|Avda.De Los Lagos, S/N|35650||1fx|1gs||2
+Corralejo Beach|h|4|115|C/ Víctor Grau Bassas|_U||1tv|2k7||2
+Maxorata Beach|h|3|106|Gran Canaria, S/N|35660||1s4|2kh||2
+Arena Suite|h|4|101|El Moro, Nº 2|35660||1qr|2mn||2
+H10 Ocean Dreams|h|4|94|Las Palmeras, Nº 2|35660||1si|2j3||2
+Coral Cotillo Reef|h|4|93|C/Tenerife|_U|||||2
+H10 Ocean Dunas|h|4|82|C/ La Red, 1|35660||1t0|2jy||2
+Boutique La Marquesina|h|4|18|C/ La Iglesia, 6, C/ El Muelle 7 Y 9|_U|||||2
+Cotillo House|h|2|18|San Pedro, Nº 2|35650||1fe|1g9||2
+Avanti Hotel Boutique Fuerteventura|h|1|14|C/ Delfín, 1|35660||1u6|2kc||2
+Vacanzy Urban Boutique|h|2|12|Playa Cho León, 23,|35660|||||2
+Mahoh|h||9|Francisco Bordón Méndez, 1|35640|||||2
+Helene Holidays And Retreats|h|2|8|C/ Poris|_U|||||2
+El Cabo De Casa Marcos|h||5|C/ Los Geranios|_U|||||2
+Alma Calma|h||4|C/ Juan Méndez|_U|||||2
+El Hotelito|h|1|4|Avenida Los Lagos|_U|||||2
+appartamento elcano|mh||4||||1tk|2jl|o
+Alisios Playa|h||||||1s4|2k7|o
+Apptos Hoplaco|h||||||1tl|2k4|o
+Bristol Sunset Beach|h||||||1v4|2jh|o
+Casa Hilda|ah||||||1uu|2js|o
+Dunas Caleta|h||||||1sc|2ju|o
+Elba Corralejo Resort & Spa|h|4||C/ El Médano|_U|||||2
+La Branda|h||||||1sc|2jz|o
+Nomad Surf Hostel|ah||||||1v4|2k3|o
+Riu|h||||||1ly|2s4|o
+Appartement touristique (nom non renseigné)|ap||||||1sx|2iv|mo
+Casa Kiko Fuerteventura|ap|||Calle Pedro Mendez Fajardo 5|35650||1f6|1kt|mo
+Chakra House|ch|||Calle La Caballa|35560||1u2|2jk|mo
+Erika|ap|||Calle Dr Arístides Hernández Morán 14|35660||1t4|2kc|mo
+Las Dunas|ap||||||1r1|2mr|mo
+Mar Azul|ap||||||1sf|2jx|mo
+Vistas Dunasol|ap||||||1qu|2n2|mo

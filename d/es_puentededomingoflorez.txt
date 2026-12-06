@@ -1,0 +1,7 @@
+@es_puentededomingoflorez|42.2|-7.0|es|Puente de Domingo Flórez
+#8|Registro de Turismo de Castilla y León (Alojamientos Hoteleros + Hotel Rural) (27/11/2026)
+Albergue Eco dos Teixos|ah||||||12v|1hs|o
+Hotel Pena Trevinca|h||||||x5|21i|o
+La Torre|h|1||Calle CHAO DO MARCO, S/N|24380|||||8
+La Torre Ii|h|2||Calle CHAO DO MARCO S/N|24380|||||8
+Casa Castañé|ch|||Calle El Crucero 6|24380||1my|1e3|mo

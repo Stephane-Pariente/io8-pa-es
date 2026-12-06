@@ -1,0 +1,80 @@
+@es_soller|39.6|2.5|es|Sóller
+#5|Allotjaments turístics registrats a Mallorca (Govern/Consell de Mallorca) (API datastore resource 4f171e87-38b3-4790-8c77-79d5c5def589) (07/11/2026)
+Es Port|h|4|156|Antoni Montis, S/n|||1ij|1jc||5
+Eden|h|4|152|Passeig ES TRAVES, 26. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Jumeirah Port Soller Hotel & Spa|h|5|121|BELGICA, 91. 07108 Port (El), SÓLLER, Mallorca|07108||1ka|1ib||5
+Bikini Island & Mountain Hotel Port De Soller|h|4|114|Carrer MIGJORN, 2. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Eden Nord|h|3|112|MESTRAL, 5. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Marina|h|4|94|Passeig DE LA PLATJA, 5. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Pure Salt Port De Soller|h|4|90|Camí DEL FAR, 5. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Esplendido De Soller|h|4|75|ES TRAVES, 5. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Gran Hotel Soller|h|5|51|Carrer ROMAGUERA, 18. 07100 SÓLLER, Mallorca|07100||1al|1nl||5
+Aimia|h|4|43|SANTA MARIA DEL CAMI, 1. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Salino Port|h|4|42|Camí DEL FAR DE MULETA S/N, S/N. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Miramar|h|2|38|Carrer MARINA, 12. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Soller Garden|h|1|34|DELS REIS DE MALLORCA, 5, S/N. 07108 Port (El), SÓLLER, Mallorca|07108||1jg|1j5||5
+Ca N´aí|h||32|DE SON SALES, 50. 07100 SÓLLER, Mallorca|07100|||||5
+Alcázar Hotel Sóller|h|4|31|Carrer Romaguera, 25. 07100 SÓLLER, Mallorca|07100|||||5
+Los Geranios|h|4|26|DE LA PLATJA, 15. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Nadal|h|2|26|Carrer ROMAGUERA, 27. 07100 SÓLLER, Mallorca|07100||1aq|1nj||5
+Cal Bisbe|h|4|25|Carrer BISBE NADAL, 10. 07100 SÓLLER, Mallorca|07100||19r|1n6||5
+El Guia|h|4|24|Carrer CASTANYER, 2. 07100 SÓLLER, Mallorca|07100||19u|1nu||5
+Minister|h|4|23|Camí DES CAMP DE SA MAR, 40. 07108 SÓLLER, Mallorca|07108||1gs|1hb||5
+Sóller Plaza|h||21|carrer del Vicari Pastor 4|07100||1a6|1nk|o
+Can Abril|h|4|10|Carrer de Pastor 26|07100||19y|1od|o
+Sol Port Sóller|h|1|9|Carretera DEL PORT DE SOLLER, 44. 07108 Port (El), SÓLLER, Mallorca|07108|||||5
+Casa Bougainvillea|h|3|8|Carrer de Sa Mar 81|07100||1au|1mt|o
+Solleric Petit Hotel|h|4|6|Carrer de sa Lluna 81|07100||1ap|1ok|o
+Alcázar Boutique Hotel|h|4||Carrer de sa Romaguera 25|07100||1ao|1nf|o
+Avenida|h||||||1a8|1n2|o
+Ca n'Abril|h|||Carrer de Pastor 26|07100||19y|1od|o
+Ca n'Isabel|h|||Carrer Isabel II 13|07100||19v|1nm|o
+Ca'n Puig de Sòller|h|||carrer de sa Mar 20|07100||1ad|1ne|o
+Ca's Sant|h|||Camí de ses Fontanelles 34|07100||1bc|1pg|o
+Can Coll|h||||||1aq|1kj|o
+Can Quatre|h|||carrer de la Villalonga 16|||1c3|1n7|o
+Can Roses|h|||Carrer Quadrado 9|07100||19z|1n5|o
+Can Verí|h||||||1ac|1nx|o
+Cas Curial|h||||||1bn|1nl|o
+Casa Castañer|mh|||Carrer de sa Lluna 42|||1ag|1o6|o
+Casa Margarita|mh|||Carrer Reial 3|07100||19w|1ny|o
+Ecocirer|h||||||19q|1o4|o
+Espléndido|h||||||1ha|1if|o
+Hostel Sóller|ah|||Carrer de Santa Teresa 27|07100||1a9|1ov|o
+La Vila|h||||||1ab|1nu|o
+Lluna Aqua|h||||||1af|1o0|o
+Muleta de Ca s'Hereu|h||||||1fh|1fr|o
+Petit Biniaraix|h|||carrer de Sant Guillem 6|07101||1bk|1t7|o
+Salvia|h||||||19u|1om|o
+s'Ardeviu|h|||carrer de Vives 14|07100||1ae|1nn|o
+Casa Margarita Trias|x||7|Carrer REIAL, 3. 07100 SÓLLER, Mallorca|07100||||m|5
+Appartement touristique (nom non renseigné)|ap|||Camí de Can Batistet 2|||1al|1ky|mo
+Ca s'Àngel|ch||||||1bj|1t5|mo
+Can Altes|ch||||||1bc|1sa|mo
+Can Bi|ch||||||1gg|1hb|mo
+Can Frontera|ch||||||1az|1om|mo
+Can Moragues|ch||||||1ac|1ol|mo
+Can Tamany|ch||||||1ja|1kh|mo
+Cas Fiols|ch||||||1b4|1rv|mo
+Casa Cielo|ch||||||1bh|1t4|mo
+Ca´n Baxio|ch||||||1j9|1kh|mo
+Ca’s Cuscanti|ch||||||1a8|1o0|mo
+Chalet (nom non renseigné)|ch||||||1co|1o9|mo
+Chalet (nom non renseigné)|ch||||||1a5|1hl|mo
+Chalet (nom non renseigné)|ch||||||17g|1m3|mo
+Chalet (nom non renseigné)|ch||||||1a8|1o2|mo
+Chalet Casa Futbol|ch||||||1bs|1nt|mo
+Fergus Soller Beach|ap|4||Carrer MARINA, 4. 07108 Port (El), SÓLLER, Mallorca|07108||||m|5
+Hôtel (nom non renseigné)|h||||||1bg|1g2|mo
+Hôtel (nom non renseigné)|h||||||1dl|1iu|mo
+Lili|ap||||||1gu|1hh|mo
+Marina Playa|ap||||||1gw|1hj|mo
+Racó de Sóller|ch||||07100||19x|1rw|mo
+Repic|ap||||||1gy|1hw|mo
+Son Vencís|ch||||||18e|1pf|mo
+Villa Camí de la Mar|ch||||||1g4|1ih|mo
+Villa Florida|ch||||||1cg|1s3|mo
+Villa Ideal|ch||||||1c7|1p7|mo
+Villa S'Anglada|ch||||||1el|1m9|mo
+Villa Sofia|ch|||Camí de Ses Fontanelles 46|||1bl|1pe|mo
+sa Portella|ch||||||1ap|1r9|mo

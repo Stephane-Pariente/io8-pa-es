@@ -1,0 +1,5 @@
+@es_ardales|36.8|-5.0|es|Ardales
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Posada Del Conde|h|3|26|Embalse Pantano Conde De Guadalhorce 12|29540||11n|1ih||1
+Bobastro|pe||16|Pl San Isidro 13|29550|||||1
+El Cruce|pe||7|Cr Ardales-carratraca.el Cruce 0|29550|||||1

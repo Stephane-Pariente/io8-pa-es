@@ -1,0 +1,8 @@
+@es_fraga|41.3|0.2|es|Fraga
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Casanova|h|3|108|Avda. Madrid, 54|22520||1pe|124||7
+Oasis|h||33|Ctra. N-ii, Km. 442|22520|||||7
+Trébol|h||14|Avenida Aragón, 9|22520|||||7
+Olles|pe||9|Avda. Madrid, 33|22520|||||7
+Casa Rural Duardet|mh||||||1de|11s|o
+Hotel Restaurant Siskets|h||||||1bm|11y|o

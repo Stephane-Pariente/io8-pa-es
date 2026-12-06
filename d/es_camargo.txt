@@ -1,0 +1,3 @@
+@es_camargo|43.3|-4.0|es|Camargo
+Hotel Mercedes|h|||Avenida de Santander|39600||za|13y|o
+San Luis|h|1||Avenida de Bilbao 28|||xg|16e|o

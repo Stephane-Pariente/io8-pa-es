@@ -1,0 +1,6 @@
+@es_arceartzi|42.7|-1.6|es|Arce / Artzi
+#10|Registro de Turismo de Navarra, establecimientos hoteleros en activo (30/11/2026)
+Arce Pirineo|pe|1||San Lorenzo 40|31438|||||10
+Casa Beaumont|mh||||||115|15n|o
+Casa Marterena|pe|1||San Lorenzo 40|31438|||||10
+Torre de Uriz|h|3||San Saturnino 3|31438||1ee|1p3||10

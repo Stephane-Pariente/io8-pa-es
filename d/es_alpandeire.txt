@@ -1,0 +1,4 @@
+@es_alpandeire|36.5|-5.4|es|Alpandeire
+#1|Registro de Turismo de Andalucía (OpenRTA), Establecimiento Hotelero (29/11/2026)
+La Casa Grande De Alpandeire|h|1|11|Barranco|29640||11b|1ip||1
+Hotel Rural Inz-Almaraz|h||||||167|yw|o

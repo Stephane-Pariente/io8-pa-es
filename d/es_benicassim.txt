@@ -1,0 +1,5 @@
+@es_benicassim|39.9|-0.1|es|Benicàssim
+Hotel Jardín de Bellver|h|4|64||||185|1hx|o
+Hostal Garamar|h|2|48|Carrer del Secretari Chornet 24|12560||16l|19a|o
+Carrer de Sant Antoni|h|||Calle San Antonio 13|||17o|1af|o
+Hotel Termas Marinas El Palasiet|h||||||17u|1g5|o

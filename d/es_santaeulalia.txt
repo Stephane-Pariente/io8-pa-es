@@ -1,0 +1,7 @@
+@es_santaeulalia|37.9|-3.5|es|Santa Eulalia
+#7|Registro de Turismo de Aragón, alojamientos hoteleros (17/03/2026)
+Suvesa|h||9|Ctra. Sagunto-burgos, Km. 151|44360||kk4|h31||7
+Albergue "El Río"|ah|||Cuesta del Postigo 1|||jpd|h1w|o
+Casa Rural Finca San Andrés|ch||||23413||1a7|wp|mo
+Chalet (nom non renseigné)|ch||||23413||1a7|wq|mo
+area aac cella|ap||||||jq7|h31|mo
